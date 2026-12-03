@@ -1,0 +1,16 @@
+{
+  "id": "san-francisco",
+  "name": "San Francisco Station",
+  "kind": "station",
+  "status": "pilot",
+  "center": { "lat": 37.795549, "lng": -122.393475, "address": "Ferry Building, The Embarcadero" },
+  "radius_m": 12000,
+  "walk_zone_m": 3219,
+  "airports": ["SFO"],
+  "pickup": { "name": "SFO hotel strip (Millbrae)", "lat": 37.600114, "lng": -122.387009 },
+  "business_source": "To build: a station map like lms_places, collected for this radius",
+  "planned_tours": [
+    { "id": "sf-fsd-v1", "title": "San Francisco by FSD: Bay to Ocean loop", "mode": "drive", "tier": "fsd" },
+    { "id": "sf-marin-day", "title": "Marin and Sausalito day trip", "mode": "drive", "tier": "fsd" }
+  ]
+}

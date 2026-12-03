@@ -1,0 +1,12 @@
+{
+  "id": "new-station-id",
+  "name": "New Station",
+  "kind": "station",
+  "status": "planned",
+  "center": { "lat": 0, "lng": 0, "address": "" },
+  "radius_m": 8047,
+  "walk_zone_m": 3219,
+  "airports": [],
+  "business_source": "",
+  "planned_tours": []
+}

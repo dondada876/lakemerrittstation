@@ -1,0 +1,198 @@
+{
+  "id": "sf-fsd-v1",
+  "station_id": "san-francisco",
+  "title": "San Francisco by FSD: Bay to Ocean loop",
+  "mode": "drive",
+  "tier": "fsd",
+  "status": "draft",
+  "est_minutes": 300,
+  "config": {
+    "fsd": "Routes FSD (Supervised) can follow. The renter drives and stays attentive at all times.",
+    "audio": "Plays automatically by GPS through the car speakers over Bluetooth. No screen use while driving.",
+    "coordinates_source": "OpenStreetMap (Nominatim), checked 2026-12-03",
+    "before_launch": [
+      "Drive the full route once and time it",
+      "Write and fact-check narration for each stop",
+      "Confirm toll handling on the rental cars",
+      "Confirm the cars have FSD active"
+    ]
+  },
+  "stops": [
+    {
+      "seq": 1,
+      "slug": "sfo-hotel-strip",
+      "name": "SFO hotel strip pickup (Millbrae)",
+      "kind": "start",
+      "lat": 37.600114,
+      "lng": -122.387009,
+      "trigger_radius_m": 300,
+      "notes": "Pick up the car. Pair the phone with the car over Bluetooth before driving; the tour plays by itself."
+    },
+    {
+      "seq": 2,
+      "slug": "mission-dolores-park",
+      "name": "Mission Dolores Park",
+      "kind": "drive_by",
+      "lat": 37.75972,
+      "lng": -122.427132,
+      "trigger_radius_m": 200,
+      "venue_slug": "mission-dolores-park",
+      "notes": "Skyline view from the upper edge of the park. Street parking is tight: listen while driving past."
+    },
+    {
+      "seq": 3,
+      "slug": "chinatown-dragon-gate",
+      "name": "Chinatown Dragon Gate",
+      "kind": "drive_by",
+      "lat": 37.790688,
+      "lng": -122.405594,
+      "trigger_radius_m": 120,
+      "venue_slug": "chinatown-dragon-gate",
+      "notes": "Grant Avenue is narrow and busy. Drive past; do not stop in the lane."
+    },
+    {
+      "seq": 4,
+      "slug": "ferry-building",
+      "name": "Ferry Building",
+      "kind": "stop",
+      "lat": 37.795549,
+      "lng": -122.393475,
+      "trigger_radius_m": 200,
+      "venue_slug": "ferry-building",
+      "notes": "Paid garages nearby. Saturday farmers market brings heavy crowds."
+    },
+    {
+      "seq": 5,
+      "slug": "exploratorium",
+      "name": "Exploratorium (Pier 15)",
+      "kind": "drive_by",
+      "lat": 37.800898,
+      "lng": -122.398526,
+      "trigger_radius_m": 150,
+      "venue_slug": "exploratorium"
+    },
+    {
+      "seq": 6,
+      "slug": "alcatraz-landing-pier-33",
+      "name": "Alcatraz Landing (Pier 33)",
+      "kind": "drive_by",
+      "lat": 37.807901,
+      "lng": -122.404588,
+      "trigger_radius_m": 150,
+      "venue_slug": "alcatraz-landing-pier-33",
+      "notes": "Alcatraz ferry tickets sell out; book in advance from the official ferry operator."
+    },
+    {
+      "seq": 7,
+      "slug": "palace-of-fine-arts",
+      "name": "Palace of Fine Arts",
+      "kind": "stop",
+      "lat": 37.802919,
+      "lng": -122.448403,
+      "trigger_radius_m": 200,
+      "venue_slug": "palace-of-fine-arts"
+    },
+    {
+      "seq": 8,
+      "slug": "presidio-tunnel-tops",
+      "name": "Presidio Tunnel Tops",
+      "kind": "stop",
+      "lat": 37.802899,
+      "lng": -122.455911,
+      "trigger_radius_m": 200,
+      "venue_slug": "presidio-tunnel-tops"
+    },
+    {
+      "seq": 9,
+      "slug": "crissy-field",
+      "name": "Crissy Field",
+      "kind": "drive_by",
+      "lat": 37.804596,
+      "lng": -122.466607,
+      "trigger_radius_m": 250,
+      "venue_slug": "crissy-field"
+    },
+    {
+      "seq": 10,
+      "slug": "fort-point",
+      "name": "Fort Point",
+      "kind": "stop",
+      "lat": 37.810959,
+      "lng": -122.477754,
+      "trigger_radius_m": 200,
+      "venue_slug": "fort-point",
+      "notes": "Check that Marine Drive is open before each tour."
+    },
+    {
+      "seq": 11,
+      "slug": "golden-gate-bridge",
+      "name": "Golden Gate Bridge",
+      "kind": "drive_by",
+      "lat": 37.818292,
+      "lng": -122.478384,
+      "trigger_radius_m": 600,
+      "venue_slug": "golden-gate-bridge",
+      "notes": "Optional: cross to Vista Point on the Marin side and come back. The toll is charged southbound only and is fully electronic, so the rental needs a toll plan."
+    },
+    {
+      "seq": 12,
+      "slug": "lands-end-lookout",
+      "name": "Lands End Lookout",
+      "kind": "stop",
+      "lat": 37.77976,
+      "lng": -122.511604,
+      "trigger_radius_m": 200,
+      "venue_slug": "lands-end-lookout"
+    },
+    {
+      "seq": 13,
+      "slug": "golden-gate-park",
+      "name": "Golden Gate Park",
+      "kind": "drive_by",
+      "lat": 37.769368,
+      "lng": -122.482184,
+      "trigger_radius_m": 400,
+      "venue_slug": "golden-gate-park",
+      "notes": "The east end of JFK Drive is car-free. Reach the museums from Fulton St at 10th Ave (Music Concourse garage)."
+    },
+    {
+      "seq": 14,
+      "slug": "de-young-museum",
+      "name": "de Young Museum",
+      "kind": "stop",
+      "lat": 37.771498,
+      "lng": -122.469092,
+      "trigger_radius_m": 150,
+      "venue_slug": "de-young-museum"
+    },
+    {
+      "seq": 15,
+      "slug": "california-academy-of-sciences",
+      "name": "California Academy of Sciences",
+      "kind": "drive_by",
+      "lat": 37.769824,
+      "lng": -122.466097,
+      "trigger_radius_m": 150,
+      "venue_slug": "california-academy-of-sciences"
+    },
+    {
+      "seq": 16,
+      "slug": "japanese-tea-garden",
+      "name": "Japanese Tea Garden",
+      "kind": "drive_by",
+      "lat": 37.770293,
+      "lng": -122.470124,
+      "trigger_radius_m": 120,
+      "venue_slug": "japanese-tea-garden"
+    },
+    {
+      "seq": 17,
+      "slug": "sfo-hotel-strip-return",
+      "name": "Return to the SFO hotel strip",
+      "kind": "end",
+      "lat": 37.600114,
+      "lng": -122.387009,
+      "trigger_radius_m": 300
+    }
+  ]
+}

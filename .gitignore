@@ -1,0 +1,4 @@
+node_modules/
+*.local.sql
+out.sql
+.env*

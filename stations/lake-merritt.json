@@ -1,0 +1,18 @@
+{
+  "id": "lake-merritt",
+  "name": "Lake Merritt Station",
+  "kind": "station",
+  "status": "live",
+  "center": { "lat": 37.808744, "lng": -122.251542, "address": "500 Grand Ave, Oakland, CA" },
+  "radius_m": 8047,
+  "walk_zone_m": 3219,
+  "airports": ["OAK"],
+  "core": true,
+  "business_source": "public.lms_places (the station map: every place within 5 miles)",
+  "planned_tours": [
+    { "id": "lake-merritt-light-show", "title": "Light Show nights", "mode": "drive", "tier": "free", "schedule": "Tuesdays and Thursdays" },
+    { "id": "lake-merritt-murals", "title": "Oakland mural walk", "mode": "walk", "tier": "audio" },
+    { "id": "lake-merritt-picnic", "title": "Lakeside picnic tour", "mode": "walk", "tier": "audio" },
+    { "id": "lake-merritt-local", "title": "Local business crawl", "mode": "walk", "tier": "audio" }
+  ]
+}

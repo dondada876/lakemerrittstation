@@ -1,0 +1,9 @@
+{
+  "name": "lakemerrittstation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "sql": "node tools/to-sql.mjs"
+  }
+}
