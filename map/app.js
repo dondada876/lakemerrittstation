@@ -36,6 +36,8 @@
   }).addTo(map);
   const layer = L.layerGroup().addTo(map);
   const evLayer = L.layerGroup().addTo(map);
+  // BWOOPS trains (estimated from BART timing), read from the public positioning API. Spec: lms-map-trains.
+  if (window.LMSTrains) window.LMSTrains.attach(map, C.trains);
 
   function drawMarkers() {
     layer.clearLayers(); S.markers.clear();

@@ -66,6 +66,10 @@ dialog .row{display:flex;justify-content:flex-end;gap:8px;border:0;padding:0}
 dialog .msg{margin-top:10px;font-size:13px}
 .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;z-index:1000;max-width:calc(100% - 32px)}
 .leaflet-container{font:inherit}
+.bart-train{background:none;border:0}
+.bart-train svg{display:block;transition:transform .25s linear;filter:drop-shadow(0 1px 1px rgb(0 0 0/.35))}
+.bart-status{background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:5px 9px;font-size:12.5px;box-shadow:0 2px 8px rgb(0 0 0/.15)}
+.leaflet-control-layers{background:var(--surface);color:var(--fg);border:1px solid var(--line)!important;font-size:13px}
 @media (max-width:760px){
   .layout{grid-template-columns:minmax(0,1fr);grid-template-rows:55vh minmax(0,1fr)}
   .mapwrap{order:-1}
