@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lake Merritt Station Wi-Fi</title>
+<meta name="description" content="Free Wi-Fi around Lake Merritt, powered by local businesses. Beta.">
+<meta name="robots" content="noindex">
+<style>
+:root{--navy:#13213b;--navy-2:#1c2f52;--gold:#d6a640;--teal:#2b8c8a;--cream:#f8efcb;--ink:#13213b;--muted:#5b6475;--card:#ffffff;--bg:#f6f1e3;--line:#e5dcc2}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#f8efcb;--muted:#c9c2ad;--card:#1c2f52;--bg:#13213b;--line:#2c4170}}
+:root[data-theme="dark"]{--ink:#f8efcb;--muted:#c9c2ad;--card:#1c2f52;--bg:#13213b;--line:#2c4170}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:440px;margin:0 auto;padding:20px 16px 40px}
+header{background:var(--navy);color:var(--cream);text-align:center;padding:24px 16px 20px}
+header img{width:112px;height:112px;display:block;margin:0 auto 10px}
+header h1{margin:0;font-size:22px;letter-spacing:.02em}
+header p{margin:4px 0 0;color:#e8dcae;font-size:14px}
+.beta{display:inline-block;margin-top:8px;padding:2px 10px;border:1px solid var(--gold);border-radius:99px;color:var(--gold);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.host{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:14px 16px;margin:16px 0}
+.host small{display:block;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.host strong{font-size:18px}
+.host a{color:var(--teal)}
+.opt{display:block;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0;font:inherit;cursor:pointer}
+.opt b{display:block;font-size:17px}
+.opt span{color:var(--muted);font-size:14px}
+.opt.primary{background:var(--teal);border-color:var(--teal);color:#fff}
+.opt.primary span{color:#e3f4f3}
+.opt .price{float:right;font-weight:700;color:var(--gold)}
+.terms{font-size:13px;color:var(--muted);margin:14px 0}
+.terms input{margin-right:6px}
+.next{display:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-top:16px}
+.next.on{display:block}
+.next a{display:block;padding:10px 0;color:var(--teal);font-weight:600;text-decoration:none;border-bottom:1px solid var(--line)}
+.next a:last-child{border-bottom:0}
+.note{margin-top:20px;font-size:12px;color:var(--muted);text-align:center}
+.note a{color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <img src="lms-badge-240.webp" alt="Lake Merritt Station, Oakland, California">
+  <h1>Lake Merritt Station Wi-Fi</h1>
+  <p>Free Wi-Fi around the lake</p>
+  <span class="beta">Beta</span>
+</header>
+<main class="wrap">
+  <section class="host" aria-label="This hotspot">
+    <small>This hotspot is powered by</small>
+    <strong id="host-name">500 Grand</strong><br>
+    <a id="host-link" href="/">See them on the map</a>
+  </section>
+
+  <label class="terms"><input type="checkbox" id="agree"> I agree to the <a href="#terms">terms of use</a> and <a href="#privacy">privacy notice</a>.</label>
+
+  <button class="opt primary" data-plan="free">
+    <b>Connect free for 1 hour</b>
+    <span>No account needed</span>
+  </button>
+  <button class="opt" data-plan="account">
+    <b>Free all day with a Lake Merritt Station account</b>
+    <span>Save places, get event alerts, skip this page next time</span>
+  </button>
+  <button class="opt" data-plan="day">
+    <span class="price">$5</span>
+    <b>Day pass: fast lane</b>
+    <span>For streaming, video calls and vendors' card readers</span>
+  </button>
+
+  <section class="next" id="next" aria-live="polite">
+    <strong>You're on. Around the lake right now:</strong>
+    <a href="/map/">The live map: places, BART and buses</a>
+    <a href="/events.html">Today's events</a>
+    <a href="/categories.html">Best of Lake Merritt</a>
+  </section>
+
+  <p class="note">Prototype: buttons do not connect yet.
+    <a href="host.html">Own a business near the lake? Power a hotspot.</a></p>
+</main>
+<script>
+// Prototype only. The real portal reads the host from the access point (?host=) and calls the Wi-Fi controller.
+(function(){
+  var q=new URLSearchParams(location.search);
+  var hosts={"500-grand":["500 Grand","/"]};
+  var h=hosts[q.get("host")];
+  if(h){document.getElementById("host-name").textContent=h[0];document.getElementById("host-link").href=h[1];}
+  document.querySelectorAll(".opt").forEach(function(b){
+    b.addEventListener("click",function(){
+      if(!document.getElementById("agree").checked){alert("Please agree to the terms first.");return;}
+      document.getElementById("next").classList.add("on");
+      document.getElementById("next").scrollIntoView({behavior:"smooth"});
+    });
+  });
+})();
+</script>
+</body>
+</html>
