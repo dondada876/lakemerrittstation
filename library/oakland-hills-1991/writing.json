@@ -1,0 +1,185 @@
+{
+ "written_by": "claude (session draft, from the dataset sources only)",
+ "recap": "Over the weekend of October 19 and 20, 1991, a firestorm swept the hills of north Oakland and southeast Berkeley. Cal Fire calls it the Tunnel Fire. It began as a grass fire on Saturday that crews believed was under control, then re-ignited late Sunday morning and ran downhill on Diablo winds gusting up to 65 miles an hour. At its peak it destroyed a house every 11 seconds. By the time it was declared under control on Wednesday, October 23, it had killed 25 people, injured 150, burned 1,520 acres and destroyed 2,843 single-family homes and 437 apartment and condominium units, about $1.5 billion in losses. Oakland rebuilt with standard fire hydrants, water cisterns, a new hills fire station and better radios. In 2008 a brush fire started almost exactly where this one did and was out in 90 minutes.",
+ "timeline": [
+  {
+   "phase": "before",
+   "when": "1923, 1970, 1980",
+   "what": "The same Diablo wind conditions fed the 1923 Berkeley fire and smaller fires in the same hills on September 22, 1970 and December 14, 1980.",
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+  },
+  {
+   "phase": "start",
+   "when": "Saturday, October 19, 1991",
+   "what": "A 5-acre grass fire burns on a steep hillside above 7151 Buckingham Boulevard, north of the Caldecott Tunnel. Firefighters believe it is under control by night. Its cause was never determined.",
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+  },
+  {
+   "phase": "start",
+   "when": "Sunday, October 20, shortly before 11:00 a.m.",
+   "what": "The fire re-ignites as a brush fire and runs southwest on winds gusting up to 65 miles an hour.",
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+  },
+  {
+   "phase": "during",
+   "when": "October 20, 11:30 a.m.",
+   "what": "The fire reaches the Parkwoods Apartments beside the Caldecott Tunnel.",
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+  },
+  {
+   "phase": "during",
+   "when": "October 20, shortly before noon",
+   "what": "Wind carries the fire to the top of Hiller Highlands; within thirty minutes it crosses Highways 24 and 13 into Forest Park, Montclair and upper Rockridge.",
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+  },
+  {
+   "phase": "during",
+   "when": "October 20, first hour",
+   "what": "Nearly 790 structures are destroyed. At its peak the fire takes a house every 11 seconds.",
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+  },
+  {
+   "phase": "during",
+   "when": "October 20, afternoon",
+   "what": "Ash falls on Candlestick Park, about 14 miles away, during the 49ers game; the CBS telecast shows the fire live.",
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+  },
+  {
+   "phase": "during",
+   "when": "October 20, night",
+   "what": "The fire marches house by house toward the evacuated Claremont Resort and is stopped shortly before it reaches the hotel.",
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+  },
+  {
+   "phase": "end",
+   "when": "Wednesday, October 23, 8:00 a.m.",
+   "what": "The fire is declared under control, almost 72 hours after it started. As many as 400 engine companies, 1,500 personnel and 250 agencies fought it.",
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+  },
+  {
+   "phase": "recovery",
+   "when": "February 27, 1992",
+   "what": "The East Bay Hills Fire Operations Group publishes its report, The East Bay Hills Fire.",
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+  },
+  {
+   "phase": "recovery",
+   "when": "After 1991",
+   "what": "Standard 4 1/2 and 2 1/2 inch hydrant outlets go in across Oakland, with water cisterns, a new hills fire station and improved radios.",
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+  },
+  {
+   "phase": "recovery",
+   "when": "June 12, 2008",
+   "what": "A brush fire starts almost exactly where the 1991 fire began; it is held to 2 acres and out within 90 minutes.",
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+  },
+  {
+   "phase": "recovery",
+   "when": "2015",
+   "what": "A $4 million federal grant for fire prevention in the Oakland Hills starts a debate over cutting eucalyptus and other non-native trees.",
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+  }
+ ],
+ "documentary": {
+  "title": "72 Hours in the Hills: The Oakland Firestorm of 1991",
+  "logline": "A grass fire everyone thought was out, a wind that ran the wrong way, and a city that rebuilt so it would not happen again.",
+  "chapters": [
+   {
+    "phase": "before",
+    "title": "The Diablo Wind",
+    "clip_ids": [
+     "s4YjM157ZaI"
+    ],
+    "narration": "Every early fall, hot dry winds come down over the East Bay hills from the northeast. People here call them Diablo winds, after the mountain and the valley they cross. They are cousins of Southern California's Santa Anas, and they have burned these hills before: the Berkeley fire of 1923, a smaller fire in 1970, another in Wildcat Canyon in 1980. By 1991 the hills were full of houses on steep, narrow, winding streets built for the views. Many had wood shake roofs. Around them grew eucalyptus, trees that shed leaves and bark that are slow to rot, and carry oils that make them catch fast and burn hot. Where the houses ended, wild land began. Fire people call that line the wildland-urban interface. On the weekend of October 19, it was where everything started."
+   },
+   {
+    "phase": "start",
+    "title": "The Fire That Was Out",
+    "clip_ids": [
+     "oI0EjHYYva4"
+    ],
+    "narration": "On Saturday, October 19, a grass fire burned about five acres on a steep slope above Buckingham Boulevard, half a mile north of the Caldecott Tunnel. Nobody ever established what started it. Crews fought it and by Saturday night believed it was under control. It was not. Shortly before eleven on Sunday morning, it came back as a brush fire, and the wind, gusting up to 65 miles an hour, drove it southwest. Within half an hour it reached the Parkwoods Apartments beside the tunnel. Before noon it was at the top of Hiller Highlands, and then it started down."
+   },
+   {
+    "phase": "during",
+    "title": "A House Every Eleven Seconds",
+    "clip_ids": [
+     "0Tm9hIpE1QI",
+     "QcqChsBNZT8",
+     "3JgkS7ESyaw"
+    ],
+    "narration": "The fire began making its own wind, the mark of a firestorm. Hot air off the fire met the cooler, wetter air off the Bay and spun into vortices. On the lee side of the ridge, the wind rolled downhill and pushed the fire down with it, the opposite of how fire usually moves. Embers flew ahead and started new fires. In thirty minutes it jumped an eight-lane freeway and a four-lane freeway. In the first hour it destroyed nearly 790 buildings. At its peak, one house every eleven seconds. Help was hard to bring in. Power lines to 17 pumping stations burned and some crews ran out of water. Outside engines found hydrants they could not connect to. Radios could not reach the state frequencies. Parked cars blocked hydrants on narrow streets, and as people tried to drive down, crews were trying to drive up. People left their cars and ran. Fourteen miles away, ash fell on Candlestick Park during the 49ers game, and the television blimp showed the country what was happening."
+   },
+   {
+    "phase": "end",
+    "title": "Stopped at the Claremont",
+    "clip_ids": [
+     "8KfZvyp7gsQ"
+    ],
+    "narration": "As night fell, the fire moved house by house toward the Claremont Resort, where the reporters had gathered. Millions watched it come down the dark hill behind the hotel. It stopped just short. By evening the wind had died, and firefighters finally had a chance. Help came from as far as the Oregon line, Bakersfield and the Nevada line: as many as 400 engine companies, 1,500 people and 250 agencies. NASA flew infrared imaging to find hidden hot spots. At eight on Wednesday morning, October 23, almost 72 hours after it began, the fire was declared under control. Twenty-five people were dead, among them Police Officer John Grubensky, who kept directing traffic so others could escape. One hundred fifty were injured. 2,843 houses and 437 apartments and condominiums were gone."
+   },
+   {
+    "phase": "recovery",
+    "title": "What Oakland Built After",
+    "clip_ids": [
+     "2bMqEW8gvi0"
+    ],
+    "narration": "Oakland changed how it fights fire. Hydrants across the city were fitted with industry standard outlets. The city added water cisterns, a new hills fire station and better radios, and its firefighters now carry wildland gear and fire shelters. Fire agencies formed the Hills Emergency Forum to agree on codes and clear fuel together. Neighbors formed the North Hills Phoenix Association and the Claremont Canyon Conservancy. One man who lost his home, the game designer Will Wright, used what it took to rebuild a life as the idea for The Sims, and put Oakland's recovery into SimCity 2000. Not every lesson took: some rebuilt houses were bigger and packed closer than before. But on June 12, 2008, a brush fire started almost exactly where this one did. With fast response, the changes made after 1991 and no strong wind, it was held to two acres and out in ninety minutes."
+   }
+  ]
+ },
+ "treatise": {
+  "title": "The Oakland Hills Firestorm of 1991: Before, During and After",
+  "sections": [
+   {
+    "phase": "overview",
+    "heading": "Overview",
+    "source_urls": [
+     "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+    ],
+    "body": "Over the weekend of October 19 and 20, 1991, a large suburban firestorm burned the hillsides of northern Oakland and southeastern Berkeley. Cal Fire's official name for it is the Tunnel Fire. It was brought under full control on October 23. It killed 25 people and injured 150. Within the 1,520 acres it burned, 2,843 single-family homes and 437 apartment and condominium units were destroyed, an economic loss estimated at $1.5 billion, or $3.16 billion in 2025 dollars. In alarm terms it was the equivalent of a 107-alarm fire."
+   },
+   {
+    "phase": "before",
+    "heading": "Before: wind, fuel and a crowded hillside",
+    "source_urls": [
+     "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+    ],
+    "body": "Three conditions were in place before the first spark. The first was the wind. Hot, dry northeasterly Diablo winds periodically come down over the East Bay in early fall, much like the Santa Ana winds of Southern California, and they have been behind many destructive fires. The same conditions fed the 1923 Berkeley fire, a smaller fire in the same area on September 22, 1970, and another that started in Wildcat Canyon on December 14, 1980.\n\nThe second was fuel. The fire started where developed land meets undeveloped land, the wildland-urban interface. Many of the first homes to burn were surrounded by thick, dry vegetation. Eucalyptus, common in the Berkeley and Oakland hills, sheds large amounts of leaves and bark that are slow to decompose, and its volatile oils lower the ignition temperature of organic material and cause explosive ignitions. Wood shake and shingle roofs caught easily from embers, and wood chip mulch in gardens blew about and carried fire across streets.\n\nThe third was the shape of the neighborhoods. The hills held dense, high-value housing on steep, narrow, winding streets laid out for views and exclusivity. That layout raised property values, and it also made a fast, destructive fire more likely and harder to fight. Oakland's emergency radios were antiquated and lacked access to statewide frequencies after budget restrictions in preceding years, and its hydrants used 3-inch outlets that neighboring departments' hoses did not fit."
+   },
+   {
+    "phase": "start",
+    "heading": "The start: a fire that came back",
+    "source_urls": [
+     "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+    ],
+    "body": "The fire began on Saturday, October 19, as a grass fire in the Berkeley Hills northeast of the junction of State Routes 24 and 13, about half a mile north of the Caldecott Tunnel's west portal. Its cause was never determined. Firefighters fought the 5-acre fire on a steep hillside above 7151 Buckingham Boulevard and believed it was under control by Saturday night. It had been incompletely and improperly extinguished. Shortly before 11:00 a.m. on Sunday, October 20, it re-ignited as a brush fire and spread rapidly southwest, driven by gusts up to 65 miles per hour, and quickly overwhelmed local and regional firefighting resources."
+   },
+   {
+    "phase": "during",
+    "heading": "During: the firestorm",
+    "source_urls": [
+     "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+    ],
+    "body": "By 11:30 a.m. the fire had reached the Parkwoods Apartments next to the Caldecott Tunnel. Shortly before noon it was blown to the top of Hiller Highlands, and from there it swept down into the Hiller Highlands development and the southern Berkeley hills. Embers carried ahead of the fire line started new fires. Within thirty minutes it had crossed both Highway 24 and Highway 13 and went on to ignite hundreds of homes in Forest Park, at the northwest edge of Montclair, and in upper Rockridge. It touched the edge of Piedmont, burning some municipal property.\n\nThe fire generated its own wind, the defining trait of a firestorm. Superheated air met cooler, moister Bay air and produced erratic gusts and rotating vortices. A hydraulic jump, in which strong downslope winds turn into swirling winds on the lee side of a ridge, pushed the fire downhill into homes, against the usual uphill run of fire, so its path could not be predicted. Debris blew across the bay; ash fell on Candlestick Park, about 14 miles away, where the 49ers were playing the Detroit Lions, and the CBS broadcast showed the fire live.\n\nIn the first hour nearly 790 structures were destroyed; at its peak the fire destroyed a house every 11 seconds. Firefighters were overwhelmed. Gusts sometimes exceeded 70 miles per hour. Flames cut power to 17 pumping stations, and some crews ran out of water. Mutual aid crews could not connect to Oakland's hydrants or reach Oakland by radio. Parked cars blocked hydrants and narrow roads; residents driving down met engines driving up, and people abandoned their cars and fled on foot. Official reports differ on when Oakland requested outside help and air tankers, and help was delayed at first."
+   },
+   {
+    "phase": "end",
+    "heading": "The end: containment",
+    "source_urls": [
+     "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+    ],
+    "body": "By mid-afternoon the wind slowed and shifted west, driving the fire southeast; by evening it had died down. As night fell, the fire advanced house by house toward the evacuated Claremont Resort, where the media had gathered, and was stopped shortly before it reached the hotel. Aid came from as far as the Oregon line, Bakersfield and the Nevada line. Air tankers dropped retardant from a base at Naval Air Station Alameda, and NASA Ames supplied infrared satellite images to find hidden hot spots. As many as 400 engine companies, 1,500 personnel and 250 agencies took part. The fire was declared under control at 8:00 a.m. on Wednesday, October 23, almost 72 hours after it started. Among the 25 dead was Police Officer John William Grubensky, who was killed after directing traffic as long as he could so others could escape."
+   },
+   {
+    "phase": "recovery",
+    "heading": "After: rebuilding and what changed",
+    "source_urls": [
+     "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+    ],
+    "body": "The fire renewed attention on the danger of wildland-urban interface fires in major cities and drove research into preventing and fighting them. Oakland Mayor Elihu Harris and Berkeley Mayor Loni Hancock appointed a joint Mayors' Task Force on Emergency Preparedness and Community Restoration, chaired by Dr. Edward J. Blakely. The state's East Bay Hills Fire Operations Group issued its report on February 27, 1992. Local fire agencies created the Hills Emergency Forum to agree fire safety codes, train across jurisdictions and coordinate fuel reduction; residents formed the North Hills Phoenix Association and the Claremont Canyon Conservancy.\n\nThe physical fixes followed the failures. Industry standard 4 1/2 and 2 1/2 inch hydrant outlets were installed across the city. Water cisterns, a new hills fire station and improved radio communications were added. Oakland firefighters now carry wildland gear and fire shelters. The test came on June 12, 2008, when a brush fire started almost exactly where the 1991 fire had: with a rapid response, the measures taken after 1991 and little wind, it was confined to 2 acres, damaged no structures and was out within 90 minutes.\n\nRecovery was not simple. Some rebuilt homes were larger and more densely packed than before, and so more vulnerable. One book on the aftermath criticized fraud and greed in some charity and insurance claims. In 2015 a $4 million federal grant for fire prevention set off a debate over removing young eucalyptus and other non-native plants. The fire also left its mark on culture: Will Wright, who lost his home a few blocks from where it started, drew on rebuilding his life for The Sims and put the city's recovery into SimCity 2000, and the 1993 TV movie Firestorm: 72 Hours in Oakland used real footage and radio from the fire crews."
+   }
+  ]
+ }
+}

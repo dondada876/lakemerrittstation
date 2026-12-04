@@ -13,7 +13,8 @@
     "1991 Oakland Hills firestorm",
     "Oakland Hills fire 1991 survivors"
    ],
-   "kind": "wildfire"
+   "kind": "wildfire",
+   "wiki": "Oakland firestorm of 1991"
   },
   {
    "id": "san-francisco-1906",
@@ -25,7 +26,8 @@
     "1906 San Francisco earthquake fire footage",
     "1906 San Francisco fire history"
    ],
-   "kind": "earthquake"
+   "kind": "earthquake",
+   "wiki": "1906 San Francisco earthquake"
   },
   {
    "id": "tubbs-2017",
@@ -37,7 +39,8 @@
     "Tubbs fire Santa Rosa 2017",
     "Tubbs fire Coffey Park rebuild"
    ],
-   "kind": "wildfire"
+   "kind": "wildfire",
+   "wiki": "Tubbs Fire"
   },
   {
    "id": "camp-2018",
@@ -49,7 +52,8 @@
     "Camp Fire Paradise 2018",
     "Paradise California rebuilding after Camp Fire"
    ],
-   "kind": "wildfire"
+   "kind": "wildfire",
+   "wiki": "Camp Fire (2018)"
   },
   {
    "id": "lahaina-2023",
@@ -61,7 +65,8 @@
     "Lahaina fire Maui 2023",
     "Lahaina rebuilding survivors"
    ],
-   "kind": "wildfire"
+   "kind": "wildfire",
+   "wiki": "2023 Hawaii wildfires"
   },
   {
    "id": "palisades-2025",
@@ -73,7 +78,8 @@
     "Palisades fire 2025",
     "Pacific Palisades fire survivors rebuild"
    ],
-   "kind": "wildfire"
+   "kind": "wildfire",
+   "wiki": "Palisades Fire"
   },
   {
    "id": "eaton-2025",
@@ -85,7 +91,8 @@
     "Eaton fire Altadena 2025",
     "Altadena fire survivors rebuild"
    ],
-   "kind": "wildfire"
+   "kind": "wildfire",
+   "wiki": "Eaton Fire"
   },
   {
    "id": "marshall-2021",
@@ -97,7 +104,8 @@
     "Marshall fire Colorado 2021",
     "Marshall fire survivors Louisville Superior"
    ],
-   "kind": "wildfire"
+   "kind": "wildfire",
+   "wiki": "Marshall Fire"
   },
   {
    "id": "loma-prieta-1989",
@@ -109,7 +117,8 @@
    "queries": [
     "1989 Loma Prieta earthquake documentary",
     "Cypress freeway collapse 1989 Oakland"
-   ]
+   ],
+   "wiki": "1989 Loma Prieta earthquake"
   },
   {
    "id": "northridge-1994",
@@ -121,7 +130,8 @@
    "queries": [
     "1994 Northridge earthquake documentary",
     "Northridge earthquake survivors"
-   ]
+   ],
+   "wiki": "1994 Northridge earthquake"
   },
   {
    "id": "andrew-1992",
@@ -133,7 +143,8 @@
    "queries": [
     "Hurricane Andrew 1992 documentary",
     "Hurricane Andrew Homestead survivors"
-   ]
+   ],
+   "wiki": "Hurricane Andrew"
   },
   {
    "id": "katrina-2005",
@@ -145,7 +156,8 @@
    "queries": [
     "Hurricane Katrina documentary New Orleans",
     "Hurricane Katrina survivors stories"
-   ]
+   ],
+   "wiki": "Hurricane Katrina"
   },
   {
    "id": "helene-2024",
@@ -157,7 +169,8 @@
    "queries": [
     "Hurricane Helene Asheville flooding",
     "Hurricane Helene western North Carolina recovery"
-   ]
+   ],
+   "wiki": "Hurricane Helene"
   },
   {
    "id": "melissa-2025",
@@ -169,7 +182,8 @@
    "queries": [
     "Hurricane Melissa Jamaica",
     "Hurricane Melissa Jamaica recovery"
-   ]
+   ],
+   "wiki": "Hurricane Melissa"
   },
   {
    "id": "joplin-2011",
@@ -181,7 +195,8 @@
    "queries": [
     "2011 Joplin tornado documentary",
     "Joplin tornado survivors rebuild"
-   ]
+   ],
+   "wiki": "2011 Joplin tornado"
   },
   {
    "id": "texas-hill-country-2025",
@@ -193,7 +208,8 @@
    "queries": [
     "July 2025 Texas Hill Country flood Guadalupe River",
     "Kerr County flood survivors"
-   ]
+   ],
+   "wiki": "July 2025 Central Texas floods"
   }
  ]
 }

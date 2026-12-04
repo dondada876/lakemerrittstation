@@ -4,3 +4,4 @@ out.sql
 .env*
 .cache/
 drafts/*/packets/
+library/*/packet.json

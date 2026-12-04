@@ -1,0 +1,293 @@
+{
+ "id": "lake-merritt-save-the-churches",
+ "station_id": "lake-merritt",
+ "title": "Save Oakland's Churches: the ones that stand, burned, fell and came back",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 80,
+ "config": {
+  "theme": "history",
+  "collection": "churches",
+  "supports": [
+   "church-fund",
+   "lms-community"
+  ],
+  "support_shares": {
+   "church-fund": 45
+  },
+  "route_note": "Public streets only. Stops are outside the buildings; going inside is by each church's invitation.",
+  "fsd": "routes FSD (Supervised) can follow; the driver stays attentive",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beth_Eden_Baptist_Church_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Brooklyn_Presbyterian_Church_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Cathedral_of_Saint_Francis_de_Sales_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Church_of_St._James_the_Apostle",
+   "https://en.wikipedia.org/wiki/First_African_Methodist_Episcopal_Church_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/First_Presbyterian_Church_of_Oakland",
+   "https://en.wikipedia.org/wiki/First_Unitarian_Church_of_Oakland",
+   "https://en.wikipedia.org/wiki/Greek_Orthodox_Church_of_the_Assumption",
+   "https://en.wikipedia.org/wiki/North_Oakland_Missionary_Baptist_Church",
+   "https://en.wikipedia.org/wiki/Trinity_Church_(Oakland,_California)"
+  ],
+  "churches": [
+   "christ-the-light",
+   "first-presbyterian",
+   "st-augustines",
+   "first-ame",
+   "north-oakland-missionary-baptist",
+   "saint-francis-de-sales",
+   "first-unitarian",
+   "corinthian-baptist",
+   "beth-eden",
+   "st-james",
+   "brooklyn-presbyterian"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station, 500 Grand Ave",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 100,
+   "script": "This drive visits Oakland's churches: the ones still standing, the ones that burned, the one an earthquake took, and the ones that closed. Some were saved by their neighbors. Part of every ticket goes back to the churches on this route, to help them stand on their own. Head west along the lake toward Harrison Street.",
+   "sources": []
+  },
+  {
+   "seq": 2,
+   "slug": "christ-the-light",
+   "name": "Cathedral of Christ the Light",
+   "kind": "stop",
+   "lat": 37.8105,
+   "lng": -122.2631,
+   "trigger_radius_m": 150,
+   "script": "On your right is the Cathedral of Christ the Light, the mother church for about 530,000 Catholics in Alameda and Contra Costa counties. It was the first cathedral built entirely in the 21st century, consecrated in 2008. Its worship space is shaped like a vesica piscis, two overlapping circles, with walls of wood and glass rising like the scales of a fish, inspired by the loaves and the fishes. The campus also runs a free clinic for people without health insurance. It exists because Oakland lost its last cathedral. You'll see where in a few minutes.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light_(Oakland,_California)"
+   ],
+   "video_search": {
+    "require": [
+     "oakland"
+    ]
+   },
+   "church_id": "christ-the-light"
+  },
+  {
+   "seq": 3,
+   "slug": "first-presbyterian",
+   "name": "First Presbyterian Church of Oakland",
+   "kind": "drive_by",
+   "lat": 37.8155,
+   "lng": -122.2649,
+   "trigger_radius_m": 120,
+   "script": "First Presbyterian Church of Oakland was founded in 1853. It was the first Christian church in Oakland, which makes this congregation older than most of the city around it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/First_Presbyterian_Church_of_Oakland"
+   ],
+   "video_search": {
+    "require": [
+     "oakland"
+    ]
+   },
+   "church_id": "first-presbyterian"
+  },
+  {
+   "seq": 4,
+   "slug": "st-augustines",
+   "name": "St. Augustine's Episcopal Church (formerly Trinity Church)",
+   "kind": "drive_by",
+   "lat": 37.8183,
+   "lng": -122.2669,
+   "trigger_radius_m": 120,
+   "script": "St. Augustine's Episcopal Church, once Trinity Episcopal, was built in 1893 and is on the National Register of Historic Places. Its chapel is older than the church: built in 1886 and moved here in 1891. The parish house was moved here too, around 1912. In Oakland, churches have always moved to survive.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trinity_Church_(Oakland,_California)"
+   ],
+   "video_search": {
+    "require": [
+     "oakland"
+    ]
+   },
+   "church_id": "st-augustines"
+  },
+  {
+   "seq": 5,
+   "slug": "fame-site",
+   "name": "Site of First AME Church, 3701 Telegraph Avenue",
+   "kind": "stop",
+   "lat": 37.8259,
+   "lng": -122.2657,
+   "trigger_radius_m": 120,
+   "script": "This is where First African Methodist Episcopal Church stood. Founded in 1858, FAME is the oldest Black church in Oakland. A founding member, Elizabeth Scott Flood, opened the first school to teach Black students in Oakland that same year. In February 2023 a three-alarm fire hit the building, and it was demolished in August 2025. The congregation did not stop. It has been raising money to rebuild here or nearby, and worshipping with neighbors in the meantime. You're about to meet them.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/First_African_Methodist_Episcopal_Church_(Oakland,_California)"
+   ],
+   "video_search": {
+    "queries": [
+     "First AME Church Oakland fire Telegraph",
+     "FAME church Oakland"
+    ],
+    "match": "AME Oakland",
+    "require": [
+     "oakland"
+    ]
+   },
+   "church_id": "first-ame"
+  },
+  {
+   "seq": 6,
+   "slug": "north-oakland-missionary-baptist",
+   "name": "North Oakland Missionary Baptist Church",
+   "kind": "stop",
+   "lat": 37.8234,
+   "lng": -122.279,
+   "trigger_radius_m": 120,
+   "script": "Just over the line in Emeryville, North Oakland Missionary Baptist Church, founded in 1904, has been at 32nd and Linden since about 1921. Its building burned in 1930, and the congregation rebuilt. After the FAME fire, it opened its doors and FAME held services here. In 2023 this church fell behind on taxes. The community raised the money and paid off the debt, with help from West Oakland's faith community and interfaith groups. That is the model for this tour: neighbors keeping a church standing.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/North_Oakland_Missionary_Baptist_Church",
+    "https://en.wikipedia.org/wiki/First_African_Methodist_Episcopal_Church_(Oakland,_California)"
+   ],
+   "video_search": {
+    "require": [
+     "north",
+     "oakland"
+    ]
+   },
+   "church_id": "north-oakland-missionary-baptist"
+  },
+  {
+   "seq": 7,
+   "slug": "saint-francis-de-sales",
+   "name": "Site of the Cathedral of Saint Francis de Sales",
+   "kind": "drive_by",
+   "lat": 37.811,
+   "lng": -122.2727,
+   "trigger_radius_m": 150,
+   "script": "Here stood Saint Francis de Sales, a red-brick Gothic Revival church dedicated in 1893 and Oakland's cathedral from 1962. Mary Canning gave $142,000 to build it, when the pastor had hoped for about $15,000. In the 1970s and 80s its music won a national name: the Oakland Cathedral Sound. The 1989 earthquake damaged it badly. A year later the bishop announced it would be torn down because the diocese could not afford the repairs. It was demolished in 1993. Churches are rarely lost to one disaster. They are lost when the money runs out.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cathedral_of_Saint_Francis_de_Sales_(Oakland,_California)"
+   ],
+   "video_search": {
+    "queries": [
+     "St. Francis de Sales Cathedral Oakland",
+     "Oakland cathedral 1989 earthquake demolished"
+    ],
+    "match": "Francis Sales Oakland",
+    "require": [
+     "oakland"
+    ]
+   },
+   "church_id": "saint-francis-de-sales"
+  },
+  {
+   "seq": 8,
+   "slug": "first-unitarian",
+   "name": "First Unitarian Church of Oakland",
+   "kind": "stop",
+   "lat": 37.8064,
+   "lng": -122.2767,
+   "trigger_radius_m": 120,
+   "script": "First Unitarian Church, finished in 1891, broke with the wooden Carpenter Gothic churches of its day: it is solid masonry, Romanesque Revival. Look for the stained glass by Goodhue of Boston. Inside, its redwood arches were the widest span west of the Rockies when they went up. The 1906 earthquake damaged it but did not bring it down. It is California Historical Landmark 896.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/First_Unitarian_Church_of_Oakland"
+   ],
+   "video_search": {
+    "require": [
+     "oakland"
+    ]
+   },
+   "church_id": "first-unitarian"
+  },
+  {
+   "seq": 9,
+   "slug": "corinthian-baptist",
+   "name": "Corinthian Baptist Church (Greek Orthodox Church of the Assumption)",
+   "kind": "drive_by",
+   "lat": 37.8042,
+   "lng": -122.2786,
+   "trigger_radius_m": 120,
+   "script": "At 9th and Castro is a Beaux Arts church listed as the Greek Orthodox Church of the Assumption. It was sold in 1977, and since then it has been home to Corinthian Baptist Church. One congregation moved on, another moved in, and the building kept its purpose.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Greek_Orthodox_Church_of_the_Assumption"
+   ],
+   "video_search": {
+    "require": [
+     "oakland"
+    ]
+   },
+   "church_id": "corinthian-baptist"
+  },
+  {
+   "seq": 10,
+   "slug": "beth-eden",
+   "name": "Beth Eden Baptist Church",
+   "kind": "stop",
+   "lat": 37.8064,
+   "lng": -122.2875,
+   "trigger_radius_m": 120,
+   "script": "Beth Eden Baptist began in 1889 in the home of Sarah and Henry Homager. It is Oakland's oldest Black Baptist church, called the Mother Church because so many of its pastors went on to found their own. In the Great Depression its women fed and sheltered people here. Later the church formed its own housing corporation, and in 1982 it completed a new church building at a cost of two million dollars. A church that runs its own housing and programs is a church that can stand on its own.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beth_Eden_Baptist_Church_(Oakland,_California)"
+   ],
+   "video_search": {
+    "require": [
+     "oakland"
+    ]
+   },
+   "church_id": "beth-eden"
+  },
+  {
+   "seq": 11,
+   "slug": "st-james",
+   "name": "St. James Episcopal Church (Iglesia Episcopal de Santiago)",
+   "kind": "drive_by",
+   "lat": 37.7917,
+   "lng": -122.2461,
+   "trigger_radius_m": 120,
+   "script": "Across the lake, St. James the Apostle, today also Iglesia Episcopal de Santiago, has held weekly services without a break since its first Sunday on June 27, 1858. The first church, from about 1860, is now the parish house. The current church went up in 1886. It is a California Historical Landmark.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Church_of_St._James_the_Apostle"
+   ],
+   "video_search": {
+    "require": [
+     "oakland"
+    ]
+   },
+   "church_id": "st-james"
+  },
+  {
+   "seq": 12,
+   "slug": "brooklyn-presbyterian",
+   "name": "Brooklyn Presbyterian Church",
+   "kind": "stop",
+   "lat": 37.7912,
+   "lng": -122.2476,
+   "trigger_radius_m": 120,
+   "script": "This redwood church with its 66-foot bell tower was finished in 1887, when this part of Oakland was still the town of Brooklyn. Its congregation, founded in 1861, used it until 1972. Then the church closed and the building sat empty for years. In 2022 work began to turn it into 42 homes. This is what happens to a church that closes: it becomes something else. The churches on this route are still open. Your ticket helps keep them that way.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brooklyn_Presbyterian_Church_(Oakland,_California)"
+   ],
+   "video_search": {
+    "require": [
+     "oakland"
+    ]
+   },
+   "church_id": "brooklyn-presbyterian"
+  },
+  {
+   "seq": 13,
+   "slug": "end",
+   "name": "Lake Merritt Station, 500 Grand Ave",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 100,
+   "script": "You're back at Lake Merritt Station. Thank you for riding. Part of your ticket goes to the churches you just saw, toward the day each one can pay its own way. If you want to give more, or know a church that needs help, ask us at the station.",
+   "sources": []
+  }
+ ]
+}

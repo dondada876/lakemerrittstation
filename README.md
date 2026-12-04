@@ -40,6 +40,8 @@ Hand-built and narrated from sourced facts (each tour lists its sources in `conf
 | `lake-merritt-firestorm-1991` | drive (FSD) | ~60 min | The 1991 Oakland Hills firestorm on its path: Lake Temescal, the Caldecott, Hiller Highlands (Will Wright and The Sims), Grizzly Peak, the Claremont. Public roads and an overlook only. 45% to the relief fund |
 | `lake-merritt-loma-prieta-1989` | drive (FSD) | ~45 min | The 1989 earthquake in Oakland: the lost cathedral of Saint Francis de Sales, City Hall, the Cypress Freeway collapse on what is now Mandela Parkway. 45% to the relief fund |
 
+| `lake-merritt-save-the-churches` | drive (FSD) | ~80 min | Save Oakland's Churches: Christ the Light, First Presbyterian (1853), St. Augustine's, the FAME site (burned 2023), North Oakland Missionary Baptist (saved by its neighbors in 2023), the lost Saint Francis de Sales, First Unitarian, Corinthian Baptist, Beth Eden, St. James (services every week since 1858), Brooklyn Presbyterian (closed 1972). 45% to the churches |
+
 A stop can carry `video_search` (`queries`, `match`) so ClipCity's pop-up feed finds the stop's story (the Cypress
 collapse) instead of whatever is there today (a bike ride on Mandela Parkway).
 
@@ -64,6 +66,33 @@ Applicant details live only in the database (row level security on), never in Gi
 
 The stories come from ClipCity's `disasters` topic feed (`catalog/collections/disasters.json`: 16 fires, earthquakes,
 hurricanes, a tornado and a flood, from San Francisco 1906 to Hurricane Melissa in Jamaica).
+
+## The church fund
+
+`db/migrations/004_church_fund.sql`: every church tour puts money back in the bank for the churches on its route.
+`record_church_sale(order, tour, amount[, church])` splits the tour's `church-fund` share (45%) equally between the
+route's open churches, or gives all of it to the church the rider picked. A church that has not signed up yet still
+earns; its money is held until it enrolls as a partner with a payout account, and the database refuses to pay anyone
+else. `v_church_fund` shows raised, held, paid out and months covered against the church's own monthly need: the goal
+is a year's reserve, a church that can stand on its own. Closed and demolished churches are on the tour for their story
+only. Clips: ClipCity's `churches` story feed (`catalog/collections/churches.json`: closures, mergers, fires,
+comebacks, conversions, inside historic churches, and every church on the route) and migration 052 channels.
+
+## The disaster library
+
+`node engine/library.mjs [--only=<event>]`: for each disaster in `catalog/collections/disasters.json`, the full
+Wikipedia article split into **before, start, during, end and recovery**, each part with its source and the ClipCity
+clips that show it (`library/<event>/dataset.json`). Claude then writes, from that dataset only, a recap, a timeline, a
+documentary script (chapters with clip ids in play order) and a treatise (`writing.json`, `treatise.md`). Without
+credentials it writes the request to `packet.json`. All 16 datasets are built; Oakland 1991 is fully written.
+
+## The Q&A and customer service agent (Hermes)
+
+`agent/mcp-server.mjs` is an MCP server (stdio, no dependencies) over the tours, the library, the churches and the fund
+rules: `search_knowledge`, `list_tours`, `get_tour`, `get_disaster`, `list_churches`, `fund_rules`, `fund_status`,
+`handoff_to_human`. `agent/hermes/` has the Hermes config and the `lake-merritt-concierge` skill (what to answer, what to
+hand to a person, how to talk about money, survivors and churches). `node agent/build-dataset.mjs` rebuilds
+`agent/datasets/qa.jsonl` (questions with sourced answers and the customer service cases) and `knowledge.jsonl`.
 
 ## Tour engine: 5,000 tours
 

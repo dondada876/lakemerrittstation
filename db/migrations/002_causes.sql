@@ -8,7 +8,7 @@ begin;
 create table station_network.causes (
   id                 text primary key check (id ~ '^[a-z0-9-]{2,48}$'),
   name               text not null,
-  kind               text not null check (kind in ('disaster_relief', 'community', 'other')),
+  kind               text not null check (kind in ('disaster_relief', 'church', 'community', 'other')),
   beneficiary_name   text,               -- the organisation that receives the money
   beneficiary_url    text,
   share_pct          numeric(5, 2) check (share_pct is null or share_pct between 0 and 100),   -- default share of each tour sale
@@ -41,6 +41,7 @@ join station_network.causes c on c.id = sup.cause_id;
 
 insert into station_network.causes (id, name, kind, story_topic) values
   ('disaster-relief', 'Disaster relief: verified victims who lost everything', 'disaster_relief', 'disasters'),
+  ('church-fund', 'Church fund: the churches on each church tour', 'church', 'churches'),
   ('lms-community', 'Lake Merritt Station community fund', 'community', null)
 on conflict (id) do nothing;
 

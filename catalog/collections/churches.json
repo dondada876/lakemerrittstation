@@ -1,0 +1,297 @@
+{
+ "id": "churches",
+ "title": "Save the Churches: closures, fires, comebacks and the churches on our tours",
+ "note": "Story feed for church tours. Oakland items match the churches table ids in 004_church_fund.sql.",
+ "events": [
+  {
+   "id": "churches-closing-america",
+   "name": "Churches closing across America",
+   "match": "church closing",
+   "place": "United States",
+   "kind": "trend",
+   "queries": [
+    "churches closing across America",
+    "why churches are closing",
+    "last service church closing for good"
+   ]
+  },
+  {
+   "id": "parishes-merging",
+   "name": "Catholic parishes merging and closing",
+   "match": "parish closing",
+   "place": "United States",
+   "kind": "trend",
+   "queries": [
+    "Catholic parish closing merger",
+    "last mass parish closing"
+   ]
+  },
+  {
+   "id": "churches-saved",
+   "name": "Communities that saved their church",
+   "match": "save church",
+   "place": "United States",
+   "kind": "comeback",
+   "queries": [
+    "community saves historic church",
+    "save our church fundraiser restoration"
+   ]
+  },
+  {
+   "id": "churches-burned",
+   "name": "Churches lost to fire, and the congregations that rebuilt",
+   "match": "church fire",
+   "place": "United States",
+   "kind": "fire",
+   "queries": [
+    "historic church destroyed by fire congregation",
+    "church burned down rebuild"
+   ]
+  },
+  {
+   "id": "churches-repurposed",
+   "name": "Closed churches turned into homes and venues",
+   "match": "church converted",
+   "place": "United States",
+   "kind": "closed",
+   "queries": [
+    "old church converted into home",
+    "church converted into apartments"
+   ]
+  },
+  {
+   "id": "inside-historic-churches",
+   "name": "Inside historic churches",
+   "match": "historic church inside",
+   "place": "United States",
+   "kind": "inside",
+   "queries": [
+    "inside historic church tour",
+    "historic church interior walkthrough"
+   ]
+  },
+  {
+   "id": "christ-the-light",
+   "name": "Cathedral of Christ the Light",
+   "match": "Cathedral of Christ the Light",
+   "place": "Oakland, CA",
+   "kind": "oakland_church",
+   "lat": 37.8105,
+   "lng": -122.2631,
+   "queries": [
+    "Cathedral of Christ the Light Oakland",
+    "Cathedral of Christ the Light Oakland history"
+   ],
+   "require": [
+    "oakland"
+   ],
+   "denomination": "Catholic",
+   "founded_year": 2008,
+   "status": "active",
+   "address": "2121 Harrison St, Oakland"
+  },
+  {
+   "id": "first-presbyterian",
+   "name": "First Presbyterian Church of Oakland",
+   "match": "First Presbyterian Church of Oakland",
+   "place": "Oakland, CA",
+   "kind": "oakland_church",
+   "lat": 37.8155,
+   "lng": -122.2649,
+   "queries": [
+    "First Presbyterian Church of Oakland",
+    "First Presbyterian Church of Oakland history"
+   ],
+   "require": [
+    "oakland"
+   ],
+   "denomination": "Presbyterian (PCUSA)",
+   "founded_year": 1853,
+   "status": "active",
+   "address": "Oakland"
+  },
+  {
+   "id": "st-augustines",
+   "name": "St. Augustine's Episcopal Church",
+   "match": "St. Augustine's Episcopal Church",
+   "place": "Oakland, CA",
+   "kind": "oakland_church",
+   "lat": 37.8183,
+   "lng": -122.2669,
+   "queries": [
+    "St. Augustine's Episcopal Church Oakland",
+    "St. Augustine's Episcopal Church Oakland history"
+   ],
+   "require": [
+    "oakland"
+   ],
+   "denomination": "Episcopal",
+   "founded_year": 1893,
+   "status": "active",
+   "address": "525 29th St, Oakland"
+  },
+  {
+   "id": "first-ame",
+   "name": "First AME Church",
+   "match": "AME Oakland",
+   "place": "Oakland, CA",
+   "kind": "oakland_church",
+   "lat": 37.8259,
+   "lng": -122.2657,
+   "queries": [
+    "First AME Church Oakland fire Telegraph",
+    "FAME church Oakland"
+   ],
+   "require": [
+    "oakland"
+   ],
+   "denomination": "AME",
+   "founded_year": 1858,
+   "status": "displaced",
+   "address": "3701 Telegraph Ave, Oakland (building lost)"
+  },
+  {
+   "id": "north-oakland-missionary-baptist",
+   "name": "North Oakland Missionary Baptist Church",
+   "match": "North Oakland Missionary Baptist Church",
+   "place": "Oakland, CA",
+   "kind": "oakland_church",
+   "lat": 37.8234,
+   "lng": -122.279,
+   "queries": [
+    "North Oakland Missionary Baptist Church Oakland",
+    "North Oakland Missionary Baptist Church Oakland history"
+   ],
+   "require": [
+    "north",
+    "oakland"
+   ],
+   "denomination": "Baptist",
+   "founded_year": 1904,
+   "status": "active",
+   "address": "1060 32nd St, Emeryville"
+  },
+  {
+   "id": "saint-francis-de-sales",
+   "name": "the Cathedral of Saint Francis de Sales",
+   "match": "Francis de Sales cathedral",
+   "place": "Oakland, CA",
+   "kind": "oakland_church",
+   "lat": 37.811,
+   "lng": -122.2727,
+   "queries": [
+    "St. Francis de Sales Cathedral Oakland",
+    "Oakland cathedral 1989 earthquake demolished"
+   ],
+   "require": [
+    "oakland"
+   ],
+   "denomination": "Catholic",
+   "founded_year": 1886,
+   "status": "lost",
+   "address": "Grove St, Oakland (demolished 1993)"
+  },
+  {
+   "id": "first-unitarian",
+   "name": "First Unitarian Church of Oakland",
+   "match": "First Unitarian Church of Oakland",
+   "place": "Oakland, CA",
+   "kind": "oakland_church",
+   "lat": 37.8064,
+   "lng": -122.2767,
+   "queries": [
+    "First Unitarian Church of Oakland",
+    "First Unitarian Church of Oakland history"
+   ],
+   "require": [
+    "oakland"
+   ],
+   "denomination": "Unitarian Universalist",
+   "founded_year": 1891,
+   "status": "active",
+   "address": "685 14th St, Oakland"
+  },
+  {
+   "id": "corinthian-baptist",
+   "name": "Corinthian Baptist Church",
+   "match": "Corinthian Baptist Church",
+   "place": "Oakland, CA",
+   "kind": "oakland_church",
+   "lat": 37.8042,
+   "lng": -122.2786,
+   "queries": [
+    "Corinthian Baptist Church Oakland",
+    "Corinthian Baptist Church Oakland history"
+   ],
+   "require": [
+    "oakland"
+   ],
+   "denomination": "Baptist",
+   "founded_year": null,
+   "status": "active",
+   "address": "9th and Castro St, Oakland"
+  },
+  {
+   "id": "beth-eden",
+   "name": "Beth Eden Baptist Church",
+   "match": "Beth Eden Baptist Church",
+   "place": "Oakland, CA",
+   "kind": "oakland_church",
+   "lat": 37.8064,
+   "lng": -122.2875,
+   "queries": [
+    "Beth Eden Baptist Church Oakland",
+    "Beth Eden Baptist Church Oakland history"
+   ],
+   "require": [
+    "oakland"
+   ],
+   "denomination": "Baptist",
+   "founded_year": 1890,
+   "status": "active",
+   "address": "1183 10th St, Oakland"
+  },
+  {
+   "id": "st-james",
+   "name": "St. James Episcopal Church",
+   "match": "St. James Episcopal Church",
+   "place": "Oakland, CA",
+   "kind": "oakland_church",
+   "lat": 37.7917,
+   "lng": -122.2461,
+   "queries": [
+    "St. James Episcopal Church Oakland",
+    "St. James Episcopal Church Oakland history"
+   ],
+   "require": [
+    "oakland"
+   ],
+   "denomination": "Episcopal",
+   "founded_year": 1858,
+   "status": "active",
+   "address": "Oakland"
+  },
+  {
+   "id": "brooklyn-presbyterian",
+   "name": "Brooklyn Presbyterian Church",
+   "match": "Brooklyn Presbyterian Church",
+   "place": "Oakland, CA",
+   "kind": "oakland_church",
+   "lat": 37.7912,
+   "lng": -122.2476,
+   "queries": [
+    "Brooklyn Presbyterian Church Oakland",
+    "Brooklyn Presbyterian Church Oakland history"
+   ],
+   "require": [
+    "oakland",
+    "brooklyn"
+   ],
+   "denomination": "Presbyterian",
+   "founded_year": 1861,
+   "status": "closed",
+   "address": "Clinton, Oakland (closed 1972)"
+  }
+ ],
+ "block": "\\b(songs?|hymns?|lyrics|official (music |live )?video|choir music|closing prayer|mannequin|worship (song|music)|church on fire)\\b"
+}
