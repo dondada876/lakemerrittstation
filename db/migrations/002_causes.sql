@@ -1,5 +1,6 @@
--- Causes every tour supports: fire recovery and the local community. Additive. Not applied yet.
+-- Causes every tour supports: disaster relief and the local community. Additive. Not applied yet.
 -- A tour gives to the causes in its config.supports; without that, to its station's config.supports.
+-- A tour can set its own share in config.support_shares (disaster tours give 45% to disaster relief).
 -- Shares and beneficiaries are set when the organisations are chosen (status 'confirmed'); nothing is pledged before that.
 
 begin;
@@ -7,10 +8,10 @@ begin;
 create table station_network.causes (
   id                 text primary key check (id ~ '^[a-z0-9-]{2,48}$'),
   name               text not null,
-  kind               text not null check (kind in ('fire_recovery', 'community', 'other')),
+  kind               text not null check (kind in ('disaster_relief', 'community', 'other')),
   beneficiary_name   text,               -- the organisation that receives the money
   beneficiary_url    text,
-  share_pct          numeric(5, 2) check (share_pct is null or share_pct between 0 and 100),   -- of each tour sale
+  share_pct          numeric(5, 2) check (share_pct is null or share_pct between 0 and 100),   -- default share of each tour sale
   status             text not null default 'proposed' check (status in ('proposed', 'confirmed', 'paused')),
   story_topic        text,               -- ClipCity topic feed that tells its stories, e.g. 'fires'
   created_at         timestamptz not null default now(),
@@ -31,14 +32,15 @@ create table station_network.cause_ledger (
 
 -- Which causes each tour supports right now.
 create view station_network.v_tour_causes as
-select t.id as tour_id, c.id as cause_id, c.name, c.kind, c.share_pct, c.status
+select t.id as tour_id, c.id as cause_id, c.name, c.kind,
+       coalesce((t.config -> 'support_shares' ->> c.id)::numeric, c.share_pct) as share_pct, c.status
 from station_network.tours t
 join station_network.stations s on s.id = t.station_id
 cross join lateral jsonb_array_elements_text(coalesce(t.config -> 'supports', s.config -> 'supports', '[]'::jsonb)) as sup(cause_id)
 join station_network.causes c on c.id = sup.cause_id;
 
 insert into station_network.causes (id, name, kind, story_topic) values
-  ('fire-recovery', 'Fire recovery: people still rebuilding', 'fire_recovery', 'fires'),
+  ('disaster-relief', 'Disaster relief: verified victims who lost everything', 'disaster_relief', 'disasters'),
   ('lms-community', 'Lake Merritt Station community fund', 'community', null)
 on conflict (id) do nothing;
 

@@ -1,0 +1,121 @@
+{
+ "id": "lake-merritt-loma-prieta-1989",
+ "station_id": "lake-merritt",
+ "title": "Loma Prieta 1989: the day the Bay shook",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 45,
+ "config": {
+  "theme": "history",
+  "collection": "disasters",
+  "event_id": "loma-prieta-1989",
+  "supports": [
+   "disaster-relief",
+   "lms-community"
+  ],
+  "support_shares": {
+   "disaster-relief": 45
+  },
+  "route_note": "Public streets only.",
+  "fsd": "routes FSD (Supervised) can follow; the driver stays attentive",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1989_Loma_Prieta_earthquake",
+   "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Cathedral_of_Saint_Francis_de_Sales_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Cypress_Street_Viaduct",
+   "https://en.wikipedia.org/wiki/Oakland_City_Hall"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station, 500 Grand Ave",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 100,
+   "script": "On October 17, 1989, at 5:04 in the afternoon, the Bay Area was getting ready to watch the World Series. The Oakland A's and the San Francisco Giants were about to play at Candlestick Park. Then the ground moved. The Loma Prieta earthquake, magnitude 6.9, was centered in the Santa Cruz Mountains, but some of its worst damage was right here in Oakland. Over the next forty-five minutes we will visit those places, and the city that rebuilt. Part of every ticket goes to people who lost everything in disasters. Head west on Grand Avenue.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1989_Loma_Prieta_earthquake"
+   ]
+  },
+  {
+   "seq": 2,
+   "slug": "saint-francis-de-sales",
+   "name": "Site of the Cathedral of Saint Francis de Sales",
+   "kind": "drive_by",
+   "lat": 37.81104,
+   "lng": -122.27275,
+   "trigger_radius_m": 150,
+   "script": "On this block stood the Cathedral of Saint Francis de Sales, a church from 1893 that served as Oakland's cathedral from 1962. The earthquake damaged it beyond repair. It took nearly twenty years to replace it: the Cathedral of Christ the Light, which you passed at the lake, was consecrated in 2008, the first cathedral built entirely in the 21st century.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cathedral_of_Saint_Francis_de_Sales_(Oakland,_California)",
+    "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light_(Oakland,_California)"
+   ],
+   "video_search": {
+    "queries": [
+     "Loma Prieta earthquake Oakland downtown damage",
+     "1989 earthquake Oakland buildings damaged"
+    ],
+    "match": "Loma Prieta"
+   }
+  },
+  {
+   "seq": 3,
+   "slug": "oakland-city-hall",
+   "name": "Oakland City Hall",
+   "kind": "drive_by",
+   "lat": 37.8053,
+   "lng": -122.2725,
+   "trigger_radius_m": 150,
+   "script": "Ahead is Oakland City Hall, finished in 1914, the first high-rise government building in the United States and once the tallest building west of the Mississippi. After the earthquake it was evacuated, and it stayed empty until an 80 million dollar seismic retrofit was finished in 1995.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oakland_City_Hall",
+    "https://en.wikipedia.org/wiki/1989_Loma_Prieta_earthquake"
+   ],
+   "video_search": {
+    "queries": [
+     "Loma Prieta earthquake Oakland City Hall",
+     "Loma Prieta earthquake Oakland 1989 news"
+    ],
+    "match": "Loma Prieta"
+   }
+  },
+  {
+   "seq": 4,
+   "slug": "mandela-parkway",
+   "name": "Mandela Parkway, where the Cypress Freeway stood",
+   "kind": "drive_by",
+   "lat": 37.8168,
+   "lng": -122.2895,
+   "trigger_radius_m": 400,
+   "script": "You are now on Mandela Parkway in West Oakland. Above this road once ran the Cypress Street Viaduct, a mile and a half of double-deck freeway that opened in 1957. Built on soft ground, it shook harder and longer than places on rock. At 5:04 the upper deck came down onto the lower one, crushing the cars beneath. Forty-two people died here, the most anywhere in the earthquake. Neighbors ran toward the wreckage to help. Because so many people had gone home early to watch the game, traffic was much lighter than a normal rush hour, and that almost certainly saved lives. The freeway was never rebuilt here. This street-level parkway took its place.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cypress_Street_Viaduct",
+    "https://en.wikipedia.org/wiki/1989_Loma_Prieta_earthquake"
+   ],
+   "video_search": {
+    "queries": [
+     "Cypress Structure collapse 1989",
+     "Cypress Freeway collapse Oakland Loma Prieta"
+    ],
+    "match": "Cypress collapse"
+   }
+  },
+  {
+   "seq": 5,
+   "slug": "end",
+   "name": "Lake Merritt Station, 500 Grand Ave",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 100,
+   "script": "The Loma Prieta earthquake killed 63 people and injured 3,757. Across the bay, a 50-foot section of the Bay Bridge's upper deck collapsed, and 23-year-old Anamafi Moala was killed. In San Francisco the damaged Embarcadero Freeway was torn down and the waterfront opened up. Thank you for remembering with us. Forty-five percent of this ticket goes to the disaster relief fund, for families still rebuilding after disasters today.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1989_Loma_Prieta_earthquake"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "id": "disasters",
+ "title": "Natural disasters: stories of loss, courage and rebuilding",
+ "note": "Story feed for disaster tours and the relief fund (db/migrations/003_relief_fund.sql). Event ids match station_network.disaster_events.",
+ "events": [
+  {
+   "id": "oakland-hills-1991",
+   "name": "Oakland Hills firestorm",
+   "match": "Oakland Hills fire",
+   "place": "Oakland Berkeley",
+   "year": 1991,
+   "queries": [
+    "1991 Oakland Hills firestorm",
+    "Oakland Hills fire 1991 survivors"
+   ],
+   "kind": "wildfire"
+  },
+  {
+   "id": "san-francisco-1906",
+   "name": "1906 San Francisco earthquake and fire",
+   "match": "1906 San Francisco earthquake",
+   "place": "San Francisco",
+   "year": 1906,
+   "queries": [
+    "1906 San Francisco earthquake fire footage",
+    "1906 San Francisco fire history"
+   ],
+   "kind": "earthquake"
+  },
+  {
+   "id": "tubbs-2017",
+   "name": "Tubbs Fire",
+   "match": "Tubbs fire",
+   "place": "Santa Rosa Napa Sonoma",
+   "year": 2017,
+   "queries": [
+    "Tubbs fire Santa Rosa 2017",
+    "Tubbs fire Coffey Park rebuild"
+   ],
+   "kind": "wildfire"
+  },
+  {
+   "id": "camp-2018",
+   "name": "Camp Fire",
+   "match": "Camp fire Paradise",
+   "place": "Paradise California",
+   "year": 2018,
+   "queries": [
+    "Camp Fire Paradise 2018",
+    "Paradise California rebuilding after Camp Fire"
+   ],
+   "kind": "wildfire"
+  },
+  {
+   "id": "lahaina-2023",
+   "name": "Lahaina fire",
+   "match": "Lahaina fire",
+   "place": "Maui Hawaii",
+   "year": 2023,
+   "queries": [
+    "Lahaina fire Maui 2023",
+    "Lahaina rebuilding survivors"
+   ],
+   "kind": "wildfire"
+  },
+  {
+   "id": "palisades-2025",
+   "name": "Palisades Fire",
+   "match": "Palisades fire",
+   "place": "Pacific Los Angeles",
+   "year": 2025,
+   "queries": [
+    "Palisades fire 2025",
+    "Pacific Palisades fire survivors rebuild"
+   ],
+   "kind": "wildfire"
+  },
+  {
+   "id": "eaton-2025",
+   "name": "Eaton Fire",
+   "match": "Eaton fire",
+   "place": "Altadena Pasadena",
+   "year": 2025,
+   "queries": [
+    "Eaton fire Altadena 2025",
+    "Altadena fire survivors rebuild"
+   ],
+   "kind": "wildfire"
+  },
+  {
+   "id": "marshall-2021",
+   "name": "Marshall Fire",
+   "match": "Marshall fire",
+   "place": "Boulder Louisville Superior Colorado",
+   "year": 2021,
+   "queries": [
+    "Marshall fire Colorado 2021",
+    "Marshall fire survivors Louisville Superior"
+   ],
+   "kind": "wildfire"
+  },
+  {
+   "id": "loma-prieta-1989",
+   "name": "Loma Prieta earthquake",
+   "match": "Loma Prieta earthquake",
+   "place": "San Francisco Oakland",
+   "year": 1989,
+   "kind": "earthquake",
+   "queries": [
+    "1989 Loma Prieta earthquake documentary",
+    "Cypress freeway collapse 1989 Oakland"
+   ]
+  },
+  {
+   "id": "northridge-1994",
+   "name": "Northridge earthquake",
+   "match": "Northridge earthquake",
+   "place": "Los Angeles",
+   "year": 1994,
+   "kind": "earthquake",
+   "queries": [
+    "1994 Northridge earthquake documentary",
+    "Northridge earthquake survivors"
+   ]
+  },
+  {
+   "id": "andrew-1992",
+   "name": "Hurricane Andrew",
+   "match": "Hurricane Andrew",
+   "place": "Miami Homestead Florida",
+   "year": 1992,
+   "kind": "hurricane",
+   "queries": [
+    "Hurricane Andrew 1992 documentary",
+    "Hurricane Andrew Homestead survivors"
+   ]
+  },
+  {
+   "id": "katrina-2005",
+   "name": "Hurricane Katrina",
+   "match": "Hurricane Katrina",
+   "place": "New Orleans",
+   "year": 2005,
+   "kind": "hurricane",
+   "queries": [
+    "Hurricane Katrina documentary New Orleans",
+    "Hurricane Katrina survivors stories"
+   ]
+  },
+  {
+   "id": "helene-2024",
+   "name": "Hurricane Helene",
+   "match": "Hurricane Helene",
+   "place": "Asheville North Carolina",
+   "year": 2024,
+   "kind": "hurricane",
+   "queries": [
+    "Hurricane Helene Asheville flooding",
+    "Hurricane Helene western North Carolina recovery"
+   ]
+  },
+  {
+   "id": "melissa-2025",
+   "name": "Hurricane Melissa",
+   "match": "Hurricane Melissa",
+   "place": "Jamaica",
+   "year": 2025,
+   "kind": "hurricane",
+   "queries": [
+    "Hurricane Melissa Jamaica",
+    "Hurricane Melissa Jamaica recovery"
+   ]
+  },
+  {
+   "id": "joplin-2011",
+   "name": "Joplin tornado",
+   "match": "Joplin tornado",
+   "place": "Joplin Missouri",
+   "year": 2011,
+   "kind": "tornado",
+   "queries": [
+    "2011 Joplin tornado documentary",
+    "Joplin tornado survivors rebuild"
+   ]
+  },
+  {
+   "id": "texas-hill-country-2025",
+   "name": "Texas Hill Country floods",
+   "match": "Guadalupe River flood",
+   "place": "Kerr County Texas Kerrville",
+   "year": 2025,
+   "kind": "flood",
+   "queries": [
+    "July 2025 Texas Hill Country flood Guadalupe River",
+    "Kerr County flood survivors"
+   ]
+  }
+ ]
+}

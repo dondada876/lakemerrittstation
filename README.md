@@ -37,15 +37,33 @@ Hand-built and narrated from sourced facts (each tour lists its sources in `conf
 | `lake-merritt-holiday-lights` | evening drive (FSD) | ~40 min | Necklace of Lights (lit 1925, dark for the WWII blackout in 1941, relit 1987), Cascade, Cathedral, Paramount (opened December 16, 1931), Fox, Grand Lake |
 | `lake-merritt-local` | walk | ~60 min | Grand Lake businesses from the station map. Each says only its name and address until the business records its own partner segment |
 | `lake-merritt-fsd-oakland` | drive (FSD) | ~150 min | Lake, hills and waterfront: Mountain View Cemetery, Joaquin Miller Park, Chabot, Chinatown, Old Oakland, Jack London Square, the theaters |
-| `lake-merritt-firestorm-1991` | drive (FSD) | ~60 min | The 1991 Oakland Hills firestorm on its path: Lake Temescal, the Caldecott, Hiller Highlands (Will Wright and The Sims), Grizzly Peak, the Claremont. Public roads and an overlook only |
+| `lake-merritt-firestorm-1991` | drive (FSD) | ~60 min | The 1991 Oakland Hills firestorm on its path: Lake Temescal, the Caldecott, Hiller Highlands (Will Wright and The Sims), Grizzly Peak, the Claremont. Public roads and an overlook only. 45% to the relief fund |
+| `lake-merritt-loma-prieta-1989` | drive (FSD) | ~45 min | The 1989 earthquake in Oakland: the lost cathedral of Saint Francis de Sales, City Hall, the Cypress Freeway collapse on what is now Mandela Parkway. 45% to the relief fund |
 
-## Every tour gives back
+A stop can carry `video_search` (`queries`, `match`) so ClipCity's pop-up feed finds the stop's story (the Cypress
+collapse) instead of whatever is there today (a bike ride on Mandela Parkway).
 
-`db/migrations/002_causes.sql`: every tour supports the causes in its station's `supports` list (fire recovery and the
-Lake Merritt Station community fund). `v_tour_causes` shows them; `cause_ledger` records what each paid order owes each
-cause and when it was paid out. A cause cannot be `confirmed` until it names its beneficiary and its share of each sale.
-The stories come from ClipCity's `fires` topic feed (`catalog/collections/fires.json`: Oakland 1991, San Francisco 1906,
-Tubbs, Camp, Lahaina, Marshall, Palisades, Eaton).
+## Every tour gives back: the disaster relief fund
+
+`db/migrations/002_causes.sql`: every tour supports the causes in its station's `supports` list (`disaster-relief` and
+the Lake Merritt Station community fund). A tour can set its own share in `config.support_shares`; disaster tours give
+45% of each sale. `v_tour_causes` shows them; `cause_ledger` records what each paid order (or direct donation) owes each
+cause and when it was paid out. A cause cannot be `confirmed` until it names its beneficiary and its share.
+
+`db/migrations/003_relief_fund.sql`: the money goes to the people who lost everything.
+
+1. **In:** tour sales (the tour's share) and direct donations, as `cause_ledger` rows for `disaster-relief`.
+2. **Apply:** a household applies for a listed disaster (`disaster_events`: Oakland Hills 1991, Loma Prieta 1989,
+   Palisades, Eaton, Lahaina, Camp) with what they lost and whether we may tell their story.
+3. **Verify:** FEMA registration, an insurance claim, an address inside the damage area, a partner referral or reviewed
+   documents. Who checked and when is required.
+4. **Out:** `relief_disbursements`. The database refuses a payment to anyone not verified and anything over the
+   event's per-household cap. `v_relief_fund` shows raised, donated, paid out and households helped.
+
+Applicant details live only in the database (row level security on), never in Git, files or reports.
+
+The stories come from ClipCity's `disasters` topic feed (`catalog/collections/disasters.json`: 16 fires, earthquakes,
+hurricanes, a tornado and a flood, from San Francisco 1906 to Hurricane Melissa in Jamaica).
 
 ## Tour engine: 5,000 tours
 

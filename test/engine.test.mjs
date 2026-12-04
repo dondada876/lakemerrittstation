@@ -83,7 +83,7 @@ test('write: request asks for JSON matching the schema, answers fold back into t
 test('the Lake Merritt tours: narrated, sourced, and loop from the station', () => {
   const lm = stations.find((s) => s.id === 'lake-merritt');
   const ids = ['lake-merritt-around-the-lake', 'lake-merritt-history', 'lake-merritt-holiday-lights', 'lake-merritt-local',
-    'lake-merritt-fsd-oakland', 'lake-merritt-firestorm-1991'];
+    'lake-merritt-fsd-oakland', 'lake-merritt-firestorm-1991', 'lake-merritt-loma-prieta-1989'];
   for (const id of ids) {
     const t = tours.find((x) => x.id === id);
     assert.ok(t, id);
@@ -149,6 +149,10 @@ test('collections: a named landmark list becomes a looped tour from the airport'
   assert.equal(tour.config.sources.length, 3);
 });
 
-test('every station supports the fire recovery and community causes', () => {
-  for (const s of stations) assert.deepEqual(s.supports, ['fire-recovery', 'lms-community'], s.id);
+test('every station supports disaster relief and the community fund; disaster tours give 40-50%', () => {
+  for (const s of stations) assert.deepEqual(s.supports, ['disaster-relief', 'lms-community'], s.id);
+  for (const t of tours.filter((x) => x.config?.collection === 'disasters')) {
+    const share = t.config.support_shares?.['disaster-relief'];
+    assert.ok(share >= 40 && share <= 50, `${t.id} gives ${share}%`);
+  }
 });

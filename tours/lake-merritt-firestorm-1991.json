@@ -8,10 +8,10 @@
  "est_minutes": 60,
  "config": {
   "theme": "history",
-  "collection": "fires",
+  "collection": "disasters",
   "event_id": "oakland-hills-1991",
   "supports": [
-   "fire-recovery",
+   "disaster-relief",
    "lms-community"
   ],
   "route_note": "Public roads and a public overlook only; no stops on residential streets.",
@@ -20,7 +20,10 @@
    "https://en.wikipedia.org/wiki/Claremont_Resort_%26_Club",
    "https://en.wikipedia.org/wiki/Lake_Temescal",
    "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
-  ]
+  ],
+  "support_shares": {
+   "disaster-relief": 45
+  }
  },
  "stops": [
   {
@@ -48,7 +51,14 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Lake_Temescal",
     "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
-   ]
+   ],
+   "video_search": {
+    "queries": [
+     "Lake Temescal Oakland",
+     "Lake Temescal 1991 fire"
+    ],
+    "match": "Lake Temescal"
+   }
   },
   {
    "seq": 3,
@@ -61,7 +71,14 @@
    "script": "Ahead is the Caldecott Tunnel. Half a mile north of its west entrance, on Saturday, October 19, firefighters put out a small grass fire on a steep hillside and believed it was under control. Shortly before eleven the next morning it flared up again. Hot, dry Diablo winds were gusting up to 65 miles an hour. By 11:30 the fire had reached the Parkwoods Apartments beside the tunnel.",
    "sources": [
     "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
-   ]
+   ],
+   "video_search": {
+    "queries": [
+     "Caldecott Tunnel history",
+     "Caldecott Tunnel Oakland"
+    ],
+    "match": "Caldecott Tunnel"
+   }
   },
   {
    "seq": 4,
@@ -74,7 +91,14 @@
    "script": "You are in Hiller Highlands. Shortly before noon, the wind drove the fire to the top of this ridge, and it swept down through these homes and into the southern Berkeley hills. Burning embers flew ahead of the flames and started new fires. The firestorm made its own wind, and it even pushed the fire downhill, which made it impossible to predict. One family who lost their home a few blocks from where it began was the game designer Will Wright. He turned the experience of rebuilding his life into the idea for The Sims, and he put Oakland's recovery into SimCity 2000 as a scenario.",
    "sources": [
     "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
-   ]
+   ],
+   "video_search": {
+    "queries": [
+     "Oakland Hills firestorm 1991 survivors",
+     "1991 Oakland Hills fire rebuilding homes"
+    ],
+    "match": "Oakland Hills fire"
+   }
   },
   {
    "seq": 5,
@@ -111,7 +135,7 @@
    "lat": 37.808744,
    "lng": -122.251542,
    "trigger_radius_m": 100,
-   "script": "The Tunnel Fire killed 25 people and injured 150. It burned 1,520 acres, destroyed 2,843 houses and 437 apartments and condos, and caused about one and a half billion dollars in losses. Oakland police officer John Grubensky died after directing traffic as long as he could so others could escape. Afterward the hills built new water cisterns, a new fire station and better radios, and neighbors formed groups like the North Hills Phoenix Association. Thank you for remembering with us. Your ticket helps people who are still rebuilding after fires today.",
+   "script": "The Tunnel Fire killed 25 people and injured 150. It burned 1,520 acres, destroyed 2,843 houses and 437 apartments and condos, and caused about one and a half billion dollars in losses. Oakland police officer John Grubensky died after directing traffic as long as he could so others could escape. Afterward the hills built new water cisterns, a new fire station and better radios, and neighbors formed groups like the North Hills Phoenix Association. Thank you for remembering with us. Forty-five percent of this ticket goes to the disaster relief fund, for families still rebuilding after disasters today.",
    "sources": [
     "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
    ]
