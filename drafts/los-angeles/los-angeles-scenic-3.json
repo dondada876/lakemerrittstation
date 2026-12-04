@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-scenic-3",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Scenic drive 3",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 181,
+ "config": {
+  "job_id": "los-angeles-scenic-3",
+  "metro_id": "los-angeles",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vista_Hermosa_Natural_Park",
+   "https://en.wikipedia.org/wiki/Washington_Park_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Athletic_Park_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Augustus_F._Hawkins_Park",
+   "https://en.wikipedia.org/wiki/Baldwin_Hills,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Beachwood_Canyon,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Beverly_Boulevard",
+   "https://en.wikipedia.org/wiki/Echo_Park",
+   "https://en.wikipedia.org/wiki/Elysian_Park",
+   "https://en.wikipedia.org/wiki/Ernest_E._Debs_Regional_Park"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "vista-hermosa-natural-park",
+   "name": "Vista Hermosa Natural Park",
+   "kind": "stop",
+   "lat": 34.06172,
+   "lng": -118.257047,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Vista_Hermosa_Natural_Park"
+  },
+  {
+   "seq": 3,
+   "slug": "echo-park",
+   "name": "Echo Park",
+   "kind": "stop",
+   "lat": 34.0792,
+   "lng": -118.258,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Echo_Park"
+  },
+  {
+   "seq": 4,
+   "slug": "elysian-park",
+   "name": "Elysian Park",
+   "kind": "stop",
+   "lat": 34.083,
+   "lng": -118.238,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Elysian_Park"
+  },
+  {
+   "seq": 5,
+   "slug": "ernest-e-debs-regional-park",
+   "name": "Ernest E. Debs Regional Park",
+   "kind": "stop",
+   "lat": 34.096,
+   "lng": -118.1937,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ernest_E._Debs_Regional_Park"
+  },
+  {
+   "seq": 6,
+   "slug": "beachwood-canyon-los-angeles",
+   "name": "Beachwood Canyon, Los Angeles",
+   "kind": "stop",
+   "lat": 34.113556,
+   "lng": -118.321329,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Beachwood_Canyon,_Los_Angeles"
+  },
+  {
+   "seq": 7,
+   "slug": "beverly-boulevard",
+   "name": "Beverly Boulevard",
+   "kind": "stop",
+   "lat": 34.075833333333335,
+   "lng": -118.32777777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Beverly_Boulevard"
+  },
+  {
+   "seq": 8,
+   "slug": "baldwin-hills-los-angeles",
+   "name": "Baldwin Hills, Los Angeles",
+   "kind": "stop",
+   "lat": 34.013,
+   "lng": -118.357,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Baldwin_Hills,_Los_Angeles"
+  },
+  {
+   "seq": 9,
+   "slug": "washington-park-los-angeles",
+   "name": "Washington Park",
+   "kind": "stop",
+   "lat": 34.032288,
+   "lng": -118.266798,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Washington_Park_(Los_Angeles)"
+  },
+  {
+   "seq": 10,
+   "slug": "augustus-f-hawkins-park",
+   "name": "Augustus F. Hawkins Park",
+   "kind": "stop",
+   "lat": 33.99027777777778,
+   "lng": -118.24666666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Augustus_F._Hawkins_Park"
+  },
+  {
+   "seq": 11,
+   "slug": "athletic-park-los-angeles",
+   "name": "Athletic Park",
+   "kind": "stop",
+   "lat": 34.034,
+   "lng": -118.232,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Athletic_Park_(Los_Angeles)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

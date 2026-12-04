@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-history-10",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: History drive 10",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 226,
+ "config": {
+  "job_id": "los-angeles-history-10",
+  "metro_id": "los-angeles",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/North_University_Park_Historic_District",
+   "https://en.wikipedia.org/wiki/San_Gabriel_Cemetery",
+   "https://en.wikipedia.org/wiki/South_Bonnie_Brae_Tract_Historic_District",
+   "https://en.wikipedia.org/wiki/South_Marengo_Historic_District",
+   "https://en.wikipedia.org/wiki/Storrier-Stearns_Japanese_Garden",
+   "https://en.wikipedia.org/wiki/Watts,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Whitley_Court",
+   "https://en.wikipedia.org/wiki/Widney_Alumni_House",
+   "https://en.wikipedia.org/wiki/Wilkins_House_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Yamashiro_Historic_District"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "watts-los-angeles",
+   "name": "Watts, Los Angeles",
+   "kind": "stop",
+   "lat": 33.94166666666666,
+   "lng": -118.24166666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Watts,_Los_Angeles"
+  },
+  {
+   "seq": 3,
+   "slug": "widney-alumni-house",
+   "name": "Widney Alumni House",
+   "kind": "stop",
+   "lat": 34.0196,
+   "lng": -118.2828,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Widney_Alumni_House"
+  },
+  {
+   "seq": 4,
+   "slug": "north-university-park-historic-district",
+   "name": "North University Park Historic District",
+   "kind": "stop",
+   "lat": 34.030277777777776,
+   "lng": -118.28444444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/North_University_Park_Historic_District"
+  },
+  {
+   "seq": 5,
+   "slug": "south-bonnie-brae-tract-historic-district",
+   "name": "South Bonnie Brae Tract Historic District",
+   "kind": "stop",
+   "lat": 34.05,
+   "lng": -118.2775,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/South_Bonnie_Brae_Tract_Historic_District"
+  },
+  {
+   "seq": 6,
+   "slug": "whitley-court",
+   "name": "Whitley Court",
+   "kind": "stop",
+   "lat": 34.10241666666667,
+   "lng": -118.33291666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Whitley_Court"
+  },
+  {
+   "seq": 7,
+   "slug": "yamashiro-historic-district",
+   "name": "Yamashiro Historic District",
+   "kind": "stop",
+   "lat": 34.1058,
+   "lng": -118.3421,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Yamashiro_Historic_District"
+  },
+  {
+   "seq": 8,
+   "slug": "wilkins-house-los-angeles",
+   "name": "Wilkins House",
+   "kind": "stop",
+   "lat": 34.120376,
+   "lng": -118.193445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Wilkins_House_(Los_Angeles)"
+  },
+  {
+   "seq": 9,
+   "slug": "storrier-stearns-japanese-garden",
+   "name": "Storrier-Stearns Japanese Garden",
+   "kind": "stop",
+   "lat": 34.128055555555555,
+   "lng": -118.15583333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Storrier-Stearns_Japanese_Garden"
+  },
+  {
+   "seq": 10,
+   "slug": "south-marengo-historic-district",
+   "name": "South Marengo Historic District",
+   "kind": "stop",
+   "lat": 34.13666666666666,
+   "lng": -118.14500000000001,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/South_Marengo_Historic_District"
+  },
+  {
+   "seq": 11,
+   "slug": "san-gabriel-cemetery",
+   "name": "San Gabriel Cemetery",
+   "kind": "stop",
+   "lat": 34.1113,
+   "lng": -118.10863,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/San_Gabriel_Cemetery"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

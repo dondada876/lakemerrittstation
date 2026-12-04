@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-architecture-6",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Architecture drive 6",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 150,
+ "config": {
+  "job_id": "los-angeles-architecture-6",
+  "metro_id": "los-angeles",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Garfield_Building_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Attie_Building",
+   "https://en.wikipedia.org/wiki/E._Clem_Wilson_Building",
+   "https://en.wikipedia.org/wiki/East_LA_Civic_Center_station",
+   "https://en.wikipedia.org/wiki/Edward_R._Roybal_Federal_Building_and_United_States_Courthouse",
+   "https://en.wikipedia.org/wiki/El_Capitan_Theatre",
+   "https://en.wikipedia.org/wiki/El_Centro_Theatre",
+   "https://en.wikipedia.org/wiki/Engine_House_No._18_(Los_Angeles,_California)",
+   "https://en.wikipedia.org/wiki/Equitable_Life_Building_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Fire_Station_No._30,_Engine_Company_No._30"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "edward-r-roybal-federal-building-and-united-states-courthous",
+   "name": "Edward R. Roybal Federal Building and United States Courthouse",
+   "kind": "stop",
+   "lat": 34.05332222222222,
+   "lng": -118.23918611111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Edward_R._Roybal_Federal_Building_and_United_States_Courthouse"
+  },
+  {
+   "seq": 3,
+   "slug": "east-la-civic-center-station",
+   "name": "East LA Civic Center station",
+   "kind": "stop",
+   "lat": 34.0332,
+   "lng": -118.1614,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/East_LA_Civic_Center_station"
+  },
+  {
+   "seq": 4,
+   "slug": "fire-station-no-30-engine-company-no-30",
+   "name": "Fire Station No. 30, Engine Company No. 30",
+   "kind": "stop",
+   "lat": 34.02812222222222,
+   "lng": -118.24717222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fire_Station_No._30,_Engine_Company_No._30"
+  },
+  {
+   "seq": 5,
+   "slug": "engine-house-no-18-los-angeles-california",
+   "name": "Engine House No. 18",
+   "kind": "stop",
+   "lat": 34.032222222222224,
+   "lng": -118.30666666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Engine_House_No._18_(Los_Angeles,_California)"
+  },
+  {
+   "seq": 6,
+   "slug": "e-clem-wilson-building",
+   "name": "E. Clem Wilson Building",
+   "kind": "stop",
+   "lat": 34.0625,
+   "lng": -118.3427,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/E._Clem_Wilson_Building"
+  },
+  {
+   "seq": 7,
+   "slug": "el-capitan-theatre",
+   "name": "El Capitan Theatre",
+   "kind": "stop",
+   "lat": 34.101111,
+   "lng": -118.339722,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/El_Capitan_Theatre"
+  },
+  {
+   "seq": 8,
+   "slug": "attie-building",
+   "name": "Attie Building",
+   "kind": "stop",
+   "lat": 34.1012,
+   "lng": -118.3305,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Attie_Building"
+  },
+  {
+   "seq": 9,
+   "slug": "el-centro-theatre",
+   "name": "El Centro Theatre",
+   "kind": "stop",
+   "lat": 34.085541,
+   "lng": -118.324274,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/El_Centro_Theatre"
+  },
+  {
+   "seq": 10,
+   "slug": "equitable-life-building-los-angeles",
+   "name": "Equitable Life Building",
+   "kind": "stop",
+   "lat": 34.0621,
+   "lng": -118.2984,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Equitable_Life_Building_(Los_Angeles)"
+  },
+  {
+   "seq": 11,
+   "slug": "garfield-building-los-angeles",
+   "name": "Garfield Building",
+   "kind": "stop",
+   "lat": 34.04481221,
+   "lng": -118.25598836,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Garfield_Building_(Los_Angeles)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

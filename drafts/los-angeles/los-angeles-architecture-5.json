@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-architecture-5",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Architecture drive 5",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 162,
+ "config": {
+  "job_id": "los-angeles-architecture-5",
+  "metro_id": "los-angeles",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Foreman_%26_Clark_Building",
+   "https://en.wikipedia.org/wiki/Hollywood/Vine_station",
+   "https://en.wikipedia.org/wiki/Merced_Theatre_(Los_Angeles,_California)",
+   "https://en.wikipedia.org/wiki/ARCO_Tower_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Cast_Iron_Commercial_Building",
+   "https://en.wikipedia.org/wiki/Catalina_Swimwear_Building",
+   "https://en.wikipedia.org/wiki/Cathedral_Center_of_St._Paul,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Central_Juvenile_Hall",
+   "https://en.wikipedia.org/wiki/Coca-Cola_Building_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Del_Mar_station"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "cast-iron-commercial-building",
+   "name": "Cast Iron Commercial Building",
+   "kind": "stop",
+   "lat": 34.03958333333333,
+   "lng": -118.24763888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cast_Iron_Commercial_Building"
+  },
+  {
+   "seq": 3,
+   "slug": "coca-cola-building-los-angeles",
+   "name": "Coca-Cola Building",
+   "kind": "stop",
+   "lat": 34.02861111111111,
+   "lng": -118.245,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coca-Cola_Building_(Los_Angeles)"
+  },
+  {
+   "seq": 4,
+   "slug": "catalina-swimwear-building",
+   "name": "Catalina Swimwear Building",
+   "kind": "stop",
+   "lat": 34.04478,
+   "lng": -118.24389,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Catalina_Swimwear_Building"
+  },
+  {
+   "seq": 5,
+   "slug": "merced-theatre-los-angeles-california",
+   "name": "Merced Theatre",
+   "kind": "stop",
+   "lat": 34.0561138888889,
+   "lng": -118.239761111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Merced_Theatre_(Los_Angeles,_California)"
+  },
+  {
+   "seq": 6,
+   "slug": "central-juvenile-hall",
+   "name": "Central Juvenile Hall",
+   "kind": "stop",
+   "lat": 34.0641,
+   "lng": -118.2072,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Central_Juvenile_Hall"
+  },
+  {
+   "seq": 7,
+   "slug": "del-mar-station",
+   "name": "Del Mar station",
+   "kind": "stop",
+   "lat": 34.1426,
+   "lng": -118.1488,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Del_Mar_station"
+  },
+  {
+   "seq": 8,
+   "slug": "hollywood-vine-station",
+   "name": "Hollywood/Vine station",
+   "kind": "stop",
+   "lat": 34.101667,
+   "lng": -118.326944,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hollywood/Vine_station"
+  },
+  {
+   "seq": 9,
+   "slug": "cathedral-center-of-st-paul-los-angeles",
+   "name": "Cathedral Center of St. Paul, Los Angeles",
+   "kind": "stop",
+   "lat": 34.07349,
+   "lng": -118.25907,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cathedral_Center_of_St._Paul,_Los_Angeles"
+  },
+  {
+   "seq": 10,
+   "slug": "arco-tower-los-angeles",
+   "name": "ARCO Tower",
+   "kind": "stop",
+   "lat": 34.0507,
+   "lng": -118.2632,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/ARCO_Tower_(Los_Angeles)"
+  },
+  {
+   "seq": 11,
+   "slug": "foreman-clark-building",
+   "name": "Foreman & Clark Building",
+   "kind": "stop",
+   "lat": 34.0458,
+   "lng": -118.2549,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Foreman_%26_Clark_Building"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

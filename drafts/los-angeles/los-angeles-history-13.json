@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-history-13",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: History drive 13",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 183,
+ "config": {
+  "job_id": "los-angeles-history-13",
+  "metro_id": "los-angeles",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/El_Pueblo_de_Los_%C3%81ngeles_Historical_Monument",
+   "https://en.wikipedia.org/wiki/Euclid_Court",
+   "https://en.wikipedia.org/wiki/Evergreen_Cemetery_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Fire_Station_No._30,_Engine_Company_No._30",
+   "https://en.wikipedia.org/wiki/First_Congregational_Church_of_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Friendship_Baptist_Church_(Pasadena,_California)",
+   "https://en.wikipedia.org/wiki/Getty_House",
+   "https://en.wikipedia.org/wiki/Grand_View_Memorial_Park_Cemetery",
+   "https://en.wikipedia.org/wiki/Grier-Musser_Museum",
+   "https://en.wikipedia.org/wiki/Haskett_Court"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "el-pueblo-de-los-angeles-historical-monument",
+   "name": "El Pueblo de Los Ángeles Historical Monument",
+   "kind": "stop",
+   "lat": 34.05694444444444,
+   "lng": -118.23777777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/El_Pueblo_de_Los_%C3%81ngeles_Historical_Monument"
+  },
+  {
+   "seq": 3,
+   "slug": "grier-musser-museum",
+   "name": "Grier-Musser Museum",
+   "kind": "stop",
+   "lat": 34.06104,
+   "lng": -118.27108,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Grier-Musser_Museum"
+  },
+  {
+   "seq": 4,
+   "slug": "first-congregational-church-of-los-angeles",
+   "name": "First Congregational Church of Los Angeles",
+   "kind": "stop",
+   "lat": 34.064388888888885,
+   "lng": -118.28483333333332,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/First_Congregational_Church_of_Los_Angeles"
+  },
+  {
+   "seq": 5,
+   "slug": "getty-house",
+   "name": "Getty House",
+   "kind": "stop",
+   "lat": 34.063272,
+   "lng": -118.318779,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Getty_House"
+  },
+  {
+   "seq": 6,
+   "slug": "grand-view-memorial-park-cemetery",
+   "name": "Grand View Memorial Park Cemetery",
+   "kind": "stop",
+   "lat": 34.170278,
+   "lng": -118.281111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Grand_View_Memorial_Park_Cemetery"
+  },
+  {
+   "seq": 7,
+   "slug": "friendship-baptist-church-pasadena-california",
+   "name": "Friendship Baptist Church",
+   "kind": "stop",
+   "lat": 34.14333333333333,
+   "lng": -118.15111111111112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Friendship_Baptist_Church_(Pasadena,_California)"
+  },
+  {
+   "seq": 8,
+   "slug": "euclid-court",
+   "name": "Euclid Court",
+   "kind": "stop",
+   "lat": 34.13638888888889,
+   "lng": -118.14222222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Euclid_Court"
+  },
+  {
+   "seq": 9,
+   "slug": "haskett-court",
+   "name": "Haskett Court",
+   "kind": "stop",
+   "lat": 34.13583333333333,
+   "lng": -118.13222222222221,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Haskett_Court"
+  },
+  {
+   "seq": 10,
+   "slug": "evergreen-cemetery-los-angeles",
+   "name": "Evergreen Cemetery",
+   "kind": "stop",
+   "lat": 34.0402899,
+   "lng": -118.1978499,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Evergreen_Cemetery_(Los_Angeles)"
+  },
+  {
+   "seq": 11,
+   "slug": "fire-station-no-30-engine-company-no-30",
+   "name": "Fire Station No. 30, Engine Company No. 30",
+   "kind": "stop",
+   "lat": 34.02812222222222,
+   "lng": -118.24717222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fire_Station_No._30,_Engine_Company_No._30"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-food-local-10",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Food Local drive 10",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 211,
+ "config": {
+  "job_id": "los-angeles-food-local-10",
+  "metro_id": "los-angeles",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manchester_Square,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Masa_of_Echo_Park",
+   "https://en.wikipedia.org/wiki/Meteora_(restaurant)",
+   "https://en.wikipedia.org/wiki/Metromedia_Square",
+   "https://en.wikipedia.org/wiki/Mijares_Mexican_Restaurant",
+   "https://en.wikipedia.org/wiki/Morihiro_(restaurant)",
+   "https://en.wikipedia.org/wiki/North_University_Park_Historic_District",
+   "https://en.wikipedia.org/wiki/Pacific_Boulevard",
+   "https://en.wikipedia.org/wiki/Papa_Cristo%27s",
+   "https://en.wikipedia.org/wiki/Park_Place%E2%80%93Arroyo_Terrace_Historic_District"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "pacific-boulevard",
+   "name": "Pacific Boulevard",
+   "kind": "stop",
+   "lat": 33.98305555555556,
+   "lng": -118.22500000000001,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pacific_Boulevard"
+  },
+  {
+   "seq": 3,
+   "slug": "manchester-square-los-angeles",
+   "name": "Manchester Square, Los Angeles",
+   "kind": "stop",
+   "lat": 33.967175,
+   "lng": -118.309106,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Manchester_Square,_Los_Angeles"
+  },
+  {
+   "seq": 4,
+   "slug": "north-university-park-historic-district",
+   "name": "North University Park Historic District",
+   "kind": "stop",
+   "lat": 34.030277777777776,
+   "lng": -118.28444444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/North_University_Park_Historic_District"
+  },
+  {
+   "seq": 5,
+   "slug": "papa-cristo-s",
+   "name": "Papa Cristo's",
+   "kind": "stop",
+   "lat": 34.047433,
+   "lng": -118.299675,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Papa_Cristo%27s"
+  },
+  {
+   "seq": 6,
+   "slug": "meteora-restaurant",
+   "name": "Meteora",
+   "kind": "stop",
+   "lat": 34.0835,
+   "lng": -118.3399,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Meteora_(restaurant)"
+  },
+  {
+   "seq": 7,
+   "slug": "metromedia-square",
+   "name": "Metromedia Square",
+   "kind": "stop",
+   "lat": 34.096351,
+   "lng": -118.315212,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Metromedia_Square"
+  },
+  {
+   "seq": 8,
+   "slug": "masa-of-echo-park",
+   "name": "Masa of Echo Park",
+   "kind": "stop",
+   "lat": 34.0776,
+   "lng": -118.2597,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Masa_of_Echo_Park"
+  },
+  {
+   "seq": 9,
+   "slug": "morihiro-restaurant",
+   "name": "Morihiro",
+   "kind": "stop",
+   "lat": 34.08272222222222,
+   "lng": -118.24947222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Morihiro_(restaurant)"
+  },
+  {
+   "seq": 10,
+   "slug": "park-place-arroyo-terrace-historic-district",
+   "name": "Park Place–Arroyo Terrace Historic District",
+   "kind": "stop",
+   "lat": 34.14944444444444,
+   "lng": -118.16222222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Park_Place%E2%80%93Arroyo_Terrace_Historic_District"
+  },
+  {
+   "seq": 11,
+   "slug": "mijares-mexican-restaurant",
+   "name": "Mijares Mexican Restaurant",
+   "kind": "stop",
+   "lat": 34.1376,
+   "lng": -118.1536,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mijares_Mexican_Restaurant"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-history-14",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: History drive 14",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 202,
+ "config": {
+  "job_id": "los-angeles-history-14",
+  "metro_id": "los-angeles",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fort_Moore_Pioneer_Memorial",
+   "https://en.wikipedia.org/wiki/Holly_Street_Livery_Stable",
+   "https://en.wikipedia.org/wiki/Hollywood_Forever_Cemetery",
+   "https://en.wikipedia.org/wiki/Inglewood_Park_Cemetery",
+   "https://en.wikipedia.org/wiki/Janes_House",
+   "https://en.wikipedia.org/wiki/Jefferson_Branch_Library,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/John_C._Fremont_Branch_Library,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/John_Muir_Branch_Library,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/John_Sowden_House",
+   "https://en.wikipedia.org/wiki/Judson_Studios"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "john-muir-branch-library-los-angeles",
+   "name": "John Muir Branch Library, Los Angeles",
+   "kind": "stop",
+   "lat": 33.981388888888894,
+   "lng": -118.28999999999999,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/John_Muir_Branch_Library,_Los_Angeles"
+  },
+  {
+   "seq": 3,
+   "slug": "inglewood-park-cemetery",
+   "name": "Inglewood Park Cemetery",
+   "kind": "stop",
+   "lat": 33.9675,
+   "lng": -118.33888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Inglewood_Park_Cemetery"
+  },
+  {
+   "seq": 4,
+   "slug": "jefferson-branch-library-los-angeles",
+   "name": "Jefferson Branch Library, Los Angeles",
+   "kind": "stop",
+   "lat": 34.02222222222222,
+   "lng": -118.31638888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Jefferson_Branch_Library,_Los_Angeles"
+  },
+  {
+   "seq": 5,
+   "slug": "john-c-fremont-branch-library-los-angeles",
+   "name": "John C. Fremont Branch Library, Los Angeles",
+   "kind": "stop",
+   "lat": 34.08361111111111,
+   "lng": -118.33305555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/John_C._Fremont_Branch_Library,_Los_Angeles"
+  },
+  {
+   "seq": 6,
+   "slug": "hollywood-forever-cemetery",
+   "name": "Hollywood Forever Cemetery",
+   "kind": "stop",
+   "lat": 34.08861111111111,
+   "lng": -118.31888888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hollywood_Forever_Cemetery"
+  },
+  {
+   "seq": 7,
+   "slug": "janes-house",
+   "name": "Janes House",
+   "kind": "stop",
+   "lat": 34.1023,
+   "lng": -118.3324,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Janes_House"
+  },
+  {
+   "seq": 8,
+   "slug": "john-sowden-house",
+   "name": "John Sowden House",
+   "kind": "stop",
+   "lat": 34.105555555555554,
+   "lng": -118.30111111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/John_Sowden_House"
+  },
+  {
+   "seq": 9,
+   "slug": "holly-street-livery-stable",
+   "name": "Holly Street Livery Stable",
+   "kind": "stop",
+   "lat": 34.14694444444444,
+   "lng": -118.14750000000001,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Holly_Street_Livery_Stable"
+  },
+  {
+   "seq": 10,
+   "slug": "judson-studios",
+   "name": "Judson Studios",
+   "kind": "stop",
+   "lat": 34.11361111111111,
+   "lng": -118.17861111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Judson_Studios"
+  },
+  {
+   "seq": 11,
+   "slug": "fort-moore-pioneer-memorial",
+   "name": "Fort Moore Pioneer Memorial",
+   "kind": "stop",
+   "lat": 34.05833333333333,
+   "lng": -118.24194444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fort_Moore_Pioneer_Memorial"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

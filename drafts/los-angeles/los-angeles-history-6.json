@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-history-6",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: History drive 6",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 191,
+ "config": {
+  "job_id": "los-angeles-history-6",
+  "metro_id": "los-angeles",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/House_at_674_Elliot_Drive",
+   "https://en.wikipedia.org/wiki/Spring_Street_Courthouse",
+   "https://en.wikipedia.org/wiki/Storer_House_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Stoutenburgh_House",
+   "https://en.wikipedia.org/wiki/Susana_Machado_Bernard_House_and_Barn",
+   "https://en.wikipedia.org/wiki/W._L._Mead_House",
+   "https://en.wikipedia.org/wiki/27th_Street_Historic_District",
+   "https://en.wikipedia.org/wiki/Autry_Museum_of_the_American_West",
+   "https://en.wikipedia.org/wiki/California_African_American_Museum",
+   "https://en.wikipedia.org/wiki/Capitol_Records_Building"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "spring-street-courthouse",
+   "name": "Spring Street Courthouse",
+   "kind": "stop",
+   "lat": 34.055,
+   "lng": -118.2414,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Spring_Street_Courthouse"
+  },
+  {
+   "seq": 3,
+   "slug": "house-at-674-elliot-drive",
+   "name": "House at 674 Elliot Drive",
+   "kind": "stop",
+   "lat": 34.125277777777775,
+   "lng": -118.13611111111112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/House_at_674_Elliot_Drive"
+  },
+  {
+   "seq": 4,
+   "slug": "stoutenburgh-house",
+   "name": "Stoutenburgh House",
+   "kind": "stop",
+   "lat": 34.14111111111111,
+   "lng": -118.14500000000001,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Stoutenburgh_House"
+  },
+  {
+   "seq": 5,
+   "slug": "w-l-mead-house",
+   "name": "W. L. Mead House",
+   "kind": "stop",
+   "lat": 34.14055555555556,
+   "lng": -118.15833333333335,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/W._L._Mead_House"
+  },
+  {
+   "seq": 6,
+   "slug": "autry-museum-of-the-american-west",
+   "name": "Autry Museum of the American West",
+   "kind": "stop",
+   "lat": 34.1487,
+   "lng": -118.2813,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Autry_Museum_of_the_American_West"
+  },
+  {
+   "seq": 7,
+   "slug": "capitol-records-building",
+   "name": "Capitol Records Building",
+   "kind": "stop",
+   "lat": 34.103085,
+   "lng": -118.326189,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Capitol_Records_Building"
+  },
+  {
+   "seq": 8,
+   "slug": "storer-house-los-angeles",
+   "name": "Storer House",
+   "kind": "stop",
+   "lat": 34.100861111111115,
+   "lng": -118.36713888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Storer_House_(Los_Angeles)"
+  },
+  {
+   "seq": 9,
+   "slug": "susana-machado-bernard-house-and-barn",
+   "name": "Susana Machado Bernard House and Barn",
+   "kind": "stop",
+   "lat": 34.05416666666667,
+   "lng": -118.27888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Susana_Machado_Bernard_House_and_Barn"
+  },
+  {
+   "seq": 10,
+   "slug": "california-african-american-museum",
+   "name": "California African American Museum",
+   "kind": "stop",
+   "lat": 34.015806,
+   "lng": -118.283465,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/California_African_American_Museum"
+  },
+  {
+   "seq": 11,
+   "slug": "27th-street-historic-district",
+   "name": "27th Street Historic District",
+   "kind": "stop",
+   "lat": 34.01833333333333,
+   "lng": -118.25694444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/27th_Street_Historic_District"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

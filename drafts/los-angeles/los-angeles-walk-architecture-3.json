@@ -1,0 +1,125 @@
+{
+ "id": "los-angeles-walk-architecture-3",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Architecture walk 3",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 80,
+ "config": {
+  "job_id": "los-angeles-walk-architecture-3",
+  "metro_id": "los-angeles",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stationers_Building_and_Annex",
+   "https://en.wikipedia.org/wiki/Olympic_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Orpheum_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Paramount_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Regent_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/U.S._Bank_Tower_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Victor_Clothing_Company_Building",
+   "https://en.wikipedia.org/wiki/1_Cal_Plaza"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "victor-clothing-company-building",
+   "name": "Victor Clothing Company Building",
+   "kind": "stop",
+   "lat": 34.0516,
+   "lng": -118.2474,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Victor_Clothing_Company_Building"
+  },
+  {
+   "seq": 3,
+   "slug": "1-cal-plaza",
+   "name": "1 Cal Plaza",
+   "kind": "stop",
+   "lat": 34.05222222222222,
+   "lng": -118.25138888888888,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/1_Cal_Plaza"
+  },
+  {
+   "seq": 4,
+   "slug": "u-s-bank-tower-los-angeles",
+   "name": "U.S. Bank Tower",
+   "kind": "stop",
+   "lat": 34.051,
+   "lng": -118.2542,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/U.S._Bank_Tower_(Los_Angeles)"
+  },
+  {
+   "seq": 5,
+   "slug": "paramount-theatre-los-angeles",
+   "name": "Paramount Theatre",
+   "kind": "stop",
+   "lat": 34.0474,
+   "lng": -118.2529,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Paramount_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 6,
+   "slug": "olympic-theatre-los-angeles",
+   "name": "Olympic Theatre",
+   "kind": "stop",
+   "lat": 34.0445,
+   "lng": -118.255,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Olympic_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 7,
+   "slug": "orpheum-theatre-los-angeles",
+   "name": "Orpheum Theatre",
+   "kind": "stop",
+   "lat": 34.04268,
+   "lng": -118.255341,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Orpheum_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 8,
+   "slug": "stationers-building-and-annex",
+   "name": "Stationers Building and Annex",
+   "kind": "stop",
+   "lat": 34.04697,
+   "lng": -118.25027,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Stationers_Building_and_Annex"
+  },
+  {
+   "seq": 9,
+   "slug": "regent-theatre-los-angeles",
+   "name": "Regent Theatre",
+   "kind": "stop",
+   "lat": 34.047059557865595,
+   "lng": -118.24794411274269,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Regent_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  }
+ ]
+}

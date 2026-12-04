@@ -1,0 +1,125 @@
+{
+ "id": "los-angeles-walk-food-local-2",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Food Local walk 2",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 119,
+ "config": {
+  "job_id": "los-angeles-walk-food-local-2",
+  "metro_id": "los-angeles",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Los_Angeles_Community_College_District",
+   "https://en.wikipedia.org/wiki/Los_Angeles_Flower_District",
+   "https://en.wikipedia.org/wiki/Old_Bank_District,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Old_Plaza_Firehouse",
+   "https://en.wikipedia.org/wiki/Pershing_Square_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Pershing_Square_station",
+   "https://en.wikipedia.org/wiki/Spring_Street_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Spring_Street_Courthouse"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "pershing-square-station",
+   "name": "Pershing Square station",
+   "kind": "stop",
+   "lat": 34.0543,
+   "lng": -118.2467,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Pershing_Square_station"
+  },
+  {
+   "seq": 3,
+   "slug": "spring-street-courthouse",
+   "name": "Spring Street Courthouse",
+   "kind": "stop",
+   "lat": 34.055,
+   "lng": -118.2414,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Spring_Street_Courthouse"
+  },
+  {
+   "seq": 4,
+   "slug": "old-plaza-firehouse",
+   "name": "Old Plaza Firehouse",
+   "kind": "stop",
+   "lat": 34.05601388,
+   "lng": -118.2388083,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Old_Plaza_Firehouse"
+  },
+  {
+   "seq": 5,
+   "slug": "old-bank-district-los-angeles",
+   "name": "Old Bank District, Los Angeles",
+   "kind": "stop",
+   "lat": 34.047483,
+   "lng": -118.248027,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Old_Bank_District,_Los_Angeles"
+  },
+  {
+   "seq": 6,
+   "slug": "spring-street-los-angeles",
+   "name": "Spring Street",
+   "kind": "stop",
+   "lat": 34.04666666666667,
+   "lng": -118.24972222222222,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Spring_Street_(Los_Angeles)"
+  },
+  {
+   "seq": 7,
+   "slug": "los-angeles-flower-district",
+   "name": "Los Angeles Flower District",
+   "kind": "stop",
+   "lat": 34.040268,
+   "lng": -118.249826,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Flower_District"
+  },
+  {
+   "seq": 8,
+   "slug": "los-angeles-community-college-district",
+   "name": "Los Angeles Community College District",
+   "kind": "stop",
+   "lat": 34.0491,
+   "lng": -118.2578,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Community_College_District"
+  },
+  {
+   "seq": 9,
+   "slug": "pershing-square-los-angeles",
+   "name": "Pershing Square",
+   "kind": "stop",
+   "lat": 34.04825,
+   "lng": -118.25301,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Pershing_Square_(Los_Angeles)"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  }
+ ]
+}

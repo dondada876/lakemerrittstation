@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-history-2",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: History drive 2",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 204,
+ "config": {
+  "job_id": "los-angeles-history-2",
+  "metro_id": "los-angeles",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Forthmann_House",
+   "https://en.wikipedia.org/wiki/Finnish_Folk_Art_Museum",
+   "https://en.wikipedia.org/wiki/Mount_Pleasant_House_(Los_Angeles,_California)",
+   "https://en.wikipedia.org/wiki/Samuel_Freeman_House",
+   "https://en.wikipedia.org/wiki/San_Gabriel_Mission_Playhouse",
+   "https://en.wikipedia.org/wiki/28th_Street_YMCA",
+   "https://en.wikipedia.org/wiki/Academy_Museum_of_Motion_Pictures",
+   "https://en.wikipedia.org/wiki/%C3%81vila_Adobe",
+   "https://en.wikipedia.org/wiki/Batchelder_House_(Pasadena,_California)",
+   "https://en.wikipedia.org/wiki/Carolyn_Bumiller-Hickey_House"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "avila-adobe",
+   "name": "Ávila Adobe",
+   "kind": "stop",
+   "lat": 34.05722222222222,
+   "lng": -118.23777777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/%C3%81vila_Adobe"
+  },
+  {
+   "seq": 3,
+   "slug": "san-gabriel-mission-playhouse",
+   "name": "San Gabriel Mission Playhouse",
+   "kind": "stop",
+   "lat": 34.09837,
+   "lng": -118.10829,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/San_Gabriel_Mission_Playhouse"
+  },
+  {
+   "seq": 4,
+   "slug": "finnish-folk-art-museum",
+   "name": "Finnish Folk Art Museum",
+   "kind": "stop",
+   "lat": 34.14888888888889,
+   "lng": -118.16027777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Finnish_Folk_Art_Museum"
+  },
+  {
+   "seq": 5,
+   "slug": "batchelder-house-pasadena-california",
+   "name": "Batchelder House",
+   "kind": "stop",
+   "lat": 34.135,
+   "lng": -118.165,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Batchelder_House_(Pasadena,_California)"
+  },
+  {
+   "seq": 6,
+   "slug": "mount-pleasant-house-los-angeles-california",
+   "name": "Mount Pleasant House",
+   "kind": "stop",
+   "lat": 34.088055555555556,
+   "lng": -118.20694444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mount_Pleasant_House_(Los_Angeles,_California)"
+  },
+  {
+   "seq": 7,
+   "slug": "samuel-freeman-house",
+   "name": "Samuel Freeman House",
+   "kind": "stop",
+   "lat": 34.10566666666667,
+   "lng": -118.3386111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Samuel_Freeman_House"
+  },
+  {
+   "seq": 8,
+   "slug": "academy-museum-of-motion-pictures",
+   "name": "Academy Museum of Motion Pictures",
+   "kind": "stop",
+   "lat": 34.06333333333333,
+   "lng": -118.36083333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Academy_Museum_of_Motion_Pictures"
+  },
+  {
+   "seq": 9,
+   "slug": "carolyn-bumiller-hickey-house",
+   "name": "Carolyn Bumiller-Hickey House",
+   "kind": "stop",
+   "lat": 34.05228,
+   "lng": -118.28982,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Carolyn_Bumiller-Hickey_House"
+  },
+  {
+   "seq": 10,
+   "slug": "forthmann-house",
+   "name": "Forthmann House",
+   "kind": "stop",
+   "lat": 34.029179,
+   "lng": -118.284303,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Forthmann_House"
+  },
+  {
+   "seq": 11,
+   "slug": "28th-street-ymca",
+   "name": "28th Street YMCA",
+   "kind": "stop",
+   "lat": 34.01694444444444,
+   "lng": -118.25722222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/28th_Street_YMCA"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

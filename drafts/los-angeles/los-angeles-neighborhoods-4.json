@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-neighborhoods-4",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Neighborhoods drive 4",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 180,
+ "config": {
+  "job_id": "los-angeles-neighborhoods-4",
+  "metro_id": "los-angeles",
+  "theme": "neighborhoods",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manchester_Square,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Menlo_Avenue%E2%80%93West_Twenty-ninth_Street_Historic_District",
+   "https://en.wikipedia.org/wiki/Metropolitan_Water_District_of_Southern_California",
+   "https://en.wikipedia.org/wiki/Mid-City_Heights,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Montecito_Heights,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Museum_Square",
+   "https://en.wikipedia.org/wiki/Picfair_Village,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Pisgah_Home_Historic_District",
+   "https://en.wikipedia.org/wiki/Poppy_Peak_Historic_District",
+   "https://en.wikipedia.org/wiki/Rampart_Village,_Los_Angeles"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "menlo-avenue-west-twenty-ninth-street-historic-district",
+   "name": "Menlo Avenue–West Twenty-ninth Street Historic District",
+   "kind": "stop",
+   "lat": 34.03,
+   "lng": -118.28888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Menlo_Avenue%E2%80%93West_Twenty-ninth_Street_Historic_District"
+  },
+  {
+   "seq": 3,
+   "slug": "manchester-square-los-angeles",
+   "name": "Manchester Square, Los Angeles",
+   "kind": "stop",
+   "lat": 33.967175,
+   "lng": -118.309106,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Manchester_Square,_Los_Angeles"
+  },
+  {
+   "seq": 4,
+   "slug": "mid-city-heights-los-angeles",
+   "name": "Mid-City Heights, Los Angeles",
+   "kind": "stop",
+   "lat": 34.036854,
+   "lng": -118.344787,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mid-City_Heights,_Los_Angeles"
+  },
+  {
+   "seq": 5,
+   "slug": "picfair-village-los-angeles",
+   "name": "Picfair Village, Los Angeles",
+   "kind": "stop",
+   "lat": 34.0509502,
+   "lng": -118.3656895,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Picfair_Village,_Los_Angeles"
+  },
+  {
+   "seq": 6,
+   "slug": "museum-square",
+   "name": "Museum Square",
+   "kind": "stop",
+   "lat": 34.0624,
+   "lng": -118.3536,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_Square"
+  },
+  {
+   "seq": 7,
+   "slug": "rampart-village-los-angeles",
+   "name": "Rampart Village, Los Angeles",
+   "kind": "stop",
+   "lat": 34.0708,
+   "lng": -118.28437,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Rampart_Village,_Los_Angeles"
+  },
+  {
+   "seq": 8,
+   "slug": "poppy-peak-historic-district",
+   "name": "Poppy Peak Historic District",
+   "kind": "stop",
+   "lat": 34.132222222222225,
+   "lng": -118.18111111111112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Poppy_Peak_Historic_District"
+  },
+  {
+   "seq": 9,
+   "slug": "pisgah-home-historic-district",
+   "name": "Pisgah Home Historic District",
+   "kind": "stop",
+   "lat": 34.11055555555556,
+   "lng": -118.18666666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pisgah_Home_Historic_District"
+  },
+  {
+   "seq": 10,
+   "slug": "montecito-heights-los-angeles",
+   "name": "Montecito Heights, Los Angeles",
+   "kind": "stop",
+   "lat": 34.090258,
+   "lng": -118.202889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Montecito_Heights,_Los_Angeles"
+  },
+  {
+   "seq": 11,
+   "slug": "metropolitan-water-district-of-southern-california",
+   "name": "Metropolitan Water District of Southern California",
+   "kind": "stop",
+   "lat": 34.05472222222222,
+   "lng": -118.2363888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Metropolitan_Water_District_of_Southern_California"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

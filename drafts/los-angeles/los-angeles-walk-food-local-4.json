@@ -1,0 +1,125 @@
+{
+ "id": "los-angeles-walk-food-local-4",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Food Local walk 4",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 99,
+ "config": {
+  "job_id": "los-angeles-walk-food-local-4",
+  "metro_id": "los-angeles",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fletcher_Bowron_Square",
+   "https://en.wikipedia.org/wiki/James_Oviatt_Building",
+   "https://en.wikipedia.org/wiki/Jewelry_District_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Paramount_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Patina_(restaurant)",
+   "https://en.wikipedia.org/wiki/Restaurant_Ki",
+   "https://en.wikipedia.org/wiki/Shibumi_(restaurant)",
+   "https://en.wikipedia.org/wiki/Spring_Street_Park_(Los_Angeles)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "patina-restaurant",
+   "name": "Patina",
+   "kind": "stop",
+   "lat": 34.054916666666664,
+   "lng": -118.24975,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Patina_(restaurant)"
+  },
+  {
+   "seq": 3,
+   "slug": "fletcher-bowron-square",
+   "name": "Fletcher Bowron Square",
+   "kind": "stop",
+   "lat": 34.05416666666667,
+   "lng": -118.24111111111111,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Fletcher_Bowron_Square"
+  },
+  {
+   "seq": 4,
+   "slug": "restaurant-ki",
+   "name": "Restaurant Ki",
+   "kind": "stop",
+   "lat": 34.05,
+   "lng": -118.24138888888889,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Restaurant_Ki"
+  },
+  {
+   "seq": 5,
+   "slug": "spring-street-park-los-angeles",
+   "name": "Spring Street Park",
+   "kind": "stop",
+   "lat": 34.04805555555556,
+   "lng": -118.24861111111112,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Spring_Street_Park_(Los_Angeles)"
+  },
+  {
+   "seq": 6,
+   "slug": "jewelry-district-los-angeles",
+   "name": "Jewelry District",
+   "kind": "stop",
+   "lat": 34.045833333333334,
+   "lng": -118.25444444444445,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Jewelry_District_(Los_Angeles)"
+  },
+  {
+   "seq": 7,
+   "slug": "shibumi-restaurant",
+   "name": "Shibumi",
+   "kind": "stop",
+   "lat": 34.04422222222222,
+   "lng": -118.25627777777778,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Shibumi_(restaurant)"
+  },
+  {
+   "seq": 8,
+   "slug": "james-oviatt-building",
+   "name": "James Oviatt Building",
+   "kind": "stop",
+   "lat": 34.047777777777775,
+   "lng": -118.25477777777778,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/James_Oviatt_Building"
+  },
+  {
+   "seq": 9,
+   "slug": "paramount-theatre-los-angeles",
+   "name": "Paramount Theatre",
+   "kind": "stop",
+   "lat": 34.0474,
+   "lng": -118.2529,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Paramount_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-history-9",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: History drive 9",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 182,
+ "config": {
+  "job_id": "los-angeles-history-9",
+  "metro_id": "los-angeles",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Los_Angeles_County_Museum_of_Art",
+   "https://en.wikipedia.org/wiki/Los_Angeles_Live_Steamers_Railroad_Museum",
+   "https://en.wikipedia.org/wiki/Lovell_House",
+   "https://en.wikipedia.org/wiki/Lower_Arroyo_Seco_Historic_District",
+   "https://en.wikipedia.org/wiki/Lugo_Adobe",
+   "https://en.wikipedia.org/wiki/Miller_and_Herriott_House",
+   "https://en.wikipedia.org/wiki/Miltimore_House",
+   "https://en.wikipedia.org/wiki/Montecito_View_House",
+   "https://en.wikipedia.org/wiki/Old_Warner_Brothers_Studios",
+   "https://en.wikipedia.org/wiki/Richard_Henry_Dana_Branch"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "lugo-adobe",
+   "name": "Lugo Adobe",
+   "kind": "stop",
+   "lat": 34.0562916666667,
+   "lng": -118.238250333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lugo_Adobe"
+  },
+  {
+   "seq": 3,
+   "slug": "richard-henry-dana-branch",
+   "name": "Richard Henry Dana Branch",
+   "kind": "stop",
+   "lat": 34.090833333333336,
+   "lng": -118.22166666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Richard_Henry_Dana_Branch"
+  },
+  {
+   "seq": 4,
+   "slug": "montecito-view-house",
+   "name": "Montecito View House",
+   "kind": "stop",
+   "lat": 34.089749,
+   "lng": -118.203164,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Montecito_View_House"
+  },
+  {
+   "seq": 5,
+   "slug": "miltimore-house",
+   "name": "Miltimore House",
+   "kind": "stop",
+   "lat": 34.11138888888889,
+   "lng": -118.14166666666668,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miltimore_House"
+  },
+  {
+   "seq": 6,
+   "slug": "lower-arroyo-seco-historic-district",
+   "name": "Lower Arroyo Seco Historic District",
+   "kind": "stop",
+   "lat": 34.1351,
+   "lng": -118.16269,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lower_Arroyo_Seco_Historic_District"
+  },
+  {
+   "seq": 7,
+   "slug": "los-angeles-live-steamers-railroad-museum",
+   "name": "Los Angeles Live Steamers Railroad Museum",
+   "kind": "stop",
+   "lat": 34.15501,
+   "lng": -118.30213,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Live_Steamers_Railroad_Museum"
+  },
+  {
+   "seq": 8,
+   "slug": "lovell-house",
+   "name": "Lovell House",
+   "kind": "stop",
+   "lat": 34.11816666666667,
+   "lng": -118.28777777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lovell_House"
+  },
+  {
+   "seq": 9,
+   "slug": "old-warner-brothers-studios",
+   "name": "Old Warner Brothers Studios",
+   "kind": "stop",
+   "lat": 34.097500000000004,
+   "lng": -118.31722222222221,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Old_Warner_Brothers_Studios"
+  },
+  {
+   "seq": 10,
+   "slug": "los-angeles-county-museum-of-art",
+   "name": "Los Angeles County Museum of Art",
+   "kind": "stop",
+   "lat": 34.0633,
+   "lng": -118.3592,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_County_Museum_of_Art"
+  },
+  {
+   "seq": 11,
+   "slug": "miller-and-herriott-house",
+   "name": "Miller and Herriott House",
+   "kind": "stop",
+   "lat": 34.03055555555555,
+   "lng": -118.28527777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miller_and_Herriott_House"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

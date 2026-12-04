@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-holiday-2",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Holiday drive 2",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 179,
+ "config": {
+  "job_id": "los-angeles-holiday-2",
+  "metro_id": "los-angeles",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/First_Presbyterian_Church_of_Hollywood",
+   "https://en.wikipedia.org/wiki/Los_Angeles_Plaza",
+   "https://en.wikipedia.org/wiki/Mariachi_Plaza_station",
+   "https://en.wikipedia.org/wiki/Olympic_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Saint_Sophia_Cathedral,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/SM_Entertainment_Square",
+   "https://en.wikipedia.org/wiki/Tivoli_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/103rd_Street/Watts_Towers_station",
+   "https://en.wikipedia.org/wiki/2nd_Street_Tunnel",
+   "https://en.wikipedia.org/wiki/3rd_Street_(Los_Angeles)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "olympic-theatre-los-angeles",
+   "name": "Olympic Theatre",
+   "kind": "stop",
+   "lat": 34.0445,
+   "lng": -118.255,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Olympic_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 3,
+   "slug": "saint-sophia-cathedral-los-angeles",
+   "name": "Saint Sophia Cathedral, Los Angeles",
+   "kind": "stop",
+   "lat": 34.045833333333334,
+   "lng": -118.3,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Saint_Sophia_Cathedral,_Los_Angeles"
+  },
+  {
+   "seq": 4,
+   "slug": "sm-entertainment-square",
+   "name": "SM Entertainment Square",
+   "kind": "stop",
+   "lat": 34.0635,
+   "lng": -118.3078,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/SM_Entertainment_Square"
+  },
+  {
+   "seq": 5,
+   "slug": "first-presbyterian-church-of-hollywood",
+   "name": "First Presbyterian Church of Hollywood",
+   "kind": "stop",
+   "lat": 34.103213,
+   "lng": -118.322193,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/First_Presbyterian_Church_of_Hollywood"
+  },
+  {
+   "seq": 6,
+   "slug": "3rd-street-los-angeles",
+   "name": "3rd Street",
+   "kind": "stop",
+   "lat": 34.033208,
+   "lng": -118.37539,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/3rd_Street_(Los_Angeles)"
+  },
+  {
+   "seq": 7,
+   "slug": "103rd-street-watts-towers-station",
+   "name": "103rd Street/Watts Towers station",
+   "kind": "stop",
+   "lat": 33.9427,
+   "lng": -118.2432,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/103rd_Street/Watts_Towers_station"
+  },
+  {
+   "seq": 8,
+   "slug": "tivoli-theatre-los-angeles",
+   "name": "Tivoli Theatre",
+   "kind": "stop",
+   "lat": 34.0077,
+   "lng": -118.2565,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Tivoli_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 9,
+   "slug": "mariachi-plaza-station",
+   "name": "Mariachi Plaza station",
+   "kind": "stop",
+   "lat": 34.0473,
+   "lng": -118.2198,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mariachi_Plaza_station"
+  },
+  {
+   "seq": 10,
+   "slug": "los-angeles-plaza",
+   "name": "Los Angeles Plaza",
+   "kind": "stop",
+   "lat": 34.056944,
+   "lng": -118.237778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Plaza"
+  },
+  {
+   "seq": 11,
+   "slug": "2nd-street-tunnel",
+   "name": "2nd Street Tunnel",
+   "kind": "stop",
+   "lat": 34.0558,
+   "lng": -118.2519,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/2nd_Street_Tunnel"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

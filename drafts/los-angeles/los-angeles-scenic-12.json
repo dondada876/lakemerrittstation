@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-scenic-12",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Scenic drive 12",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 162,
+ "config": {
+  "job_id": "los-angeles-scenic-12",
+  "metro_id": "los-angeles",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Monterey_Hills,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Mount_Hollywood_Congregational_Church",
+   "https://en.wikipedia.org/wiki/Mount_Pleasant_House_(Los_Angeles,_California)",
+   "https://en.wikipedia.org/wiki/Mount_Zion_Cemetery_(Los_Angeles,_California)",
+   "https://en.wikipedia.org/wiki/North_University_Park_Historic_District",
+   "https://en.wikipedia.org/wiki/Northwest_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Olympic_and_Hill",
+   "https://en.wikipedia.org/wiki/Pacific_Christian_on_the_Hill",
+   "https://en.wikipedia.org/wiki/Pan-Pacific_Park",
+   "https://en.wikipedia.org/wiki/Park_101"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "olympic-and-hill",
+   "name": "Olympic and Hill",
+   "kind": "stop",
+   "lat": 34.041,
+   "lng": -118.2585,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Olympic_and_Hill"
+  },
+  {
+   "seq": 3,
+   "slug": "north-university-park-historic-district",
+   "name": "North University Park Historic District",
+   "kind": "stop",
+   "lat": 34.030277777777776,
+   "lng": -118.28444444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/North_University_Park_Historic_District"
+  },
+  {
+   "seq": 4,
+   "slug": "pan-pacific-park",
+   "name": "Pan-Pacific Park",
+   "kind": "stop",
+   "lat": 34.073246,
+   "lng": -118.354849,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pan-Pacific_Park"
+  },
+  {
+   "seq": 5,
+   "slug": "mount-hollywood-congregational-church",
+   "name": "Mount Hollywood Congregational Church",
+   "kind": "stop",
+   "lat": 34.102854,
+   "lng": -118.29362,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mount_Hollywood_Congregational_Church"
+  },
+  {
+   "seq": 6,
+   "slug": "northwest-los-angeles",
+   "name": "Northwest Los Angeles",
+   "kind": "stop",
+   "lat": 34.0911,
+   "lng": -118.2635,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Northwest_Los_Angeles"
+  },
+  {
+   "seq": 7,
+   "slug": "mount-pleasant-house-los-angeles-california",
+   "name": "Mount Pleasant House",
+   "kind": "stop",
+   "lat": 34.088055555555556,
+   "lng": -118.20694444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mount_Pleasant_House_(Los_Angeles,_California)"
+  },
+  {
+   "seq": 8,
+   "slug": "pacific-christian-on-the-hill",
+   "name": "Pacific Christian on the Hill",
+   "kind": "stop",
+   "lat": 34.1029,
+   "lng": -118.1826,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pacific_Christian_on_the_Hill"
+  },
+  {
+   "seq": 9,
+   "slug": "monterey-hills-los-angeles",
+   "name": "Monterey Hills, Los Angeles",
+   "kind": "stop",
+   "lat": 34.08587,
+   "lng": -118.190876,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Monterey_Hills,_Los_Angeles"
+  },
+  {
+   "seq": 10,
+   "slug": "mount-zion-cemetery-los-angeles-california",
+   "name": "Mount Zion Cemetery",
+   "kind": "stop",
+   "lat": 34.021,
+   "lng": -118.179,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mount_Zion_Cemetery_(Los_Angeles,_California)"
+  },
+  {
+   "seq": 11,
+   "slug": "park-101",
+   "name": "Park 101",
+   "kind": "stop",
+   "lat": 34.055647,
+   "lng": -118.240272,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Park_101"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-nature-parks-7",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Nature Parks drive 7",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 241,
+ "config": {
+  "job_id": "los-angeles-nature-parks-7",
+  "metro_id": "los-angeles",
+  "theme": "nature-parks",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Highland_Park,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Hyde_Park,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Marengo_Gardens",
+   "https://en.wikipedia.org/wiki/Mary_Bethune_Park",
+   "https://en.wikipedia.org/wiki/Masa_of_Echo_Park",
+   "https://en.wikipedia.org/wiki/Memorial_Park_station",
+   "https://en.wikipedia.org/wiki/Mount_Sinai_Memorial_Park",
+   "https://en.wikipedia.org/wiki/Nickerson_Gardens",
+   "https://en.wikipedia.org/wiki/North_University_Park_Historic_District",
+   "https://en.wikipedia.org/wiki/Pan-Pacific_Park"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "masa-of-echo-park",
+   "name": "Masa of Echo Park",
+   "kind": "stop",
+   "lat": 34.0776,
+   "lng": -118.2597,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Masa_of_Echo_Park"
+  },
+  {
+   "seq": 3,
+   "slug": "highland-park-los-angeles",
+   "name": "Highland Park, Los Angeles",
+   "kind": "stop",
+   "lat": 34.11194444444445,
+   "lng": -118.19805555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Highland_Park,_Los_Angeles"
+  },
+  {
+   "seq": 4,
+   "slug": "marengo-gardens",
+   "name": "Marengo Gardens",
+   "kind": "stop",
+   "lat": 34.132777777777775,
+   "lng": -118.14444444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Marengo_Gardens"
+  },
+  {
+   "seq": 5,
+   "slug": "memorial-park-station",
+   "name": "Memorial Park station",
+   "kind": "stop",
+   "lat": 34.1476,
+   "lng": -118.1479,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Memorial_Park_station"
+  },
+  {
+   "seq": 6,
+   "slug": "mount-sinai-memorial-park",
+   "name": "Mount Sinai Memorial Park",
+   "kind": "stop",
+   "lat": 34.15,
+   "lng": -118.315,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mount_Sinai_Memorial_Park"
+  },
+  {
+   "seq": 7,
+   "slug": "pan-pacific-park",
+   "name": "Pan-Pacific Park",
+   "kind": "stop",
+   "lat": 34.073246,
+   "lng": -118.354849,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pan-Pacific_Park"
+  },
+  {
+   "seq": 8,
+   "slug": "hyde-park-los-angeles",
+   "name": "Hyde Park, Los Angeles",
+   "kind": "stop",
+   "lat": 33.9806,
+   "lng": -118.3309,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hyde_Park,_Los_Angeles"
+  },
+  {
+   "seq": 9,
+   "slug": "nickerson-gardens",
+   "name": "Nickerson Gardens",
+   "kind": "stop",
+   "lat": 33.93229,
+   "lng": -118.24769,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Nickerson_Gardens"
+  },
+  {
+   "seq": 10,
+   "slug": "mary-bethune-park",
+   "name": "Mary Bethune Park",
+   "kind": "stop",
+   "lat": 33.984,
+   "lng": -118.253,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mary_Bethune_Park"
+  },
+  {
+   "seq": 11,
+   "slug": "north-university-park-historic-district",
+   "name": "North University Park Historic District",
+   "kind": "stop",
+   "lat": 34.030277777777776,
+   "lng": -118.28444444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/North_University_Park_Historic_District"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "id": "los-angeles-walk-art-murals-2",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Art Murals walk 2",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 105,
+ "config": {
+  "job_id": "los-angeles-walk-art-murals-2",
+  "metro_id": "los-angeles",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Skid_Row_City_Limits_Mural",
+   "https://en.wikipedia.org/wiki/Spring_Arts_Tower",
+   "https://en.wikipedia.org/wiki/Arthur_J._Will_Memorial_Fountain",
+   "https://en.wikipedia.org/wiki/Bartlett_Building_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Blackstone%27s_Department_Store_Building",
+   "https://en.wikipedia.org/wiki/California_Mart",
+   "https://en.wikipedia.org/wiki/Caltrans_District_7_Headquarters",
+   "https://en.wikipedia.org/wiki/Children%27s_Museum_of_Los_Angeles"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "spring-arts-tower",
+   "name": "Spring Arts Tower",
+   "kind": "stop",
+   "lat": 34.0479,
+   "lng": -118.2495,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Spring_Arts_Tower"
+  },
+  {
+   "seq": 3,
+   "slug": "bartlett-building-los-angeles",
+   "name": "Bartlett Building",
+   "kind": "stop",
+   "lat": 34.0446,
+   "lng": -118.2517,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Bartlett_Building_(Los_Angeles)"
+  },
+  {
+   "seq": 4,
+   "slug": "blackstone-s-department-store-building",
+   "name": "Blackstone's Department Store Building",
+   "kind": "stop",
+   "lat": 34.0423,
+   "lng": -118.2564,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Blackstone%27s_Department_Store_Building"
+  },
+  {
+   "seq": 5,
+   "slug": "california-mart",
+   "name": "California Mart",
+   "kind": "stop",
+   "lat": 34.040532,
+   "lng": -118.255427,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/California_Mart"
+  },
+  {
+   "seq": 6,
+   "slug": "skid-row-city-limits-mural",
+   "name": "Skid Row City Limits Mural",
+   "kind": "stop",
+   "lat": 34.043277,
+   "lng": -118.245787,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Skid_Row_City_Limits_Mural"
+  },
+  {
+   "seq": 7,
+   "slug": "caltrans-district-7-headquarters",
+   "name": "Caltrans District 7 Headquarters",
+   "kind": "stop",
+   "lat": 34.0514,
+   "lng": -118.2439,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Caltrans_District_7_Headquarters"
+  },
+  {
+   "seq": 8,
+   "slug": "children-s-museum-of-los-angeles",
+   "name": "Children's Museum of Los Angeles",
+   "kind": "stop",
+   "lat": 34.054,
+   "lng": -118.245,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Children%27s_Museum_of_Los_Angeles"
+  },
+  {
+   "seq": 9,
+   "slug": "arthur-j-will-memorial-fountain",
+   "name": "Arthur J. Will Memorial Fountain",
+   "kind": "stop",
+   "lat": 34.056527777777774,
+   "lng": -118.24716666666667,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Arthur_J._Will_Memorial_Fountain"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  }
+ ]
+}

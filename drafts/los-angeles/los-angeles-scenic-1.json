@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-scenic-1",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Scenic drive 1",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 185,
+ "config": {
+  "job_id": "los-angeles-scenic-1",
+  "metro_id": "los-angeles",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baldwin_Hills_Scenic_Overlook_State_Park",
+   "https://en.wikipedia.org/wiki/Mount_Sinai_Memorial_Park",
+   "https://en.wikipedia.org/wiki/Portol%C3%A1_Trail_Campsites",
+   "https://en.wikipedia.org/wiki/Baldwin_Hills_(mountain_range)",
+   "https://en.wikipedia.org/wiki/Eastlake_Park_Scenic_Railway",
+   "https://en.wikipedia.org/wiki/Echo_Park_Lake",
+   "https://en.wikipedia.org/wiki/Forest_Lawn_Memorial_Park_(Hollywood_Hills)",
+   "https://en.wikipedia.org/wiki/Los_Angeles_County_Department_of_Parks_and_Recreation",
+   "https://en.wikipedia.org/wiki/Runyon_Canyon_Park",
+   "https://en.wikipedia.org/wiki/Westlake/MacArthur_Park_station"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "eastlake-park-scenic-railway",
+   "name": "Eastlake Park Scenic Railway",
+   "kind": "stop",
+   "lat": 34.066667,
+   "lng": -118.201111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Eastlake_Park_Scenic_Railway"
+  },
+  {
+   "seq": 3,
+   "slug": "portola-trail-campsites",
+   "name": "Portolá Trail Campsites",
+   "kind": "stop",
+   "lat": 34.071858,
+   "lng": -118.227332,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Portol%C3%A1_Trail_Campsites"
+  },
+  {
+   "seq": 4,
+   "slug": "echo-park-lake",
+   "name": "Echo Park Lake",
+   "kind": "stop",
+   "lat": 34.072500000000005,
+   "lng": -118.26083333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Echo_Park_Lake"
+  },
+  {
+   "seq": 5,
+   "slug": "westlake-macarthur-park-station",
+   "name": "Westlake/MacArthur Park station",
+   "kind": "stop",
+   "lat": 34.057,
+   "lng": -118.2764,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Westlake/MacArthur_Park_station"
+  },
+  {
+   "seq": 6,
+   "slug": "los-angeles-county-department-of-parks-and-recreation",
+   "name": "Los Angeles County Department of Parks and Recreation",
+   "kind": "stop",
+   "lat": 34.0663352,
+   "lng": -118.2919874,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_County_Department_of_Parks_and_Recreation"
+  },
+  {
+   "seq": 7,
+   "slug": "mount-sinai-memorial-park",
+   "name": "Mount Sinai Memorial Park",
+   "kind": "stop",
+   "lat": 34.15,
+   "lng": -118.315,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mount_Sinai_Memorial_Park"
+  },
+  {
+   "seq": 8,
+   "slug": "forest-lawn-memorial-park-hollywood-hills",
+   "name": "Forest Lawn Memorial Park",
+   "kind": "stop",
+   "lat": 34.145,
+   "lng": -118.32,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Forest_Lawn_Memorial_Park_(Hollywood_Hills)"
+  },
+  {
+   "seq": 9,
+   "slug": "runyon-canyon-park",
+   "name": "Runyon Canyon Park",
+   "kind": "stop",
+   "lat": 34.11,
+   "lng": -118.35,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Runyon_Canyon_Park"
+  },
+  {
+   "seq": 10,
+   "slug": "baldwin-hills-scenic-overlook-state-park",
+   "name": "Baldwin Hills Scenic Overlook State Park",
+   "kind": "stop",
+   "lat": 34.0175,
+   "lng": -118.38611111111112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Baldwin_Hills_Scenic_Overlook_State_Park"
+  },
+  {
+   "seq": 11,
+   "slug": "baldwin-hills-mountain-range",
+   "name": "Baldwin Hills",
+   "kind": "stop",
+   "lat": 33.99527777777778,
+   "lng": -118.36388888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Baldwin_Hills_(mountain_range)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-food-local-2",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Food Local drive 2",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 188,
+ "config": {
+  "job_id": "los-angeles-food-local-2",
+  "metro_id": "los-angeles",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Original_Farmers_Market",
+   "https://en.wikipedia.org/wiki/28th_Street_YMCA",
+   "https://en.wikipedia.org/wiki/Alameda_Street",
+   "https://en.wikipedia.org/wiki/Alvarado_Terrace_Historic_District",
+   "https://en.wikipedia.org/wiki/Arts_District,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Berkeley_Square,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Chapman_Plaza",
+   "https://en.wikipedia.org/wiki/Firestone_Tire_and_Service_Center",
+   "https://en.wikipedia.org/wiki/Hayato_(restaurant)",
+   "https://en.wikipedia.org/wiki/Holly_Street_Livery_Stable"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "alameda-street",
+   "name": "Alameda Street",
+   "kind": "stop",
+   "lat": 34.04722222222222,
+   "lng": -118.23805555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Street"
+  },
+  {
+   "seq": 3,
+   "slug": "arts-district-los-angeles",
+   "name": "Arts District, Los Angeles",
+   "kind": "stop",
+   "lat": 34.04117,
+   "lng": -118.23298,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Arts_District,_Los_Angeles"
+  },
+  {
+   "seq": 4,
+   "slug": "hayato-restaurant",
+   "name": "Hayato",
+   "kind": "stop",
+   "lat": 34.03377777777778,
+   "lng": -118.24194444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hayato_(restaurant)"
+  },
+  {
+   "seq": 5,
+   "slug": "28th-street-ymca",
+   "name": "28th Street YMCA",
+   "kind": "stop",
+   "lat": 34.01694444444444,
+   "lng": -118.25722222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/28th_Street_YMCA"
+  },
+  {
+   "seq": 6,
+   "slug": "alvarado-terrace-historic-district",
+   "name": "Alvarado Terrace Historic District",
+   "kind": "stop",
+   "lat": 34.044999999999995,
+   "lng": -118.28055555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alvarado_Terrace_Historic_District"
+  },
+  {
+   "seq": 7,
+   "slug": "chapman-plaza",
+   "name": "Chapman Plaza",
+   "kind": "stop",
+   "lat": 34.0639,
+   "lng": -118.2973,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chapman_Plaza"
+  },
+  {
+   "seq": 8,
+   "slug": "berkeley-square-los-angeles",
+   "name": "Berkeley Square, Los Angeles",
+   "kind": "stop",
+   "lat": 34.0363,
+   "lng": -118.311,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Square,_Los_Angeles"
+  },
+  {
+   "seq": 9,
+   "slug": "firestone-tire-and-service-center",
+   "name": "Firestone Tire and Service Center",
+   "kind": "stop",
+   "lat": 34.0603,
+   "lng": -118.3444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Firestone_Tire_and_Service_Center"
+  },
+  {
+   "seq": 10,
+   "slug": "original-farmers-market",
+   "name": "Original Farmers Market",
+   "kind": "stop",
+   "lat": 34.072500000000005,
+   "lng": -118.36027777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Original_Farmers_Market"
+  },
+  {
+   "seq": 11,
+   "slug": "holly-street-livery-stable",
+   "name": "Holly Street Livery Stable",
+   "kind": "stop",
+   "lat": 34.14694444444444,
+   "lng": -118.14750000000001,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Holly_Street_Livery_Stable"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

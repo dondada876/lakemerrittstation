@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-scenic-18",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Scenic drive 18",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 153,
+ "config": {
+  "job_id": "los-angeles-scenic-18",
+  "metro_id": "los-angeles",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cahuenga_Peak",
+   "https://en.wikipedia.org/wiki/California_Science_Center",
+   "https://en.wikipedia.org/wiki/Camino_Nuevo_Charter_Academy",
+   "https://en.wikipedia.org/wiki/Canfield-Moreno_Estate",
+   "https://en.wikipedia.org/wiki/Capitol_Studios",
+   "https://en.wikipedia.org/wiki/Casa_Adobe_de_San_Rafael",
+   "https://en.wikipedia.org/wiki/CBS_Columbia_Square",
+   "https://en.wikipedia.org/wiki/Chavez_Ravine",
+   "https://en.wikipedia.org/wiki/Clara_Shortridge_Foltz_Criminal_Justice_Center",
+   "https://en.wikipedia.org/wiki/Crypto.com_Arena"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "clara-shortridge-foltz-criminal-justice-center",
+   "name": "Clara Shortridge Foltz Criminal Justice Center",
+   "kind": "stop",
+   "lat": 34.054986,
+   "lng": -118.24346,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Clara_Shortridge_Foltz_Criminal_Justice_Center"
+  },
+  {
+   "seq": 3,
+   "slug": "chavez-ravine",
+   "name": "Chavez Ravine",
+   "kind": "stop",
+   "lat": 34.075,
+   "lng": -118.239,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chavez_Ravine"
+  },
+  {
+   "seq": 4,
+   "slug": "casa-adobe-de-san-rafael",
+   "name": "Casa Adobe de San Rafael",
+   "kind": "stop",
+   "lat": 34.16555555555556,
+   "lng": -118.26388888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Casa_Adobe_de_San_Rafael"
+  },
+  {
+   "seq": 5,
+   "slug": "cahuenga-peak",
+   "name": "Cahuenga Peak",
+   "kind": "stop",
+   "lat": 34.136977578,
+   "lng": -118.325820847,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cahuenga_Peak"
+  },
+  {
+   "seq": 6,
+   "slug": "capitol-studios",
+   "name": "Capitol Studios",
+   "kind": "stop",
+   "lat": 34.1031,
+   "lng": -118.3262,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Capitol_Studios"
+  },
+  {
+   "seq": 7,
+   "slug": "cbs-columbia-square",
+   "name": "CBS Columbia Square",
+   "kind": "stop",
+   "lat": 34.098293,
+   "lng": -118.323087,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/CBS_Columbia_Square"
+  },
+  {
+   "seq": 8,
+   "slug": "canfield-moreno-estate",
+   "name": "Canfield-Moreno Estate",
+   "kind": "stop",
+   "lat": 34.09475,
+   "lng": -118.272,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Canfield-Moreno_Estate"
+  },
+  {
+   "seq": 9,
+   "slug": "camino-nuevo-charter-academy",
+   "name": "Camino Nuevo Charter Academy",
+   "kind": "stop",
+   "lat": 34.076464,
+   "lng": -118.285832,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Camino_Nuevo_Charter_Academy"
+  },
+  {
+   "seq": 10,
+   "slug": "california-science-center",
+   "name": "California Science Center",
+   "kind": "stop",
+   "lat": 34.01555555555556,
+   "lng": -118.28583333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/California_Science_Center"
+  },
+  {
+   "seq": 11,
+   "slug": "crypto-com-arena",
+   "name": "Crypto.com Arena",
+   "kind": "stop",
+   "lat": 34.043055555555554,
+   "lng": -118.26722222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Crypto.com_Arena"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-scenic-13",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Scenic drive 13",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 213,
+ "config": {
+  "job_id": "los-angeles-scenic-13",
+  "metro_id": "los-angeles",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/North_University_Park,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Park_La_Brea,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Park_Place%E2%80%93Arroyo_Terrace_Historic_District",
+   "https://en.wikipedia.org/wiki/Parker_Center",
+   "https://en.wikipedia.org/wiki/Plummer_Park",
+   "https://en.wikipedia.org/wiki/Rancho_Huerta_de_Cuati",
+   "https://en.wikipedia.org/wiki/Rancho_Las_Ci%C3%A9negas",
+   "https://en.wikipedia.org/wiki/RIVERA_%26_RIVERA",
+   "https://en.wikipedia.org/wiki/Rose_Hills,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Rosecrans_Hills"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "parker-center",
+   "name": "Parker Center",
+   "kind": "stop",
+   "lat": 34.051926,
+   "lng": -118.240748,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Parker_Center"
+  },
+  {
+   "seq": 3,
+   "slug": "rose-hills-los-angeles",
+   "name": "Rose Hills, Los Angeles",
+   "kind": "stop",
+   "lat": 34.085943,
+   "lng": -118.190907,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Rose_Hills,_Los_Angeles"
+  },
+  {
+   "seq": 4,
+   "slug": "rancho-huerta-de-cuati",
+   "name": "Rancho Huerta de Cuati",
+   "kind": "stop",
+   "lat": 34.12,
+   "lng": -118.17,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Rancho_Huerta_de_Cuati"
+  },
+  {
+   "seq": 5,
+   "slug": "park-place-arroyo-terrace-historic-district",
+   "name": "Park Place–Arroyo Terrace Historic District",
+   "kind": "stop",
+   "lat": 34.14944444444444,
+   "lng": -118.16222222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Park_Place%E2%80%93Arroyo_Terrace_Historic_District"
+  },
+  {
+   "seq": 6,
+   "slug": "plummer-park",
+   "name": "Plummer Park",
+   "kind": "stop",
+   "lat": 34.0931,
+   "lng": -118.3511,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Plummer_Park"
+  },
+  {
+   "seq": 7,
+   "slug": "park-la-brea-los-angeles",
+   "name": "Park La Brea, Los Angeles",
+   "kind": "stop",
+   "lat": 34.06583,
+   "lng": -118.35417,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Park_La_Brea,_Los_Angeles"
+  },
+  {
+   "seq": 8,
+   "slug": "rancho-las-cienegas",
+   "name": "Rancho Las Ciénegas",
+   "kind": "stop",
+   "lat": 34.05,
+   "lng": -118.35,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Rancho_Las_Ci%C3%A9negas"
+  },
+  {
+   "seq": 9,
+   "slug": "rosecrans-hills",
+   "name": "Rosecrans Hills",
+   "kind": "stop",
+   "lat": 33.93251472222222,
+   "lng": -118.30674055555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Rosecrans_Hills"
+  },
+  {
+   "seq": 10,
+   "slug": "north-university-park-los-angeles",
+   "name": "North University Park, Los Angeles",
+   "kind": "stop",
+   "lat": 34.03,
+   "lng": -118.28888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/North_University_Park,_Los_Angeles"
+  },
+  {
+   "seq": 11,
+   "slug": "rivera-rivera",
+   "name": "RIVERA & RIVERA",
+   "kind": "stop",
+   "lat": 34.041786,
+   "lng": -118.263118,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/RIVERA_%26_RIVERA"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

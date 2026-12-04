@@ -1,0 +1,125 @@
+{
+ "id": "los-angeles-walk-neighborhoods-1",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Neighborhoods walk 1",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 92,
+ "config": {
+  "job_id": "los-angeles-walk-neighborhoods-1",
+  "metro_id": "los-angeles",
+  "theme": "neighborhoods",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caltrans_District_7_Headquarters",
+   "https://en.wikipedia.org/wiki/Financial_District,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Los_Angeles_Community_College_District",
+   "https://en.wikipedia.org/wiki/Pershing_Square_station",
+   "https://en.wikipedia.org/wiki/Times_Mirror_Square",
+   "https://en.wikipedia.org/wiki/Broadway_Theater_District_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Fletcher_Bowron_Square",
+   "https://en.wikipedia.org/wiki/Jewelry_District_(Los_Angeles)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "broadway-theater-district-los-angeles",
+   "name": "Broadway Theater District",
+   "kind": "stop",
+   "lat": 34.04666666666667,
+   "lng": -118.25111111111111,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Broadway_Theater_District_(Los_Angeles)"
+  },
+  {
+   "seq": 3,
+   "slug": "jewelry-district-los-angeles",
+   "name": "Jewelry District",
+   "kind": "stop",
+   "lat": 34.045833333333334,
+   "lng": -118.25444444444445,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Jewelry_District_(Los_Angeles)"
+  },
+  {
+   "seq": 4,
+   "slug": "los-angeles-community-college-district",
+   "name": "Los Angeles Community College District",
+   "kind": "stop",
+   "lat": 34.0491,
+   "lng": -118.2578,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Community_College_District"
+  },
+  {
+   "seq": 5,
+   "slug": "financial-district-los-angeles",
+   "name": "Financial District, Los Angeles",
+   "kind": "stop",
+   "lat": 34.05083333333333,
+   "lng": -118.255,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Financial_District,_Los_Angeles"
+  },
+  {
+   "seq": 6,
+   "slug": "pershing-square-station",
+   "name": "Pershing Square station",
+   "kind": "stop",
+   "lat": 34.0543,
+   "lng": -118.2467,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Pershing_Square_station"
+  },
+  {
+   "seq": 7,
+   "slug": "times-mirror-square",
+   "name": "Times Mirror Square",
+   "kind": "stop",
+   "lat": 34.053009,
+   "lng": -118.244596,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Times_Mirror_Square"
+  },
+  {
+   "seq": 8,
+   "slug": "fletcher-bowron-square",
+   "name": "Fletcher Bowron Square",
+   "kind": "stop",
+   "lat": 34.05416666666667,
+   "lng": -118.24111111111111,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Fletcher_Bowron_Square"
+  },
+  {
+   "seq": 9,
+   "slug": "caltrans-district-7-headquarters",
+   "name": "Caltrans District 7 Headquarters",
+   "kind": "stop",
+   "lat": 34.0514,
+   "lng": -118.2439,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Caltrans_District_7_Headquarters"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  }
+ ]
+}

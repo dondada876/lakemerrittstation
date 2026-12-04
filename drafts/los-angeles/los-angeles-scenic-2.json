@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-scenic-2",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Scenic drive 2",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 209,
+ "config": {
+  "job_id": "los-angeles-scenic-2",
+  "metro_id": "los-angeles",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Barnsdall_Art_Park",
+   "https://en.wikipedia.org/wiki/Cypress_Park,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Edward_Vincent_Jr._Park",
+   "https://en.wikipedia.org/wiki/Elephant_Hill_Open_Space",
+   "https://en.wikipedia.org/wiki/Hollywood_Hills",
+   "https://en.wikipedia.org/wiki/La_Kretz_Bridge",
+   "https://en.wikipedia.org/wiki/Los_Angeles_and_Mount_Washington_Railway",
+   "https://en.wikipedia.org/wiki/Los_Angeles_River_Center_and_Gardens",
+   "https://en.wikipedia.org/wiki/San_Rafael_Hills",
+   "https://en.wikipedia.org/wiki/Santa_Fe_Arroyo_Seco_Railroad_Bridge"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "los-angeles-river-center-and-gardens",
+   "name": "Los Angeles River Center and Gardens",
+   "kind": "stop",
+   "lat": 34.085096,
+   "lng": -118.224903,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_River_Center_and_Gardens"
+  },
+  {
+   "seq": 3,
+   "slug": "cypress-park-los-angeles",
+   "name": "Cypress Park, Los Angeles",
+   "kind": "stop",
+   "lat": 34.09293,
+   "lng": -118.22504,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cypress_Park,_Los_Angeles"
+  },
+  {
+   "seq": 4,
+   "slug": "los-angeles-and-mount-washington-railway",
+   "name": "Los Angeles and Mount Washington Railway",
+   "kind": "stop",
+   "lat": 34.0953,
+   "lng": -118.2098,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_and_Mount_Washington_Railway"
+  },
+  {
+   "seq": 5,
+   "slug": "elephant-hill-open-space",
+   "name": "Elephant Hill Open Space",
+   "kind": "stop",
+   "lat": 34.095,
+   "lng": -118.17500000000001,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Elephant_Hill_Open_Space"
+  },
+  {
+   "seq": 6,
+   "slug": "santa-fe-arroyo-seco-railroad-bridge",
+   "name": "Santa Fe Arroyo Seco Railroad Bridge",
+   "kind": "stop",
+   "lat": 34.110958,
+   "lng": -118.184373,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Santa_Fe_Arroyo_Seco_Railroad_Bridge"
+  },
+  {
+   "seq": 7,
+   "slug": "san-rafael-hills",
+   "name": "San Rafael Hills",
+   "kind": "stop",
+   "lat": 34.17972833333333,
+   "lng": -118.21062916666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/San_Rafael_Hills"
+  },
+  {
+   "seq": 8,
+   "slug": "la-kretz-bridge",
+   "name": "La Kretz Bridge",
+   "kind": "stop",
+   "lat": 34.13071,
+   "lng": -118.273706,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/La_Kretz_Bridge"
+  },
+  {
+   "seq": 9,
+   "slug": "barnsdall-art-park",
+   "name": "Barnsdall Art Park",
+   "kind": "stop",
+   "lat": 34.100167,
+   "lng": -118.29414,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Barnsdall_Art_Park"
+  },
+  {
+   "seq": 10,
+   "slug": "hollywood-hills",
+   "name": "Hollywood Hills",
+   "kind": "stop",
+   "lat": 34.12,
+   "lng": -118.34,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hollywood_Hills"
+  },
+  {
+   "seq": 11,
+   "slug": "edward-vincent-jr-park",
+   "name": "Edward Vincent Jr. Park",
+   "kind": "stop",
+   "lat": 33.9737,
+   "lng": -118.3439,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Edward_Vincent_Jr._Park"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

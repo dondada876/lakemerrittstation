@@ -66,7 +66,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
         if (!stations.some((s) => s.id === t.station_id)) {
           const metro = JSON.parse(readFileSync(join(root, 'catalog/metros.json'), 'utf8')).metros.find((m) => m.id === t.station_id);
           const s0 = t.stops[0];
-          stations.push({ id: t.station_id, name: metro?.name ?? t.station_id, center: { lat: s0.lat, lng: s0.lng }, radius_m: 20000 });
+          stations.push({ id: t.station_id, name: metro?.name ?? t.station_id, center: { lat: s0.lat, lng: s0.lng }, radius_m: 20000, supports: ['fire-recovery', 'lms-community'] });
         }
       }
       tours.push(...extra);

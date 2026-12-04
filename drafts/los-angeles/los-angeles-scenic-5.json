@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-scenic-5",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Scenic drive 5",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 196,
+ "config": {
+  "job_id": "los-angeles-scenic-5",
+  "metro_id": "los-angeles",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hollywood_Reservoir",
+   "https://en.wikipedia.org/wiki/Lacy_Park",
+   "https://en.wikipedia.org/wiki/Lafayette_Park_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Lincoln_Park_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Lipetz_House",
+   "https://en.wikipedia.org/wiki/Los_Angeles_City_Oil_Field",
+   "https://en.wikipedia.org/wiki/MacArthur_Park",
+   "https://en.wikipedia.org/wiki/Mount_Lee",
+   "https://en.wikipedia.org/wiki/Rancho_La_Ci%C3%A9nega_%C3%B3_Paso_de_la_Tijera",
+   "https://en.wikipedia.org/wiki/Repetto_Hills"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "lincoln-park-los-angeles",
+   "name": "Lincoln Park",
+   "kind": "stop",
+   "lat": 34.06666666666667,
+   "lng": -118.20111111111112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lincoln_Park_(Los_Angeles)"
+  },
+  {
+   "seq": 3,
+   "slug": "repetto-hills",
+   "name": "Repetto Hills",
+   "kind": "stop",
+   "lat": 34.075,
+   "lng": -118.175,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Repetto_Hills"
+  },
+  {
+   "seq": 4,
+   "slug": "lacy-park",
+   "name": "Lacy Park",
+   "kind": "stop",
+   "lat": 34.12042,
+   "lng": -118.12228,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lacy_Park"
+  },
+  {
+   "seq": 5,
+   "slug": "lipetz-house",
+   "name": "Lipetz House",
+   "kind": "stop",
+   "lat": 34.093477,
+   "lng": -118.269929,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lipetz_House"
+  },
+  {
+   "seq": 6,
+   "slug": "mount-lee",
+   "name": "Mount Lee",
+   "kind": "stop",
+   "lat": 34.134597025,
+   "lng": -118.321740739,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mount_Lee"
+  },
+  {
+   "seq": 7,
+   "slug": "hollywood-reservoir",
+   "name": "Hollywood Reservoir",
+   "kind": "stop",
+   "lat": 34.117777777777775,
+   "lng": -118.33111111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hollywood_Reservoir"
+  },
+  {
+   "seq": 8,
+   "slug": "rancho-la-cienega-o-paso-de-la-tijera",
+   "name": "Rancho La Ciénega ó Paso de la Tijera",
+   "kind": "stop",
+   "lat": 34.02,
+   "lng": -118.35,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Rancho_La_Ci%C3%A9nega_%C3%B3_Paso_de_la_Tijera"
+  },
+  {
+   "seq": 9,
+   "slug": "lafayette-park-los-angeles",
+   "name": "Lafayette Park",
+   "kind": "stop",
+   "lat": 34.062012,
+   "lng": -118.28326,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lafayette_Park_(Los_Angeles)"
+  },
+  {
+   "seq": 10,
+   "slug": "macarthur-park",
+   "name": "MacArthur Park",
+   "kind": "stop",
+   "lat": 34.058611111111105,
+   "lng": -118.2775,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/MacArthur_Park"
+  },
+  {
+   "seq": 11,
+   "slug": "los-angeles-city-oil-field",
+   "name": "Los Angeles City Oil Field",
+   "kind": "stop",
+   "lat": 34.0659,
+   "lng": -118.2677,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_City_Oil_Field"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

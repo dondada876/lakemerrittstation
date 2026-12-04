@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-scenic-4",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Scenic drive 4",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 180,
+ "config": {
+  "job_id": "los-angeles-scenic-4",
+  "metro_id": "los-angeles",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chutes_Park",
+   "https://en.wikipedia.org/wiki/Edendale,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Fir_Hills_Seri_Pak_Championship",
+   "https://en.wikipedia.org/wiki/Glassell_Park,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Glendale-Hyperion_Bridge",
+   "https://en.wikipedia.org/wiki/Grand_Park",
+   "https://en.wikipedia.org/wiki/Griffith_Park",
+   "https://en.wikipedia.org/wiki/Griffith_Park_Zoo",
+   "https://en.wikipedia.org/wiki/Hilltop_Coffee_%2B_Kitchen",
+   "https://en.wikipedia.org/wiki/Hollenbeck_Park"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "grand-park",
+   "name": "Grand Park",
+   "kind": "stop",
+   "lat": 34.056744,
+   "lng": -118.24728,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Grand_Park"
+  },
+  {
+   "seq": 3,
+   "slug": "edendale-los-angeles",
+   "name": "Edendale, Los Angeles",
+   "kind": "stop",
+   "lat": 34.079313,
+   "lng": -118.262692,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Edendale,_Los_Angeles"
+  },
+  {
+   "seq": 4,
+   "slug": "glassell-park-los-angeles",
+   "name": "Glassell Park, Los Angeles",
+   "kind": "stop",
+   "lat": 34.11694444444444,
+   "lng": -118.23305555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Glassell_Park,_Los_Angeles"
+  },
+  {
+   "seq": 5,
+   "slug": "glendale-hyperion-bridge",
+   "name": "Glendale-Hyperion Bridge",
+   "kind": "stop",
+   "lat": 34.11361111111111,
+   "lng": -118.26527777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Glendale-Hyperion_Bridge"
+  },
+  {
+   "seq": 6,
+   "slug": "griffith-park-zoo",
+   "name": "Griffith Park Zoo",
+   "kind": "stop",
+   "lat": 34.1337,
+   "lng": -118.2888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Griffith_Park_Zoo"
+  },
+  {
+   "seq": 7,
+   "slug": "griffith-park",
+   "name": "Griffith Park",
+   "kind": "stop",
+   "lat": 34.13333333333333,
+   "lng": -118.3,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Griffith_Park"
+  },
+  {
+   "seq": 8,
+   "slug": "fir-hills-seri-pak-championship",
+   "name": "Fir Hills Seri Pak Championship",
+   "kind": "stop",
+   "lat": 34.0772,
+   "lng": -118.3275,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fir_Hills_Seri_Pak_Championship"
+  },
+  {
+   "seq": 9,
+   "slug": "hilltop-coffee-kitchen",
+   "name": "Hilltop Coffee + Kitchen",
+   "kind": "stop",
+   "lat": 33.9643,
+   "lng": -118.353,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hilltop_Coffee_%2B_Kitchen"
+  },
+  {
+   "seq": 10,
+   "slug": "chutes-park",
+   "name": "Chutes Park",
+   "kind": "stop",
+   "lat": 34.030773,
+   "lng": -118.267197,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chutes_Park"
+  },
+  {
+   "seq": 11,
+   "slug": "hollenbeck-park",
+   "name": "Hollenbeck Park",
+   "kind": "stop",
+   "lat": 34.039956,
+   "lng": -118.21804,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hollenbeck_Park"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

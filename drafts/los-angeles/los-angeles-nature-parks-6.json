@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-nature-parks-6",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Nature Parks drive 6",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 159,
+ "config": {
+  "job_id": "los-angeles-nature-parks-6",
+  "metro_id": "los-angeles",
+  "theme": "nature-parks",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Highland_Park_Masonic_Temple",
+   "https://en.wikipedia.org/wiki/Hyde_Park_Congregational_Church_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Inglewood_Park_Cemetery",
+   "https://en.wikipedia.org/wiki/Jefferson_Park,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Kia_Forum",
+   "https://en.wikipedia.org/wiki/Leimert_Park_station",
+   "https://en.wikipedia.org/wiki/Leimert_Park,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Liberty_Park_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Los_Angeles_City_Oil_Field",
+   "https://en.wikipedia.org/wiki/Los_Angeles_State_Historic_Park"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "kia-forum",
+   "name": "Kia Forum",
+   "kind": "stop",
+   "lat": 33.958333333333336,
+   "lng": -118.34166666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kia_Forum"
+  },
+  {
+   "seq": 3,
+   "slug": "inglewood-park-cemetery",
+   "name": "Inglewood Park Cemetery",
+   "kind": "stop",
+   "lat": 33.9675,
+   "lng": -118.33888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Inglewood_Park_Cemetery"
+  },
+  {
+   "seq": 4,
+   "slug": "hyde-park-congregational-church-los-angeles",
+   "name": "Hyde Park Congregational Church",
+   "kind": "stop",
+   "lat": 33.980449,
+   "lng": -118.33122,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hyde_Park_Congregational_Church_(Los_Angeles)"
+  },
+  {
+   "seq": 5,
+   "slug": "leimert-park-station",
+   "name": "Leimert Park station",
+   "kind": "stop",
+   "lat": 34.003951,
+   "lng": -118.332171,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Leimert_Park_station"
+  },
+  {
+   "seq": 6,
+   "slug": "leimert-park-los-angeles",
+   "name": "Leimert Park, Los Angeles",
+   "kind": "stop",
+   "lat": 34.0125,
+   "lng": -118.3261,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Leimert_Park,_Los_Angeles"
+  },
+  {
+   "seq": 7,
+   "slug": "jefferson-park-los-angeles",
+   "name": "Jefferson Park, Los Angeles",
+   "kind": "stop",
+   "lat": 34.02722,
+   "lng": -118.31667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Jefferson_Park,_Los_Angeles"
+  },
+  {
+   "seq": 8,
+   "slug": "liberty-park-los-angeles",
+   "name": "Liberty Park",
+   "kind": "stop",
+   "lat": 34.0613,
+   "lng": -118.3072,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Liberty_Park_(Los_Angeles)"
+  },
+  {
+   "seq": 9,
+   "slug": "los-angeles-city-oil-field",
+   "name": "Los Angeles City Oil Field",
+   "kind": "stop",
+   "lat": 34.0659,
+   "lng": -118.2677,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_City_Oil_Field"
+  },
+  {
+   "seq": 10,
+   "slug": "highland-park-masonic-temple",
+   "name": "Highland Park Masonic Temple",
+   "kind": "stop",
+   "lat": 34.10916666666667,
+   "lng": -118.1945,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Highland_Park_Masonic_Temple"
+  },
+  {
+   "seq": 11,
+   "slug": "los-angeles-state-historic-park",
+   "name": "Los Angeles State Historic Park",
+   "kind": "stop",
+   "lat": 34.066111111111105,
+   "lng": -118.23444444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_State_Historic_Park"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

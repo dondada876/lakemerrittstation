@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-art-murals-2",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Art Murals drive 2",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 202,
+ "config": {
+  "job_id": "los-angeles-art-murals-2",
+  "metro_id": "los-angeles",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lucas_Museum_of_Narrative_Art",
+   "https://en.wikipedia.org/wiki/Walter_Maciel_Gallery",
+   "https://en.wikipedia.org/wiki/Ace_Gallery",
+   "https://en.wikipedia.org/wiki/Armory_Center_for_the_Arts",
+   "https://en.wikipedia.org/wiki/Autry_Museum_of_the_American_West",
+   "https://en.wikipedia.org/wiki/Grammy_Museum_at_L.A._Live",
+   "https://en.wikipedia.org/wiki/Metropolis_II_(sculpture)",
+   "https://en.wikipedia.org/wiki/Aquarius_(sculpture)",
+   "https://en.wikipedia.org/wiki/Arts_District,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Bhagavad-gita_Museum"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "aquarius-sculpture",
+   "name": "Aquarius",
+   "kind": "stop",
+   "lat": 34.053444444444445,
+   "lng": -118.25663888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Aquarius_(sculpture)"
+  },
+  {
+   "seq": 3,
+   "slug": "grammy-museum-at-l-a-live",
+   "name": "Grammy Museum at L.A. Live",
+   "kind": "stop",
+   "lat": 34.04472222222222,
+   "lng": -118.26472222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Grammy_Museum_at_L.A._Live"
+  },
+  {
+   "seq": 4,
+   "slug": "lucas-museum-of-narrative-art",
+   "name": "Lucas Museum of Narrative Art",
+   "kind": "stop",
+   "lat": 34.015277777777776,
+   "lng": -118.29083333333332,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lucas_Museum_of_Narrative_Art"
+  },
+  {
+   "seq": 5,
+   "slug": "bhagavad-gita-museum",
+   "name": "Bhagavad-gita Museum",
+   "kind": "stop",
+   "lat": 34.025332,
+   "lng": -118.397112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bhagavad-gita_Museum"
+  },
+  {
+   "seq": 6,
+   "slug": "walter-maciel-gallery",
+   "name": "Walter Maciel Gallery",
+   "kind": "stop",
+   "lat": 34.03431,
+   "lng": -118.37689,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Walter_Maciel_Gallery"
+  },
+  {
+   "seq": 7,
+   "slug": "metropolis-ii-sculpture",
+   "name": "Metropolis II",
+   "kind": "stop",
+   "lat": 34.0632,
+   "lng": -118.3599,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Metropolis_II_(sculpture)"
+  },
+  {
+   "seq": 8,
+   "slug": "ace-gallery",
+   "name": "Ace Gallery",
+   "kind": "stop",
+   "lat": 34.06214,
+   "lng": -118.34888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ace_Gallery"
+  },
+  {
+   "seq": 9,
+   "slug": "autry-museum-of-the-american-west",
+   "name": "Autry Museum of the American West",
+   "kind": "stop",
+   "lat": 34.1487,
+   "lng": -118.2813,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Autry_Museum_of_the_American_West"
+  },
+  {
+   "seq": 10,
+   "slug": "armory-center-for-the-arts",
+   "name": "Armory Center for the Arts",
+   "kind": "stop",
+   "lat": 34.148338,
+   "lng": -118.149297,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Armory_Center_for_the_Arts"
+  },
+  {
+   "seq": 11,
+   "slug": "arts-district-los-angeles",
+   "name": "Arts District, Los Angeles",
+   "kind": "stop",
+   "lat": 34.04117,
+   "lng": -118.23298,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Arts_District,_Los_Angeles"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-food-local-5",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Food Local drive 5",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 171,
+ "config": {
+  "job_id": "los-angeles-food-local-5",
+  "metro_id": "los-angeles",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Little_Tokyo/Arts_District_station",
+   "https://en.wikipedia.org/wiki/Olvera_Street",
+   "https://en.wikipedia.org/wiki/2nd_Street_Tunnel",
+   "https://en.wikipedia.org/wiki/37th_Street/USC_station",
+   "https://en.wikipedia.org/wiki/516_South_Anderson_Street",
+   "https://en.wikipedia.org/wiki/52nd_Place_Historic_District",
+   "https://en.wikipedia.org/wiki/5900_Wilshire",
+   "https://en.wikipedia.org/wiki/777_Tower",
+   "https://en.wikipedia.org/wiki/Acapulco_Mexican_Restaurant_and_Cantina",
+   "https://en.wikipedia.org/wiki/Animal_(restaurant)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "little-tokyo-arts-district-station",
+   "name": "Little Tokyo/Arts District station",
+   "kind": "stop",
+   "lat": 34.0487,
+   "lng": -118.2387,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Little_Tokyo/Arts_District_station"
+  },
+  {
+   "seq": 3,
+   "slug": "516-south-anderson-street",
+   "name": "516 South Anderson Street",
+   "kind": "stop",
+   "lat": 34.0405,
+   "lng": -118.2242,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/516_South_Anderson_Street"
+  },
+  {
+   "seq": 4,
+   "slug": "olvera-street",
+   "name": "Olvera Street",
+   "kind": "stop",
+   "lat": 34.057495,
+   "lng": -118.237996,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Olvera_Street"
+  },
+  {
+   "seq": 5,
+   "slug": "acapulco-mexican-restaurant-and-cantina",
+   "name": "Acapulco Mexican Restaurant and Cantina",
+   "kind": "stop",
+   "lat": 34.1571,
+   "lng": -118.26389,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Acapulco_Mexican_Restaurant_and_Cantina"
+  },
+  {
+   "seq": 6,
+   "slug": "animal-restaurant",
+   "name": "Animal",
+   "kind": "stop",
+   "lat": 34.0793,
+   "lng": -118.3617,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Animal_(restaurant)"
+  },
+  {
+   "seq": 7,
+   "slug": "5900-wilshire",
+   "name": "5900 Wilshire",
+   "kind": "stop",
+   "lat": 34.063699,
+   "lng": -118.358781,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/5900_Wilshire"
+  },
+  {
+   "seq": 8,
+   "slug": "37th-street-usc-station",
+   "name": "37th Street/USC station",
+   "kind": "stop",
+   "lat": 34.01749,
+   "lng": -118.28028,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/37th_Street/USC_station"
+  },
+  {
+   "seq": 9,
+   "slug": "52nd-place-historic-district",
+   "name": "52nd Place Historic District",
+   "kind": "stop",
+   "lat": 33.99472222222222,
+   "lng": -118.26277777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/52nd_Place_Historic_District"
+  },
+  {
+   "seq": 10,
+   "slug": "777-tower",
+   "name": "777 Tower",
+   "kind": "stop",
+   "lat": 34.04845,
+   "lng": -118.26138,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/777_Tower"
+  },
+  {
+   "seq": 11,
+   "slug": "2nd-street-tunnel",
+   "name": "2nd Street Tunnel",
+   "kind": "stop",
+   "lat": 34.0558,
+   "lng": -118.2519,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/2nd_Street_Tunnel"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

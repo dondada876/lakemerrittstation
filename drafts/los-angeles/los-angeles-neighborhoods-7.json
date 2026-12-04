@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-neighborhoods-7",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Neighborhoods drive 7",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 133,
+ "config": {
+  "job_id": "los-angeles-neighborhoods-7",
+  "metro_id": "los-angeles",
+  "theme": "neighborhoods",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fletcher_Bowron_Square",
+   "https://en.wikipedia.org/wiki/Forthmann_House",
+   "https://en.wikipedia.org/wiki/Highland-Camrose_Bungalow_Village",
+   "https://en.wikipedia.org/wiki/Jewelry_District_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Lincoln_Heights_Branch_Library",
+   "https://en.wikipedia.org/wiki/Little_Tokyo/Arts_District_station",
+   "https://en.wikipedia.org/wiki/Los_Angeles_Flower_District",
+   "https://en.wikipedia.org/wiki/Lucy_E._Wheeler/Martin_E._Weil_House",
+   "https://en.wikipedia.org/wiki/Mariachi_Plaza",
+   "https://en.wikipedia.org/wiki/Metromedia_Square"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "fletcher-bowron-square",
+   "name": "Fletcher Bowron Square",
+   "kind": "stop",
+   "lat": 34.05416666666667,
+   "lng": -118.24111111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fletcher_Bowron_Square"
+  },
+  {
+   "seq": 3,
+   "slug": "lincoln-heights-branch-library",
+   "name": "Lincoln Heights Branch Library",
+   "kind": "stop",
+   "lat": 34.07618055555556,
+   "lng": -118.2140388888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lincoln_Heights_Branch_Library"
+  },
+  {
+   "seq": 4,
+   "slug": "mariachi-plaza",
+   "name": "Mariachi Plaza",
+   "kind": "stop",
+   "lat": 34.047486,
+   "lng": -118.219392,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mariachi_Plaza"
+  },
+  {
+   "seq": 5,
+   "slug": "little-tokyo-arts-district-station",
+   "name": "Little Tokyo/Arts District station",
+   "kind": "stop",
+   "lat": 34.0487,
+   "lng": -118.2387,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Little_Tokyo/Arts_District_station"
+  },
+  {
+   "seq": 6,
+   "slug": "los-angeles-flower-district",
+   "name": "Los Angeles Flower District",
+   "kind": "stop",
+   "lat": 34.040268,
+   "lng": -118.249826,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Flower_District"
+  },
+  {
+   "seq": 7,
+   "slug": "jewelry-district-los-angeles",
+   "name": "Jewelry District",
+   "kind": "stop",
+   "lat": 34.045833333333334,
+   "lng": -118.25444444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Jewelry_District_(Los_Angeles)"
+  },
+  {
+   "seq": 8,
+   "slug": "forthmann-house",
+   "name": "Forthmann House",
+   "kind": "stop",
+   "lat": 34.029179,
+   "lng": -118.284303,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Forthmann_House"
+  },
+  {
+   "seq": 9,
+   "slug": "lucy-e-wheeler-martin-e-weil-house",
+   "name": "Lucy E. Wheeler/Martin E. Weil House",
+   "kind": "stop",
+   "lat": 34.04470555555555,
+   "lng": -118.30706111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lucy_E._Wheeler/Martin_E._Weil_House"
+  },
+  {
+   "seq": 10,
+   "slug": "highland-camrose-bungalow-village",
+   "name": "Highland-Camrose Bungalow Village",
+   "kind": "stop",
+   "lat": 34.10861111111111,
+   "lng": -118.33749999999999,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Highland-Camrose_Bungalow_Village"
+  },
+  {
+   "seq": 11,
+   "slug": "metromedia-square",
+   "name": "Metromedia Square",
+   "kind": "stop",
+   "lat": 34.096351,
+   "lng": -118.315212,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Metromedia_Square"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

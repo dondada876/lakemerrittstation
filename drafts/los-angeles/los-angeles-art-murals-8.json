@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-art-murals-8",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Art Murals drive 8",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 171,
+ "config": {
+  "job_id": "los-angeles-art-murals-8",
+  "metro_id": "los-angeles",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Blackstone%27s_Department_Store_Building",
+   "https://en.wikipedia.org/wiki/Carthay_Circle,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Center_for_the_Arts_Eagle_Rock",
+   "https://en.wikipedia.org/wiki/Children%27s_Museum_of_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Cinemart_Building",
+   "https://en.wikipedia.org/wiki/Destination_Crenshaw",
+   "https://en.wikipedia.org/wiki/Double_Ascension",
+   "https://en.wikipedia.org/wiki/Eastwood_Performing_Arts_Center",
+   "https://en.wikipedia.org/wiki/Glendale_Library,_Arts_%26_Culture",
+   "https://en.wikipedia.org/wiki/Grier-Musser_Museum"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "children-s-museum-of-los-angeles",
+   "name": "Children's Museum of Los Angeles",
+   "kind": "stop",
+   "lat": 34.054,
+   "lng": -118.245,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Children%27s_Museum_of_Los_Angeles"
+  },
+  {
+   "seq": 3,
+   "slug": "double-ascension",
+   "name": "Double Ascension",
+   "kind": "stop",
+   "lat": 34.051086,
+   "lng": -118.257132,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Double_Ascension"
+  },
+  {
+   "seq": 4,
+   "slug": "grier-musser-museum",
+   "name": "Grier-Musser Museum",
+   "kind": "stop",
+   "lat": 34.06104,
+   "lng": -118.27108,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Grier-Musser_Museum"
+  },
+  {
+   "seq": 5,
+   "slug": "center-for-the-arts-eagle-rock",
+   "name": "Center for the Arts Eagle Rock",
+   "kind": "stop",
+   "lat": 34.13958611111111,
+   "lng": -118.21491388888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Center_for_the_Arts_Eagle_Rock"
+  },
+  {
+   "seq": 6,
+   "slug": "glendale-library-arts-culture",
+   "name": "Glendale Library, Arts & Culture",
+   "kind": "stop",
+   "lat": 34.1439,
+   "lng": -118.2535,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Glendale_Library,_Arts_%26_Culture"
+  },
+  {
+   "seq": 7,
+   "slug": "eastwood-performing-arts-center",
+   "name": "Eastwood Performing Arts Center",
+   "kind": "stop",
+   "lat": 34.0905,
+   "lng": -118.308,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Eastwood_Performing_Arts_Center"
+  },
+  {
+   "seq": 8,
+   "slug": "cinemart-building",
+   "name": "Cinemart Building",
+   "kind": "stop",
+   "lat": 34.1014,
+   "lng": -118.3405,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cinemart_Building"
+  },
+  {
+   "seq": 9,
+   "slug": "carthay-circle-los-angeles",
+   "name": "Carthay Circle, Los Angeles",
+   "kind": "stop",
+   "lat": 34.0613272,
+   "lng": -118.3696349,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Carthay_Circle,_Los_Angeles"
+  },
+  {
+   "seq": 10,
+   "slug": "destination-crenshaw",
+   "name": "Destination Crenshaw",
+   "kind": "stop",
+   "lat": 34,
+   "lng": -118.33083333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Destination_Crenshaw"
+  },
+  {
+   "seq": 11,
+   "slug": "blackstone-s-department-store-building",
+   "name": "Blackstone's Department Store Building",
+   "kind": "stop",
+   "lat": 34.0423,
+   "lng": -118.2564,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Blackstone%27s_Department_Store_Building"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

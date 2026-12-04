@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-nature-parks-10",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Nature Parks drive 10",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 193,
+ "config": {
+  "job_id": "los-angeles-nature-parks-10",
+  "metro_id": "los-angeles",
+  "theme": "nature-parks",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/South_Park_Center",
+   "https://en.wikipedia.org/wiki/St._James_Park,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Storrier-Stearns_Japanese_Garden",
+   "https://en.wikipedia.org/wiki/Temple_Beth_Israel_of_Highland_Park_and_Eagle_Rock",
+   "https://en.wikipedia.org/wiki/The_Hollywood_Sculpture_Garden",
+   "https://en.wikipedia.org/wiki/The_Park%27s_Finest",
+   "https://en.wikipedia.org/wiki/Tournament_Park",
+   "https://en.wikipedia.org/wiki/University_Park,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Victoria_Park,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Vincent_Lugo_Park"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "south-park-center",
+   "name": "South Park Center",
+   "kind": "stop",
+   "lat": 34.0395,
+   "lng": -118.261853,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/South_Park_Center"
+  },
+  {
+   "seq": 3,
+   "slug": "st-james-park-los-angeles",
+   "name": "St. James Park, Los Angeles",
+   "kind": "stop",
+   "lat": 34.03333333333333,
+   "lng": -118.28,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/St._James_Park,_Los_Angeles"
+  },
+  {
+   "seq": 4,
+   "slug": "university-park-los-angeles",
+   "name": "University Park, Los Angeles",
+   "kind": "stop",
+   "lat": 34.02777777777778,
+   "lng": -118.28333333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/University_Park,_Los_Angeles"
+  },
+  {
+   "seq": 5,
+   "slug": "victoria-park-los-angeles",
+   "name": "Victoria Park, Los Angeles",
+   "kind": "stop",
+   "lat": 34.0466,
+   "lng": -118.3305,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Victoria_Park,_Los_Angeles"
+  },
+  {
+   "seq": 6,
+   "slug": "the-hollywood-sculpture-garden",
+   "name": "The Hollywood Sculpture Garden",
+   "kind": "stop",
+   "lat": 34.113942,
+   "lng": -118.323551,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Hollywood_Sculpture_Garden"
+  },
+  {
+   "seq": 7,
+   "slug": "the-park-s-finest",
+   "name": "The Park's Finest",
+   "kind": "stop",
+   "lat": 34.066523,
+   "lng": -118.254199,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Park%27s_Finest"
+  },
+  {
+   "seq": 8,
+   "slug": "temple-beth-israel-of-highland-park-and-eagle-rock",
+   "name": "Temple Beth Israel of Highland Park and Eagle Rock",
+   "kind": "stop",
+   "lat": 34.112342,
+   "lng": -118.194163,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Temple_Beth_Israel_of_Highland_Park_and_Eagle_Rock"
+  },
+  {
+   "seq": 9,
+   "slug": "storrier-stearns-japanese-garden",
+   "name": "Storrier-Stearns Japanese Garden",
+   "kind": "stop",
+   "lat": 34.128055555555555,
+   "lng": -118.15583333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Storrier-Stearns_Japanese_Garden"
+  },
+  {
+   "seq": 10,
+   "slug": "tournament-park",
+   "name": "Tournament Park",
+   "kind": "stop",
+   "lat": 34.133,
+   "lng": -118.126,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Tournament_Park"
+  },
+  {
+   "seq": 11,
+   "slug": "vincent-lugo-park",
+   "name": "Vincent Lugo Park",
+   "kind": "stop",
+   "lat": 34.08361111111111,
+   "lng": -118.10444444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Vincent_Lugo_Park"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "id": "los-angeles-walk-architecture-4",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Architecture walk 4",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 88,
+ "config": {
+  "job_id": "los-angeles-walk-architecture-4",
+  "metro_id": "los-angeles",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Los_Angeles_Theatre_Center",
+   "https://en.wikipedia.org/wiki/Schulte_United_Building",
+   "https://en.wikipedia.org/wiki/Singer_Building_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/611_Place",
+   "https://en.wikipedia.org/wiki/777_Tower",
+   "https://en.wikipedia.org/wiki/ARCO_Tower_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Barclay%27s_Bank_Building_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Blackstone%27s_Department_Store_Building"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "schulte-united-building",
+   "name": "Schulte United Building",
+   "kind": "stop",
+   "lat": 34.0477,
+   "lng": -118.2517,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Schulte_United_Building"
+  },
+  {
+   "seq": 3,
+   "slug": "los-angeles-theatre-center",
+   "name": "Los Angeles Theatre Center",
+   "kind": "stop",
+   "lat": 34.0468,
+   "lng": -118.2497,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Theatre_Center"
+  },
+  {
+   "seq": 4,
+   "slug": "barclay-s-bank-building-los-angeles",
+   "name": "Barclay's Bank Building",
+   "kind": "stop",
+   "lat": 34.04534,
+   "lng": -118.25198,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Barclay%27s_Bank_Building_(Los_Angeles)"
+  },
+  {
+   "seq": 5,
+   "slug": "singer-building-los-angeles",
+   "name": "Singer Building",
+   "kind": "stop",
+   "lat": 34.0435,
+   "lng": -118.2546,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Singer_Building_(Los_Angeles)"
+  },
+  {
+   "seq": 6,
+   "slug": "blackstone-s-department-store-building",
+   "name": "Blackstone's Department Store Building",
+   "kind": "stop",
+   "lat": 34.0423,
+   "lng": -118.2564,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Blackstone%27s_Department_Store_Building"
+  },
+  {
+   "seq": 7,
+   "slug": "777-tower",
+   "name": "777 Tower",
+   "kind": "stop",
+   "lat": 34.04845,
+   "lng": -118.26138,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/777_Tower"
+  },
+  {
+   "seq": 8,
+   "slug": "arco-tower-los-angeles",
+   "name": "ARCO Tower",
+   "kind": "stop",
+   "lat": 34.0507,
+   "lng": -118.2632,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/ARCO_Tower_(Los_Angeles)"
+  },
+  {
+   "seq": 9,
+   "slug": "611-place",
+   "name": "611 Place",
+   "kind": "stop",
+   "lat": 34.04905,
+   "lng": -118.255619,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/611_Place"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  }
+ ]
+}

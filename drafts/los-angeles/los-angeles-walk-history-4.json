@@ -1,0 +1,125 @@
+{
+ "id": "los-angeles-walk-history-4",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: History walk 4",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 117,
+ "config": {
+  "job_id": "los-angeles-walk-history-4",
+  "metro_id": "los-angeles",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carrillo_House",
+   "https://en.wikipedia.org/wiki/Court_of_Historic_American_Flags",
+   "https://en.wikipedia.org/wiki/Eastern_Columbia_Building",
+   "https://en.wikipedia.org/wiki/Fine_Arts_Building_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/FourFortyFour_South_Flower",
+   "https://en.wikipedia.org/wiki/Gerry_Building",
+   "https://en.wikipedia.org/wiki/Grand_Opera_House_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Hall_of_Justice_(Los_Angeles)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "gerry-building",
+   "name": "Gerry Building",
+   "kind": "stop",
+   "lat": 34.04083333333333,
+   "lng": -118.25305555555556,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Gerry_Building"
+  },
+  {
+   "seq": 3,
+   "slug": "eastern-columbia-building",
+   "name": "Eastern Columbia Building",
+   "kind": "stop",
+   "lat": 34.0428,
+   "lng": -118.2555,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Eastern_Columbia_Building"
+  },
+  {
+   "seq": 4,
+   "slug": "fine-arts-building-los-angeles",
+   "name": "Fine Arts Building",
+   "kind": "stop",
+   "lat": 34.0492,
+   "lng": -118.259,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Fine_Arts_Building_(Los_Angeles)"
+  },
+  {
+   "seq": 5,
+   "slug": "fourfortyfour-south-flower",
+   "name": "FourFortyFour South Flower",
+   "kind": "stop",
+   "lat": 34.051612,
+   "lng": -118.25505,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/FourFortyFour_South_Flower"
+  },
+  {
+   "seq": 6,
+   "slug": "court-of-historic-american-flags",
+   "name": "Court of Historic American Flags",
+   "kind": "stop",
+   "lat": 34.05504,
+   "lng": -118.24486,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Court_of_Historic_American_Flags"
+  },
+  {
+   "seq": 7,
+   "slug": "hall-of-justice-los-angeles",
+   "name": "Hall of Justice",
+   "kind": "stop",
+   "lat": 34.056,
+   "lng": -118.243,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Hall_of_Justice_(Los_Angeles)"
+  },
+  {
+   "seq": 8,
+   "slug": "carrillo-house",
+   "name": "Carrillo House",
+   "kind": "stop",
+   "lat": 34.056564,
+   "lng": -118.239464,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Carrillo_House"
+  },
+  {
+   "seq": 9,
+   "slug": "grand-opera-house-los-angeles",
+   "name": "Grand Opera House",
+   "kind": "stop",
+   "lat": 34.05319,
+   "lng": -118.24573,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Grand_Opera_House_(Los_Angeles)"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  }
+ ]
+}

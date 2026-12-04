@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-architecture-1",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Architecture drive 1",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 160,
+ "config": {
+  "job_id": "los-angeles-architecture-1",
+  "metro_id": "los-angeles",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pellissier_Building_and_Wiltern_Theatre",
+   "https://en.wikipedia.org/wiki/Eastern_Columbia_Building",
+   "https://en.wikipedia.org/wiki/Westlake_Theatre",
+   "https://en.wikipedia.org/wiki/103rd_Street/Watts_Towers_station",
+   "https://en.wikipedia.org/wiki/Angelus_Funeral_Home",
+   "https://en.wikipedia.org/wiki/Earl_Carroll_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Fairfax_Theatre",
+   "https://en.wikipedia.org/wiki/La_Brea_Theatre",
+   "https://en.wikipedia.org/wiki/Millers_Stationers_Building",
+   "https://en.wikipedia.org/wiki/Prince_Hall_Masonic_Temple_(Los_Angeles,_California)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "westlake-theatre",
+   "name": "Westlake Theatre",
+   "kind": "stop",
+   "lat": 34.05833611111111,
+   "lng": -118.27536666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Westlake_Theatre"
+  },
+  {
+   "seq": 3,
+   "slug": "earl-carroll-theatre-los-angeles",
+   "name": "Earl Carroll Theatre",
+   "kind": "stop",
+   "lat": 34.097851,
+   "lng": -118.325321,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Earl_Carroll_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 4,
+   "slug": "millers-stationers-building",
+   "name": "Millers Stationers Building",
+   "kind": "stop",
+   "lat": 34.101,
+   "lng": -118.337,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Millers_Stationers_Building"
+  },
+  {
+   "seq": 5,
+   "slug": "fairfax-theatre",
+   "name": "Fairfax Theatre",
+   "kind": "stop",
+   "lat": 34.07638888888889,
+   "lng": -118.36166666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fairfax_Theatre"
+  },
+  {
+   "seq": 6,
+   "slug": "la-brea-theatre",
+   "name": "La Brea Theatre",
+   "kind": "stop",
+   "lat": 34.059167,
+   "lng": -118.345556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/La_Brea_Theatre"
+  },
+  {
+   "seq": 7,
+   "slug": "pellissier-building-and-wiltern-theatre",
+   "name": "Pellissier Building and Wiltern Theatre",
+   "kind": "stop",
+   "lat": 34.0611,
+   "lng": -118.3078,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pellissier_Building_and_Wiltern_Theatre"
+  },
+  {
+   "seq": 8,
+   "slug": "103rd-street-watts-towers-station",
+   "name": "103rd Street/Watts Towers station",
+   "kind": "stop",
+   "lat": 33.9427,
+   "lng": -118.2432,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/103rd_Street/Watts_Towers_station"
+  },
+  {
+   "seq": 9,
+   "slug": "prince-hall-masonic-temple-los-angeles-california",
+   "name": "Prince Hall Masonic Temple",
+   "kind": "stop",
+   "lat": 33.997369444444445,
+   "lng": -118.25722222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Prince_Hall_Masonic_Temple_(Los_Angeles,_California)"
+  },
+  {
+   "seq": 10,
+   "slug": "angelus-funeral-home",
+   "name": "Angelus Funeral Home",
+   "kind": "stop",
+   "lat": 34.011944444444445,
+   "lng": -118.25805555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Angelus_Funeral_Home"
+  },
+  {
+   "seq": 11,
+   "slug": "eastern-columbia-building",
+   "name": "Eastern Columbia Building",
+   "kind": "stop",
+   "lat": 34.0428,
+   "lng": -118.2555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Eastern_Columbia_Building"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

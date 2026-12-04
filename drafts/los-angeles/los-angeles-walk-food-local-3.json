@@ -1,0 +1,125 @@
+{
+ "id": "los-angeles-walk-food-local-3",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Food Local walk 3",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 114,
+ "config": {
+  "job_id": "los-angeles-walk-food-local-3",
+  "metro_id": "los-angeles",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Toy_District,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/2nd_Street_Tunnel",
+   "https://en.wikipedia.org/wiki/300_North_Los_Angeles_Street_Federal_Building",
+   "https://en.wikipedia.org/wiki/777_Tower",
+   "https://en.wikipedia.org/wiki/7th_Street/Metro_Center_station",
+   "https://en.wikipedia.org/wiki/Angels_Flight",
+   "https://en.wikipedia.org/wiki/Angels_Landing_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Downtown_Los_Angeles_in_the_Gilded_Age"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "angels-flight",
+   "name": "Angels Flight",
+   "kind": "stop",
+   "lat": 34.051338888888885,
+   "lng": -118.25021111111111,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Angels_Flight"
+  },
+  {
+   "seq": 3,
+   "slug": "7th-street-metro-center-station",
+   "name": "7th Street/Metro Center station",
+   "kind": "stop",
+   "lat": 34.0487,
+   "lng": -118.2587,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/7th_Street/Metro_Center_station"
+  },
+  {
+   "seq": 4,
+   "slug": "777-tower",
+   "name": "777 Tower",
+   "kind": "stop",
+   "lat": 34.04845,
+   "lng": -118.26138,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/777_Tower"
+  },
+  {
+   "seq": 5,
+   "slug": "angels-landing-los-angeles",
+   "name": "Angels Landing",
+   "kind": "stop",
+   "lat": 34.05,
+   "lng": -118.2593,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Angels_Landing_(Los_Angeles)"
+  },
+  {
+   "seq": 6,
+   "slug": "2nd-street-tunnel",
+   "name": "2nd Street Tunnel",
+   "kind": "stop",
+   "lat": 34.0558,
+   "lng": -118.2519,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/2nd_Street_Tunnel"
+  },
+  {
+   "seq": 7,
+   "slug": "downtown-los-angeles-in-the-gilded-age",
+   "name": "Downtown Los Angeles in the Gilded Age",
+   "kind": "stop",
+   "lat": 34.053,
+   "lng": -118.244,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Downtown_Los_Angeles_in_the_Gilded_Age"
+  },
+  {
+   "seq": 8,
+   "slug": "300-north-los-angeles-street-federal-building",
+   "name": "300 North Los Angeles Street Federal Building",
+   "kind": "stop",
+   "lat": 34.0539,
+   "lng": -118.24014,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/300_North_Los_Angeles_Street_Federal_Building"
+  },
+  {
+   "seq": 9,
+   "slug": "toy-district-los-angeles",
+   "name": "Toy District, Los Angeles",
+   "kind": "stop",
+   "lat": 34.04625,
+   "lng": -118.244565,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Toy_District,_Los_Angeles"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  }
+ ]
+}

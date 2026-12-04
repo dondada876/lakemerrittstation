@@ -1,0 +1,125 @@
+{
+ "id": "los-angeles-walk-history-6",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: History walk 6",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 99,
+ "config": {
+  "job_id": "los-angeles-walk-history-6",
+  "metro_id": "los-angeles",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/La_Iglesia_de_Nuestra_Se%C3%B1ora_la_Reina_de_los_%C3%81ngeles",
+   "https://en.wikipedia.org/wiki/Mason_Opera_House",
+   "https://en.wikipedia.org/wiki/Stanley_Mosk_Courthouse",
+   "https://en.wikipedia.org/wiki/The_Broad",
+   "https://en.wikipedia.org/wiki/Union_Rescue_Mission",
+   "https://en.wikipedia.org/wiki/United_States_Post_Office_and_Courthouse_(Los_Angeles,_California,_1892)",
+   "https://en.wikipedia.org/wiki/United_States_Post_Office_and_Courthouse_(Los_Angeles,_California,_1910)",
+   "https://en.wikipedia.org/wiki/1_Cal_Plaza"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "1-cal-plaza",
+   "name": "1 Cal Plaza",
+   "kind": "stop",
+   "lat": 34.05222222222222,
+   "lng": -118.25138888888888,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/1_Cal_Plaza"
+  },
+  {
+   "seq": 3,
+   "slug": "the-broad",
+   "name": "The Broad",
+   "kind": "stop",
+   "lat": 34.0544,
+   "lng": -118.2506,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/The_Broad"
+  },
+  {
+   "seq": 4,
+   "slug": "stanley-mosk-courthouse",
+   "name": "Stanley Mosk Courthouse",
+   "kind": "stop",
+   "lat": 34.0552178,
+   "lng": -118.2468222,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Stanley_Mosk_Courthouse"
+  },
+  {
+   "seq": 5,
+   "slug": "mason-opera-house",
+   "name": "Mason Opera House",
+   "kind": "stop",
+   "lat": 34.0535,
+   "lng": -118.2464,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Mason_Opera_House"
+  },
+  {
+   "seq": 6,
+   "slug": "united-states-post-office-and-courthouse-los-angeles-califor",
+   "name": "United States Post Office and Courthouse",
+   "kind": "stop",
+   "lat": 34.055,
+   "lng": -118.2414,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/United_States_Post_Office_and_Courthouse_(Los_Angeles,_California,_1910)"
+  },
+  {
+   "seq": 7,
+   "slug": "la-iglesia-de-nuestra-senora-la-reina-de-los-angeles",
+   "name": "La Iglesia de Nuestra Señora la Reina de los Ángeles",
+   "kind": "stop",
+   "lat": 34.05698,
+   "lng": -118.23939,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/La_Iglesia_de_Nuestra_Se%C3%B1ora_la_Reina_de_los_%C3%81ngeles"
+  },
+  {
+   "seq": 8,
+   "slug": "union-rescue-mission",
+   "name": "Union Rescue Mission",
+   "kind": "stop",
+   "lat": 34.0433,
+   "lng": -118.2449,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Union_Rescue_Mission"
+  },
+  {
+   "seq": 9,
+   "slug": "united-states-post-office-and-courthouse-los-angeles-califor-2",
+   "name": "United States Post Office and Courthouse",
+   "kind": "stop",
+   "lat": 34.0472,
+   "lng": -118.24772,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/United_States_Post_Office_and_Courthouse_(Los_Angeles,_California,_1892)"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  }
+ ]
+}

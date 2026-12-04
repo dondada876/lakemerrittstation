@@ -1,0 +1,125 @@
+{
+ "id": "los-angeles-walk-art-murals-4",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Art Murals walk 4",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 107,
+ "config": {
+  "job_id": "los-angeles-walk-art-murals-4",
+  "metro_id": "los-angeles",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shoshone_(sculpture)",
+   "https://en.wikipedia.org/wiki/The_New_World_(sculpture)",
+   "https://en.wikipedia.org/wiki/Triforium_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Ulysses_(sculpture)",
+   "https://en.wikipedia.org/wiki/Weingart_Center_for_the_Homeless",
+   "https://en.wikipedia.org/wiki/1_Cal_Plaza",
+   "https://en.wikipedia.org/wiki/Bank_of_America_Plaza_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Finney%27s_Cafeteria"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "1-cal-plaza",
+   "name": "1 Cal Plaza",
+   "kind": "stop",
+   "lat": 34.05222222222222,
+   "lng": -118.25138888888888,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/1_Cal_Plaza"
+  },
+  {
+   "seq": 3,
+   "slug": "bank-of-america-plaza-los-angeles",
+   "name": "Bank of America Plaza",
+   "kind": "stop",
+   "lat": 34.0536,
+   "lng": -118.25305,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Bank_of_America_Plaza_(Los_Angeles)"
+  },
+  {
+   "seq": 4,
+   "slug": "ulysses-sculpture",
+   "name": "Ulysses",
+   "kind": "stop",
+   "lat": 34.051944444444445,
+   "lng": -118.25366666666666,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Ulysses_(sculpture)"
+  },
+  {
+   "seq": 5,
+   "slug": "shoshone-sculpture",
+   "name": "Shoshone",
+   "kind": "stop",
+   "lat": 34.05191666666666,
+   "lng": -118.25538888888889,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Shoshone_(sculpture)"
+  },
+  {
+   "seq": 6,
+   "slug": "finney-s-cafeteria",
+   "name": "Finney's Cafeteria",
+   "kind": "stop",
+   "lat": 34.0469,
+   "lng": -118.2514,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Finney%27s_Cafeteria"
+  },
+  {
+   "seq": 7,
+   "slug": "weingart-center-for-the-homeless",
+   "name": "Weingart Center for the Homeless",
+   "kind": "stop",
+   "lat": 34.04222222222222,
+   "lng": -118.24494444444444,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Weingart_Center_for_the_Homeless"
+  },
+  {
+   "seq": 8,
+   "slug": "the-new-world-sculpture",
+   "name": "The New World",
+   "kind": "stop",
+   "lat": 34.05343,
+   "lng": -118.23913,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/The_New_World_(sculpture)"
+  },
+  {
+   "seq": 9,
+   "slug": "triforium-los-angeles",
+   "name": "Triforium",
+   "kind": "stop",
+   "lat": 34.054135,
+   "lng": -118.241129,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Triforium_(Los_Angeles)"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-art-murals-5",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Art Murals drive 5",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 160,
+ "config": {
+  "job_id": "los-angeles-art-murals-5",
+  "metro_id": "los-angeles",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Merry_Karnowsky_Gallery",
+   "https://en.wikipedia.org/wiki/Natural_History_Museum_of_Los_Angeles_County",
+   "https://en.wikipedia.org/wiki/New_Image_Art",
+   "https://en.wikipedia.org/wiki/Pavilion_for_Japanese_Art",
+   "https://en.wikipedia.org/wiki/Peace_on_Earth_(Lipchitz)",
+   "https://en.wikipedia.org/wiki/Prometheus_Bringing_Fire_to_Earth",
+   "https://en.wikipedia.org/wiki/Redling_Fine_Art",
+   "https://en.wikipedia.org/wiki/Rosamund_Felsen_Gallery",
+   "https://en.wikipedia.org/wiki/Skid_Row_City_Limits_Mural",
+   "https://en.wikipedia.org/wiki/Southwest_Museum_of_the_American_Indian"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "peace-on-earth-lipchitz",
+   "name": "Peace on Earth",
+   "kind": "stop",
+   "lat": 34.05741666666666,
+   "lng": -118.24855555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Peace_on_Earth_(Lipchitz)"
+  },
+  {
+   "seq": 3,
+   "slug": "southwest-museum-of-the-american-indian",
+   "name": "Southwest Museum of the American Indian",
+   "kind": "stop",
+   "lat": 34.1004,
+   "lng": -118.2059,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Southwest_Museum_of_the_American_Indian"
+  },
+  {
+   "seq": 4,
+   "slug": "redling-fine-art",
+   "name": "Redling Fine Art",
+   "kind": "stop",
+   "lat": 34.101071,
+   "lng": -118.243567,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Redling_Fine_Art"
+  },
+  {
+   "seq": 5,
+   "slug": "new-image-art",
+   "name": "New Image Art",
+   "kind": "stop",
+   "lat": 34.090617,
+   "lng": -118.36221,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/New_Image_Art"
+  },
+  {
+   "seq": 6,
+   "slug": "pavilion-for-japanese-art",
+   "name": "Pavilion for Japanese Art",
+   "kind": "stop",
+   "lat": 34.063299,
+   "lng": -118.358016,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pavilion_for_Japanese_Art"
+  },
+  {
+   "seq": 7,
+   "slug": "merry-karnowsky-gallery",
+   "name": "Merry Karnowsky Gallery",
+   "kind": "stop",
+   "lat": 34.07143,
+   "lng": -118.343837,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Merry_Karnowsky_Gallery"
+  },
+  {
+   "seq": 8,
+   "slug": "prometheus-bringing-fire-to-earth",
+   "name": "Prometheus Bringing Fire to Earth",
+   "kind": "stop",
+   "lat": 34.058027777777774,
+   "lng": -118.27633333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Prometheus_Bringing_Fire_to_Earth"
+  },
+  {
+   "seq": 9,
+   "slug": "natural-history-museum-of-los-angeles-county",
+   "name": "Natural History Museum of Los Angeles County",
+   "kind": "stop",
+   "lat": 34.01694444444444,
+   "lng": -118.28777777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Natural_History_Museum_of_Los_Angeles_County"
+  },
+  {
+   "seq": 10,
+   "slug": "rosamund-felsen-gallery",
+   "name": "Rosamund Felsen Gallery",
+   "kind": "stop",
+   "lat": 34.022351,
+   "lng": -118.230495,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Rosamund_Felsen_Gallery"
+  },
+  {
+   "seq": 11,
+   "slug": "skid-row-city-limits-mural",
+   "name": "Skid Row City Limits Mural",
+   "kind": "stop",
+   "lat": 34.043277,
+   "lng": -118.245787,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Skid_Row_City_Limits_Mural"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

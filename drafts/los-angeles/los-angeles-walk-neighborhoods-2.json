@@ -1,0 +1,125 @@
+{
+ "id": "los-angeles-walk-neighborhoods-2",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Neighborhoods walk 2",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 121,
+ "config": {
+  "job_id": "los-angeles-walk-neighborhoods-2",
+  "metro_id": "los-angeles",
+  "theme": "neighborhoods",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Little_Tokyo/Arts_District_station",
+   "https://en.wikipedia.org/wiki/Los_Angeles_Flower_District",
+   "https://en.wikipedia.org/wiki/Old_Bank_District,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Pershing_Square_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Toy_District,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Alameda_Street",
+   "https://en.wikipedia.org/wiki/Angels_Landing_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Downtown_Los_Angeles_in_the_Gilded_Age"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "downtown-los-angeles-in-the-gilded-age",
+   "name": "Downtown Los Angeles in the Gilded Age",
+   "kind": "stop",
+   "lat": 34.053,
+   "lng": -118.244,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Downtown_Los_Angeles_in_the_Gilded_Age"
+  },
+  {
+   "seq": 3,
+   "slug": "little-tokyo-arts-district-station",
+   "name": "Little Tokyo/Arts District station",
+   "kind": "stop",
+   "lat": 34.0487,
+   "lng": -118.2387,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Little_Tokyo/Arts_District_station"
+  },
+  {
+   "seq": 4,
+   "slug": "alameda-street",
+   "name": "Alameda Street",
+   "kind": "stop",
+   "lat": 34.04722222222222,
+   "lng": -118.23805555555556,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Street"
+  },
+  {
+   "seq": 5,
+   "slug": "toy-district-los-angeles",
+   "name": "Toy District, Los Angeles",
+   "kind": "stop",
+   "lat": 34.04625,
+   "lng": -118.244565,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Toy_District,_Los_Angeles"
+  },
+  {
+   "seq": 6,
+   "slug": "old-bank-district-los-angeles",
+   "name": "Old Bank District, Los Angeles",
+   "kind": "stop",
+   "lat": 34.047483,
+   "lng": -118.248027,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Old_Bank_District,_Los_Angeles"
+  },
+  {
+   "seq": 7,
+   "slug": "los-angeles-flower-district",
+   "name": "Los Angeles Flower District",
+   "kind": "stop",
+   "lat": 34.040268,
+   "lng": -118.249826,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Flower_District"
+  },
+  {
+   "seq": 8,
+   "slug": "angels-landing-los-angeles",
+   "name": "Angels Landing",
+   "kind": "stop",
+   "lat": 34.05,
+   "lng": -118.2593,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Angels_Landing_(Los_Angeles)"
+  },
+  {
+   "seq": 9,
+   "slug": "pershing-square-los-angeles",
+   "name": "Pershing Square",
+   "kind": "stop",
+   "lat": 34.04825,
+   "lng": -118.25301,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Pershing_Square_(Los_Angeles)"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  }
+ ]
+}

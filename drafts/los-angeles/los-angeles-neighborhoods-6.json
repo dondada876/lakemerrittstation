@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-neighborhoods-6",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Neighborhoods drive 6",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 196,
+ "config": {
+  "job_id": "los-angeles-neighborhoods-6",
+  "metro_id": "los-angeles",
+  "theme": "neighborhoods",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vermont_Square,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Western_Heights,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Windsor_Square,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/2026_Boyle_Heights_warehouse_fire",
+   "https://en.wikipedia.org/wiki/27th_Street_Historic_District",
+   "https://en.wikipedia.org/wiki/Aliso_Village",
+   "https://en.wikipedia.org/wiki/Arts_District/6th_Street_station",
+   "https://en.wikipedia.org/wiki/California%27s_26th_senatorial_district",
+   "https://en.wikipedia.org/wiki/Civic_Center_Financial_District",
+   "https://en.wikipedia.org/wiki/Dome_Village"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "dome-village",
+   "name": "Dome Village",
+   "kind": "stop",
+   "lat": 34.0487,
+   "lng": -118.2671,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Dome_Village"
+  },
+  {
+   "seq": 3,
+   "slug": "windsor-square-los-angeles",
+   "name": "Windsor Square, Los Angeles",
+   "kind": "stop",
+   "lat": 34.0692,
+   "lng": -118.3206,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Windsor_Square,_Los_Angeles"
+  },
+  {
+   "seq": 4,
+   "slug": "western-heights-los-angeles",
+   "name": "Western Heights, Los Angeles",
+   "kind": "stop",
+   "lat": 34.0389,
+   "lng": -118.3132,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Western_Heights,_Los_Angeles"
+  },
+  {
+   "seq": 5,
+   "slug": "vermont-square-los-angeles",
+   "name": "Vermont Square, Los Angeles",
+   "kind": "stop",
+   "lat": 33.999846,
+   "lng": -118.2959017,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Vermont_Square,_Los_Angeles"
+  },
+  {
+   "seq": 6,
+   "slug": "27th-street-historic-district",
+   "name": "27th Street Historic District",
+   "kind": "stop",
+   "lat": 34.01833333333333,
+   "lng": -118.25694444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/27th_Street_Historic_District"
+  },
+  {
+   "seq": 7,
+   "slug": "2026-boyle-heights-warehouse-fire",
+   "name": "2026 Boyle Heights warehouse fire",
+   "kind": "stop",
+   "lat": 34.01555555555556,
+   "lng": -118.19361111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/2026_Boyle_Heights_warehouse_fire"
+  },
+  {
+   "seq": 8,
+   "slug": "civic-center-financial-district",
+   "name": "Civic Center Financial District",
+   "kind": "stop",
+   "lat": 34.14611111111111,
+   "lng": -118.14472222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Civic_Center_Financial_District"
+  },
+  {
+   "seq": 9,
+   "slug": "california-s-26th-senatorial-district",
+   "name": "California's 26th senatorial district",
+   "kind": "stop",
+   "lat": 34.0897,
+   "lng": -118.2439,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/California%27s_26th_senatorial_district"
+  },
+  {
+   "seq": 10,
+   "slug": "aliso-village",
+   "name": "Aliso Village",
+   "kind": "stop",
+   "lat": 34.047829,
+   "lng": -118.227746,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Aliso_Village"
+  },
+  {
+   "seq": 11,
+   "slug": "arts-district-6th-street-station",
+   "name": "Arts District/6th Street station",
+   "kind": "stop",
+   "lat": 34.036746,
+   "lng": -118.228637,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Arts_District/6th_Street_station"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

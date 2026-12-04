@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-holiday-9",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Holiday drive 9",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 130,
+ "config": {
+  "job_id": "los-angeles-holiday-9",
+  "metro_id": "los-angeles",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hollywood_Pantages_Theatre",
+   "https://en.wikipedia.org/wiki/Tower_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Union_Bank_Plaza",
+   "https://en.wikipedia.org/wiki/Urban_Light",
+   "https://en.wikipedia.org/wiki/Vision_Theatre",
+   "https://en.wikipedia.org/wiki/Vogue_Theatre_(California)",
+   "https://en.wikipedia.org/wiki/Westlake_Theatre",
+   "https://en.wikipedia.org/wiki/Young%27s_Market_Company_Building",
+   "https://en.wikipedia.org/wiki/27th_Street_Historic_District",
+   "https://en.wikipedia.org/wiki/300_North_Los_Angeles_Street_Federal_Building"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "300-north-los-angeles-street-federal-building",
+   "name": "300 North Los Angeles Street Federal Building",
+   "kind": "stop",
+   "lat": 34.0539,
+   "lng": -118.24014,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/300_North_Los_Angeles_Street_Federal_Building"
+  },
+  {
+   "seq": 3,
+   "slug": "union-bank-plaza",
+   "name": "Union Bank Plaza",
+   "kind": "stop",
+   "lat": 34.053,
+   "lng": -118.2572,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Union_Bank_Plaza"
+  },
+  {
+   "seq": 4,
+   "slug": "young-s-market-company-building",
+   "name": "Young's Market Company Building",
+   "kind": "stop",
+   "lat": 34.053888888888885,
+   "lng": -118.27055555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Young%27s_Market_Company_Building"
+  },
+  {
+   "seq": 5,
+   "slug": "westlake-theatre",
+   "name": "Westlake Theatre",
+   "kind": "stop",
+   "lat": 34.05833611111111,
+   "lng": -118.27536666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Westlake_Theatre"
+  },
+  {
+   "seq": 6,
+   "slug": "hollywood-pantages-theatre",
+   "name": "Hollywood Pantages Theatre",
+   "kind": "stop",
+   "lat": 34.102,
+   "lng": -118.326,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hollywood_Pantages_Theatre"
+  },
+  {
+   "seq": 7,
+   "slug": "vogue-theatre-california",
+   "name": "Vogue Theatre",
+   "kind": "stop",
+   "lat": 34.102,
+   "lng": -118.334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Vogue_Theatre_(California)"
+  },
+  {
+   "seq": 8,
+   "slug": "urban-light",
+   "name": "Urban Light",
+   "kind": "stop",
+   "lat": 34.063097,
+   "lng": -118.359221,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Urban_Light"
+  },
+  {
+   "seq": 9,
+   "slug": "vision-theatre",
+   "name": "Vision Theatre",
+   "kind": "stop",
+   "lat": 34.0044,
+   "lng": -118.3301,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Vision_Theatre"
+  },
+  {
+   "seq": 10,
+   "slug": "27th-street-historic-district",
+   "name": "27th Street Historic District",
+   "kind": "stop",
+   "lat": 34.01833333333333,
+   "lng": -118.25694444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/27th_Street_Historic_District"
+  },
+  {
+   "seq": 11,
+   "slug": "tower-theatre-los-angeles",
+   "name": "Tower Theatre",
+   "kind": "stop",
+   "lat": 34.043375,
+   "lng": -118.254444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Tower_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-scenic-14",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Scenic drive 14",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 191,
+ "config": {
+  "job_id": "los-angeles-scenic-14",
+  "metro_id": "los-angeles",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salazar_Park",
+   "https://en.wikipedia.org/wiki/San_Rafael_Bridge_(Pasadena)",
+   "https://en.wikipedia.org/wiki/Silver_Lake_Reservoir",
+   "https://en.wikipedia.org/wiki/Silver_Lake,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Silverlake_Lounge",
+   "https://en.wikipedia.org/wiki/South_Park_(Downtown_Los_Angeles)",
+   "https://en.wikipedia.org/wiki/South_Park_Lofts",
+   "https://en.wikipedia.org/wiki/South_Park,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/St._James_Park,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Stoneview_Nature_Center"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "south-park-lofts",
+   "name": "South Park Lofts",
+   "kind": "stop",
+   "lat": 34.04722222222222,
+   "lng": -118.25833333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/South_Park_Lofts"
+  },
+  {
+   "seq": 3,
+   "slug": "south-park-downtown-los-angeles",
+   "name": "South Park",
+   "kind": "stop",
+   "lat": 34.041304,
+   "lng": -118.261989,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/South_Park_(Downtown_Los_Angeles)"
+  },
+  {
+   "seq": 4,
+   "slug": "st-james-park-los-angeles",
+   "name": "St. James Park, Los Angeles",
+   "kind": "stop",
+   "lat": 34.03333333333333,
+   "lng": -118.28,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/St._James_Park,_Los_Angeles"
+  },
+  {
+   "seq": 5,
+   "slug": "stoneview-nature-center",
+   "name": "Stoneview Nature Center",
+   "kind": "stop",
+   "lat": 34.01444444444444,
+   "lng": -118.37638888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Stoneview_Nature_Center"
+  },
+  {
+   "seq": 6,
+   "slug": "south-park-los-angeles",
+   "name": "South Park, Los Angeles",
+   "kind": "stop",
+   "lat": 33.998333333333335,
+   "lng": -118.27388888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/South_Park,_Los_Angeles"
+  },
+  {
+   "seq": 7,
+   "slug": "salazar-park",
+   "name": "Salazar Park",
+   "kind": "stop",
+   "lat": 34.0232,
+   "lng": -118.19033,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Salazar_Park"
+  },
+  {
+   "seq": 8,
+   "slug": "san-rafael-bridge-pasadena",
+   "name": "San Rafael Bridge",
+   "kind": "stop",
+   "lat": 34.12562,
+   "lng": -118.16564,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/San_Rafael_Bridge_(Pasadena)"
+  },
+  {
+   "seq": 9,
+   "slug": "silver-lake-reservoir",
+   "name": "Silver Lake Reservoir",
+   "kind": "stop",
+   "lat": 34.10107,
+   "lng": -118.26495,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Silver_Lake_Reservoir"
+  },
+  {
+   "seq": 10,
+   "slug": "silver-lake-los-angeles",
+   "name": "Silver Lake, Los Angeles",
+   "kind": "stop",
+   "lat": 34.09444444444445,
+   "lng": -118.2675,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Silver_Lake,_Los_Angeles"
+  },
+  {
+   "seq": 11,
+   "slug": "silverlake-lounge",
+   "name": "Silverlake Lounge",
+   "kind": "stop",
+   "lat": 34.082942,
+   "lng": -118.273646,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Silverlake_Lounge"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

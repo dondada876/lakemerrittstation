@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-family-1",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Family drive 1",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 273,
+ "config": {
+  "job_id": "los-angeles-family-1",
+  "metro_id": "los-angeles",
+  "theme": "family",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Children%27s_Museum_of_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Academy_Museum_of_Motion_Pictures",
+   "https://en.wikipedia.org/wiki/California_African_American_Museum",
+   "https://en.wikipedia.org/wiki/Finnish_Folk_Art_Museum",
+   "https://en.wikipedia.org/wiki/Pasadena_Museum_of_California_Art",
+   "https://en.wikipedia.org/wiki/Selig_Zoo",
+   "https://en.wikipedia.org/wiki/Autry_Museum_of_the_American_West",
+   "https://en.wikipedia.org/wiki/Bhagavad-gita_Museum",
+   "https://en.wikipedia.org/wiki/Charles_R._Drew_University_of_Medicine_and_Science",
+   "https://en.wikipedia.org/wiki/Children%27s_Hospital_Los_Angeles"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "children-s-museum-of-los-angeles",
+   "name": "Children's Museum of Los Angeles",
+   "kind": "stop",
+   "lat": 34.054,
+   "lng": -118.245,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Children%27s_Museum_of_Los_Angeles"
+  },
+  {
+   "seq": 3,
+   "slug": "children-s-hospital-los-angeles",
+   "name": "Children's Hospital Los Angeles",
+   "kind": "stop",
+   "lat": 34.097500000000004,
+   "lng": -118.29055555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Children%27s_Hospital_Los_Angeles"
+  },
+  {
+   "seq": 4,
+   "slug": "autry-museum-of-the-american-west",
+   "name": "Autry Museum of the American West",
+   "kind": "stop",
+   "lat": 34.1487,
+   "lng": -118.2813,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Autry_Museum_of_the_American_West"
+  },
+  {
+   "seq": 5,
+   "slug": "finnish-folk-art-museum",
+   "name": "Finnish Folk Art Museum",
+   "kind": "stop",
+   "lat": 34.14888888888889,
+   "lng": -118.16027777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Finnish_Folk_Art_Museum"
+  },
+  {
+   "seq": 6,
+   "slug": "pasadena-museum-of-california-art",
+   "name": "Pasadena Museum of California Art",
+   "kind": "stop",
+   "lat": 34.1469,
+   "lng": -118.1402,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pasadena_Museum_of_California_Art"
+  },
+  {
+   "seq": 7,
+   "slug": "selig-zoo",
+   "name": "Selig Zoo",
+   "kind": "stop",
+   "lat": 34.0676,
+   "lng": -118.2009,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Selig_Zoo"
+  },
+  {
+   "seq": 8,
+   "slug": "charles-r-drew-university-of-medicine-and-science",
+   "name": "Charles R. Drew University of Medicine and Science",
+   "kind": "stop",
+   "lat": 33.925634,
+   "lng": -118.242594,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Charles_R._Drew_University_of_Medicine_and_Science"
+  },
+  {
+   "seq": 9,
+   "slug": "bhagavad-gita-museum",
+   "name": "Bhagavad-gita Museum",
+   "kind": "stop",
+   "lat": 34.025332,
+   "lng": -118.397112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bhagavad-gita_Museum"
+  },
+  {
+   "seq": 10,
+   "slug": "academy-museum-of-motion-pictures",
+   "name": "Academy Museum of Motion Pictures",
+   "kind": "stop",
+   "lat": 34.06333333333333,
+   "lng": -118.36083333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Academy_Museum_of_Motion_Pictures"
+  },
+  {
+   "seq": 11,
+   "slug": "california-african-american-museum",
+   "name": "California African American Museum",
+   "kind": "stop",
+   "lat": 34.015806,
+   "lng": -118.283465,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/California_African_American_Museum"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-art-murals-3",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Art Murals drive 3",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 146,
+ "config": {
+  "job_id": "los-angeles-art-murals-3",
+  "metro_id": "los-angeles",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/A%2BD_Museum",
+   "https://en.wikipedia.org/wiki/ARCO_Center_for_Visual_Art",
+   "https://en.wikipedia.org/wiki/Brockman_Gallery",
+   "https://en.wikipedia.org/wiki/California_African_American_Museum",
+   "https://en.wikipedia.org/wiki/Charlie_James_Gallery",
+   "https://en.wikipedia.org/wiki/China_Art_Objects_Galleries",
+   "https://en.wikipedia.org/wiki/Chinese_American_Museum",
+   "https://en.wikipedia.org/wiki/David_Kordansky_Gallery",
+   "https://en.wikipedia.org/wiki/Hollywood_Museum",
+   "https://en.wikipedia.org/wiki/Institute_of_Contemporary_Art,_Los_Angeles"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "arco-center-for-visual-art",
+   "name": "ARCO Center for Visual Art",
+   "kind": "stop",
+   "lat": 34.05138888888889,
+   "lng": -118.25694444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/ARCO_Center_for_Visual_Art"
+  },
+  {
+   "seq": 3,
+   "slug": "hollywood-museum",
+   "name": "Hollywood Museum",
+   "kind": "stop",
+   "lat": 34.10111111111111,
+   "lng": -118.33833333333332,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hollywood_Museum"
+  },
+  {
+   "seq": 4,
+   "slug": "a-d-museum",
+   "name": "A+D Museum",
+   "kind": "stop",
+   "lat": 34.06266,
+   "lng": -118.3605,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/A%2BD_Museum"
+  },
+  {
+   "seq": 5,
+   "slug": "david-kordansky-gallery",
+   "name": "David Kordansky Gallery",
+   "kind": "stop",
+   "lat": 34.0543,
+   "lng": -118.3431,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/David_Kordansky_Gallery"
+  },
+  {
+   "seq": 6,
+   "slug": "china-art-objects-galleries",
+   "name": "China Art Objects Galleries",
+   "kind": "stop",
+   "lat": 34.03516,
+   "lng": -118.37702,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/China_Art_Objects_Galleries"
+  },
+  {
+   "seq": 7,
+   "slug": "brockman-gallery",
+   "name": "Brockman Gallery",
+   "kind": "stop",
+   "lat": 34.004956,
+   "lng": -118.331237,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brockman_Gallery"
+  },
+  {
+   "seq": 8,
+   "slug": "california-african-american-museum",
+   "name": "California African American Museum",
+   "kind": "stop",
+   "lat": 34.015806,
+   "lng": -118.283465,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/California_African_American_Museum"
+  },
+  {
+   "seq": 9,
+   "slug": "institute-of-contemporary-art-los-angeles",
+   "name": "Institute of Contemporary Art, Los Angeles",
+   "kind": "stop",
+   "lat": 34.035179,
+   "lng": -118.235587,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Institute_of_Contemporary_Art,_Los_Angeles"
+  },
+  {
+   "seq": 10,
+   "slug": "chinese-american-museum",
+   "name": "Chinese American Museum",
+   "kind": "stop",
+   "lat": 34.055832,
+   "lng": -118.239103,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chinese_American_Museum"
+  },
+  {
+   "seq": 11,
+   "slug": "charlie-james-gallery",
+   "name": "Charlie James Gallery",
+   "kind": "stop",
+   "lat": 34.066549,
+   "lng": -118.23825,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Charlie_James_Gallery"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

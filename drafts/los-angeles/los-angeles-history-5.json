@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-history-5",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: History drive 5",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 178,
+ "config": {
+  "job_id": "los-angeles-history-5",
+  "metro_id": "los-angeles",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/House_at_1233_Wentworth_Ave.",
+   "https://en.wikipedia.org/wiki/House_at_574_Bellefontaine_St.",
+   "https://en.wikipedia.org/wiki/Neutra/Maxwell_House",
+   "https://en.wikipedia.org/wiki/Park_Place%E2%80%93Arroyo_Terrace_Historic_District",
+   "https://en.wikipedia.org/wiki/Pasadena_Museum_of_California_Art",
+   "https://en.wikipedia.org/wiki/Petitfils-Boos_House",
+   "https://en.wikipedia.org/wiki/Prince_Hall_Masonic_Temple_(Los_Angeles,_California)",
+   "https://en.wikipedia.org/wiki/Ralph_J._Bunche_House",
+   "https://en.wikipedia.org/wiki/Richard_and_Mary_Alice_Frank_House",
+   "https://en.wikipedia.org/wiki/South_Serrano_Avenue_Historic_District"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "ralph-j-bunche-house",
+   "name": "Ralph J. Bunche House",
+   "kind": "stop",
+   "lat": 34.01027777777778,
+   "lng": -118.2525,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ralph_J._Bunche_House"
+  },
+  {
+   "seq": 3,
+   "slug": "prince-hall-masonic-temple-los-angeles-california",
+   "name": "Prince Hall Masonic Temple",
+   "kind": "stop",
+   "lat": 33.997369444444445,
+   "lng": -118.25722222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Prince_Hall_Masonic_Temple_(Los_Angeles,_California)"
+  },
+  {
+   "seq": 4,
+   "slug": "petitfils-boos-house",
+   "name": "Petitfils-Boos House",
+   "kind": "stop",
+   "lat": 34.064166666666665,
+   "lng": -118.32194444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Petitfils-Boos_House"
+  },
+  {
+   "seq": 5,
+   "slug": "south-serrano-avenue-historic-district",
+   "name": "South Serrano Avenue Historic District",
+   "kind": "stop",
+   "lat": 34.06638888888889,
+   "lng": -118.30555555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/South_Serrano_Avenue_Historic_District"
+  },
+  {
+   "seq": 6,
+   "slug": "neutra-maxwell-house",
+   "name": "Neutra/Maxwell House",
+   "kind": "stop",
+   "lat": 34.0693,
+   "lng": -118.2523,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Neutra/Maxwell_House"
+  },
+  {
+   "seq": 7,
+   "slug": "richard-and-mary-alice-frank-house",
+   "name": "Richard and Mary Alice Frank House",
+   "kind": "stop",
+   "lat": 34.134166666666665,
+   "lng": -118.16888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Richard_and_Mary_Alice_Frank_House"
+  },
+  {
+   "seq": 8,
+   "slug": "house-at-574-bellefontaine-st",
+   "name": "House at 574 Bellefontaine St.",
+   "kind": "stop",
+   "lat": 34.13138888888889,
+   "lng": -118.16250000000001,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/House_at_574_Bellefontaine_St."
+  },
+  {
+   "seq": 9,
+   "slug": "park-place-arroyo-terrace-historic-district",
+   "name": "Park Place–Arroyo Terrace Historic District",
+   "kind": "stop",
+   "lat": 34.14944444444444,
+   "lng": -118.16222222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Park_Place%E2%80%93Arroyo_Terrace_Historic_District"
+  },
+  {
+   "seq": 10,
+   "slug": "pasadena-museum-of-california-art",
+   "name": "Pasadena Museum of California Art",
+   "kind": "stop",
+   "lat": 34.1469,
+   "lng": -118.1402,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pasadena_Museum_of_California_Art"
+  },
+  {
+   "seq": 11,
+   "slug": "house-at-1233-wentworth-ave",
+   "name": "House at 1233 Wentworth Ave.",
+   "kind": "stop",
+   "lat": 34.12555555555556,
+   "lng": -118.13416666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/House_at_1233_Wentworth_Ave."
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

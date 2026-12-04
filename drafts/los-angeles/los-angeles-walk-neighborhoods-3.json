@@ -1,0 +1,125 @@
+{
+ "id": "los-angeles-walk-neighborhoods-3",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Neighborhoods walk 3",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 114,
+ "config": {
+  "job_id": "los-angeles-walk-neighborhoods-3",
+  "metro_id": "los-angeles",
+  "theme": "neighborhoods",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grand_Avenue_Arts/Bunker_Hill_station",
+   "https://en.wikipedia.org/wiki/LA%27s_Promise",
+   "https://en.wikipedia.org/wiki/Paramount_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Roxie_Theatre",
+   "https://en.wikipedia.org/wiki/Skid_Row,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Triforium_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/United_States_Courthouse_(First_Street,_Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Wilshire_Grand_Center"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "roxie-theatre",
+   "name": "Roxie Theatre",
+   "kind": "stop",
+   "lat": 34.0476,
+   "lng": -118.2509,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Roxie_Theatre"
+  },
+  {
+   "seq": 3,
+   "slug": "paramount-theatre-los-angeles",
+   "name": "Paramount Theatre",
+   "kind": "stop",
+   "lat": 34.0474,
+   "lng": -118.2529,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Paramount_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 4,
+   "slug": "wilshire-grand-center",
+   "name": "Wilshire Grand Center",
+   "kind": "stop",
+   "lat": 34.05,
+   "lng": -118.2593,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Wilshire_Grand_Center"
+  },
+  {
+   "seq": 5,
+   "slug": "grand-avenue-arts-bunker-hill-station",
+   "name": "Grand Avenue Arts/Bunker Hill station",
+   "kind": "stop",
+   "lat": 34.054997,
+   "lng": -118.251996,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Grand_Avenue_Arts/Bunker_Hill_station"
+  },
+  {
+   "seq": 6,
+   "slug": "united-states-courthouse-first-street-los-angeles",
+   "name": "United States Courthouse",
+   "kind": "stop",
+   "lat": 34.0536,
+   "lng": -118.2465,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/United_States_Courthouse_(First_Street,_Los_Angeles)"
+  },
+  {
+   "seq": 7,
+   "slug": "la-s-promise",
+   "name": "LA's Promise",
+   "kind": "stop",
+   "lat": 34.05194,
+   "lng": -118.245721,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/LA%27s_Promise"
+  },
+  {
+   "seq": 8,
+   "slug": "triforium-los-angeles",
+   "name": "Triforium",
+   "kind": "stop",
+   "lat": 34.054135,
+   "lng": -118.241129,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Triforium_(Los_Angeles)"
+  },
+  {
+   "seq": 9,
+   "slug": "skid-row-los-angeles",
+   "name": "Skid Row, Los Angeles",
+   "kind": "stop",
+   "lat": 34.044232,
+   "lng": -118.243886,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Skid_Row,_Los_Angeles"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-architecture-9",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Architecture drive 9",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 159,
+ "config": {
+  "job_id": "los-angeles-architecture-9",
+  "metro_id": "los-angeles",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singer_Building_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Hollywood_Pacific_Theatre",
+   "https://en.wikipedia.org/wiki/Hollywood/Highland_station",
+   "https://en.wikipedia.org/wiki/Kenneth_Hahn_Hall_of_Administration",
+   "https://en.wikipedia.org/wiki/Los_Angeles_Union_Station",
+   "https://en.wikipedia.org/wiki/Memorial_Park_station",
+   "https://en.wikipedia.org/wiki/Musicians_Union_of_Hollywood_Building",
+   "https://en.wikipedia.org/wiki/Neutra_Office_Building",
+   "https://en.wikipedia.org/wiki/Peacock_Theater",
+   "https://en.wikipedia.org/wiki/Richfield_Tower"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "kenneth-hahn-hall-of-administration",
+   "name": "Kenneth Hahn Hall of Administration",
+   "kind": "stop",
+   "lat": 34.056864,
+   "lng": -118.245995,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kenneth_Hahn_Hall_of_Administration"
+  },
+  {
+   "seq": 3,
+   "slug": "los-angeles-union-station",
+   "name": "Los Angeles Union Station",
+   "kind": "stop",
+   "lat": 34.05515,
+   "lng": -118.23525,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Union_Station"
+  },
+  {
+   "seq": 4,
+   "slug": "memorial-park-station",
+   "name": "Memorial Park station",
+   "kind": "stop",
+   "lat": 34.1476,
+   "lng": -118.1479,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Memorial_Park_station"
+  },
+  {
+   "seq": 5,
+   "slug": "neutra-office-building",
+   "name": "Neutra Office Building",
+   "kind": "stop",
+   "lat": 34.099605,
+   "lng": -118.259389,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Neutra_Office_Building"
+  },
+  {
+   "seq": 6,
+   "slug": "hollywood-pacific-theatre",
+   "name": "Hollywood Pacific Theatre",
+   "kind": "stop",
+   "lat": 34.102,
+   "lng": -118.3306,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hollywood_Pacific_Theatre"
+  },
+  {
+   "seq": 7,
+   "slug": "hollywood-highland-station",
+   "name": "Hollywood/Highland station",
+   "kind": "stop",
+   "lat": 34.1016,
+   "lng": -118.3386,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hollywood/Highland_station"
+  },
+  {
+   "seq": 8,
+   "slug": "musicians-union-of-hollywood-building",
+   "name": "Musicians Union of Hollywood Building",
+   "kind": "stop",
+   "lat": 34.0857,
+   "lng": -118.3268,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Musicians_Union_of_Hollywood_Building"
+  },
+  {
+   "seq": 9,
+   "slug": "peacock-theater",
+   "name": "Peacock Theater",
+   "kind": "stop",
+   "lat": 34.0444,
+   "lng": -118.2675,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Peacock_Theater"
+  },
+  {
+   "seq": 10,
+   "slug": "singer-building-los-angeles",
+   "name": "Singer Building",
+   "kind": "stop",
+   "lat": 34.0435,
+   "lng": -118.2546,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Singer_Building_(Los_Angeles)"
+  },
+  {
+   "seq": 11,
+   "slug": "richfield-tower",
+   "name": "Richfield Tower",
+   "kind": "stop",
+   "lat": 34.050799,
+   "lng": -118.256966,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Richfield_Tower"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

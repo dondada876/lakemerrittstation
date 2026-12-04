@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-history-11",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: History drive 11",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 228,
+ "config": {
+  "job_id": "los-angeles-history-11",
+  "metro_id": "los-angeles",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ziegler_Estate",
+   "https://en.wikipedia.org/wiki/Adobe_Flores",
+   "https://en.wikipedia.org/wiki/Alex_Theatre",
+   "https://en.wikipedia.org/wiki/Alvarado_Terrace_Historic_District",
+   "https://en.wikipedia.org/wiki/Angeles_Mesa_Branch_Library",
+   "https://en.wikipedia.org/wiki/Angelus_Funeral_Home",
+   "https://en.wikipedia.org/wiki/Bryan_Court",
+   "https://en.wikipedia.org/wiki/Calvary_Cemetery_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Carrillo_House",
+   "https://en.wikipedia.org/wiki/Centinela_Adobe"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "carrillo-house",
+   "name": "Carrillo House",
+   "kind": "stop",
+   "lat": 34.056564,
+   "lng": -118.239464,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Carrillo_House"
+  },
+  {
+   "seq": 3,
+   "slug": "alex-theatre",
+   "name": "Alex Theatre",
+   "kind": "stop",
+   "lat": 34.148783333333334,
+   "lng": -118.25477777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alex_Theatre"
+  },
+  {
+   "seq": 4,
+   "slug": "bryan-court",
+   "name": "Bryan Court",
+   "kind": "stop",
+   "lat": 34.138333333333335,
+   "lng": -118.14611111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bryan_Court"
+  },
+  {
+   "seq": 5,
+   "slug": "adobe-flores",
+   "name": "Adobe Flores",
+   "kind": "stop",
+   "lat": 34.11972222222222,
+   "lng": -118.14611111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Adobe_Flores"
+  },
+  {
+   "seq": 6,
+   "slug": "ziegler-estate",
+   "name": "Ziegler Estate",
+   "kind": "stop",
+   "lat": 34.09861111111111,
+   "lng": -118.20444444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ziegler_Estate"
+  },
+  {
+   "seq": 7,
+   "slug": "calvary-cemetery-los-angeles",
+   "name": "Calvary Cemetery",
+   "kind": "stop",
+   "lat": 34.02833333333333,
+   "lng": -118.17666666666668,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Calvary_Cemetery_(Los_Angeles)"
+  },
+  {
+   "seq": 8,
+   "slug": "angelus-funeral-home",
+   "name": "Angelus Funeral Home",
+   "kind": "stop",
+   "lat": 34.011944444444445,
+   "lng": -118.25805555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Angelus_Funeral_Home"
+  },
+  {
+   "seq": 9,
+   "slug": "angeles-mesa-branch-library",
+   "name": "Angeles Mesa Branch Library",
+   "kind": "stop",
+   "lat": 33.99472222222222,
+   "lng": -118.32222222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Angeles_Mesa_Branch_Library"
+  },
+  {
+   "seq": 10,
+   "slug": "centinela-adobe",
+   "name": "Centinela Adobe",
+   "kind": "stop",
+   "lat": 33.96758,
+   "lng": -118.37226,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Centinela_Adobe"
+  },
+  {
+   "seq": 11,
+   "slug": "alvarado-terrace-historic-district",
+   "name": "Alvarado Terrace Historic District",
+   "kind": "stop",
+   "lat": 34.044999999999995,
+   "lng": -118.28055555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alvarado_Terrace_Historic_District"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

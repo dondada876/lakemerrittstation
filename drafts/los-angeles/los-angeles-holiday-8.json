@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-holiday-8",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Holiday drive 8",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 131,
+ "config": {
+  "job_id": "los-angeles-holiday-8",
+  "metro_id": "los-angeles",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hollywood_Memorial_Church",
+   "https://en.wikipedia.org/wiki/Orpheum_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Ritz_Theatre_(Hollywood,_California)",
+   "https://en.wikipedia.org/wiki/Ritz_Theatre_(Los_Angeles,_California)",
+   "https://en.wikipedia.org/wiki/Roosevelt_Theatre",
+   "https://en.wikipedia.org/wiki/San_Pedro_Street_station",
+   "https://en.wikipedia.org/wiki/St._Brendan_Catholic_Church,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/St._John%27s_Cathedral_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/St._Mary%27s_Catholic_Church_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Town_%26_Country_Market"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "st-mary-s-catholic-church-los-angeles",
+   "name": "St. Mary's Catholic Church",
+   "kind": "stop",
+   "lat": 34.041445,
+   "lng": -118.214683,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/St._Mary%27s_Catholic_Church_(Los_Angeles)"
+  },
+  {
+   "seq": 3,
+   "slug": "san-pedro-street-station",
+   "name": "San Pedro Street station",
+   "kind": "stop",
+   "lat": 34.0272,
+   "lng": -118.2562,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/San_Pedro_Street_station"
+  },
+  {
+   "seq": 4,
+   "slug": "st-john-s-cathedral-los-angeles",
+   "name": "St. John's Cathedral",
+   "kind": "stop",
+   "lat": 34.02722222222222,
+   "lng": -118.27472222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/St._John%27s_Cathedral_(Los_Angeles)"
+  },
+  {
+   "seq": 5,
+   "slug": "roosevelt-theatre",
+   "name": "Roosevelt Theatre",
+   "kind": "stop",
+   "lat": 34.0576,
+   "lng": -118.2919,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Roosevelt_Theatre"
+  },
+  {
+   "seq": 6,
+   "slug": "st-brendan-catholic-church-los-angeles",
+   "name": "St. Brendan Catholic Church, Los Angeles",
+   "kind": "stop",
+   "lat": 34.06871,
+   "lng": -118.31474,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/St._Brendan_Catholic_Church,_Los_Angeles"
+  },
+  {
+   "seq": 7,
+   "slug": "ritz-theatre-los-angeles-california",
+   "name": "Ritz Theatre",
+   "kind": "stop",
+   "lat": 34.0622,
+   "lng": -118.3437,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ritz_Theatre_(Los_Angeles,_California)"
+  },
+  {
+   "seq": 8,
+   "slug": "town-country-market",
+   "name": "Town & Country Market",
+   "kind": "stop",
+   "lat": 34.0703,
+   "lng": -118.3603,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Town_%26_Country_Market"
+  },
+  {
+   "seq": 9,
+   "slug": "ritz-theatre-hollywood-california",
+   "name": "Ritz Theatre",
+   "kind": "stop",
+   "lat": 34.101,
+   "lng": -118.335,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ritz_Theatre_(Hollywood,_California)"
+  },
+  {
+   "seq": 10,
+   "slug": "hollywood-memorial-church",
+   "name": "Hollywood Memorial Church",
+   "kind": "stop",
+   "lat": 34.10138888888889,
+   "lng": -118.32638888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hollywood_Memorial_Church"
+  },
+  {
+   "seq": 11,
+   "slug": "orpheum-theatre-los-angeles",
+   "name": "Orpheum Theatre",
+   "kind": "stop",
+   "lat": 34.04268,
+   "lng": -118.255341,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Orpheum_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

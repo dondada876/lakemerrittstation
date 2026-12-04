@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-history-12",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: History drive 12",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 206,
+ "config": {
+  "job_id": "los-angeles-history-12",
+  "metro_id": "los-angeles",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chinese_Cemetery_of_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Church_of_the_Epiphany_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Constance_Perkins_House",
+   "https://en.wikipedia.org/wiki/Cordelia_A._Culbertson_House",
+   "https://en.wikipedia.org/wiki/Cottage_Court",
+   "https://en.wikipedia.org/wiki/Culver_Hotel",
+   "https://en.wikipedia.org/wiki/Dearly_Departed_Tours_%26_Artifact_Museum",
+   "https://en.wikipedia.org/wiki/Edward_R._Roybal_Federal_Building_and_United_States_Courthouse",
+   "https://en.wikipedia.org/wiki/Engine_Company_No._28",
+   "https://en.wikipedia.org/wiki/Ernest_and_Florence_Bent_Halstead_House_and_Grounds"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "engine-company-no-28",
+   "name": "Engine Company No. 28",
+   "kind": "stop",
+   "lat": 34.04972222222222,
+   "lng": -118.25833333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Engine_Company_No._28"
+  },
+  {
+   "seq": 3,
+   "slug": "culver-hotel",
+   "name": "Culver Hotel",
+   "kind": "stop",
+   "lat": 34.02385,
+   "lng": -118.39427,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Culver_Hotel"
+  },
+  {
+   "seq": 4,
+   "slug": "dearly-departed-tours-artifact-museum",
+   "name": "Dearly Departed Tours & Artifact Museum",
+   "kind": "stop",
+   "lat": 34.090944444444446,
+   "lng": -118.31813888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Dearly_Departed_Tours_%26_Artifact_Museum"
+  },
+  {
+   "seq": 5,
+   "slug": "church-of-the-epiphany-los-angeles",
+   "name": "Church of the Epiphany",
+   "kind": "stop",
+   "lat": 34.0753,
+   "lng": -118.2129,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Church_of_the_Epiphany_(Los_Angeles)"
+  },
+  {
+   "seq": 6,
+   "slug": "ernest-and-florence-bent-halstead-house-and-grounds",
+   "name": "Ernest and Florence Bent Halstead House and Grounds",
+   "kind": "stop",
+   "lat": 34.095053,
+   "lng": -118.211291,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ernest_and_Florence_Bent_Halstead_House_and_Grounds"
+  },
+  {
+   "seq": 7,
+   "slug": "constance-perkins-house",
+   "name": "Constance Perkins House",
+   "kind": "stop",
+   "lat": 34.1308,
+   "lng": -118.1794,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Constance_Perkins_House"
+  },
+  {
+   "seq": 8,
+   "slug": "cottage-court",
+   "name": "Cottage Court",
+   "kind": "stop",
+   "lat": 34.13444444444444,
+   "lng": -118.14472222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cottage_Court"
+  },
+  {
+   "seq": 9,
+   "slug": "cordelia-a-culbertson-house",
+   "name": "Cordelia A. Culbertson House",
+   "kind": "stop",
+   "lat": 34.12777777777778,
+   "lng": -118.13222222222221,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cordelia_A._Culbertson_House"
+  },
+  {
+   "seq": 10,
+   "slug": "chinese-cemetery-of-los-angeles",
+   "name": "Chinese Cemetery of Los Angeles",
+   "kind": "stop",
+   "lat": 34.03638888888889,
+   "lng": -118.17222222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chinese_Cemetery_of_Los_Angeles"
+  },
+  {
+   "seq": 11,
+   "slug": "edward-r-roybal-federal-building-and-united-states-courthous",
+   "name": "Edward R. Roybal Federal Building and United States Courthouse",
+   "kind": "stop",
+   "lat": 34.05332222222222,
+   "lng": -118.23918611111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Edward_R._Roybal_Federal_Building_and_United_States_Courthouse"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-food-local-3",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Food Local drive 3",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 139,
+ "config": {
+  "job_id": "los-angeles-food-local-3",
+  "metro_id": "los-angeles",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baroo_(restaurant)",
+   "https://en.wikipedia.org/wiki/Bavel_(restaurant)",
+   "https://en.wikipedia.org/wiki/Kato_(restaurant)",
+   "https://en.wikipedia.org/wiki/Los_Angeles_Community_College_District",
+   "https://en.wikipedia.org/wiki/Los_Angeles_Flower_District",
+   "https://en.wikipedia.org/wiki/Metropolitan_Water_District_of_Southern_California",
+   "https://en.wikipedia.org/wiki/Pasadena_Civic_Center_District",
+   "https://en.wikipedia.org/wiki/Sixth_Street_Viaduct",
+   "https://en.wikipedia.org/wiki/South_Bonnie_Brae_Tract_Historic_District",
+   "https://en.wikipedia.org/wiki/South_Marengo_Historic_District"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "los-angeles-community-college-district",
+   "name": "Los Angeles Community College District",
+   "kind": "stop",
+   "lat": 34.0491,
+   "lng": -118.2578,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Community_College_District"
+  },
+  {
+   "seq": 3,
+   "slug": "south-bonnie-brae-tract-historic-district",
+   "name": "South Bonnie Brae Tract Historic District",
+   "kind": "stop",
+   "lat": 34.05,
+   "lng": -118.2775,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/South_Bonnie_Brae_Tract_Historic_District"
+  },
+  {
+   "seq": 4,
+   "slug": "los-angeles-flower-district",
+   "name": "Los Angeles Flower District",
+   "kind": "stop",
+   "lat": 34.040268,
+   "lng": -118.249826,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Flower_District"
+  },
+  {
+   "seq": 5,
+   "slug": "kato-restaurant",
+   "name": "Kato",
+   "kind": "stop",
+   "lat": 34.034166666666664,
+   "lng": -118.24105555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kato_(restaurant)"
+  },
+  {
+   "seq": 6,
+   "slug": "sixth-street-viaduct",
+   "name": "Sixth Street Viaduct",
+   "kind": "stop",
+   "lat": 34.03805555555555,
+   "lng": -118.22694444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Sixth_Street_Viaduct"
+  },
+  {
+   "seq": 7,
+   "slug": "bavel-restaurant",
+   "name": "Bavel",
+   "kind": "stop",
+   "lat": 34.041487,
+   "lng": -118.232933,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bavel_(restaurant)"
+  },
+  {
+   "seq": 8,
+   "slug": "baroo-restaurant",
+   "name": "Baroo",
+   "kind": "stop",
+   "lat": 34.0472,
+   "lng": -118.2347,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Baroo_(restaurant)"
+  },
+  {
+   "seq": 9,
+   "slug": "south-marengo-historic-district",
+   "name": "South Marengo Historic District",
+   "kind": "stop",
+   "lat": 34.13666666666666,
+   "lng": -118.14500000000001,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/South_Marengo_Historic_District"
+  },
+  {
+   "seq": 10,
+   "slug": "pasadena-civic-center-district",
+   "name": "Pasadena Civic Center District",
+   "kind": "stop",
+   "lat": 34.14766,
+   "lng": -118.1443,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pasadena_Civic_Center_District"
+  },
+  {
+   "seq": 11,
+   "slug": "metropolitan-water-district-of-southern-california",
+   "name": "Metropolitan Water District of Southern California",
+   "kind": "stop",
+   "lat": 34.05472222222222,
+   "lng": -118.2363888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Metropolitan_Water_District_of_Southern_California"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

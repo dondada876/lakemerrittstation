@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-history-1",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: History drive 1",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 196,
+ "config": {
+  "job_id": "los-angeles-history-1",
+  "metro_id": "los-angeles",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/52nd_Place_Historic_District",
+   "https://en.wikipedia.org/wiki/Natural_History_Museum_of_Los_Angeles_County",
+   "https://en.wikipedia.org/wiki/Forthmann_Carriage_House",
+   "https://en.wikipedia.org/wiki/USC_Pacific_Asia_Museum",
+   "https://en.wikipedia.org/wiki/Dr._W._T._Bolton_House",
+   "https://en.wikipedia.org/wiki/Ennis_House",
+   "https://en.wikipedia.org/wiki/Fenyes_Estate",
+   "https://en.wikipedia.org/wiki/Hale_House_(Los_Angeles,_California)",
+   "https://en.wikipedia.org/wiki/Mission_San_Gabriel_Arc%C3%A1ngel",
+   "https://en.wikipedia.org/wiki/Old_Plaza_Firehouse"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "old-plaza-firehouse",
+   "name": "Old Plaza Firehouse",
+   "kind": "stop",
+   "lat": 34.05601388,
+   "lng": -118.2388083,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Old_Plaza_Firehouse"
+  },
+  {
+   "seq": 3,
+   "slug": "mission-san-gabriel-arcangel",
+   "name": "Mission San Gabriel Arcángel",
+   "kind": "stop",
+   "lat": 34.09666666666667,
+   "lng": -118.10666666666665,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mission_San_Gabriel_Arc%C3%A1ngel"
+  },
+  {
+   "seq": 4,
+   "slug": "usc-pacific-asia-museum",
+   "name": "USC Pacific Asia Museum",
+   "kind": "stop",
+   "lat": 34.1467,
+   "lng": -118.1411,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/USC_Pacific_Asia_Museum"
+  },
+  {
+   "seq": 5,
+   "slug": "fenyes-estate",
+   "name": "Fenyes Estate",
+   "kind": "stop",
+   "lat": 34.14888888888889,
+   "lng": -118.16027777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fenyes_Estate"
+  },
+  {
+   "seq": 6,
+   "slug": "dr-w-t-bolton-house",
+   "name": "Dr. W. T. Bolton House",
+   "kind": "stop",
+   "lat": 34.14055555555556,
+   "lng": -118.1575,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Dr._W._T._Bolton_House"
+  },
+  {
+   "seq": 7,
+   "slug": "hale-house-los-angeles-california",
+   "name": "Hale House",
+   "kind": "stop",
+   "lat": 34.08819444444445,
+   "lng": -118.20791666666668,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hale_House_(Los_Angeles,_California)"
+  },
+  {
+   "seq": 8,
+   "slug": "ennis-house",
+   "name": "Ennis House",
+   "kind": "stop",
+   "lat": 34.1161,
+   "lng": -118.2928,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ennis_House"
+  },
+  {
+   "seq": 9,
+   "slug": "forthmann-carriage-house",
+   "name": "Forthmann Carriage House",
+   "kind": "stop",
+   "lat": 34.029179,
+   "lng": -118.284303,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Forthmann_Carriage_House"
+  },
+  {
+   "seq": 10,
+   "slug": "natural-history-museum-of-los-angeles-county",
+   "name": "Natural History Museum of Los Angeles County",
+   "kind": "stop",
+   "lat": 34.01694444444444,
+   "lng": -118.28777777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Natural_History_Museum_of_Los_Angeles_County"
+  },
+  {
+   "seq": 11,
+   "slug": "52nd-place-historic-district",
+   "name": "52nd Place Historic District",
+   "kind": "stop",
+   "lat": 33.99472222222222,
+   "lng": -118.26277777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/52nd_Place_Historic_District"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

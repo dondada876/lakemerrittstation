@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-food-local-8",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Food Local drive 8",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 161,
+ "config": {
+  "job_id": "los-angeles-food-local-8",
+  "metro_id": "los-angeles",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/%C3%81vila_Adobe",
+   "https://en.wikipedia.org/wiki/Downtown_Los_Angeles_in_the_Gilded_Age",
+   "https://en.wikipedia.org/wiki/Guelaguetza_(restaurant)",
+   "https://en.wikipedia.org/wiki/Gwen_(restaurant)",
+   "https://en.wikipedia.org/wiki/Heritage_Square_Museum",
+   "https://en.wikipedia.org/wiki/Holbox_(restaurant)",
+   "https://en.wikipedia.org/wiki/Holly_Street_Bridge",
+   "https://en.wikipedia.org/wiki/Jewelry_District_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Kali_(restaurant)",
+   "https://en.wikipedia.org/wiki/Kinney_Heights,_Los_Angeles"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "jewelry-district-los-angeles",
+   "name": "Jewelry District",
+   "kind": "stop",
+   "lat": 34.045833333333334,
+   "lng": -118.25444444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Jewelry_District_(Los_Angeles)"
+  },
+  {
+   "seq": 3,
+   "slug": "holbox-restaurant",
+   "name": "Holbox",
+   "kind": "stop",
+   "lat": 34.0173,
+   "lng": -118.2784,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Holbox_(restaurant)"
+  },
+  {
+   "seq": 4,
+   "slug": "kinney-heights-los-angeles",
+   "name": "Kinney Heights, Los Angeles",
+   "kind": "stop",
+   "lat": 34.036027,
+   "lng": -118.313283,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kinney_Heights,_Los_Angeles"
+  },
+  {
+   "seq": 5,
+   "slug": "guelaguetza-restaurant",
+   "name": "Guelaguetza",
+   "kind": "stop",
+   "lat": 34.0524,
+   "lng": -118.30076,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Guelaguetza_(restaurant)"
+  },
+  {
+   "seq": 6,
+   "slug": "kali-restaurant",
+   "name": "Kali",
+   "kind": "stop",
+   "lat": 34.08338888888889,
+   "lng": -118.32444444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kali_(restaurant)"
+  },
+  {
+   "seq": 7,
+   "slug": "gwen-restaurant",
+   "name": "Gwen",
+   "kind": "stop",
+   "lat": 34.09777777777778,
+   "lng": -118.33333333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Gwen_(restaurant)"
+  },
+  {
+   "seq": 8,
+   "slug": "holly-street-bridge",
+   "name": "Holly Street Bridge",
+   "kind": "stop",
+   "lat": 34.148746,
+   "lng": -118.165426,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Holly_Street_Bridge"
+  },
+  {
+   "seq": 9,
+   "slug": "heritage-square-museum",
+   "name": "Heritage Square Museum",
+   "kind": "stop",
+   "lat": 34.08813888888889,
+   "lng": -118.20830277777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Heritage_Square_Museum"
+  },
+  {
+   "seq": 10,
+   "slug": "avila-adobe",
+   "name": "Ávila Adobe",
+   "kind": "stop",
+   "lat": 34.05722222222222,
+   "lng": -118.23777777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/%C3%81vila_Adobe"
+  },
+  {
+   "seq": 11,
+   "slug": "downtown-los-angeles-in-the-gilded-age",
+   "name": "Downtown Los Angeles in the Gilded Age",
+   "kind": "stop",
+   "lat": 34.053,
+   "lng": -118.244,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Downtown_Los_Angeles_in_the_Gilded_Age"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

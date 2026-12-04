@@ -1,0 +1,125 @@
+{
+ "id": "los-angeles-walk-holiday-3",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Holiday walk 3",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 103,
+ "config": {
+  "job_id": "los-angeles-walk-holiday-3",
+  "metro_id": "los-angeles",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/7th_Street/Metro_Center_station",
+   "https://en.wikipedia.org/wiki/Angels_Landing_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Bank_of_America_Plaza_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Broadway_Theater_District_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Burbank_Theatre",
+   "https://en.wikipedia.org/wiki/Caltrans_District_7_Headquarters",
+   "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_of_the_Angels",
+   "https://en.wikipedia.org/wiki/City_National_Plaza"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "burbank-theatre",
+   "name": "Burbank Theatre",
+   "kind": "stop",
+   "lat": 34.0456,
+   "lng": -118.2492,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Burbank_Theatre"
+  },
+  {
+   "seq": 3,
+   "slug": "broadway-theater-district-los-angeles",
+   "name": "Broadway Theater District",
+   "kind": "stop",
+   "lat": 34.04666666666667,
+   "lng": -118.25111111111111,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Broadway_Theater_District_(Los_Angeles)"
+  },
+  {
+   "seq": 4,
+   "slug": "7th-street-metro-center-station",
+   "name": "7th Street/Metro Center station",
+   "kind": "stop",
+   "lat": 34.0487,
+   "lng": -118.2587,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/7th_Street/Metro_Center_station"
+  },
+  {
+   "seq": 5,
+   "slug": "angels-landing-los-angeles",
+   "name": "Angels Landing",
+   "kind": "stop",
+   "lat": 34.05,
+   "lng": -118.2593,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Angels_Landing_(Los_Angeles)"
+  },
+  {
+   "seq": 6,
+   "slug": "city-national-plaza",
+   "name": "City National Plaza",
+   "kind": "stop",
+   "lat": 34.0508,
+   "lng": -118.2569,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/City_National_Plaza"
+  },
+  {
+   "seq": 7,
+   "slug": "bank-of-america-plaza-los-angeles",
+   "name": "Bank of America Plaza",
+   "kind": "stop",
+   "lat": 34.0536,
+   "lng": -118.25305,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Bank_of_America_Plaza_(Los_Angeles)"
+  },
+  {
+   "seq": 8,
+   "slug": "cathedral-of-our-lady-of-the-angels",
+   "name": "Cathedral of Our Lady of the Angels",
+   "kind": "stop",
+   "lat": 34.05833333333333,
+   "lng": -118.24583333333334,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_of_the_Angels"
+  },
+  {
+   "seq": 9,
+   "slug": "caltrans-district-7-headquarters",
+   "name": "Caltrans District 7 Headquarters",
+   "kind": "stop",
+   "lat": 34.0514,
+   "lng": -118.2439,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Caltrans_District_7_Headquarters"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  }
+ ]
+}

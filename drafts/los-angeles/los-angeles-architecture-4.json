@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-architecture-4",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Architecture drive 4",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 153,
+ "config": {
+  "job_id": "los-angeles-architecture-4",
+  "metro_id": "los-angeles",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/California_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/El_Rey_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Hollywood_Pantages_Theatre",
+   "https://en.wikipedia.org/wiki/Los_Angeles_County_Hall_of_Records",
+   "https://en.wikipedia.org/wiki/Vision_Theatre",
+   "https://en.wikipedia.org/wiki/Wallis_Annenberg_Building",
+   "https://en.wikipedia.org/wiki/777_Tower",
+   "https://en.wikipedia.org/wiki/Alex_Theatre",
+   "https://en.wikipedia.org/wiki/Bob_Hope_Patriotic_Hall",
+   "https://en.wikipedia.org/wiki/Cabaret_Concert_Theatre"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "los-angeles-county-hall-of-records",
+   "name": "Los Angeles County Hall of Records",
+   "kind": "stop",
+   "lat": 34.0558,
+   "lng": -118.2443,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_County_Hall_of_Records"
+  },
+  {
+   "seq": 3,
+   "slug": "cabaret-concert-theatre",
+   "name": "Cabaret Concert Theatre",
+   "kind": "stop",
+   "lat": 34.0938,
+   "lng": -118.2824,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cabaret_Concert_Theatre"
+  },
+  {
+   "seq": 4,
+   "slug": "alex-theatre",
+   "name": "Alex Theatre",
+   "kind": "stop",
+   "lat": 34.148783333333334,
+   "lng": -118.25477777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alex_Theatre"
+  },
+  {
+   "seq": 5,
+   "slug": "hollywood-pantages-theatre",
+   "name": "Hollywood Pantages Theatre",
+   "kind": "stop",
+   "lat": 34.102,
+   "lng": -118.326,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hollywood_Pantages_Theatre"
+  },
+  {
+   "seq": 6,
+   "slug": "el-rey-theatre-los-angeles",
+   "name": "El Rey Theatre",
+   "kind": "stop",
+   "lat": 34.0625,
+   "lng": -118.34888888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/El_Rey_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 7,
+   "slug": "vision-theatre",
+   "name": "Vision Theatre",
+   "kind": "stop",
+   "lat": 34.0044,
+   "lng": -118.3301,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Vision_Theatre"
+  },
+  {
+   "seq": 8,
+   "slug": "wallis-annenberg-building",
+   "name": "Wallis Annenberg Building",
+   "kind": "stop",
+   "lat": 34.01571,
+   "lng": -118.283386,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Wallis_Annenberg_Building"
+  },
+  {
+   "seq": 9,
+   "slug": "bob-hope-patriotic-hall",
+   "name": "Bob Hope Patriotic Hall",
+   "kind": "stop",
+   "lat": 34.0352,
+   "lng": -118.271,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bob_Hope_Patriotic_Hall"
+  },
+  {
+   "seq": 10,
+   "slug": "777-tower",
+   "name": "777 Tower",
+   "kind": "stop",
+   "lat": 34.04845,
+   "lng": -118.26138,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/777_Tower"
+  },
+  {
+   "seq": 11,
+   "slug": "california-theatre-los-angeles",
+   "name": "California Theatre",
+   "kind": "stop",
+   "lat": 34.0423,
+   "lng": -118.2534,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/California_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

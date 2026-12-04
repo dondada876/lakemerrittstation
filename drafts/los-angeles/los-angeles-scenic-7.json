@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-scenic-7",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Scenic drive 7",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 225,
+ "config": {
+  "job_id": "los-angeles-scenic-7",
+  "metro_id": "los-angeles",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Westlake_Theatre",
+   "https://en.wikipedia.org/wiki/Baldwin_Hills_Dam_disaster",
+   "https://en.wikipedia.org/wiki/Beverly_Hills_Little_Theatre_for_Professionals",
+   "https://en.wikipedia.org/wiki/Chinese_Cemetery_of_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Colorado_Street_Bridge_(Pasadena,_California)",
+   "https://en.wikipedia.org/wiki/Country_Club_Park,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Diego_Rivera_Learning_Complex",
+   "https://en.wikipedia.org/wiki/Double_Ascension",
+   "https://en.wikipedia.org/wiki/Dr._Paul_Carlson_Park",
+   "https://en.wikipedia.org/wiki/Elysian_Park_Fault"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "double-ascension",
+   "name": "Double Ascension",
+   "kind": "stop",
+   "lat": 34.051086,
+   "lng": -118.257132,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Double_Ascension"
+  },
+  {
+   "seq": 3,
+   "slug": "westlake-theatre",
+   "name": "Westlake Theatre",
+   "kind": "stop",
+   "lat": 34.05833611111111,
+   "lng": -118.27536666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Westlake_Theatre"
+  },
+  {
+   "seq": 4,
+   "slug": "beverly-hills-little-theatre-for-professionals",
+   "name": "Beverly Hills Little Theatre for Professionals",
+   "kind": "stop",
+   "lat": 34.1002,
+   "lng": -118.3266,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Beverly_Hills_Little_Theatre_for_Professionals"
+  },
+  {
+   "seq": 5,
+   "slug": "country-club-park-los-angeles",
+   "name": "Country Club Park, Los Angeles",
+   "kind": "stop",
+   "lat": 34.0511512,
+   "lng": -118.3218523,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Country_Club_Park,_Los_Angeles"
+  },
+  {
+   "seq": 6,
+   "slug": "dr-paul-carlson-park",
+   "name": "Dr. Paul Carlson Park",
+   "kind": "stop",
+   "lat": 34.013706,
+   "lng": -118.397942,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Dr._Paul_Carlson_Park"
+  },
+  {
+   "seq": 7,
+   "slug": "baldwin-hills-dam-disaster",
+   "name": "Baldwin Hills Dam disaster",
+   "kind": "stop",
+   "lat": 34.0082,
+   "lng": -118.3636,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Baldwin_Hills_Dam_disaster"
+  },
+  {
+   "seq": 8,
+   "slug": "diego-rivera-learning-complex",
+   "name": "Diego Rivera Learning Complex",
+   "kind": "stop",
+   "lat": 33.9833,
+   "lng": -118.2552,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Diego_Rivera_Learning_Complex"
+  },
+  {
+   "seq": 9,
+   "slug": "chinese-cemetery-of-los-angeles",
+   "name": "Chinese Cemetery of Los Angeles",
+   "kind": "stop",
+   "lat": 34.03638888888889,
+   "lng": -118.17222222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chinese_Cemetery_of_Los_Angeles"
+  },
+  {
+   "seq": 10,
+   "slug": "colorado-street-bridge-pasadena-california",
+   "name": "Colorado Street Bridge",
+   "kind": "stop",
+   "lat": 34.14472222222222,
+   "lng": -118.16361111111112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Colorado_Street_Bridge_(Pasadena,_California)"
+  },
+  {
+   "seq": 11,
+   "slug": "elysian-park-fault",
+   "name": "Elysian Park Fault",
+   "kind": "stop",
+   "lat": 34.06666666666667,
+   "lng": -118.23333333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Elysian_Park_Fault"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

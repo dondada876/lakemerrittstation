@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-food-local-6",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Food Local drive 6",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 165,
+ "config": {
+  "job_id": "los-angeles-food-local-6",
+  "metro_id": "los-angeles",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spring_Street_Courthouse",
+   "https://en.wikipedia.org/wiki/7th_Street/Metro_Center_station",
+   "https://en.wikipedia.org/wiki/Azizam_(restaurant)",
+   "https://en.wikipedia.org/wiki/Breed_Street_Shul",
+   "https://en.wikipedia.org/wiki/Broadway_%26_87th_Street_shopping_center",
+   "https://en.wikipedia.org/wiki/California%27s_26th_senatorial_district",
+   "https://en.wikipedia.org/wiki/Cam%C3%A9lia_(restaurant)",
+   "https://en.wikipedia.org/wiki/Campanile_(restaurant)",
+   "https://en.wikipedia.org/wiki/CBS_Columbia_Square",
+   "https://en.wikipedia.org/wiki/Chesterfield_Square,_Los_Angeles"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "7th-street-metro-center-station",
+   "name": "7th Street/Metro Center station",
+   "kind": "stop",
+   "lat": 34.0487,
+   "lng": -118.2587,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/7th_Street/Metro_Center_station"
+  },
+  {
+   "seq": 3,
+   "slug": "broadway-87th-street-shopping-center",
+   "name": "Broadway & 87th Street shopping center",
+   "kind": "stop",
+   "lat": 33.95805555555556,
+   "lng": -118.2786111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Broadway_%26_87th_Street_shopping_center"
+  },
+  {
+   "seq": 4,
+   "slug": "chesterfield-square-los-angeles",
+   "name": "Chesterfield Square, Los Angeles",
+   "kind": "stop",
+   "lat": 33.9932,
+   "lng": -118.3126,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chesterfield_Square,_Los_Angeles"
+  },
+  {
+   "seq": 5,
+   "slug": "campanile-restaurant",
+   "name": "Campanile",
+   "kind": "stop",
+   "lat": 34.064166666666665,
+   "lng": -118.34369444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Campanile_(restaurant)"
+  },
+  {
+   "seq": 6,
+   "slug": "cbs-columbia-square",
+   "name": "CBS Columbia Square",
+   "kind": "stop",
+   "lat": 34.098293,
+   "lng": -118.323087,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/CBS_Columbia_Square"
+  },
+  {
+   "seq": 7,
+   "slug": "azizam-restaurant",
+   "name": "Azizam",
+   "kind": "stop",
+   "lat": 34.0837,
+   "lng": -118.2737,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Azizam_(restaurant)"
+  },
+  {
+   "seq": 8,
+   "slug": "california-s-26th-senatorial-district",
+   "name": "California's 26th senatorial district",
+   "kind": "stop",
+   "lat": 34.0897,
+   "lng": -118.2439,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/California%27s_26th_senatorial_district"
+  },
+  {
+   "seq": 9,
+   "slug": "breed-street-shul",
+   "name": "Breed Street Shul",
+   "kind": "stop",
+   "lat": 34.04666666666667,
+   "lng": -118.20861111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Breed_Street_Shul"
+  },
+  {
+   "seq": 10,
+   "slug": "camelia-restaurant",
+   "name": "Camélia",
+   "kind": "stop",
+   "lat": 34.0356,
+   "lng": -118.2326,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cam%C3%A9lia_(restaurant)"
+  },
+  {
+   "seq": 11,
+   "slug": "spring-street-courthouse",
+   "name": "Spring Street Courthouse",
+   "kind": "stop",
+   "lat": 34.055,
+   "lng": -118.2414,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Spring_Street_Courthouse"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

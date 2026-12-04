@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-nature-parks-9",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Nature Parks drive 9",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 157,
+ "config": {
+  "job_id": "los-angeles-nature-parks-9",
+  "metro_id": "los-angeles",
+  "theme": "nature-parks",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Parker_Center",
+   "https://en.wikipedia.org/wiki/Salazar_Park",
+   "https://en.wikipedia.org/wiki/Salt_Lake_Oil_Field",
+   "https://en.wikipedia.org/wiki/Salt_Lake_Station",
+   "https://en.wikipedia.org/wiki/Silver_Lake_Reservoir",
+   "https://en.wikipedia.org/wiki/Silver_Lake,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Silverlake_Lounge",
+   "https://en.wikipedia.org/wiki/South_Park_(Downtown_Los_Angeles)",
+   "https://en.wikipedia.org/wiki/South_Park_Lofts",
+   "https://en.wikipedia.org/wiki/South_Park,_Los_Angeles"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "south-park-lofts",
+   "name": "South Park Lofts",
+   "kind": "stop",
+   "lat": 34.04722222222222,
+   "lng": -118.25833333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/South_Park_Lofts"
+  },
+  {
+   "seq": 3,
+   "slug": "south-park-downtown-los-angeles",
+   "name": "South Park",
+   "kind": "stop",
+   "lat": 34.041304,
+   "lng": -118.261989,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/South_Park_(Downtown_Los_Angeles)"
+  },
+  {
+   "seq": 4,
+   "slug": "south-park-los-angeles",
+   "name": "South Park, Los Angeles",
+   "kind": "stop",
+   "lat": 33.998333333333335,
+   "lng": -118.27388888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/South_Park,_Los_Angeles"
+  },
+  {
+   "seq": 5,
+   "slug": "salt-lake-oil-field",
+   "name": "Salt Lake Oil Field",
+   "kind": "stop",
+   "lat": 34.0733,
+   "lng": -118.3532,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Salt_Lake_Oil_Field"
+  },
+  {
+   "seq": 6,
+   "slug": "silver-lake-reservoir",
+   "name": "Silver Lake Reservoir",
+   "kind": "stop",
+   "lat": 34.10107,
+   "lng": -118.26495,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Silver_Lake_Reservoir"
+  },
+  {
+   "seq": 7,
+   "slug": "silver-lake-los-angeles",
+   "name": "Silver Lake, Los Angeles",
+   "kind": "stop",
+   "lat": 34.09444444444445,
+   "lng": -118.2675,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Silver_Lake,_Los_Angeles"
+  },
+  {
+   "seq": 8,
+   "slug": "silverlake-lounge",
+   "name": "Silverlake Lounge",
+   "kind": "stop",
+   "lat": 34.082942,
+   "lng": -118.273646,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Silverlake_Lounge"
+  },
+  {
+   "seq": 9,
+   "slug": "parker-center",
+   "name": "Parker Center",
+   "kind": "stop",
+   "lat": 34.051926,
+   "lng": -118.240748,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Parker_Center"
+  },
+  {
+   "seq": 10,
+   "slug": "salt-lake-station",
+   "name": "Salt Lake Station",
+   "kind": "stop",
+   "lat": 34.04758333333333,
+   "lng": -118.22933333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Salt_Lake_Station"
+  },
+  {
+   "seq": 11,
+   "slug": "salazar-park",
+   "name": "Salazar Park",
+   "kind": "stop",
+   "lat": 34.0232,
+   "lng": -118.19033,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Salazar_Park"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

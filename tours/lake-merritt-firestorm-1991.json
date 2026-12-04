@@ -1,0 +1,120 @@
+{
+ "id": "lake-merritt-firestorm-1991",
+ "station_id": "lake-merritt",
+ "title": "The 1991 Firestorm: Oakland's day of fire and rebuilding",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 60,
+ "config": {
+  "theme": "history",
+  "collection": "fires",
+  "event_id": "oakland-hills-1991",
+  "supports": [
+   "fire-recovery",
+   "lms-community"
+  ],
+  "route_note": "Public roads and a public overlook only; no stops on residential streets.",
+  "fsd": "routes FSD (Supervised) can follow; the driver stays attentive",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Claremont_Resort_%26_Club",
+   "https://en.wikipedia.org/wiki/Lake_Temescal",
+   "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station, 500 Grand Ave",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 100,
+   "script": "This drive remembers the Oakland Hills firestorm of October 1991, and the people who lost everything in it. In about an hour you will follow the fire's path through the hills, from where it started to where it was finally stopped. Part of every ticket goes to fire recovery. Head north toward Highway 13.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+   ]
+  },
+  {
+   "seq": 2,
+   "slug": "lake-temescal",
+   "name": "Lake Temescal",
+   "kind": "drive_by",
+   "lat": 37.84778,
+   "lng": -122.23139,
+   "trigger_radius_m": 250,
+   "script": "On your right is Lake Temescal. It began as a natural sag pond on the Hayward Fault. In 1868 Temescal Creek was dammed here to make drinking water for the East Bay, with much of the digging done by Chinese immigrant workers. On Sunday, October 20, 1991, the fire crossed both freeways near here, the eight-lane Highway 24 and the four-lane Highway 13, in about thirty minutes, and went on to burn hundreds of homes in Forest Park and upper Rockridge.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Temescal",
+    "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+   ]
+  },
+  {
+   "seq": 3,
+   "slug": "caldecott-tunnel",
+   "name": "Caldecott Tunnel west portal",
+   "kind": "drive_by",
+   "lat": 37.8548,
+   "lng": -122.2166,
+   "trigger_radius_m": 300,
+   "script": "Ahead is the Caldecott Tunnel. Half a mile north of its west entrance, on Saturday, October 19, firefighters put out a small grass fire on a steep hillside and believed it was under control. Shortly before eleven the next morning it flared up again. Hot, dry Diablo winds were gusting up to 65 miles an hour. By 11:30 the fire had reached the Parkwoods Apartments beside the tunnel.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+   ]
+  },
+  {
+   "seq": 4,
+   "slug": "hiller-highlands",
+   "name": "Hiller Highlands",
+   "kind": "drive_by",
+   "lat": 37.86112,
+   "lng": -122.22189,
+   "trigger_radius_m": 300,
+   "script": "You are in Hiller Highlands. Shortly before noon, the wind drove the fire to the top of this ridge, and it swept down through these homes and into the southern Berkeley hills. Burning embers flew ahead of the flames and started new fires. The firestorm made its own wind, and it even pushed the fire downhill, which made it impossible to predict. One family who lost their home a few blocks from where it began was the game designer Will Wright. He turned the experience of rebuilding his life into the idea for The Sims, and he put Oakland's recovery into SimCity 2000 as a scenario.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+   ]
+  },
+  {
+   "seq": 5,
+   "slug": "grizzly-peak",
+   "name": "Grizzly Peak overlook",
+   "kind": "stop",
+   "lat": 37.88205,
+   "lng": -122.2338,
+   "trigger_radius_m": 300,
+   "script": "Pull over safely at the overlook and look south over the hills you just drove through. That afternoon the wind carried ash across the bay. It fell on Candlestick Park, about fourteen miles away, where the 49ers were playing the Detroit Lions, and the TV broadcast showed the fire live. For many people around the Bay, that was how they first heard.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+   ]
+  },
+  {
+   "seq": 6,
+   "slug": "claremont-resort",
+   "name": "Claremont Resort",
+   "kind": "drive_by",
+   "lat": 37.8588,
+   "lng": -122.2418,
+   "trigger_radius_m": 250,
+   "script": "Below is the Claremont, the historic hotel at the foot of Claremont Canyon. As night fell, the fire crept down the hill behind it, house by house, while television crews gathered at the evacuated hotel filmed it for millions of viewers. Around nine that night the wind suddenly stopped, and firefighters finally got their chance.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Claremont_Resort_%26_Club",
+    "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+   ]
+  },
+  {
+   "seq": 7,
+   "slug": "end",
+   "name": "Lake Merritt Station, 500 Grand Ave",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 100,
+   "script": "The Tunnel Fire killed 25 people and injured 150. It burned 1,520 acres, destroyed 2,843 houses and 437 apartments and condos, and caused about one and a half billion dollars in losses. Oakland police officer John Grubensky died after directing traffic as long as he could so others could escape. Afterward the hills built new water cisterns, a new fire station and better radios, and neighbors formed groups like the North Hills Phoenix Association. Thank you for remembering with us. Your ticket helps people who are still rebuilding after fires today.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oakland_firestorm_of_1991"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-architecture-3",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Architecture drive 3",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 148,
+ "config": {
+  "job_id": "los-angeles-architecture-3",
+  "metro_id": "los-angeles",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Globe_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Belasco_Theater_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Capitol_Records_Building",
+   "https://en.wikipedia.org/wiki/Dominguez%E2%80%93Wilshire_Building",
+   "https://en.wikipedia.org/wiki/Greek_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Hall_of_Justice_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Hayworth_Theatre",
+   "https://en.wikipedia.org/wiki/Ivy_Substation",
+   "https://en.wikipedia.org/wiki/La_Grande_Station",
+   "https://en.wikipedia.org/wiki/Metro_Headquarters_Building"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "la-grande-station",
+   "name": "La Grande Station",
+   "kind": "stop",
+   "lat": 34.0472,
+   "lng": -118.2322,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/La_Grande_Station"
+  },
+  {
+   "seq": 3,
+   "slug": "metro-headquarters-building",
+   "name": "Metro Headquarters Building",
+   "kind": "stop",
+   "lat": 34.056444444444445,
+   "lng": -118.23294444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Metro_Headquarters_Building"
+  },
+  {
+   "seq": 4,
+   "slug": "hall-of-justice-los-angeles",
+   "name": "Hall of Justice",
+   "kind": "stop",
+   "lat": 34.056,
+   "lng": -118.243,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hall_of_Justice_(Los_Angeles)"
+  },
+  {
+   "seq": 5,
+   "slug": "greek-theatre-los-angeles",
+   "name": "Greek Theatre",
+   "kind": "stop",
+   "lat": 34.1197,
+   "lng": -118.2961,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Greek_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 6,
+   "slug": "capitol-records-building",
+   "name": "Capitol Records Building",
+   "kind": "stop",
+   "lat": 34.103085,
+   "lng": -118.326189,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Capitol_Records_Building"
+  },
+  {
+   "seq": 7,
+   "slug": "dominguez-wilshire-building",
+   "name": "Dominguez–Wilshire Building",
+   "kind": "stop",
+   "lat": 34.0621,
+   "lng": -118.3467,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Dominguez%E2%80%93Wilshire_Building"
+  },
+  {
+   "seq": 8,
+   "slug": "ivy-substation",
+   "name": "Ivy Substation",
+   "kind": "stop",
+   "lat": 34.02638888888889,
+   "lng": -118.39305555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ivy_Substation"
+  },
+  {
+   "seq": 9,
+   "slug": "hayworth-theatre",
+   "name": "Hayworth Theatre",
+   "kind": "stop",
+   "lat": 34.060247,
+   "lng": -118.2808554,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hayworth_Theatre"
+  },
+  {
+   "seq": 10,
+   "slug": "belasco-theater-los-angeles",
+   "name": "Belasco Theater",
+   "kind": "stop",
+   "lat": 34.040381674522344,
+   "lng": -118.25942569093657,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Belasco_Theater_(Los_Angeles)"
+  },
+  {
+   "seq": 11,
+   "slug": "globe-theatre-los-angeles",
+   "name": "Globe Theatre",
+   "kind": "stop",
+   "lat": 34.044,
+   "lng": -118.254,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Globe_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

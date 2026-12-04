@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-nature-parks-8",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Nature Parks drive 8",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 175,
+ "config": {
+  "job_id": "los-angeles-nature-parks-8",
+  "metro_id": "los-angeles",
+  "theme": "nature-parks",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/North_University_Park,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Park_101",
+   "https://en.wikipedia.org/wiki/Park_La_Brea,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Park_Place%E2%80%93Arroyo_Terrace_Historic_District",
+   "https://en.wikipedia.org/wiki/Plummer_Park",
+   "https://en.wikipedia.org/wiki/Ramona_Gardens",
+   "https://en.wikipedia.org/wiki/Rancho_Huerta_de_Cuati",
+   "https://en.wikipedia.org/wiki/Rio_de_Los_Angeles_State_Park",
+   "https://en.wikipedia.org/wiki/Roman_Gardens",
+   "https://en.wikipedia.org/wiki/Runyon_Canyon_Park"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "park-101",
+   "name": "Park 101",
+   "kind": "stop",
+   "lat": 34.055647,
+   "lng": -118.240272,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Park_101"
+  },
+  {
+   "seq": 3,
+   "slug": "ramona-gardens",
+   "name": "Ramona Gardens",
+   "kind": "stop",
+   "lat": 34.05797,
+   "lng": -118.193804,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ramona_Gardens"
+  },
+  {
+   "seq": 4,
+   "slug": "rancho-huerta-de-cuati",
+   "name": "Rancho Huerta de Cuati",
+   "kind": "stop",
+   "lat": 34.12,
+   "lng": -118.17,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Rancho_Huerta_de_Cuati"
+  },
+  {
+   "seq": 5,
+   "slug": "park-place-arroyo-terrace-historic-district",
+   "name": "Park Place–Arroyo Terrace Historic District",
+   "kind": "stop",
+   "lat": 34.14944444444444,
+   "lng": -118.16222222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Park_Place%E2%80%93Arroyo_Terrace_Historic_District"
+  },
+  {
+   "seq": 6,
+   "slug": "rio-de-los-angeles-state-park",
+   "name": "Rio de Los Angeles State Park",
+   "kind": "stop",
+   "lat": 34.09861111111111,
+   "lng": -118.23611111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Rio_de_Los_Angeles_State_Park"
+  },
+  {
+   "seq": 7,
+   "slug": "roman-gardens",
+   "name": "Roman Gardens",
+   "kind": "stop",
+   "lat": 34.1068,
+   "lng": -118.3369,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Roman_Gardens"
+  },
+  {
+   "seq": 8,
+   "slug": "runyon-canyon-park",
+   "name": "Runyon Canyon Park",
+   "kind": "stop",
+   "lat": 34.11,
+   "lng": -118.35,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Runyon_Canyon_Park"
+  },
+  {
+   "seq": 9,
+   "slug": "plummer-park",
+   "name": "Plummer Park",
+   "kind": "stop",
+   "lat": 34.0931,
+   "lng": -118.3511,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Plummer_Park"
+  },
+  {
+   "seq": 10,
+   "slug": "park-la-brea-los-angeles",
+   "name": "Park La Brea, Los Angeles",
+   "kind": "stop",
+   "lat": 34.06583,
+   "lng": -118.35417,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Park_La_Brea,_Los_Angeles"
+  },
+  {
+   "seq": 11,
+   "slug": "north-university-park-los-angeles",
+   "name": "North University Park, Los Angeles",
+   "kind": "stop",
+   "lat": 34.03,
+   "lng": -118.28888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/North_University_Park,_Los_Angeles"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

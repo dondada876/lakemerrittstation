@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-art-murals-6",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Art Murals drive 6",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 244,
+ "config": {
+  "job_id": "los-angeles-art-murals-6",
+  "metro_id": "los-angeles",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Southwest_Museum_station",
+   "https://en.wikipedia.org/wiki/The_Brewery_Art_Colony",
+   "https://en.wikipedia.org/wiki/The_Hollywood_Sculpture_Garden",
+   "https://en.wikipedia.org/wiki/Track_16_Gallery",
+   "https://en.wikipedia.org/wiki/USC_Pacific_Asia_Museum",
+   "https://en.wikipedia.org/wiki/Vermonica",
+   "https://en.wikipedia.org/wiki/1978_Santa_Barbara_earthquake",
+   "https://en.wikipedia.org/wiki/Academia_Avance_Charter",
+   "https://en.wikipedia.org/wiki/Armenian_Genocide_Martyrs_Monument",
+   "https://en.wikipedia.org/wiki/Art%27s_Famous_Chili_Dog_Stand"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "the-brewery-art-colony",
+   "name": "The Brewery Art Colony",
+   "kind": "stop",
+   "lat": 34.06459,
+   "lng": -118.21813,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Brewery_Art_Colony"
+  },
+  {
+   "seq": 3,
+   "slug": "armenian-genocide-martyrs-monument",
+   "name": "Armenian Genocide Martyrs Monument",
+   "kind": "stop",
+   "lat": 34.02838611111111,
+   "lng": -118.13094444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Armenian_Genocide_Martyrs_Monument"
+  },
+  {
+   "seq": 4,
+   "slug": "southwest-museum-station",
+   "name": "Southwest Museum station",
+   "kind": "stop",
+   "lat": 34.0983,
+   "lng": -118.2067,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Southwest_Museum_station"
+  },
+  {
+   "seq": 5,
+   "slug": "academia-avance-charter",
+   "name": "Academia Avance Charter",
+   "kind": "stop",
+   "lat": 34.107287,
+   "lng": -118.198096,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Academia_Avance_Charter"
+  },
+  {
+   "seq": 6,
+   "slug": "usc-pacific-asia-museum",
+   "name": "USC Pacific Asia Museum",
+   "kind": "stop",
+   "lat": 34.1467,
+   "lng": -118.1411,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/USC_Pacific_Asia_Museum"
+  },
+  {
+   "seq": 7,
+   "slug": "1978-santa-barbara-earthquake",
+   "name": "1978 Santa Barbara earthquake",
+   "kind": "stop",
+   "lat": 34.18,
+   "lng": -118.25,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1978_Santa_Barbara_earthquake"
+  },
+  {
+   "seq": 8,
+   "slug": "the-hollywood-sculpture-garden",
+   "name": "The Hollywood Sculpture Garden",
+   "kind": "stop",
+   "lat": 34.113942,
+   "lng": -118.323551,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Hollywood_Sculpture_Garden"
+  },
+  {
+   "seq": 9,
+   "slug": "vermonica",
+   "name": "Vermonica",
+   "kind": "stop",
+   "lat": 34.090797,
+   "lng": -118.288719,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Vermonica"
+  },
+  {
+   "seq": 10,
+   "slug": "art-s-famous-chili-dog-stand",
+   "name": "Art's Famous Chili Dog Stand",
+   "kind": "stop",
+   "lat": 33.974387,
+   "lng": -118.30084599999999,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Art%27s_Famous_Chili_Dog_Stand"
+  },
+  {
+   "seq": 11,
+   "slug": "track-16-gallery",
+   "name": "Track 16 Gallery",
+   "kind": "stop",
+   "lat": 34.03527,
+   "lng": -118.25612,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Track_16_Gallery"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

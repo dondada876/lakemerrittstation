@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-scenic-8",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Scenic drive 8",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 190,
+ "config": {
+  "job_id": "los-angeles-scenic-8",
+  "metro_id": "los-angeles",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Elysian_Park,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Expo_Park/USC_station",
+   "https://en.wikipedia.org/wiki/Figueroa_Street_Tunnels",
+   "https://en.wikipedia.org/wiki/Forest_Lawn_Memorial_Park_(Glendale,_California)",
+   "https://en.wikipedia.org/wiki/Franklin_Hills,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Grand_Hope_Park",
+   "https://en.wikipedia.org/wiki/Grand_View_Memorial_Park_Cemetery",
+   "https://en.wikipedia.org/wiki/Greater_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Hancock_Park",
+   "https://en.wikipedia.org/wiki/Hancock_Park,_Los_Angeles"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "figueroa-street-tunnels",
+   "name": "Figueroa Street Tunnels",
+   "kind": "stop",
+   "lat": 34.073055555555555,
+   "lng": -118.23388888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Figueroa_Street_Tunnels"
+  },
+  {
+   "seq": 3,
+   "slug": "elysian-park-los-angeles",
+   "name": "Elysian Park, Los Angeles",
+   "kind": "stop",
+   "lat": 34.080555555555556,
+   "lng": -118.24138888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Elysian_Park,_Los_Angeles"
+  },
+  {
+   "seq": 4,
+   "slug": "franklin-hills-los-angeles",
+   "name": "Franklin Hills, Los Angeles",
+   "kind": "stop",
+   "lat": 34.106944444444444,
+   "lng": -118.27694444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Franklin_Hills,_Los_Angeles"
+  },
+  {
+   "seq": 5,
+   "slug": "forest-lawn-memorial-park-glendale-california",
+   "name": "Forest Lawn Memorial Park",
+   "kind": "stop",
+   "lat": 34.125,
+   "lng": -118.24,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Forest_Lawn_Memorial_Park_(Glendale,_California)"
+  },
+  {
+   "seq": 6,
+   "slug": "grand-view-memorial-park-cemetery",
+   "name": "Grand View Memorial Park Cemetery",
+   "kind": "stop",
+   "lat": 34.170278,
+   "lng": -118.281111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Grand_View_Memorial_Park_Cemetery"
+  },
+  {
+   "seq": 7,
+   "slug": "hancock-park-los-angeles",
+   "name": "Hancock Park, Los Angeles",
+   "kind": "stop",
+   "lat": 34.07619,
+   "lng": -118.33348,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hancock_Park,_Los_Angeles"
+  },
+  {
+   "seq": 8,
+   "slug": "hancock-park",
+   "name": "Hancock Park",
+   "kind": "stop",
+   "lat": 34.0636,
+   "lng": -118.3568,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hancock_Park"
+  },
+  {
+   "seq": 9,
+   "slug": "expo-park-usc-station",
+   "name": "Expo Park/USC station",
+   "kind": "stop",
+   "lat": 34.0182,
+   "lng": -118.2866,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Expo_Park/USC_station"
+  },
+  {
+   "seq": 10,
+   "slug": "greater-los-angeles",
+   "name": "Greater Los Angeles",
+   "kind": "stop",
+   "lat": 34,
+   "lng": -118.2,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Greater_Los_Angeles"
+  },
+  {
+   "seq": 11,
+   "slug": "grand-hope-park",
+   "name": "Grand Hope Park",
+   "kind": "stop",
+   "lat": 34.0445,
+   "lng": -118.2605,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Grand_Hope_Park"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

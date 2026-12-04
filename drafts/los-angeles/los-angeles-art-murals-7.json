@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-art-murals-7",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Art Murals drive 7",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 131,
+ "config": {
+  "job_id": "los-angeles-art-murals-7",
+  "metro_id": "los-angeles",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arthur_J._Will_Memorial_Fountain",
+   "https://en.wikipedia.org/wiki/Artisan%27s_Patio_Complex",
+   "https://en.wikipedia.org/wiki/Arts_District/6th_Street_station",
+   "https://en.wikipedia.org/wiki/Barnsdall_Art_Park",
+   "https://en.wikipedia.org/wiki/Bartlett_Building_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Beaux_Arts_Building",
+   "https://en.wikipedia.org/wiki/Caf%C3%A9_Montmartre",
+   "https://en.wikipedia.org/wiki/Camino_Nuevo_Charter_Academy",
+   "https://en.wikipedia.org/wiki/Carthay_Circle_Theatre",
+   "https://en.wikipedia.org/wiki/Carthay,_Los_Angeles"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "beaux-arts-building",
+   "name": "Beaux Arts Building",
+   "kind": "stop",
+   "lat": 34.0532,
+   "lng": -118.2736,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Beaux_Arts_Building"
+  },
+  {
+   "seq": 3,
+   "slug": "carthay-los-angeles",
+   "name": "Carthay, Los Angeles",
+   "kind": "stop",
+   "lat": 34.0553,
+   "lng": -118.3697,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Carthay,_Los_Angeles"
+  },
+  {
+   "seq": 4,
+   "slug": "carthay-circle-theatre",
+   "name": "Carthay Circle Theatre",
+   "kind": "stop",
+   "lat": 34.0608,
+   "lng": -118.368,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Carthay_Circle_Theatre"
+  },
+  {
+   "seq": 5,
+   "slug": "cafe-montmartre",
+   "name": "Café Montmartre",
+   "kind": "stop",
+   "lat": 34.10194444444445,
+   "lng": -118.3386111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Caf%C3%A9_Montmartre"
+  },
+  {
+   "seq": 6,
+   "slug": "artisan-s-patio-complex",
+   "name": "Artisan's Patio Complex",
+   "kind": "stop",
+   "lat": 34.108,
+   "lng": -118.292,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Artisan%27s_Patio_Complex"
+  },
+  {
+   "seq": 7,
+   "slug": "barnsdall-art-park",
+   "name": "Barnsdall Art Park",
+   "kind": "stop",
+   "lat": 34.100167,
+   "lng": -118.29414,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Barnsdall_Art_Park"
+  },
+  {
+   "seq": 8,
+   "slug": "camino-nuevo-charter-academy",
+   "name": "Camino Nuevo Charter Academy",
+   "kind": "stop",
+   "lat": 34.076464,
+   "lng": -118.285832,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Camino_Nuevo_Charter_Academy"
+  },
+  {
+   "seq": 9,
+   "slug": "arthur-j-will-memorial-fountain",
+   "name": "Arthur J. Will Memorial Fountain",
+   "kind": "stop",
+   "lat": 34.056527777777774,
+   "lng": -118.24716666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Arthur_J._Will_Memorial_Fountain"
+  },
+  {
+   "seq": 10,
+   "slug": "arts-district-6th-street-station",
+   "name": "Arts District/6th Street station",
+   "kind": "stop",
+   "lat": 34.036746,
+   "lng": -118.228637,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Arts_District/6th_Street_station"
+  },
+  {
+   "seq": 11,
+   "slug": "bartlett-building-los-angeles",
+   "name": "Bartlett Building",
+   "kind": "stop",
+   "lat": 34.0446,
+   "lng": -118.2517,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bartlett_Building_(Los_Angeles)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

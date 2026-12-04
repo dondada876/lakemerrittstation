@@ -1,0 +1,125 @@
+{
+ "id": "los-angeles-walk-art-murals-1",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Art Murals walk 1",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 112,
+ "config": {
+  "job_id": "los-angeles-walk-art-murals-1",
+  "metro_id": "los-angeles",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Museum_of_Contemporary_Art,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Aquarius_(sculpture)",
+   "https://en.wikipedia.org/wiki/ARCO_Center_for_Visual_Art",
+   "https://en.wikipedia.org/wiki/Chinese_American_Museum",
+   "https://en.wikipedia.org/wiki/Gallery_Row,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Japanese_American_National_Museum",
+   "https://en.wikipedia.org/wiki/Los_Angeles_Center_for_Digital_Art",
+   "https://en.wikipedia.org/wiki/Peace_on_Earth_(Lipchitz)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "los-angeles-center-for-digital-art",
+   "name": "Los Angeles Center for Digital Art",
+   "kind": "stop",
+   "lat": 34.0466829,
+   "lng": -118.2510593,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Center_for_Digital_Art"
+  },
+  {
+   "seq": 3,
+   "slug": "gallery-row-los-angeles",
+   "name": "Gallery Row, Los Angeles",
+   "kind": "stop",
+   "lat": 34.048161,
+   "lng": -118.247371,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Gallery_Row,_Los_Angeles"
+  },
+  {
+   "seq": 4,
+   "slug": "japanese-american-national-museum",
+   "name": "Japanese American National Museum",
+   "kind": "stop",
+   "lat": 34.049638888888886,
+   "lng": -118.23858333333334,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Japanese_American_National_Museum"
+  },
+  {
+   "seq": 5,
+   "slug": "chinese-american-museum",
+   "name": "Chinese American Museum",
+   "kind": "stop",
+   "lat": 34.055832,
+   "lng": -118.239103,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Chinese_American_Museum"
+  },
+  {
+   "seq": 6,
+   "slug": "peace-on-earth-lipchitz",
+   "name": "Peace on Earth",
+   "kind": "stop",
+   "lat": 34.05741666666666,
+   "lng": -118.24855555555555,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Peace_on_Earth_(Lipchitz)"
+  },
+  {
+   "seq": 7,
+   "slug": "museum-of-contemporary-art-los-angeles",
+   "name": "Museum of Contemporary Art, Los Angeles",
+   "kind": "stop",
+   "lat": 34.05333333333333,
+   "lng": -118.25083333333333,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_of_Contemporary_Art,_Los_Angeles"
+  },
+  {
+   "seq": 8,
+   "slug": "aquarius-sculpture",
+   "name": "Aquarius",
+   "kind": "stop",
+   "lat": 34.053444444444445,
+   "lng": -118.25663888888889,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Aquarius_(sculpture)"
+  },
+  {
+   "seq": 9,
+   "slug": "arco-center-for-visual-art",
+   "name": "ARCO Center for Visual Art",
+   "kind": "stop",
+   "lat": 34.05138888888889,
+   "lng": -118.25694444444444,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/ARCO_Center_for_Visual_Art"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  }
+ ]
+}

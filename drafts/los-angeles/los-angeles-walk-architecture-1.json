@@ -1,0 +1,125 @@
+{
+ "id": "los-angeles-walk-architecture-1",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Architecture walk 1",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 94,
+ "config": {
+  "job_id": "los-angeles-walk-architecture-1",
+  "metro_id": "los-angeles",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eastern_Columbia_Building",
+   "https://en.wikipedia.org/wiki/Arcade_Theatre",
+   "https://en.wikipedia.org/wiki/Globe_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Bumiller_Building",
+   "https://en.wikipedia.org/wiki/California_State_Building_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/California_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Foreman_%26_Clark_Building",
+   "https://en.wikipedia.org/wiki/Hall_of_Justice_(Los_Angeles)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "foreman-clark-building",
+   "name": "Foreman & Clark Building",
+   "kind": "stop",
+   "lat": 34.0458,
+   "lng": -118.2549,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Foreman_%26_Clark_Building"
+  },
+  {
+   "seq": 3,
+   "slug": "globe-theatre-los-angeles",
+   "name": "Globe Theatre",
+   "kind": "stop",
+   "lat": 34.044,
+   "lng": -118.254,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Globe_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 4,
+   "slug": "eastern-columbia-building",
+   "name": "Eastern Columbia Building",
+   "kind": "stop",
+   "lat": 34.0428,
+   "lng": -118.2555,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Eastern_Columbia_Building"
+  },
+  {
+   "seq": 5,
+   "slug": "california-theatre-los-angeles",
+   "name": "California Theatre",
+   "kind": "stop",
+   "lat": 34.0423,
+   "lng": -118.2534,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/California_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 6,
+   "slug": "arcade-theatre",
+   "name": "Arcade Theatre",
+   "kind": "stop",
+   "lat": 34.04737,
+   "lng": -118.2506,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Arcade_Theatre"
+  },
+  {
+   "seq": 7,
+   "slug": "bumiller-building",
+   "name": "Bumiller Building",
+   "kind": "stop",
+   "lat": 34.04863,
+   "lng": -118.24994,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Bumiller_Building"
+  },
+  {
+   "seq": 8,
+   "slug": "california-state-building-los-angeles",
+   "name": "California State Building",
+   "kind": "stop",
+   "lat": 34.053416,
+   "lng": -118.244512,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/California_State_Building_(Los_Angeles)"
+  },
+  {
+   "seq": 9,
+   "slug": "hall-of-justice-los-angeles",
+   "name": "Hall of Justice",
+   "kind": "stop",
+   "lat": 34.056,
+   "lng": -118.243,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Hall_of_Justice_(Los_Angeles)"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  }
+ ]
+}

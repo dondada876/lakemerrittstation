@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-neighborhoods-5",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Neighborhoods drive 5",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 155,
+ "config": {
+  "job_id": "los-angeles-neighborhoods-5",
+  "metro_id": "los-angeles",
+  "theme": "neighborhoods",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/North_University_Park_Historic_District",
+   "https://en.wikipedia.org/wiki/Reynier_Village,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/SM_Entertainment_Square",
+   "https://en.wikipedia.org/wiki/Spaulding_Square,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Twentieth_Street_Historic_District",
+   "https://en.wikipedia.org/wiki/Vermont_Square_Branch_Library",
+   "https://en.wikipedia.org/wiki/Victor_Heights,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Village_Green,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Virgil_Village,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/West_Adams_Heights,_Los_Angeles"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "victor-heights-los-angeles",
+   "name": "Victor Heights, Los Angeles",
+   "kind": "stop",
+   "lat": 34.069143,
+   "lng": -118.246456,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Victor_Heights,_Los_Angeles"
+  },
+  {
+   "seq": 3,
+   "slug": "virgil-village-los-angeles",
+   "name": "Virgil Village, Los Angeles",
+   "kind": "stop",
+   "lat": 34.0868902,
+   "lng": -118.2878768,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Virgil_Village,_Los_Angeles"
+  },
+  {
+   "seq": 4,
+   "slug": "spaulding-square-los-angeles",
+   "name": "Spaulding Square, Los Angeles",
+   "kind": "stop",
+   "lat": 34.096128,
+   "lng": -118.357245,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Spaulding_Square,_Los_Angeles"
+  },
+  {
+   "seq": 5,
+   "slug": "reynier-village-los-angeles",
+   "name": "Reynier Village, Los Angeles",
+   "kind": "stop",
+   "lat": 34.0400406,
+   "lng": -118.3847449,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Reynier_Village,_Los_Angeles"
+  },
+  {
+   "seq": 6,
+   "slug": "village-green-los-angeles",
+   "name": "Village Green, Los Angeles",
+   "kind": "stop",
+   "lat": 34.01972222222222,
+   "lng": -118.36083333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Village_Green,_Los_Angeles"
+  },
+  {
+   "seq": 7,
+   "slug": "vermont-square-branch-library",
+   "name": "Vermont Square Branch Library",
+   "kind": "stop",
+   "lat": 33.999722222222225,
+   "lng": -118.295,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Vermont_Square_Branch_Library"
+  },
+  {
+   "seq": 8,
+   "slug": "north-university-park-historic-district",
+   "name": "North University Park Historic District",
+   "kind": "stop",
+   "lat": 34.030277777777776,
+   "lng": -118.28444444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/North_University_Park_Historic_District"
+  },
+  {
+   "seq": 9,
+   "slug": "twentieth-street-historic-district",
+   "name": "Twentieth Street Historic District",
+   "kind": "stop",
+   "lat": 34.03583333333333,
+   "lng": -118.27888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Twentieth_Street_Historic_District"
+  },
+  {
+   "seq": 10,
+   "slug": "west-adams-heights-los-angeles",
+   "name": "West Adams Heights, Los Angeles",
+   "kind": "stop",
+   "lat": 34.0394,
+   "lng": -118.3058,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/West_Adams_Heights,_Los_Angeles"
+  },
+  {
+   "seq": 11,
+   "slug": "sm-entertainment-square",
+   "name": "SM Entertainment Square",
+   "kind": "stop",
+   "lat": 34.0635,
+   "lng": -118.3078,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/SM_Entertainment_Square"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

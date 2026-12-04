@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-architecture-7",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Architecture drive 7",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 179,
+ "config": {
+  "job_id": "los-angeles-architecture-7",
+  "metro_id": "los-angeles",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olympic_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Beverly_Hills_Little_Theatre_for_Professionals",
+   "https://en.wikipedia.org/wiki/Four_Star_Theater",
+   "https://en.wikipedia.org/wiki/Fox_Uptown_Theatre",
+   "https://en.wikipedia.org/wiki/General_Petroleum_Building",
+   "https://en.wikipedia.org/wiki/Golden_Gate_Theater",
+   "https://en.wikipedia.org/wiki/Golden_State_Mutual_Life_Insurance_Building_(1928)",
+   "https://en.wikipedia.org/wiki/Golden_State_Mutual_Life_Insurance_Building_(1949)",
+   "https://en.wikipedia.org/wiki/Grauman%27s_Egyptian_Theatre",
+   "https://en.wikipedia.org/wiki/Highland_Theatre"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "general-petroleum-building",
+   "name": "General Petroleum Building",
+   "kind": "stop",
+   "lat": 34.04944444444444,
+   "lng": -118.25777777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/General_Petroleum_Building"
+  },
+  {
+   "seq": 3,
+   "slug": "olympic-theatre-los-angeles",
+   "name": "Olympic Theatre",
+   "kind": "stop",
+   "lat": 34.0445,
+   "lng": -118.255,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Olympic_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 4,
+   "slug": "golden-state-mutual-life-insurance-building-1928",
+   "name": "Golden State Mutual Life Insurance Building",
+   "kind": "stop",
+   "lat": 34.006388888888885,
+   "lng": -118.25583333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Golden_State_Mutual_Life_Insurance_Building_(1928)"
+  },
+  {
+   "seq": 5,
+   "slug": "golden-state-mutual-life-insurance-building-1949",
+   "name": "Golden State Mutual Life Insurance Building",
+   "kind": "stop",
+   "lat": 34.032989,
+   "lng": -118.308798,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Golden_State_Mutual_Life_Insurance_Building_(1949)"
+  },
+  {
+   "seq": 6,
+   "slug": "fox-uptown-theatre",
+   "name": "Fox Uptown Theatre",
+   "kind": "stop",
+   "lat": 34.0524,
+   "lng": -118.3091,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fox_Uptown_Theatre"
+  },
+  {
+   "seq": 7,
+   "slug": "four-star-theater",
+   "name": "Four Star Theater",
+   "kind": "stop",
+   "lat": 34.062,
+   "lng": -118.3412,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Four_Star_Theater"
+  },
+  {
+   "seq": 8,
+   "slug": "grauman-s-egyptian-theatre",
+   "name": "Grauman's Egyptian Theatre",
+   "kind": "stop",
+   "lat": 34.100833333333334,
+   "lng": -118.33638888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Grauman%27s_Egyptian_Theatre"
+  },
+  {
+   "seq": 9,
+   "slug": "beverly-hills-little-theatre-for-professionals",
+   "name": "Beverly Hills Little Theatre for Professionals",
+   "kind": "stop",
+   "lat": 34.1002,
+   "lng": -118.3266,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Beverly_Hills_Little_Theatre_for_Professionals"
+  },
+  {
+   "seq": 10,
+   "slug": "highland-theatre",
+   "name": "Highland Theatre",
+   "kind": "stop",
+   "lat": 34.1091,
+   "lng": -118.1937,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Highland_Theatre"
+  },
+  {
+   "seq": 11,
+   "slug": "golden-gate-theater",
+   "name": "Golden Gate Theater",
+   "kind": "stop",
+   "lat": 34.02013888888889,
+   "lng": -118.15786111111112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Golden_Gate_Theater"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

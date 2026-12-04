@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-architecture-2",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Architecture drive 2",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 159,
+ "config": {
+  "job_id": "los-angeles-architecture-2",
+  "metro_id": "los-angeles",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tower_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Hallmark_Building_(Hollywood,_California)",
+   "https://en.wikipedia.org/wiki/Saban_Building",
+   "https://en.wikipedia.org/wiki/Wilshire_Tower",
+   "https://en.wikipedia.org/wiki/28th_Street_YMCA",
+   "https://en.wikipedia.org/wiki/Academy_Theatre_(Inglewood,_California)",
+   "https://en.wikipedia.org/wiki/California_State_Building_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Carthay_Circle_Theatre",
+   "https://en.wikipedia.org/wiki/Getty_Building_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Grauman%27s_Chinese_Theatre"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "california-state-building-los-angeles",
+   "name": "California State Building",
+   "kind": "stop",
+   "lat": 34.053416,
+   "lng": -118.244512,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/California_State_Building_(Los_Angeles)"
+  },
+  {
+   "seq": 3,
+   "slug": "hallmark-building-hollywood-california",
+   "name": "Hallmark Building",
+   "kind": "stop",
+   "lat": 34.1015,
+   "lng": -118.3276,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hallmark_Building_(Hollywood,_California)"
+  },
+  {
+   "seq": 4,
+   "slug": "grauman-s-chinese-theatre",
+   "name": "Grauman's Chinese Theatre",
+   "kind": "stop",
+   "lat": 34.10194444444445,
+   "lng": -118.34097222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Grauman%27s_Chinese_Theatre"
+  },
+  {
+   "seq": 5,
+   "slug": "carthay-circle-theatre",
+   "name": "Carthay Circle Theatre",
+   "kind": "stop",
+   "lat": 34.0608,
+   "lng": -118.368,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Carthay_Circle_Theatre"
+  },
+  {
+   "seq": 6,
+   "slug": "saban-building",
+   "name": "Saban Building",
+   "kind": "stop",
+   "lat": 34.0633,
+   "lng": -118.361,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Saban_Building"
+  },
+  {
+   "seq": 7,
+   "slug": "wilshire-tower",
+   "name": "Wilshire Tower",
+   "kind": "stop",
+   "lat": 34.0621,
+   "lng": -118.3489,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Wilshire_Tower"
+  },
+  {
+   "seq": 8,
+   "slug": "getty-building-los-angeles",
+   "name": "Getty Building",
+   "kind": "stop",
+   "lat": 34.06135,
+   "lng": -118.309423,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Getty_Building_(Los_Angeles)"
+  },
+  {
+   "seq": 9,
+   "slug": "academy-theatre-inglewood-california",
+   "name": "Academy Theatre",
+   "kind": "stop",
+   "lat": 33.961,
+   "lng": -118.327,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Academy_Theatre_(Inglewood,_California)"
+  },
+  {
+   "seq": 10,
+   "slug": "28th-street-ymca",
+   "name": "28th Street YMCA",
+   "kind": "stop",
+   "lat": 34.01694444444444,
+   "lng": -118.25722222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/28th_Street_YMCA"
+  },
+  {
+   "seq": 11,
+   "slug": "tower-theatre-los-angeles",
+   "name": "Tower Theatre",
+   "kind": "stop",
+   "lat": 34.043375,
+   "lng": -118.254444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Tower_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

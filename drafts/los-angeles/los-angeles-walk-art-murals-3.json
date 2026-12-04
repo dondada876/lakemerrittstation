@@ -1,0 +1,125 @@
+{
+ "id": "los-angeles-walk-art-murals-3",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Art Murals walk 3",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 115,
+ "config": {
+  "job_id": "los-angeles-walk-art-murals-3",
+  "metro_id": "los-angeles",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Double_Ascension",
+   "https://en.wikipedia.org/wiki/Fine_Arts_Building_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Grand_Avenue_Arts/Bunker_Hill_station",
+   "https://en.wikipedia.org/wiki/Little_Tokyo/Arts_District_station",
+   "https://en.wikipedia.org/wiki/Los_Angeles_County_Department_of_Health_Services",
+   "https://en.wikipedia.org/wiki/Los_Angeles_Department_of_Water_and_Power",
+   "https://en.wikipedia.org/wiki/Los_Angeles_Mall",
+   "https://en.wikipedia.org/wiki/Los_Angeles_Police_Department_Memorial_for_Fallen_Officers"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "los-angeles-police-department-memorial-for-fallen-officers",
+   "name": "Los Angeles Police Department Memorial for Fallen Officers",
+   "kind": "stop",
+   "lat": 34.051588,
+   "lng": -118.244306,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Police_Department_Memorial_for_Fallen_Officers"
+  },
+  {
+   "seq": 3,
+   "slug": "little-tokyo-arts-district-station",
+   "name": "Little Tokyo/Arts District station",
+   "kind": "stop",
+   "lat": 34.0487,
+   "lng": -118.2387,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Little_Tokyo/Arts_District_station"
+  },
+  {
+   "seq": 4,
+   "slug": "los-angeles-mall",
+   "name": "Los Angeles Mall",
+   "kind": "stop",
+   "lat": 34.0544,
+   "lng": -118.2408,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Mall"
+  },
+  {
+   "seq": 5,
+   "slug": "los-angeles-county-department-of-health-services",
+   "name": "Los Angeles County Department of Health Services",
+   "kind": "stop",
+   "lat": 34.0599,
+   "lng": -118.25,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_County_Department_of_Health_Services"
+  },
+  {
+   "seq": 6,
+   "slug": "los-angeles-department-of-water-and-power",
+   "name": "Los Angeles Department of Water and Power",
+   "kind": "stop",
+   "lat": 34.058,
+   "lng": -118.2495,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Department_of_Water_and_Power"
+  },
+  {
+   "seq": 7,
+   "slug": "grand-avenue-arts-bunker-hill-station",
+   "name": "Grand Avenue Arts/Bunker Hill station",
+   "kind": "stop",
+   "lat": 34.054997,
+   "lng": -118.251996,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Grand_Avenue_Arts/Bunker_Hill_station"
+  },
+  {
+   "seq": 8,
+   "slug": "double-ascension",
+   "name": "Double Ascension",
+   "kind": "stop",
+   "lat": 34.051086,
+   "lng": -118.257132,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Double_Ascension"
+  },
+  {
+   "seq": 9,
+   "slug": "fine-arts-building-los-angeles",
+   "name": "Fine Arts Building",
+   "kind": "stop",
+   "lat": 34.0492,
+   "lng": -118.259,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Fine_Arts_Building_(Los_Angeles)"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  }
+ ]
+}

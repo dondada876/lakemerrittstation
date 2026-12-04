@@ -1,0 +1,125 @@
+{
+ "id": "los-angeles-walk-art-murals-5",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Art Murals walk 5",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 124,
+ "config": {
+  "job_id": "los-angeles-walk-art-murals-5",
+  "metro_id": "los-angeles",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/2Cal",
+   "https://en.wikipedia.org/wiki/Edward_R._Roybal_Federal_Building_and_United_States_Courthouse",
+   "https://en.wikipedia.org/wiki/Homage_to_Cabrillo:_Venetian_Quadrant",
+   "https://en.wikipedia.org/wiki/Los_Angeles_Board_of_Trade_Building",
+   "https://en.wikipedia.org/wiki/Mojo_(Moeller)",
+   "https://en.wikipedia.org/wiki/Night_Sail",
+   "https://en.wikipedia.org/wiki/Old_Plaza_Firehouse",
+   "https://en.wikipedia.org/wiki/The_Broad"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "mojo-moeller",
+   "name": "Mojo",
+   "kind": "stop",
+   "lat": 34.04666,
+   "lng": -118.25186,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Mojo_(Moeller)"
+  },
+  {
+   "seq": 3,
+   "slug": "los-angeles-board-of-trade-building",
+   "name": "Los Angeles Board of Trade Building",
+   "kind": "stop",
+   "lat": 34.04416666666666,
+   "lng": -118.25138888888888,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Board_of_Trade_Building"
+  },
+  {
+   "seq": 4,
+   "slug": "homage-to-cabrillo-venetian-quadrant",
+   "name": "Homage to Cabrillo: Venetian Quadrant",
+   "kind": "stop",
+   "lat": 34.046416666666666,
+   "lng": -118.26233333333333,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Homage_to_Cabrillo:_Venetian_Quadrant"
+  },
+  {
+   "seq": 5,
+   "slug": "2cal",
+   "name": "2Cal",
+   "kind": "stop",
+   "lat": 34.051389,
+   "lng": -118.251389,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/2Cal"
+  },
+  {
+   "seq": 6,
+   "slug": "night-sail",
+   "name": "Night Sail",
+   "kind": "stop",
+   "lat": 34.052499999999995,
+   "lng": -118.2526388888889,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Night_Sail"
+  },
+  {
+   "seq": 7,
+   "slug": "the-broad",
+   "name": "The Broad",
+   "kind": "stop",
+   "lat": 34.0544,
+   "lng": -118.2506,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/The_Broad"
+  },
+  {
+   "seq": 8,
+   "slug": "old-plaza-firehouse",
+   "name": "Old Plaza Firehouse",
+   "kind": "stop",
+   "lat": 34.05601388,
+   "lng": -118.2388083,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Old_Plaza_Firehouse"
+  },
+  {
+   "seq": 9,
+   "slug": "edward-r-roybal-federal-building-and-united-states-courthous",
+   "name": "Edward R. Roybal Federal Building and United States Courthouse",
+   "kind": "stop",
+   "lat": 34.05332222222222,
+   "lng": -118.23918611111111,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Edward_R._Roybal_Federal_Building_and_United_States_Courthouse"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  }
+ ]
+}

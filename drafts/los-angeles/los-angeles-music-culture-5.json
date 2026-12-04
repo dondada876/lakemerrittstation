@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-music-culture-5",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Music Culture drive 5",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 147,
+ "config": {
+  "job_id": "los-angeles-music-culture-5",
+  "metro_id": "los-angeles",
+  "theme": "music-culture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belasco_Theater_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Hollywood_Athletic_Club",
+   "https://en.wikipedia.org/wiki/Kinema_Theatre",
+   "https://en.wikipedia.org/wiki/Ritz_Theatre_(Los_Angeles,_California)",
+   "https://en.wikipedia.org/wiki/Starwood_(nightclub)",
+   "https://en.wikipedia.org/wiki/Tivoli_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Vine_Theatre",
+   "https://en.wikipedia.org/wiki/Vision_Theatre",
+   "https://en.wikipedia.org/wiki/Westlake_Theatre",
+   "https://en.wikipedia.org/wiki/Zebulon_Cafe_Concert"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "kinema-theatre",
+   "name": "Kinema Theatre",
+   "kind": "stop",
+   "lat": 34.0477,
+   "lng": -118.2561,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kinema_Theatre"
+  },
+  {
+   "seq": 3,
+   "slug": "belasco-theater-los-angeles",
+   "name": "Belasco Theater",
+   "kind": "stop",
+   "lat": 34.040381674522344,
+   "lng": -118.25942569093657,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Belasco_Theater_(Los_Angeles)"
+  },
+  {
+   "seq": 4,
+   "slug": "tivoli-theatre-los-angeles",
+   "name": "Tivoli Theatre",
+   "kind": "stop",
+   "lat": 34.0077,
+   "lng": -118.2565,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Tivoli_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 5,
+   "slug": "vision-theatre",
+   "name": "Vision Theatre",
+   "kind": "stop",
+   "lat": 34.0044,
+   "lng": -118.3301,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Vision_Theatre"
+  },
+  {
+   "seq": 6,
+   "slug": "ritz-theatre-los-angeles-california",
+   "name": "Ritz Theatre",
+   "kind": "stop",
+   "lat": 34.0622,
+   "lng": -118.3437,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ritz_Theatre_(Los_Angeles,_California)"
+  },
+  {
+   "seq": 7,
+   "slug": "starwood-nightclub",
+   "name": "Starwood",
+   "kind": "stop",
+   "lat": 34.091028,
+   "lng": -118.366643,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Starwood_(nightclub)"
+  },
+  {
+   "seq": 8,
+   "slug": "hollywood-athletic-club",
+   "name": "Hollywood Athletic Club",
+   "kind": "stop",
+   "lat": 34.098157,
+   "lng": -118.331961,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hollywood_Athletic_Club"
+  },
+  {
+   "seq": 9,
+   "slug": "vine-theatre",
+   "name": "Vine Theatre",
+   "kind": "stop",
+   "lat": 34.102,
+   "lng": -118.327,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Vine_Theatre"
+  },
+  {
+   "seq": 10,
+   "slug": "zebulon-cafe-concert",
+   "name": "Zebulon Cafe Concert",
+   "kind": "stop",
+   "lat": 34.10727777777778,
+   "lng": -118.25472222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Zebulon_Cafe_Concert"
+  },
+  {
+   "seq": 11,
+   "slug": "westlake-theatre",
+   "name": "Westlake Theatre",
+   "kind": "stop",
+   "lat": 34.05833611111111,
+   "lng": -118.27536666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Westlake_Theatre"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

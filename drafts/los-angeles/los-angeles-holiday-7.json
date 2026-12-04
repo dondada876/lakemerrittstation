@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-holiday-7",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Holiday drive 7",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 115,
+ "config": {
+  "job_id": "los-angeles-holiday-7",
+  "metro_id": "los-angeles",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Earl_Carroll_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Hollywood_Pacific_Theatre",
+   "https://en.wikipedia.org/wiki/Kinema_Theatre",
+   "https://en.wikipedia.org/wiki/Original_Farmers_Market",
+   "https://en.wikipedia.org/wiki/Palomar_Ballroom",
+   "https://en.wikipedia.org/wiki/Park_Plaza_Hotel_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Peacock_Theater",
+   "https://en.wikipedia.org/wiki/Pellissier_Building_and_Wiltern_Theatre",
+   "https://en.wikipedia.org/wiki/Plaza_Substation",
+   "https://en.wikipedia.org/wiki/Regency_Plaza_Suites"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "kinema-theatre",
+   "name": "Kinema Theatre",
+   "kind": "stop",
+   "lat": 34.0477,
+   "lng": -118.2561,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kinema_Theatre"
+  },
+  {
+   "seq": 3,
+   "slug": "peacock-theater",
+   "name": "Peacock Theater",
+   "kind": "stop",
+   "lat": 34.0444,
+   "lng": -118.2675,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Peacock_Theater"
+  },
+  {
+   "seq": 4,
+   "slug": "pellissier-building-and-wiltern-theatre",
+   "name": "Pellissier Building and Wiltern Theatre",
+   "kind": "stop",
+   "lat": 34.0611,
+   "lng": -118.3078,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pellissier_Building_and_Wiltern_Theatre"
+  },
+  {
+   "seq": 5,
+   "slug": "original-farmers-market",
+   "name": "Original Farmers Market",
+   "kind": "stop",
+   "lat": 34.072500000000005,
+   "lng": -118.36027777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Original_Farmers_Market"
+  },
+  {
+   "seq": 6,
+   "slug": "regency-plaza-suites",
+   "name": "Regency Plaza Suites",
+   "kind": "stop",
+   "lat": 34.101,
+   "lng": -118.363,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Regency_Plaza_Suites"
+  },
+  {
+   "seq": 7,
+   "slug": "hollywood-pacific-theatre",
+   "name": "Hollywood Pacific Theatre",
+   "kind": "stop",
+   "lat": 34.102,
+   "lng": -118.3306,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hollywood_Pacific_Theatre"
+  },
+  {
+   "seq": 8,
+   "slug": "earl-carroll-theatre-los-angeles",
+   "name": "Earl Carroll Theatre",
+   "kind": "stop",
+   "lat": 34.097851,
+   "lng": -118.325321,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Earl_Carroll_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 9,
+   "slug": "palomar-ballroom",
+   "name": "Palomar Ballroom",
+   "kind": "stop",
+   "lat": 34.069756,
+   "lng": -118.291694,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Palomar_Ballroom"
+  },
+  {
+   "seq": 10,
+   "slug": "park-plaza-hotel-los-angeles",
+   "name": "Park Plaza Hotel",
+   "kind": "stop",
+   "lat": 34.06083333333333,
+   "lng": -118.27916666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Park_Plaza_Hotel_(Los_Angeles)"
+  },
+  {
+   "seq": 11,
+   "slug": "plaza-substation",
+   "name": "Plaza Substation",
+   "kind": "stop",
+   "lat": 34.05708333333333,
+   "lng": -118.23805555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Plaza_Substation"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

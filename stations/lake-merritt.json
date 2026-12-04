@@ -181,5 +181,9 @@
     "why": "Highest public-facing view of the lake"
    }
   ]
- }
+ },
+ "supports": [
+  "fire-recovery",
+  "lms-community"
+ ]
 }

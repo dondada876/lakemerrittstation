@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-scenic-19",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Scenic drive 19",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 154,
+ "config": {
+  "job_id": "los-angeles-scenic-19",
+  "metro_id": "los-angeles",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Desilu",
+   "https://en.wikipedia.org/wiki/Dodger_Stadium",
+   "https://en.wikipedia.org/wiki/Echoplex_(venue)",
+   "https://en.wikipedia.org/wiki/El_Pino_(The_Pine_Tree)",
+   "https://en.wikipedia.org/wiki/Ennis_House",
+   "https://en.wikipedia.org/wiki/Episcopal_Diocese_of_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Felipe_de_Neve_Branch_Library",
+   "https://en.wikipedia.org/wiki/Geveronga",
+   "https://en.wikipedia.org/wiki/Gilmore_Field",
+   "https://en.wikipedia.org/wiki/Granada_Shoppes_and_Studios"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "echoplex-venue",
+   "name": "Echoplex",
+   "kind": "stop",
+   "lat": 34.0775,
+   "lng": -118.26027777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Echoplex_(venue)"
+  },
+  {
+   "seq": 3,
+   "slug": "felipe-de-neve-branch-library",
+   "name": "Felipe de Neve Branch Library",
+   "kind": "stop",
+   "lat": 34.062777777777775,
+   "lng": -118.27055555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Felipe_de_Neve_Branch_Library"
+  },
+  {
+   "seq": 4,
+   "slug": "granada-shoppes-and-studios",
+   "name": "Granada Shoppes and Studios",
+   "kind": "stop",
+   "lat": 34.06055555555555,
+   "lng": -118.2825,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Granada_Shoppes_and_Studios"
+  },
+  {
+   "seq": 5,
+   "slug": "geveronga",
+   "name": "Geveronga",
+   "kind": "stop",
+   "lat": 34.036,
+   "lng": -118.286,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Geveronga"
+  },
+  {
+   "seq": 6,
+   "slug": "gilmore-field",
+   "name": "Gilmore Field",
+   "kind": "stop",
+   "lat": 34.07416666666667,
+   "lng": -118.35777777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Gilmore_Field"
+  },
+  {
+   "seq": 7,
+   "slug": "desilu",
+   "name": "Desilu",
+   "kind": "stop",
+   "lat": 34.089777,
+   "lng": -118.334722,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Desilu"
+  },
+  {
+   "seq": 8,
+   "slug": "ennis-house",
+   "name": "Ennis House",
+   "kind": "stop",
+   "lat": 34.1161,
+   "lng": -118.2928,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ennis_House"
+  },
+  {
+   "seq": 9,
+   "slug": "episcopal-diocese-of-los-angeles",
+   "name": "Episcopal Diocese of Los Angeles",
+   "kind": "stop",
+   "lat": 34.119444,
+   "lng": -118.260456,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Episcopal_Diocese_of_Los_Angeles"
+  },
+  {
+   "seq": 10,
+   "slug": "dodger-stadium",
+   "name": "Dodger Stadium",
+   "kind": "stop",
+   "lat": 34.07361111111111,
+   "lng": -118.24,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Dodger_Stadium"
+  },
+  {
+   "seq": 11,
+   "slug": "el-pino-the-pine-tree",
+   "name": "El Pino",
+   "kind": "stop",
+   "lat": 34.0432,
+   "lng": -118.1924,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/El_Pino_(The_Pine_Tree)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

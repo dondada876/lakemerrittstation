@@ -1,0 +1,125 @@
+{
+ "id": "los-angeles-walk-food-local-6",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Food Local walk 6",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 82,
+ "config": {
+  "job_id": "los-angeles-walk-food-local-6",
+  "metro_id": "los-angeles",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Banks_%26_Huntley_Building",
+   "https://en.wikipedia.org/wiki/Broadway-Spring_Arcade",
+   "https://en.wikipedia.org/wiki/California_State_Building_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/California_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Chapman_Building",
+   "https://en.wikipedia.org/wiki/Clifton%27s_Cafeteria",
+   "https://en.wikipedia.org/wiki/Cole%27s_Pacific_Electric_Buffet",
+   "https://en.wikipedia.org/wiki/Continental_Building"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "clifton-s-cafeteria",
+   "name": "Clifton's Cafeteria",
+   "kind": "stop",
+   "lat": 34.045319,
+   "lng": -118.252943,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Clifton%27s_Cafeteria"
+  },
+  {
+   "seq": 3,
+   "slug": "chapman-building",
+   "name": "Chapman Building",
+   "kind": "stop",
+   "lat": 34.0438,
+   "lng": -118.2545,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Chapman_Building"
+  },
+  {
+   "seq": 4,
+   "slug": "california-theatre-los-angeles",
+   "name": "California Theatre",
+   "kind": "stop",
+   "lat": 34.0423,
+   "lng": -118.2534,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/California_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 5,
+   "slug": "banks-huntley-building",
+   "name": "Banks & Huntley Building",
+   "kind": "stop",
+   "lat": 34.04517,
+   "lng": -118.25115,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Banks_%26_Huntley_Building"
+  },
+  {
+   "seq": 6,
+   "slug": "cole-s-pacific-electric-buffet",
+   "name": "Cole's Pacific Electric Buffet",
+   "kind": "stop",
+   "lat": 34.04478,
+   "lng": -118.24943,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Cole%27s_Pacific_Electric_Buffet"
+  },
+  {
+   "seq": 7,
+   "slug": "broadway-spring-arcade",
+   "name": "Broadway-Spring Arcade",
+   "kind": "stop",
+   "lat": 34.0466,
+   "lng": -118.2507,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Broadway-Spring_Arcade"
+  },
+  {
+   "seq": 8,
+   "slug": "continental-building",
+   "name": "Continental Building",
+   "kind": "stop",
+   "lat": 34.0486,
+   "lng": -118.2482,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Continental_Building"
+  },
+  {
+   "seq": 9,
+   "slug": "california-state-building-los-angeles",
+   "name": "California State Building",
+   "kind": "stop",
+   "lat": 34.053416,
+   "lng": -118.244512,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/California_State_Building_(Los_Angeles)"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  }
+ ]
+}

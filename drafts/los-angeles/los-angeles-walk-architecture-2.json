@@ -1,0 +1,125 @@
+{
+ "id": "los-angeles-walk-architecture-2",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Architecture walk 2",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 99,
+ "config": {
+  "job_id": "los-angeles-walk-architecture-2",
+  "metro_id": "los-angeles",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tower_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Roxie_Theatre",
+   "https://en.wikipedia.org/wiki/Garfield_Building_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Los_Angeles_County_Hall_of_Records",
+   "https://en.wikipedia.org/wiki/Merced_Theatre_(Los_Angeles,_California)",
+   "https://en.wikipedia.org/wiki/Million_Dollar_Theatre",
+   "https://en.wikipedia.org/wiki/Pacific_Electric_Building",
+   "https://en.wikipedia.org/wiki/Palace_Theater_(Los_Angeles)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "roxie-theatre",
+   "name": "Roxie Theatre",
+   "kind": "stop",
+   "lat": 34.0476,
+   "lng": -118.2509,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Roxie_Theatre"
+  },
+  {
+   "seq": 3,
+   "slug": "palace-theater-los-angeles",
+   "name": "Palace Theater",
+   "kind": "stop",
+   "lat": 34.046,
+   "lng": -118.253,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Palace_Theater_(Los_Angeles)"
+  },
+  {
+   "seq": 4,
+   "slug": "garfield-building-los-angeles",
+   "name": "Garfield Building",
+   "kind": "stop",
+   "lat": 34.04481221,
+   "lng": -118.25598836,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Garfield_Building_(Los_Angeles)"
+  },
+  {
+   "seq": 5,
+   "slug": "tower-theatre-los-angeles",
+   "name": "Tower Theatre",
+   "kind": "stop",
+   "lat": 34.043375,
+   "lng": -118.254444,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Tower_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 6,
+   "slug": "pacific-electric-building",
+   "name": "Pacific Electric Building",
+   "kind": "stop",
+   "lat": 34.04495,
+   "lng": -118.2499,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Pacific_Electric_Building"
+  },
+  {
+   "seq": 7,
+   "slug": "merced-theatre-los-angeles-california",
+   "name": "Merced Theatre",
+   "kind": "stop",
+   "lat": 34.0561138888889,
+   "lng": -118.239761111111,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Merced_Theatre_(Los_Angeles,_California)"
+  },
+  {
+   "seq": 8,
+   "slug": "los-angeles-county-hall-of-records",
+   "name": "Los Angeles County Hall of Records",
+   "kind": "stop",
+   "lat": 34.0558,
+   "lng": -118.2443,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_County_Hall_of_Records"
+  },
+  {
+   "seq": 9,
+   "slug": "million-dollar-theatre",
+   "name": "Million Dollar Theatre",
+   "kind": "stop",
+   "lat": 34.050827777777776,
+   "lng": -118.24813611111111,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Million_Dollar_Theatre"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  }
+ ]
+}

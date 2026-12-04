@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-scenic-16",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Scenic drive 16",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 218,
+ "config": {
+  "job_id": "los-angeles-scenic-16",
+  "metro_id": "los-angeles",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Victoria_Park,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Vincent_Lugo_Park",
+   "https://en.wikipedia.org/wiki/Warner_Huntington_Park",
+   "https://en.wikipedia.org/wiki/West_Park_Terrace,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Westlake_Recording_Studios",
+   "https://en.wikipedia.org/wiki/Westlake,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Willowbrook/Rosa_Parks_station",
+   "https://en.wikipedia.org/wiki/Wilshire_Park,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Yeshiva_Ohr_Elchonon_Chabad_West_Coast_Talmudical_Seminary",
+   "https://en.wikipedia.org/wiki/1100_Wilshire"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "1100-wilshire",
+   "name": "1100 Wilshire",
+   "kind": "stop",
+   "lat": 34.0522,
+   "lng": -118.2638,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1100_Wilshire"
+  },
+  {
+   "seq": 3,
+   "slug": "westlake-los-angeles",
+   "name": "Westlake, Los Angeles",
+   "kind": "stop",
+   "lat": 34.0536044,
+   "lng": -118.2798855,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Westlake,_Los_Angeles"
+  },
+  {
+   "seq": 4,
+   "slug": "wilshire-park-los-angeles",
+   "name": "Wilshire Park, Los Angeles",
+   "kind": "stop",
+   "lat": 34.0613,
+   "lng": -118.3218,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Wilshire_Park,_Los_Angeles"
+  },
+  {
+   "seq": 5,
+   "slug": "westlake-recording-studios",
+   "name": "Westlake Recording Studios",
+   "kind": "stop",
+   "lat": 34.09095,
+   "lng": -118.348461,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Westlake_Recording_Studios"
+  },
+  {
+   "seq": 6,
+   "slug": "yeshiva-ohr-elchonon-chabad-west-coast-talmudical-seminary",
+   "name": "Yeshiva Ohr Elchonon Chabad West Coast Talmudical Seminary",
+   "kind": "stop",
+   "lat": 34.085442,
+   "lng": -118.346571,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Yeshiva_Ohr_Elchonon_Chabad_West_Coast_Talmudical_Seminary"
+  },
+  {
+   "seq": 7,
+   "slug": "victoria-park-los-angeles",
+   "name": "Victoria Park, Los Angeles",
+   "kind": "stop",
+   "lat": 34.0466,
+   "lng": -118.3305,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Victoria_Park,_Los_Angeles"
+  },
+  {
+   "seq": 8,
+   "slug": "west-park-terrace-los-angeles",
+   "name": "West Park Terrace, Los Angeles",
+   "kind": "stop",
+   "lat": 33.9585314,
+   "lng": -118.3004003,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/West_Park_Terrace,_Los_Angeles"
+  },
+  {
+   "seq": 9,
+   "slug": "willowbrook-rosa-parks-station",
+   "name": "Willowbrook/Rosa Parks station",
+   "kind": "stop",
+   "lat": 33.9282,
+   "lng": -118.238,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Willowbrook/Rosa_Parks_station"
+  },
+  {
+   "seq": 10,
+   "slug": "warner-huntington-park",
+   "name": "Warner Huntington Park",
+   "kind": "stop",
+   "lat": 33.9784,
+   "lng": -118.2247,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Warner_Huntington_Park"
+  },
+  {
+   "seq": 11,
+   "slug": "vincent-lugo-park",
+   "name": "Vincent Lugo Park",
+   "kind": "stop",
+   "lat": 34.08361111111111,
+   "lng": -118.10444444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Vincent_Lugo_Park"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

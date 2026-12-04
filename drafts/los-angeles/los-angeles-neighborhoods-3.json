@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-neighborhoods-3",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Neighborhoods drive 3",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 208,
+ "config": {
+  "job_id": "los-angeles-neighborhoods-3",
+  "metro_id": "los-angeles",
+  "theme": "neighborhoods",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chinatown,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Gonzaque_Village",
+   "https://en.wikipedia.org/wiki/Hollywood_Boulevard_Commercial_and_Entertainment_District",
+   "https://en.wikipedia.org/wiki/Hollywood_Heights,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Lafayette_Square,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Lincoln_Heights_Jail",
+   "https://en.wikipedia.org/wiki/Los_Angeles_Community_College_District",
+   "https://en.wikipedia.org/wiki/Los_Angeles_Fashion_District",
+   "https://en.wikipedia.org/wiki/Lower_Arroyo_Seco_Historic_District",
+   "https://en.wikipedia.org/wiki/Magnolia_Square,_Los_Angeles"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "chinatown-los-angeles",
+   "name": "Chinatown, Los Angeles",
+   "kind": "stop",
+   "lat": 34.062888,
+   "lng": -118.23789,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chinatown,_Los_Angeles"
+  },
+  {
+   "seq": 3,
+   "slug": "lincoln-heights-jail",
+   "name": "Lincoln Heights Jail",
+   "kind": "stop",
+   "lat": 34.077472,
+   "lng": -118.224875,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lincoln_Heights_Jail"
+  },
+  {
+   "seq": 4,
+   "slug": "lower-arroyo-seco-historic-district",
+   "name": "Lower Arroyo Seco Historic District",
+   "kind": "stop",
+   "lat": 34.1351,
+   "lng": -118.16269,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lower_Arroyo_Seco_Historic_District"
+  },
+  {
+   "seq": 5,
+   "slug": "hollywood-heights-los-angeles",
+   "name": "Hollywood Heights, Los Angeles",
+   "kind": "stop",
+   "lat": 34.108136,
+   "lng": -118.34258,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hollywood_Heights,_Los_Angeles"
+  },
+  {
+   "seq": 6,
+   "slug": "hollywood-boulevard-commercial-and-entertainment-district",
+   "name": "Hollywood Boulevard Commercial and Entertainment District",
+   "kind": "stop",
+   "lat": 34.10166666666667,
+   "lng": -118.33277777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hollywood_Boulevard_Commercial_and_Entertainment_District"
+  },
+  {
+   "seq": 7,
+   "slug": "lafayette-square-los-angeles",
+   "name": "Lafayette Square, Los Angeles",
+   "kind": "stop",
+   "lat": 34.043,
+   "lng": -118.333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lafayette_Square,_Los_Angeles"
+  },
+  {
+   "seq": 8,
+   "slug": "magnolia-square-los-angeles",
+   "name": "Magnolia Square, Los Angeles",
+   "kind": "stop",
+   "lat": 33.96,
+   "lng": -118.2959017,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Magnolia_Square,_Los_Angeles"
+  },
+  {
+   "seq": 9,
+   "slug": "gonzaque-village",
+   "name": "Gonzaque Village",
+   "kind": "stop",
+   "lat": 33.94083333333333,
+   "lng": -118.24694444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Gonzaque_Village"
+  },
+  {
+   "seq": 10,
+   "slug": "los-angeles-fashion-district",
+   "name": "Los Angeles Fashion District",
+   "kind": "stop",
+   "lat": 34.037168,
+   "lng": -118.256404,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Fashion_District"
+  },
+  {
+   "seq": 11,
+   "slug": "los-angeles-community-college-district",
+   "name": "Los Angeles Community College District",
+   "kind": "stop",
+   "lat": 34.0491,
+   "lng": -118.2578,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Community_College_District"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

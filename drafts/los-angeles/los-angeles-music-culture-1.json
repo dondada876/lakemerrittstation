@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-music-culture-1",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Music Culture drive 1",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 176,
+ "config": {
+  "job_id": "los-angeles-music-culture-1",
+  "metro_id": "los-angeles",
+  "theme": "music-culture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ash_Grove_(music_club)",
+   "https://en.wikipedia.org/wiki/Cabaret_Concert_Theatre",
+   "https://en.wikipedia.org/wiki/Globe_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Greek_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Peacock_Theater",
+   "https://en.wikipedia.org/wiki/The_Fonda_Theatre",
+   "https://en.wikipedia.org/wiki/Ambassador_Auditorium",
+   "https://en.wikipedia.org/wiki/Carthay_Circle_Theatre",
+   "https://en.wikipedia.org/wiki/Dolby_Theatre",
+   "https://en.wikipedia.org/wiki/Ebony_Repertory_Theatre"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "globe-theatre-los-angeles",
+   "name": "Globe Theatre",
+   "kind": "stop",
+   "lat": 34.044,
+   "lng": -118.254,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Globe_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 3,
+   "slug": "peacock-theater",
+   "name": "Peacock Theater",
+   "kind": "stop",
+   "lat": 34.0444,
+   "lng": -118.2675,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Peacock_Theater"
+  },
+  {
+   "seq": 4,
+   "slug": "ebony-repertory-theatre",
+   "name": "Ebony Repertory Theatre",
+   "kind": "stop",
+   "lat": 34.0395836,
+   "lng": -118.3420399,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ebony_Repertory_Theatre"
+  },
+  {
+   "seq": 5,
+   "slug": "carthay-circle-theatre",
+   "name": "Carthay Circle Theatre",
+   "kind": "stop",
+   "lat": 34.0608,
+   "lng": -118.368,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Carthay_Circle_Theatre"
+  },
+  {
+   "seq": 6,
+   "slug": "ash-grove-music-club",
+   "name": "Ash Grove",
+   "kind": "stop",
+   "lat": 34.08349,
+   "lng": -118.36733,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ash_Grove_(music_club)"
+  },
+  {
+   "seq": 7,
+   "slug": "dolby-theatre",
+   "name": "Dolby Theatre",
+   "kind": "stop",
+   "lat": 34.10277777777778,
+   "lng": -118.34027777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Dolby_Theatre"
+  },
+  {
+   "seq": 8,
+   "slug": "the-fonda-theatre",
+   "name": "The Fonda Theatre",
+   "kind": "stop",
+   "lat": 34.101642,
+   "lng": -118.323259,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Fonda_Theatre"
+  },
+  {
+   "seq": 9,
+   "slug": "greek-theatre-los-angeles",
+   "name": "Greek Theatre",
+   "kind": "stop",
+   "lat": 34.1197,
+   "lng": -118.2961,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Greek_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 10,
+   "slug": "cabaret-concert-theatre",
+   "name": "Cabaret Concert Theatre",
+   "kind": "stop",
+   "lat": 34.0938,
+   "lng": -118.2824,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cabaret_Concert_Theatre"
+  },
+  {
+   "seq": 11,
+   "slug": "ambassador-auditorium",
+   "name": "Ambassador Auditorium",
+   "kind": "stop",
+   "lat": 34.14337,
+   "lng": -118.15641,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ambassador_Auditorium"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

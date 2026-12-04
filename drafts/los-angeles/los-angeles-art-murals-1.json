@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-art-murals-1",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Art Murals drive 1",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 197,
+ "config": {
+  "job_id": "los-angeles-art-murals-1",
+  "metro_id": "los-angeles",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/USC_Fisher_Museum_of_Art",
+   "https://en.wikipedia.org/wiki/Dearly_Departed_Tours_%26_Artifact_Museum",
+   "https://en.wikipedia.org/wiki/Finnish_Folk_Art_Museum",
+   "https://en.wikipedia.org/wiki/Los_Angeles_County_Museum_of_Art",
+   "https://en.wikipedia.org/wiki/Los_Angeles_Fire_Department_Museum_and_Memorial",
+   "https://en.wikipedia.org/wiki/Los_Angeles_Municipal_Art_Gallery",
+   "https://en.wikipedia.org/wiki/Museum_of_Neon_Art",
+   "https://en.wikipedia.org/wiki/Pasadena_Museum_of_California_Art",
+   "https://en.wikipedia.org/wiki/Roslin_Art_Gallery",
+   "https://en.wikipedia.org/wiki/Vincent_Price_Art_Museum"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "usc-fisher-museum-of-art",
+   "name": "USC Fisher Museum of Art",
+   "kind": "stop",
+   "lat": 34.0186,
+   "lng": -118.2873,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/USC_Fisher_Museum_of_Art"
+  },
+  {
+   "seq": 3,
+   "slug": "los-angeles-county-museum-of-art",
+   "name": "Los Angeles County Museum of Art",
+   "kind": "stop",
+   "lat": 34.0633,
+   "lng": -118.3592,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_County_Museum_of_Art"
+  },
+  {
+   "seq": 4,
+   "slug": "los-angeles-fire-department-museum-and-memorial",
+   "name": "Los Angeles Fire Department Museum and Memorial",
+   "kind": "stop",
+   "lat": 34.09594444444445,
+   "lng": -118.33,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Fire_Department_Museum_and_Memorial"
+  },
+  {
+   "seq": 5,
+   "slug": "dearly-departed-tours-artifact-museum",
+   "name": "Dearly Departed Tours & Artifact Museum",
+   "kind": "stop",
+   "lat": 34.090944444444446,
+   "lng": -118.31813888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Dearly_Departed_Tours_%26_Artifact_Museum"
+  },
+  {
+   "seq": 6,
+   "slug": "los-angeles-municipal-art-gallery",
+   "name": "Los Angeles Municipal Art Gallery",
+   "kind": "stop",
+   "lat": 34.100425,
+   "lng": -118.293851,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Municipal_Art_Gallery"
+  },
+  {
+   "seq": 7,
+   "slug": "museum-of-neon-art",
+   "name": "Museum of Neon Art",
+   "kind": "stop",
+   "lat": 34.14375,
+   "lng": -118.25472222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_of_Neon_Art"
+  },
+  {
+   "seq": 8,
+   "slug": "roslin-art-gallery",
+   "name": "Roslin Art Gallery",
+   "kind": "stop",
+   "lat": 34.150033,
+   "lng": -118.255613,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Roslin_Art_Gallery"
+  },
+  {
+   "seq": 9,
+   "slug": "finnish-folk-art-museum",
+   "name": "Finnish Folk Art Museum",
+   "kind": "stop",
+   "lat": 34.14888888888889,
+   "lng": -118.16027777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Finnish_Folk_Art_Museum"
+  },
+  {
+   "seq": 10,
+   "slug": "pasadena-museum-of-california-art",
+   "name": "Pasadena Museum of California Art",
+   "kind": "stop",
+   "lat": 34.1469,
+   "lng": -118.1402,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pasadena_Museum_of_California_Art"
+  },
+  {
+   "seq": 11,
+   "slug": "vincent-price-art-museum",
+   "name": "Vincent Price Art Museum",
+   "kind": "stop",
+   "lat": 34.0388,
+   "lng": -118.147,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Vincent_Price_Art_Museum"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

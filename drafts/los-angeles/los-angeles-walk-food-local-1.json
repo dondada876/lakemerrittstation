@@ -1,0 +1,125 @@
+{
+ "id": "los-angeles-walk-food-local-1",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Food Local walk 1",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 92,
+ "config": {
+  "job_id": "los-angeles-walk-food-local-1",
+  "metro_id": "los-angeles",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caltrans_District_7_Headquarters",
+   "https://en.wikipedia.org/wiki/Financial_District,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Times_Mirror_Square",
+   "https://en.wikipedia.org/wiki/United_States_Courthouse_(First_Street,_Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Alameda_Street",
+   "https://en.wikipedia.org/wiki/Broadway_Theater_District_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Fifth_Street_Store_Building",
+   "https://en.wikipedia.org/wiki/Little_Tokyo/Arts_District_station"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "united-states-courthouse-first-street-los-angeles",
+   "name": "United States Courthouse",
+   "kind": "stop",
+   "lat": 34.0536,
+   "lng": -118.2465,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/United_States_Courthouse_(First_Street,_Los_Angeles)"
+  },
+  {
+   "seq": 3,
+   "slug": "times-mirror-square",
+   "name": "Times Mirror Square",
+   "kind": "stop",
+   "lat": 34.053009,
+   "lng": -118.244596,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Times_Mirror_Square"
+  },
+  {
+   "seq": 4,
+   "slug": "caltrans-district-7-headquarters",
+   "name": "Caltrans District 7 Headquarters",
+   "kind": "stop",
+   "lat": 34.0514,
+   "lng": -118.2439,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Caltrans_District_7_Headquarters"
+  },
+  {
+   "seq": 5,
+   "slug": "little-tokyo-arts-district-station",
+   "name": "Little Tokyo/Arts District station",
+   "kind": "stop",
+   "lat": 34.0487,
+   "lng": -118.2387,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Little_Tokyo/Arts_District_station"
+  },
+  {
+   "seq": 6,
+   "slug": "alameda-street",
+   "name": "Alameda Street",
+   "kind": "stop",
+   "lat": 34.04722222222222,
+   "lng": -118.23805555555556,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Street"
+  },
+  {
+   "seq": 7,
+   "slug": "broadway-theater-district-los-angeles",
+   "name": "Broadway Theater District",
+   "kind": "stop",
+   "lat": 34.04666666666667,
+   "lng": -118.25111111111111,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Broadway_Theater_District_(Los_Angeles)"
+  },
+  {
+   "seq": 8,
+   "slug": "fifth-street-store-building",
+   "name": "Fifth Street Store Building",
+   "kind": "stop",
+   "lat": 34.0481,
+   "lng": -118.2509,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Fifth_Street_Store_Building"
+  },
+  {
+   "seq": 9,
+   "slug": "financial-district-los-angeles",
+   "name": "Financial District, Los Angeles",
+   "kind": "stop",
+   "lat": 34.05083333333333,
+   "lng": -118.255,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Financial_District,_Los_Angeles"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  }
+ ]
+}

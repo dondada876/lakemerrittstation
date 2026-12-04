@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-neighborhoods-1",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Neighborhoods drive 1",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 166,
+ "config": {
+  "job_id": "los-angeles-neighborhoods-1",
+  "metro_id": "los-angeles",
+  "theme": "neighborhoods",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kinney_Heights,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Angelino_Heights,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Atwater_Village,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Heritage_Square_Museum",
+   "https://en.wikipedia.org/wiki/Wellington_Square,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Whitley_Heights,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/52nd_Place_Historic_District",
+   "https://en.wikipedia.org/wiki/Alvarado_Terrace_Historic_District",
+   "https://en.wikipedia.org/wiki/Arlington_Heights,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Arts_District,_Los_Angeles"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "alvarado-terrace-historic-district",
+   "name": "Alvarado Terrace Historic District",
+   "kind": "stop",
+   "lat": 34.044999999999995,
+   "lng": -118.28055555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alvarado_Terrace_Historic_District"
+  },
+  {
+   "seq": 3,
+   "slug": "angelino-heights-los-angeles",
+   "name": "Angelino Heights, Los Angeles",
+   "kind": "stop",
+   "lat": 34.07027777777778,
+   "lng": -118.25472222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Angelino_Heights,_Los_Angeles"
+  },
+  {
+   "seq": 4,
+   "slug": "heritage-square-museum",
+   "name": "Heritage Square Museum",
+   "kind": "stop",
+   "lat": 34.08813888888889,
+   "lng": -118.20830277777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Heritage_Square_Museum"
+  },
+  {
+   "seq": 5,
+   "slug": "atwater-village-los-angeles",
+   "name": "Atwater Village, Los Angeles",
+   "kind": "stop",
+   "lat": 34.11638888888889,
+   "lng": -118.25638888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Atwater_Village,_Los_Angeles"
+  },
+  {
+   "seq": 6,
+   "slug": "whitley-heights-los-angeles",
+   "name": "Whitley Heights, Los Angeles",
+   "kind": "stop",
+   "lat": 34.1075,
+   "lng": -118.33416666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Whitley_Heights,_Los_Angeles"
+  },
+  {
+   "seq": 7,
+   "slug": "wellington-square-los-angeles",
+   "name": "Wellington Square, Los Angeles",
+   "kind": "stop",
+   "lat": 34.038,
+   "lng": -118.335,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Wellington_Square,_Los_Angeles"
+  },
+  {
+   "seq": 8,
+   "slug": "arlington-heights-los-angeles",
+   "name": "Arlington Heights, Los Angeles",
+   "kind": "stop",
+   "lat": 34.04222222222222,
+   "lng": -118.31888888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Arlington_Heights,_Los_Angeles"
+  },
+  {
+   "seq": 9,
+   "slug": "kinney-heights-los-angeles",
+   "name": "Kinney Heights, Los Angeles",
+   "kind": "stop",
+   "lat": 34.036027,
+   "lng": -118.313283,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kinney_Heights,_Los_Angeles"
+  },
+  {
+   "seq": 10,
+   "slug": "52nd-place-historic-district",
+   "name": "52nd Place Historic District",
+   "kind": "stop",
+   "lat": 33.99472222222222,
+   "lng": -118.26277777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/52nd_Place_Historic_District"
+  },
+  {
+   "seq": 11,
+   "slug": "arts-district-los-angeles",
+   "name": "Arts District, Los Angeles",
+   "kind": "stop",
+   "lat": 34.04117,
+   "lng": -118.23298,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Arts_District,_Los_Angeles"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

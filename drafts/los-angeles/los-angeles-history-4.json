@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-history-4",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: History drive 4",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 218,
+ "config": {
+  "job_id": "los-angeles-history-4",
+  "metro_id": "los-angeles",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Governor_Stoneman_Adobe,_Los_Robles",
+   "https://en.wikipedia.org/wiki/Henry_A._Ware_House",
+   "https://en.wikipedia.org/wiki/Hollywood_Museum",
+   "https://en.wikipedia.org/wiki/House_at_1011_S._Madison_Ave.",
+   "https://en.wikipedia.org/wiki/House_at_530_S._Marengo_Avenue",
+   "https://en.wikipedia.org/wiki/James_Daniel_Derby_House",
+   "https://en.wikipedia.org/wiki/John_Norton_House",
+   "https://en.wikipedia.org/wiki/Los_Angeles_Fire_Department_Museum_and_Memorial",
+   "https://en.wikipedia.org/wiki/Lummis_House",
+   "https://en.wikipedia.org/wiki/Museum_of_Jurassic_Technology"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "house-at-530-s-marengo-avenue",
+   "name": "House at 530 S. Marengo Avenue",
+   "kind": "stop",
+   "lat": 34.06722222222223,
+   "lng": -118.1438888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/House_at_530_S._Marengo_Avenue"
+  },
+  {
+   "seq": 3,
+   "slug": "governor-stoneman-adobe-los-robles",
+   "name": "Governor Stoneman Adobe, Los Robles",
+   "kind": "stop",
+   "lat": 34.114252,
+   "lng": -118.136196,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Governor_Stoneman_Adobe,_Los_Robles"
+  },
+  {
+   "seq": 4,
+   "slug": "house-at-1011-s-madison-ave",
+   "name": "House at 1011 S. Madison Ave.",
+   "kind": "stop",
+   "lat": 34.12861111111111,
+   "lng": -118.13861111111112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/House_at_1011_S._Madison_Ave."
+  },
+  {
+   "seq": 5,
+   "slug": "henry-a-ware-house",
+   "name": "Henry A. Ware House",
+   "kind": "stop",
+   "lat": 34.13138888888889,
+   "lng": -118.16000000000001,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Henry_A._Ware_House"
+  },
+  {
+   "seq": 6,
+   "slug": "john-norton-house",
+   "name": "John Norton House",
+   "kind": "stop",
+   "lat": 34.12861111111111,
+   "lng": -118.17305555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/John_Norton_House"
+  },
+  {
+   "seq": 7,
+   "slug": "james-daniel-derby-house",
+   "name": "James Daniel Derby House",
+   "kind": "stop",
+   "lat": 34.16166666666666,
+   "lng": -118.21147222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/James_Daniel_Derby_House"
+  },
+  {
+   "seq": 8,
+   "slug": "lummis-house",
+   "name": "Lummis House",
+   "kind": "stop",
+   "lat": 34.0932,
+   "lng": -118.207,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lummis_House"
+  },
+  {
+   "seq": 9,
+   "slug": "los-angeles-fire-department-museum-and-memorial",
+   "name": "Los Angeles Fire Department Museum and Memorial",
+   "kind": "stop",
+   "lat": 34.09594444444445,
+   "lng": -118.33,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Fire_Department_Museum_and_Memorial"
+  },
+  {
+   "seq": 10,
+   "slug": "hollywood-museum",
+   "name": "Hollywood Museum",
+   "kind": "stop",
+   "lat": 34.10111111111111,
+   "lng": -118.33833333333332,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hollywood_Museum"
+  },
+  {
+   "seq": 11,
+   "slug": "museum-of-jurassic-technology",
+   "name": "Museum of Jurassic Technology",
+   "kind": "stop",
+   "lat": 34.02586,
+   "lng": -118.395,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_of_Jurassic_Technology"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

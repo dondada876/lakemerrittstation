@@ -1,0 +1,125 @@
+{
+ "id": "los-angeles-walk-holiday-4",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Holiday walk 4",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 105,
+ "config": {
+  "job_id": "los-angeles-walk-holiday-4",
+  "metro_id": "los-angeles",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cameo_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Cathedral_of_Saint_Vibiana",
+   "https://en.wikipedia.org/wiki/EY_Plaza",
+   "https://en.wikipedia.org/wiki/Fletcher_Bowron_Square",
+   "https://en.wikipedia.org/wiki/Follies_Theater",
+   "https://en.wikipedia.org/wiki/Garrick_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Kinema_Theatre",
+   "https://en.wikipedia.org/wiki/Los_Angeles_Theatre"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "kinema-theatre",
+   "name": "Kinema Theatre",
+   "kind": "stop",
+   "lat": 34.0477,
+   "lng": -118.2561,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Kinema_Theatre"
+  },
+  {
+   "seq": 3,
+   "slug": "ey-plaza",
+   "name": "EY Plaza",
+   "kind": "stop",
+   "lat": 34.0492,
+   "lng": -118.2611,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/EY_Plaza"
+  },
+  {
+   "seq": 4,
+   "slug": "garrick-theatre-los-angeles",
+   "name": "Garrick Theatre",
+   "kind": "stop",
+   "lat": 34.0437,
+   "lng": -118.2547,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Garrick_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 5,
+   "slug": "los-angeles-theatre",
+   "name": "Los Angeles Theatre",
+   "kind": "stop",
+   "lat": 34.046388888888885,
+   "lng": -118.2525,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Theatre"
+  },
+  {
+   "seq": 6,
+   "slug": "cameo-theatre-los-angeles",
+   "name": "Cameo Theatre",
+   "kind": "stop",
+   "lat": 34.0474,
+   "lng": -118.251,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Cameo_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 7,
+   "slug": "follies-theater",
+   "name": "Follies Theater",
+   "kind": "stop",
+   "lat": 34.049,
+   "lng": -118.2468,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Follies_Theater"
+  },
+  {
+   "seq": 8,
+   "slug": "cathedral-of-saint-vibiana",
+   "name": "Cathedral of Saint Vibiana",
+   "kind": "stop",
+   "lat": 34.0505,
+   "lng": -118.2444,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Cathedral_of_Saint_Vibiana"
+  },
+  {
+   "seq": 9,
+   "slug": "fletcher-bowron-square",
+   "name": "Fletcher Bowron Square",
+   "kind": "stop",
+   "lat": 34.05416666666667,
+   "lng": -118.24111111111111,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Fletcher_Bowron_Square"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  }
+ ]
+}

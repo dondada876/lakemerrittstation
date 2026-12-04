@@ -1,0 +1,125 @@
+{
+ "id": "los-angeles-walk-history-1",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: History walk 1",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 107,
+ "config": {
+  "job_id": "los-angeles-walk-history-1",
+  "metro_id": "los-angeles",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Old_Plaza_Firehouse",
+   "https://en.wikipedia.org/wiki/Spring_Street_Courthouse",
+   "https://en.wikipedia.org/wiki/Bradbury_Building",
+   "https://en.wikipedia.org/wiki/Japanese_American_National_Museum",
+   "https://en.wikipedia.org/wiki/Mirror_Building",
+   "https://en.wikipedia.org/wiki/Edward_R._Roybal_Federal_Building_and_United_States_Courthouse",
+   "https://en.wikipedia.org/wiki/Engine_Company_No._28",
+   "https://en.wikipedia.org/wiki/Fire_Station_No._23_(Los_Angeles,_California)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "bradbury-building",
+   "name": "Bradbury Building",
+   "kind": "stop",
+   "lat": 34.05053611111111,
+   "lng": -118.2478611111111,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Bradbury_Building"
+  },
+  {
+   "seq": 3,
+   "slug": "mirror-building",
+   "name": "Mirror Building",
+   "kind": "stop",
+   "lat": 34.0518583333333,
+   "lng": -118.245247222222,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Mirror_Building"
+  },
+  {
+   "seq": 4,
+   "slug": "spring-street-courthouse",
+   "name": "Spring Street Courthouse",
+   "kind": "stop",
+   "lat": 34.055,
+   "lng": -118.2414,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Spring_Street_Courthouse"
+  },
+  {
+   "seq": 5,
+   "slug": "old-plaza-firehouse",
+   "name": "Old Plaza Firehouse",
+   "kind": "stop",
+   "lat": 34.05601388,
+   "lng": -118.2388083,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Old_Plaza_Firehouse"
+  },
+  {
+   "seq": 6,
+   "slug": "edward-r-roybal-federal-building-and-united-states-courthous",
+   "name": "Edward R. Roybal Federal Building and United States Courthouse",
+   "kind": "stop",
+   "lat": 34.05332222222222,
+   "lng": -118.23918611111111,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Edward_R._Roybal_Federal_Building_and_United_States_Courthouse"
+  },
+  {
+   "seq": 7,
+   "slug": "japanese-american-national-museum",
+   "name": "Japanese American National Museum",
+   "kind": "stop",
+   "lat": 34.049638888888886,
+   "lng": -118.23858333333334,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Japanese_American_National_Museum"
+  },
+  {
+   "seq": 8,
+   "slug": "fire-station-no-23-los-angeles-california",
+   "name": "Fire Station No. 23",
+   "kind": "stop",
+   "lat": 34.04569444444444,
+   "lng": -118.24672222222222,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Fire_Station_No._23_(Los_Angeles,_California)"
+  },
+  {
+   "seq": 9,
+   "slug": "engine-company-no-28",
+   "name": "Engine Company No. 28",
+   "kind": "stop",
+   "lat": 34.04972222222222,
+   "lng": -118.25833333333334,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Engine_Company_No._28"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  }
+ ]
+}

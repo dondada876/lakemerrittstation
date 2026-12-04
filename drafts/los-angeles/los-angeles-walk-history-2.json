@@ -1,0 +1,125 @@
+{
+ "id": "los-angeles-walk-history-2",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: History walk 2",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 103,
+ "config": {
+  "job_id": "los-angeles-walk-history-2",
+  "metro_id": "los-angeles",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chinese_American_Museum",
+   "https://en.wikipedia.org/wiki/Caltrans_District_7_Headquarters",
+   "https://en.wikipedia.org/wiki/Fort_Moore_Pioneer_Memorial",
+   "https://en.wikipedia.org/wiki/Historic_Broadway_station",
+   "https://en.wikipedia.org/wiki/Historic_Core,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Hotel_Rosslyn_Annex",
+   "https://en.wikipedia.org/wiki/Los_Angeles_Board_of_Trade_Building",
+   "https://en.wikipedia.org/wiki/Museum_of_Contemporary_Art,_Los_Angeles"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "los-angeles-board-of-trade-building",
+   "name": "Los Angeles Board of Trade Building",
+   "kind": "stop",
+   "lat": 34.04416666666666,
+   "lng": -118.25138888888888,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Board_of_Trade_Building"
+  },
+  {
+   "seq": 3,
+   "slug": "hotel-rosslyn-annex",
+   "name": "Hotel Rosslyn Annex",
+   "kind": "stop",
+   "lat": 34.0468,
+   "lng": -118.2489,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Hotel_Rosslyn_Annex"
+  },
+  {
+   "seq": 4,
+   "slug": "historic-broadway-station",
+   "name": "Historic Broadway station",
+   "kind": "stop",
+   "lat": 34.05222222222222,
+   "lng": -118.24638888888889,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Historic_Broadway_station"
+  },
+  {
+   "seq": 5,
+   "slug": "historic-core-los-angeles",
+   "name": "Historic Core, Los Angeles",
+   "kind": "stop",
+   "lat": 34.05349,
+   "lng": -118.245319,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Historic_Core,_Los_Angeles"
+  },
+  {
+   "seq": 6,
+   "slug": "caltrans-district-7-headquarters",
+   "name": "Caltrans District 7 Headquarters",
+   "kind": "stop",
+   "lat": 34.0514,
+   "lng": -118.2439,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Caltrans_District_7_Headquarters"
+  },
+  {
+   "seq": 7,
+   "slug": "chinese-american-museum",
+   "name": "Chinese American Museum",
+   "kind": "stop",
+   "lat": 34.055832,
+   "lng": -118.239103,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Chinese_American_Museum"
+  },
+  {
+   "seq": 8,
+   "slug": "fort-moore-pioneer-memorial",
+   "name": "Fort Moore Pioneer Memorial",
+   "kind": "stop",
+   "lat": 34.05833333333333,
+   "lng": -118.24194444444444,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Fort_Moore_Pioneer_Memorial"
+  },
+  {
+   "seq": 9,
+   "slug": "museum-of-contemporary-art-los-angeles",
+   "name": "Museum of Contemporary Art, Los Angeles",
+   "kind": "stop",
+   "lat": 34.05333333333333,
+   "lng": -118.25083333333333,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_of_Contemporary_Art,_Los_Angeles"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  }
+ ]
+}

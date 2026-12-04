@@ -7,8 +7,8 @@
  "start": { "name": "Los Angeles International Airport", "lat": 33.9416, "lng": -118.4085 },
  "pitch": "The beach, the pier, the hills, the sign, the towers and the river: the Los Angeles that open-world games rebuilt, on the real streets.",
  "seeds": [
-  "Venice Beach", "Santa Monica Pier", "Rodeo Drive", "Hollywood Sign", "Griffith Observatory",
-  "TCL Chinese Theatre", "Hollywood Walk of Fame", "Capitol Records Building", "U.S. Bank Tower",
+  "Venice Beach Boardwalk", "Santa Monica Pier", "Beverly Wilshire Hotel", "Hollywood Sign", "Griffith Observatory",
+  "TCL Chinese Theatre", "Capitol Records Building", "U.S. Bank Tower",
   "Angels Flight", "Union Station (Los Angeles)", "Sixth Street Viaduct", "Los Angeles River"
  ],
  "config": { "collection": "open-world", "theme": "open-world", "seasonal": "nov-dec" }

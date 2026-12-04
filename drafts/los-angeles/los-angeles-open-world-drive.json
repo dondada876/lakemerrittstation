@@ -1,0 +1,170 @@
+{
+ "id": "los-angeles-open-world-drive",
+ "station_id": "los-angeles",
+ "title": "LA Open-World Drive: the real city behind the games",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 332,
+ "config": {
+  "collection": "open-world",
+  "theme": "open-world",
+  "seasonal": "nov-dec",
+  "pitch": "The beach, the pier, the hills, the sign, the towers and the river: the Los Angeles that open-world games rebuilt, on the real streets.",
+  "metro_id": "los-angeles",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Venice_Beach_Boardwalk",
+   "https://en.wikipedia.org/wiki/Santa_Monica_Pier",
+   "https://en.wikipedia.org/wiki/Beverly_Wilshire_Hotel",
+   "https://en.wikipedia.org/wiki/Hollywood_Sign",
+   "https://en.wikipedia.org/wiki/Griffith_Observatory",
+   "https://en.wikipedia.org/wiki/Grauman%27s_Chinese_Theatre",
+   "https://en.wikipedia.org/wiki/Capitol_Records_Building",
+   "https://en.wikipedia.org/wiki/U.S._Bank_Tower_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Angels_Flight",
+   "https://en.wikipedia.org/wiki/Los_Angeles_Union_Station",
+   "https://en.wikipedia.org/wiki/Sixth_Street_Viaduct",
+   "https://en.wikipedia.org/wiki/Los_Angeles_River"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles International Airport",
+   "kind": "start",
+   "lat": 33.9416,
+   "lng": -118.4085,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "venice-beach-boardwalk",
+   "name": "Venice Beach Boardwalk",
+   "kind": "stop",
+   "lat": 33.983,
+   "lng": -118.4703,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Venice_Beach_Boardwalk"
+  },
+  {
+   "seq": 3,
+   "slug": "santa-monica-pier",
+   "name": "Santa Monica Pier",
+   "kind": "stop",
+   "lat": 34.00861111,
+   "lng": -118.49861111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Santa_Monica_Pier"
+  },
+  {
+   "seq": 4,
+   "slug": "beverly-wilshire-hotel",
+   "name": "Beverly Wilshire Hotel",
+   "kind": "stop",
+   "lat": 34.06694444,
+   "lng": -118.40083333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Beverly_Wilshire_Hotel"
+  },
+  {
+   "seq": 5,
+   "slug": "grauman-s-chinese-theatre",
+   "name": "Grauman's Chinese Theatre",
+   "kind": "stop",
+   "lat": 34.10194444,
+   "lng": -118.34097222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Grauman%27s_Chinese_Theatre"
+  },
+  {
+   "seq": 6,
+   "slug": "capitol-records-building",
+   "name": "Capitol Records Building",
+   "kind": "stop",
+   "lat": 34.103085,
+   "lng": -118.326189,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Capitol_Records_Building"
+  },
+  {
+   "seq": 7,
+   "slug": "hollywood-sign",
+   "name": "Hollywood Sign",
+   "kind": "stop",
+   "lat": 34.13406111111111,
+   "lng": -118.32159166666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hollywood_Sign"
+  },
+  {
+   "seq": 8,
+   "slug": "griffith-observatory",
+   "name": "Griffith Observatory",
+   "kind": "stop",
+   "lat": 34.11833333333333,
+   "lng": -118.30033333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Griffith_Observatory"
+  },
+  {
+   "seq": 9,
+   "slug": "u-s-bank-tower-los-angeles",
+   "name": "U.S. Bank Tower",
+   "kind": "stop",
+   "lat": 34.051,
+   "lng": -118.2542,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/U.S._Bank_Tower_(Los_Angeles)"
+  },
+  {
+   "seq": 10,
+   "slug": "angels-flight",
+   "name": "Angels Flight",
+   "kind": "stop",
+   "lat": 34.051338888888885,
+   "lng": -118.25021111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Angels_Flight"
+  },
+  {
+   "seq": 11,
+   "slug": "los-angeles-union-station",
+   "name": "Los Angeles Union Station",
+   "kind": "stop",
+   "lat": 34.05515,
+   "lng": -118.23525,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Union_Station"
+  },
+  {
+   "seq": 12,
+   "slug": "sixth-street-viaduct",
+   "name": "Sixth Street Viaduct",
+   "kind": "stop",
+   "lat": 34.03805555555555,
+   "lng": -118.22694444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Sixth_Street_Viaduct"
+  },
+  {
+   "seq": 13,
+   "slug": "los-angeles-river",
+   "name": "Los Angeles River",
+   "kind": "stop",
+   "lat": 33.75638889,
+   "lng": -118.18888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_River"
+  },
+  {
+   "seq": 14,
+   "slug": "end",
+   "name": "Los Angeles International Airport",
+   "kind": "end",
+   "lat": 33.9416,
+   "lng": -118.4085,
+   "trigger_radius_m": 150
+  }
+ ]
+}

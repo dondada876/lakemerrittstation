@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-holiday-5",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Holiday drive 5",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 206,
+ "config": {
+  "job_id": "los-angeles-holiday-5",
+  "metro_id": "los-angeles",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Fonda_Theatre",
+   "https://en.wikipedia.org/wiki/City_National_Plaza",
+   "https://en.wikipedia.org/wiki/Fox_Theater_(Hollywood,_California)",
+   "https://en.wikipedia.org/wiki/Globe_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Grauman%27s_Chinese_Theatre",
+   "https://en.wikipedia.org/wiki/Grove_Christmas_Tree",
+   "https://en.wikipedia.org/wiki/Hayworth_Theatre",
+   "https://en.wikipedia.org/wiki/Heritage_Square_station",
+   "https://en.wikipedia.org/wiki/Holly_Street_Livery_Stable",
+   "https://en.wikipedia.org/wiki/Holy_Cross_Armenian_Cathedral_(Montebello,_California)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "globe-theatre-los-angeles",
+   "name": "Globe Theatre",
+   "kind": "stop",
+   "lat": 34.044,
+   "lng": -118.254,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Globe_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 3,
+   "slug": "city-national-plaza",
+   "name": "City National Plaza",
+   "kind": "stop",
+   "lat": 34.0508,
+   "lng": -118.2569,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/City_National_Plaza"
+  },
+  {
+   "seq": 4,
+   "slug": "hayworth-theatre",
+   "name": "Hayworth Theatre",
+   "kind": "stop",
+   "lat": 34.060247,
+   "lng": -118.2808554,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hayworth_Theatre"
+  },
+  {
+   "seq": 5,
+   "slug": "grove-christmas-tree",
+   "name": "Grove Christmas Tree",
+   "kind": "stop",
+   "lat": 34.072,
+   "lng": -118.358,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Grove_Christmas_Tree"
+  },
+  {
+   "seq": 6,
+   "slug": "grauman-s-chinese-theatre",
+   "name": "Grauman's Chinese Theatre",
+   "kind": "stop",
+   "lat": 34.10194444444445,
+   "lng": -118.34097222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Grauman%27s_Chinese_Theatre"
+  },
+  {
+   "seq": 7,
+   "slug": "fox-theater-hollywood-california",
+   "name": "Fox Theater",
+   "kind": "stop",
+   "lat": 34.101,
+   "lng": -118.331,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fox_Theater_(Hollywood,_California)"
+  },
+  {
+   "seq": 8,
+   "slug": "the-fonda-theatre",
+   "name": "The Fonda Theatre",
+   "kind": "stop",
+   "lat": 34.101642,
+   "lng": -118.323259,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Fonda_Theatre"
+  },
+  {
+   "seq": 9,
+   "slug": "heritage-square-station",
+   "name": "Heritage Square station",
+   "kind": "stop",
+   "lat": 34.0871,
+   "lng": -118.2126,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Heritage_Square_station"
+  },
+  {
+   "seq": 10,
+   "slug": "holly-street-livery-stable",
+   "name": "Holly Street Livery Stable",
+   "kind": "stop",
+   "lat": 34.14694444444444,
+   "lng": -118.14750000000001,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Holly_Street_Livery_Stable"
+  },
+  {
+   "seq": 11,
+   "slug": "holy-cross-armenian-cathedral-montebello-california",
+   "name": "Holy Cross Armenian Cathedral",
+   "kind": "stop",
+   "lat": 34.0214,
+   "lng": -118.1061,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Holy_Cross_Armenian_Cathedral_(Montebello,_California)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-food-local-4",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Food Local drive 4",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 188,
+ "config": {
+  "job_id": "los-angeles-food-local-4",
+  "metro_id": "los-angeles",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Camphor_(restaurant)",
+   "https://en.wikipedia.org/wiki/Old_Plaza_Firehouse",
+   "https://en.wikipedia.org/wiki/Toy_District,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Van_de_Kamp_Bakery_Building",
+   "https://en.wikipedia.org/wiki/Vermont_Square_Branch_Library",
+   "https://en.wikipedia.org/wiki/Versailles_(restaurant_chain)",
+   "https://en.wikipedia.org/wiki/Wellington_Square,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Yamashiro_Historic_District",
+   "https://en.wikipedia.org/wiki/Young%27s_Market_Company_Building",
+   "https://en.wikipedia.org/wiki/103rd_Street/Watts_Towers_station"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "young-s-market-company-building",
+   "name": "Young's Market Company Building",
+   "kind": "stop",
+   "lat": 34.053888888888885,
+   "lng": -118.27055555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Young%27s_Market_Company_Building"
+  },
+  {
+   "seq": 3,
+   "slug": "103rd-street-watts-towers-station",
+   "name": "103rd Street/Watts Towers station",
+   "kind": "stop",
+   "lat": 33.9427,
+   "lng": -118.2432,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/103rd_Street/Watts_Towers_station"
+  },
+  {
+   "seq": 4,
+   "slug": "vermont-square-branch-library",
+   "name": "Vermont Square Branch Library",
+   "kind": "stop",
+   "lat": 33.999722222222225,
+   "lng": -118.295,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Vermont_Square_Branch_Library"
+  },
+  {
+   "seq": 5,
+   "slug": "wellington-square-los-angeles",
+   "name": "Wellington Square, Los Angeles",
+   "kind": "stop",
+   "lat": 34.038,
+   "lng": -118.335,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Wellington_Square,_Los_Angeles"
+  },
+  {
+   "seq": 6,
+   "slug": "versailles-restaurant-chain",
+   "name": "Versailles",
+   "kind": "stop",
+   "lat": 34.0526,
+   "lng": -118.3764,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Versailles_(restaurant_chain)"
+  },
+  {
+   "seq": 7,
+   "slug": "yamashiro-historic-district",
+   "name": "Yamashiro Historic District",
+   "kind": "stop",
+   "lat": 34.1058,
+   "lng": -118.3421,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Yamashiro_Historic_District"
+  },
+  {
+   "seq": 8,
+   "slug": "van-de-kamp-bakery-building",
+   "name": "Van de Kamp Bakery Building",
+   "kind": "stop",
+   "lat": 34.11394722222222,
+   "lng": -118.24662777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Van_de_Kamp_Bakery_Building"
+  },
+  {
+   "seq": 9,
+   "slug": "old-plaza-firehouse",
+   "name": "Old Plaza Firehouse",
+   "kind": "stop",
+   "lat": 34.05601388,
+   "lng": -118.2388083,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Old_Plaza_Firehouse"
+  },
+  {
+   "seq": 10,
+   "slug": "camphor-restaurant",
+   "name": "Camphor",
+   "kind": "stop",
+   "lat": 34.046638888888886,
+   "lng": -118.23425,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Camphor_(restaurant)"
+  },
+  {
+   "seq": 11,
+   "slug": "toy-district-los-angeles",
+   "name": "Toy District, Los Angeles",
+   "kind": "stop",
+   "lat": 34.04625,
+   "lng": -118.244565,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Toy_District,_Los_Angeles"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

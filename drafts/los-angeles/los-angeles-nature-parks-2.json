@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-nature-parks-2",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Nature Parks drive 2",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 186,
+ "config": {
+  "job_id": "los-angeles-nature-parks-2",
+  "metro_id": "los-angeles",
+  "theme": "nature-parks",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Exposition_Park,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Hollenbeck_Park",
+   "https://en.wikipedia.org/wiki/Lacy_Park",
+   "https://en.wikipedia.org/wiki/Lafayette_Park_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Lincoln_Park_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Los_Angeles_River_Center_and_Gardens",
+   "https://en.wikipedia.org/wiki/MacArthur_Park",
+   "https://en.wikipedia.org/wiki/1100_Wilshire",
+   "https://en.wikipedia.org/wiki/1933_Griffith_Park_fire",
+   "https://en.wikipedia.org/wiki/Arlington_Garden"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "hollenbeck-park",
+   "name": "Hollenbeck Park",
+   "kind": "stop",
+   "lat": 34.039956,
+   "lng": -118.21804,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hollenbeck_Park"
+  },
+  {
+   "seq": 3,
+   "slug": "lincoln-park-los-angeles",
+   "name": "Lincoln Park",
+   "kind": "stop",
+   "lat": 34.06666666666667,
+   "lng": -118.20111111111112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lincoln_Park_(Los_Angeles)"
+  },
+  {
+   "seq": 4,
+   "slug": "los-angeles-river-center-and-gardens",
+   "name": "Los Angeles River Center and Gardens",
+   "kind": "stop",
+   "lat": 34.085096,
+   "lng": -118.224903,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_River_Center_and_Gardens"
+  },
+  {
+   "seq": 5,
+   "slug": "lacy-park",
+   "name": "Lacy Park",
+   "kind": "stop",
+   "lat": 34.12042,
+   "lng": -118.12228,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lacy_Park"
+  },
+  {
+   "seq": 6,
+   "slug": "arlington-garden",
+   "name": "Arlington Garden",
+   "kind": "stop",
+   "lat": 34.128613,
+   "lng": -118.155776,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Arlington_Garden"
+  },
+  {
+   "seq": 7,
+   "slug": "1933-griffith-park-fire",
+   "name": "1933 Griffith Park fire",
+   "kind": "stop",
+   "lat": 34.142405555555555,
+   "lng": -118.29341111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1933_Griffith_Park_fire"
+  },
+  {
+   "seq": 8,
+   "slug": "lafayette-park-los-angeles",
+   "name": "Lafayette Park",
+   "kind": "stop",
+   "lat": 34.062012,
+   "lng": -118.28326,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lafayette_Park_(Los_Angeles)"
+  },
+  {
+   "seq": 9,
+   "slug": "macarthur-park",
+   "name": "MacArthur Park",
+   "kind": "stop",
+   "lat": 34.058611111111105,
+   "lng": -118.2775,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/MacArthur_Park"
+  },
+  {
+   "seq": 10,
+   "slug": "exposition-park-los-angeles",
+   "name": "Exposition Park, Los Angeles",
+   "kind": "stop",
+   "lat": 34.01467,
+   "lng": -118.28509,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Exposition_Park,_Los_Angeles"
+  },
+  {
+   "seq": 11,
+   "slug": "1100-wilshire",
+   "name": "1100 Wilshire",
+   "kind": "stop",
+   "lat": 34.0522,
+   "lng": -118.2638,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1100_Wilshire"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

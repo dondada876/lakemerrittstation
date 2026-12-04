@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-holiday-10",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Holiday drive 10",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 178,
+ "config": {
+  "job_id": "los-angeles-holiday-10",
+  "metro_id": "los-angeles",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Iris_Theatre_(Hollywood,_California)",
+   "https://en.wikipedia.org/wiki/Woodley_Theatre",
+   "https://en.wikipedia.org/wiki/37th_Street/USC_station",
+   "https://en.wikipedia.org/wiki/516_South_Anderson_Street",
+   "https://en.wikipedia.org/wiki/777_Tower",
+   "https://en.wikipedia.org/wiki/Ahmanson_Theatre",
+   "https://en.wikipedia.org/wiki/Alameda_Street",
+   "https://en.wikipedia.org/wiki/Alameda_Theater_(East_Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Alex_Theatre",
+   "https://en.wikipedia.org/wiki/Angelus_Funeral_Home"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "woodley-theatre",
+   "name": "Woodley Theatre",
+   "kind": "stop",
+   "lat": 34.0429,
+   "lng": -118.2552,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Woodley_Theatre"
+  },
+  {
+   "seq": 3,
+   "slug": "777-tower",
+   "name": "777 Tower",
+   "kind": "stop",
+   "lat": 34.04845,
+   "lng": -118.26138,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/777_Tower"
+  },
+  {
+   "seq": 4,
+   "slug": "ahmanson-theatre",
+   "name": "Ahmanson Theatre",
+   "kind": "stop",
+   "lat": 34.058055555555555,
+   "lng": -118.24722222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ahmanson_Theatre"
+  },
+  {
+   "seq": 5,
+   "slug": "alex-theatre",
+   "name": "Alex Theatre",
+   "kind": "stop",
+   "lat": 34.148783333333334,
+   "lng": -118.25477777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alex_Theatre"
+  },
+  {
+   "seq": 6,
+   "slug": "iris-theatre-hollywood-california",
+   "name": "Iris Theatre",
+   "kind": "stop",
+   "lat": 34.102,
+   "lng": -118.33,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Iris_Theatre_(Hollywood,_California)"
+  },
+  {
+   "seq": 7,
+   "slug": "37th-street-usc-station",
+   "name": "37th Street/USC station",
+   "kind": "stop",
+   "lat": 34.01749,
+   "lng": -118.28028,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/37th_Street/USC_station"
+  },
+  {
+   "seq": 8,
+   "slug": "angelus-funeral-home",
+   "name": "Angelus Funeral Home",
+   "kind": "stop",
+   "lat": 34.011944444444445,
+   "lng": -118.25805555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Angelus_Funeral_Home"
+  },
+  {
+   "seq": 9,
+   "slug": "alameda-theater-east-los-angeles",
+   "name": "Alameda Theater",
+   "kind": "stop",
+   "lat": 34.0206,
+   "lng": -118.1589,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Theater_(East_Los_Angeles)"
+  },
+  {
+   "seq": 10,
+   "slug": "516-south-anderson-street",
+   "name": "516 South Anderson Street",
+   "kind": "stop",
+   "lat": 34.0405,
+   "lng": -118.2242,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/516_South_Anderson_Street"
+  },
+  {
+   "seq": 11,
+   "slug": "alameda-street",
+   "name": "Alameda Street",
+   "kind": "stop",
+   "lat": 34.04722222222222,
+   "lng": -118.23805555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Street"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

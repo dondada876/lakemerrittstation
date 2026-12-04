@@ -1,0 +1,125 @@
+{
+ "id": "los-angeles-walk-art-murals-6",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Art Murals walk 6",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 119,
+ "config": {
+  "job_id": "los-angeles-walk-art-murals-6",
+  "metro_id": "los-angeles",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Doughboy_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/The_Smell",
+   "https://en.wikipedia.org/wiki/United_States_Courthouse_(First_Street,_Los_Angeles)",
+   "https://en.wikipedia.org/wiki/1100_Wilshire",
+   "https://en.wikipedia.org/wiki/1971_L.A._federal_building_bombing",
+   "https://en.wikipedia.org/wiki/611_Place",
+   "https://en.wikipedia.org/wiki/777_Tower",
+   "https://en.wikipedia.org/wiki/820_Olive"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "the-doughboy-los-angeles",
+   "name": "The Doughboy",
+   "kind": "stop",
+   "lat": 34.04852777777778,
+   "lng": -118.25255555555556,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/The_Doughboy_(Los_Angeles)"
+  },
+  {
+   "seq": 3,
+   "slug": "611-place",
+   "name": "611 Place",
+   "kind": "stop",
+   "lat": 34.04905,
+   "lng": -118.255619,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/611_Place"
+  },
+  {
+   "seq": 4,
+   "slug": "820-olive",
+   "name": "820 Olive",
+   "kind": "stop",
+   "lat": 34.0445,
+   "lng": -118.2565,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/820_Olive"
+  },
+  {
+   "seq": 5,
+   "slug": "777-tower",
+   "name": "777 Tower",
+   "kind": "stop",
+   "lat": 34.04845,
+   "lng": -118.26138,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/777_Tower"
+  },
+  {
+   "seq": 6,
+   "slug": "1100-wilshire",
+   "name": "1100 Wilshire",
+   "kind": "stop",
+   "lat": 34.0522,
+   "lng": -118.2638,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/1100_Wilshire"
+  },
+  {
+   "seq": 7,
+   "slug": "united-states-courthouse-first-street-los-angeles",
+   "name": "United States Courthouse",
+   "kind": "stop",
+   "lat": 34.0536,
+   "lng": -118.2465,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/United_States_Courthouse_(First_Street,_Los_Angeles)"
+  },
+  {
+   "seq": 8,
+   "slug": "1971-l-a-federal-building-bombing",
+   "name": "1971 L.A. federal building bombing",
+   "kind": "stop",
+   "lat": 34.054,
+   "lng": -118.24,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/1971_L.A._federal_building_bombing"
+  },
+  {
+   "seq": 9,
+   "slug": "the-smell",
+   "name": "The Smell",
+   "kind": "stop",
+   "lat": 34.05,
+   "lng": -118.24527777777777,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/The_Smell"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 50
+  }
+ ]
+}

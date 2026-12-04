@@ -37,6 +37,15 @@ Hand-built and narrated from sourced facts (each tour lists its sources in `conf
 | `lake-merritt-holiday-lights` | evening drive (FSD) | ~40 min | Necklace of Lights (lit 1925, dark for the WWII blackout in 1941, relit 1987), Cascade, Cathedral, Paramount (opened December 16, 1931), Fox, Grand Lake |
 | `lake-merritt-local` | walk | ~60 min | Grand Lake businesses from the station map. Each says only its name and address until the business records its own partner segment |
 | `lake-merritt-fsd-oakland` | drive (FSD) | ~150 min | Lake, hills and waterfront: Mountain View Cemetery, Joaquin Miller Park, Chabot, Chinatown, Old Oakland, Jack London Square, the theaters |
+| `lake-merritt-firestorm-1991` | drive (FSD) | ~60 min | The 1991 Oakland Hills firestorm on its path: Lake Temescal, the Caldecott, Hiller Highlands (Will Wright and The Sims), Grizzly Peak, the Claremont. Public roads and an overlook only |
+
+## Every tour gives back
+
+`db/migrations/002_causes.sql`: every tour supports the causes in its station's `supports` list (fire recovery and the
+Lake Merritt Station community fund). `v_tour_causes` shows them; `cause_ledger` records what each paid order owes each
+cause and when it was paid out. A cause cannot be `confirmed` until it names its beneficiary and its share of each sale.
+The stories come from ClipCity's `fires` topic feed (`catalog/collections/fires.json`: Oakland 1991, San Francisco 1906,
+Tubbs, Camp, Lahaina, Marshall, Palisades, Eaton).
 
 ## Tour engine: 5,000 tours
 
@@ -63,6 +72,8 @@ node tools/to-sql.mjs --drafts=<id> > out.sql     # load into the database
   30-second chapter is matched to the tour stops it talks about, and `--apply` attaches the moments to the stops as
   embedded clips (the platform's own player with start and end times, credited, never re-uploaded). Output goes to
   `clips/<video>.json`, which also lists chapters for the website.
+- Pop-up videos: ClipCity (`ingest/tour_videos.py` in clipcity-x360) searches every stop of every tour, ranks the
+  videos and writes one feed per tour that the player reads when the listener reaches a stop.
 - Live 360 cameras: `stations/lake-merritt.json` ranks 15 camera sites around the lake (own, partner and city).
 - Still to build: voice (ElevenLabs), a listen-back check (Deepgram transcribes the audio and it is compared with the script),
   and a human review pass before a tour is published.

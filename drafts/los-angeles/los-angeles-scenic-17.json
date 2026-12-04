@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-scenic-17",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Scenic drive 17",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 181,
+ "config": {
+  "job_id": "los-angeles-scenic-17",
+  "metro_id": "los-angeles",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/West_Boulevard_Bridge,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/2005_Glendale_train_crash",
+   "https://en.wikipedia.org/wiki/3rd_Street_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/52nd_Place_Historic_District",
+   "https://en.wikipedia.org/wiki/Alameda_Street",
+   "https://en.wikipedia.org/wiki/Angels_Landing_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Arroyo_Seco_bicycle_path",
+   "https://en.wikipedia.org/wiki/Baldwin_Vista,_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Cabaret_Concert_Theatre",
+   "https://en.wikipedia.org/wiki/Cahuenga_Boulevard"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "angels-landing-los-angeles",
+   "name": "Angels Landing",
+   "kind": "stop",
+   "lat": 34.05,
+   "lng": -118.2593,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Angels_Landing_(Los_Angeles)"
+  },
+  {
+   "seq": 3,
+   "slug": "52nd-place-historic-district",
+   "name": "52nd Place Historic District",
+   "kind": "stop",
+   "lat": 33.99472222222222,
+   "lng": -118.26277777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/52nd_Place_Historic_District"
+  },
+  {
+   "seq": 4,
+   "slug": "baldwin-vista-los-angeles",
+   "name": "Baldwin Vista, Los Angeles",
+   "kind": "stop",
+   "lat": 34.006,
+   "lng": -118.3624,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Baldwin_Vista,_Los_Angeles"
+  },
+  {
+   "seq": 5,
+   "slug": "3rd-street-los-angeles",
+   "name": "3rd Street",
+   "kind": "stop",
+   "lat": 34.033208,
+   "lng": -118.37539,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/3rd_Street_(Los_Angeles)"
+  },
+  {
+   "seq": 6,
+   "slug": "west-boulevard-bridge-los-angeles",
+   "name": "West Boulevard Bridge, Los Angeles",
+   "kind": "stop",
+   "lat": 34.04661111111111,
+   "lng": -118.33444444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/West_Boulevard_Bridge,_Los_Angeles"
+  },
+  {
+   "seq": 7,
+   "slug": "cahuenga-boulevard",
+   "name": "Cahuenga Boulevard",
+   "kind": "stop",
+   "lat": 34.10166666666667,
+   "lng": -118.32944444444443,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cahuenga_Boulevard"
+  },
+  {
+   "seq": 8,
+   "slug": "cabaret-concert-theatre",
+   "name": "Cabaret Concert Theatre",
+   "kind": "stop",
+   "lat": 34.0938,
+   "lng": -118.2824,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cabaret_Concert_Theatre"
+  },
+  {
+   "seq": 9,
+   "slug": "2005-glendale-train-crash",
+   "name": "2005 Glendale train crash",
+   "kind": "stop",
+   "lat": 34.13,
+   "lng": -118.26333333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/2005_Glendale_train_crash"
+  },
+  {
+   "seq": 10,
+   "slug": "arroyo-seco-bicycle-path",
+   "name": "Arroyo Seco bicycle path",
+   "kind": "stop",
+   "lat": 34.0965,
+   "lng": -118.1903,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Arroyo_Seco_bicycle_path"
+  },
+  {
+   "seq": 11,
+   "slug": "alameda-street",
+   "name": "Alameda Street",
+   "kind": "stop",
+   "lat": 34.04722222222222,
+   "lng": -118.23805555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Street"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

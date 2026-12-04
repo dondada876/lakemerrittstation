@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-history-8",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: History drive 8",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 153,
+ "config": {
+  "job_id": "los-angeles-history-8",
+  "metro_id": "los-angeles",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eugene_W._Britt_House",
+   "https://en.wikipedia.org/wiki/Grammy_Museum_at_L.A._Live",
+   "https://en.wikipedia.org/wiki/Heritage_Square_Museum",
+   "https://en.wikipedia.org/wiki/Historical_monument_One_Fifty-Seven_(HM157)",
+   "https://en.wikipedia.org/wiki/Hollyhock_House",
+   "https://en.wikipedia.org/wiki/House_at_1050_S._Madison_Ave.",
+   "https://en.wikipedia.org/wiki/Howard_Longley_House",
+   "https://en.wikipedia.org/wiki/Italian_American_Museum_of_Los_Angeles",
+   "https://en.wikipedia.org/wiki/Japanese_American_National_Museum",
+   "https://en.wikipedia.org/wiki/Lipetz_House"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "grammy-museum-at-l-a-live",
+   "name": "Grammy Museum at L.A. Live",
+   "kind": "stop",
+   "lat": 34.04472222222222,
+   "lng": -118.26472222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Grammy_Museum_at_L.A._Live"
+  },
+  {
+   "seq": 3,
+   "slug": "eugene-w-britt-house",
+   "name": "Eugene W. Britt House",
+   "kind": "stop",
+   "lat": 34.033055555555556,
+   "lng": -118.31222222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Eugene_W._Britt_House"
+  },
+  {
+   "seq": 4,
+   "slug": "hollyhock-house",
+   "name": "Hollyhock House",
+   "kind": "stop",
+   "lat": 34.1,
+   "lng": -118.29444444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hollyhock_House"
+  },
+  {
+   "seq": 5,
+   "slug": "lipetz-house",
+   "name": "Lipetz House",
+   "kind": "stop",
+   "lat": 34.093477,
+   "lng": -118.269929,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lipetz_House"
+  },
+  {
+   "seq": 6,
+   "slug": "house-at-1050-s-madison-ave",
+   "name": "House at 1050 S. Madison Ave.",
+   "kind": "stop",
+   "lat": 34.12777777777778,
+   "lng": -118.13805555555557,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/House_at_1050_S._Madison_Ave."
+  },
+  {
+   "seq": 7,
+   "slug": "howard-longley-house",
+   "name": "Howard Longley House",
+   "kind": "stop",
+   "lat": 34.120555555555555,
+   "lng": -118.15527777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Howard_Longley_House"
+  },
+  {
+   "seq": 8,
+   "slug": "heritage-square-museum",
+   "name": "Heritage Square Museum",
+   "kind": "stop",
+   "lat": 34.08813888888889,
+   "lng": -118.20830277777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Heritage_Square_Museum"
+  },
+  {
+   "seq": 9,
+   "slug": "historical-monument-one-fifty-seven-hm157",
+   "name": "Historical monument One Fifty-Seven",
+   "kind": "stop",
+   "lat": 34.0736,
+   "lng": -118.2087,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Historical_monument_One_Fifty-Seven_(HM157)"
+  },
+  {
+   "seq": 10,
+   "slug": "italian-american-museum-of-los-angeles",
+   "name": "Italian American Museum of Los Angeles",
+   "kind": "stop",
+   "lat": 34.056681,
+   "lng": -118.23809,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Italian_American_Museum_of_Los_Angeles"
+  },
+  {
+   "seq": 11,
+   "slug": "japanese-american-national-museum",
+   "name": "Japanese American National Museum",
+   "kind": "stop",
+   "lat": 34.049638888888886,
+   "lng": -118.23858333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Japanese_American_National_Museum"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}

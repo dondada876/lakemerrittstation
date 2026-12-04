@@ -1,0 +1,147 @@
+{
+ "id": "los-angeles-holiday-1",
+ "station_id": "los-angeles",
+ "title": "Los Angeles: Holiday drive 1",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 185,
+ "config": {
+  "job_id": "los-angeles-holiday-1",
+  "metro_id": "los-angeles",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Merced_Theatre_(Los_Angeles,_California)",
+   "https://en.wikipedia.org/wiki/Chapman_Plaza",
+   "https://en.wikipedia.org/wiki/28th_Street_YMCA",
+   "https://en.wikipedia.org/wiki/Academy_Theatre_(Inglewood,_California)",
+   "https://en.wikipedia.org/wiki/Beverly_Hills_Little_Theatre_for_Professionals",
+   "https://en.wikipedia.org/wiki/California_Theatre_(Los_Angeles)",
+   "https://en.wikipedia.org/wiki/Carthay_Circle_Theatre",
+   "https://en.wikipedia.org/wiki/Grand_Park",
+   "https://en.wikipedia.org/wiki/Highland_Theatre",
+   "https://en.wikipedia.org/wiki/La_Brea_Theatre"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Los Angeles",
+   "kind": "start",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "california-theatre-los-angeles",
+   "name": "California Theatre",
+   "kind": "stop",
+   "lat": 34.0423,
+   "lng": -118.2534,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/California_Theatre_(Los_Angeles)"
+  },
+  {
+   "seq": 3,
+   "slug": "28th-street-ymca",
+   "name": "28th Street YMCA",
+   "kind": "stop",
+   "lat": 34.01694444444444,
+   "lng": -118.25722222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/28th_Street_YMCA"
+  },
+  {
+   "seq": 4,
+   "slug": "academy-theatre-inglewood-california",
+   "name": "Academy Theatre",
+   "kind": "stop",
+   "lat": 33.961,
+   "lng": -118.327,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Academy_Theatre_(Inglewood,_California)"
+  },
+  {
+   "seq": 5,
+   "slug": "carthay-circle-theatre",
+   "name": "Carthay Circle Theatre",
+   "kind": "stop",
+   "lat": 34.0608,
+   "lng": -118.368,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Carthay_Circle_Theatre"
+  },
+  {
+   "seq": 6,
+   "slug": "la-brea-theatre",
+   "name": "La Brea Theatre",
+   "kind": "stop",
+   "lat": 34.059167,
+   "lng": -118.345556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/La_Brea_Theatre"
+  },
+  {
+   "seq": 7,
+   "slug": "beverly-hills-little-theatre-for-professionals",
+   "name": "Beverly Hills Little Theatre for Professionals",
+   "kind": "stop",
+   "lat": 34.1002,
+   "lng": -118.3266,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Beverly_Hills_Little_Theatre_for_Professionals"
+  },
+  {
+   "seq": 8,
+   "slug": "chapman-plaza",
+   "name": "Chapman Plaza",
+   "kind": "stop",
+   "lat": 34.0639,
+   "lng": -118.2973,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chapman_Plaza"
+  },
+  {
+   "seq": 9,
+   "slug": "highland-theatre",
+   "name": "Highland Theatre",
+   "kind": "stop",
+   "lat": 34.1091,
+   "lng": -118.1937,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Highland_Theatre"
+  },
+  {
+   "seq": 10,
+   "slug": "merced-theatre-los-angeles-california",
+   "name": "Merced Theatre",
+   "kind": "stop",
+   "lat": 34.0561138888889,
+   "lng": -118.239761111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Merced_Theatre_(Los_Angeles,_California)"
+  },
+  {
+   "seq": 11,
+   "slug": "grand-park",
+   "name": "Grand Park",
+   "kind": "stop",
+   "lat": 34.056744,
+   "lng": -118.24728,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Grand_Park"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Los Angeles",
+   "kind": "end",
+   "lat": 34.05,
+   "lng": -118.25,
+   "trigger_radius_m": 150
+  }
+ ]
+}
