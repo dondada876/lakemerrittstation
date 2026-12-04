@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-scenic-4",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Scenic drive 4",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 144,
+ "config": {
+  "job_id": "san-francisco-oakland-scenic-4",
+  "metro_id": "san-francisco-oakland",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/California_Memorial_Stadium",
+   "https://en.wikipedia.org/wiki/Chochenyo_Park_(Alameda,_California)",
+   "https://en.wikipedia.org/wiki/Cryer_%26_Sons",
+   "https://en.wikipedia.org/wiki/Cypress_Street_Viaduct",
+   "https://en.wikipedia.org/wiki/Emeryville_Crescent_State_Marine_Reserve",
+   "https://en.wikipedia.org/wiki/Frog_Park_(Rockridge-Temescal_Greenbelt)",
+   "https://en.wikipedia.org/wiki/Huckleberry_Botanic_Regional_Preserve",
+   "https://en.wikipedia.org/wiki/Hughes_Mining_Barge",
+   "https://en.wikipedia.org/wiki/Jingletown",
+   "https://en.wikipedia.org/wiki/Judge_John_Sutter_Regional_Shoreline"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "cryer-sons",
+   "name": "Cryer & Sons",
+   "kind": "stop",
+   "lat": 37.778897,
+   "lng": -122.2431,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cryer_%26_Sons"
+  },
+  {
+   "seq": 3,
+   "slug": "jingletown",
+   "name": "Jingletown",
+   "kind": "stop",
+   "lat": 37.77261111111111,
+   "lng": -122.23225000000001,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Jingletown"
+  },
+  {
+   "seq": 4,
+   "slug": "chochenyo-park-alameda-california",
+   "name": "Chochenyo Park",
+   "kind": "stop",
+   "lat": 37.76111111111111,
+   "lng": -122.24388888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chochenyo_Park_(Alameda,_California)"
+  },
+  {
+   "seq": 5,
+   "slug": "hughes-mining-barge",
+   "name": "Hughes Mining Barge",
+   "kind": "stop",
+   "lat": 37.791404,
+   "lng": -122.293196,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hughes_Mining_Barge"
+  },
+  {
+   "seq": 6,
+   "slug": "judge-john-sutter-regional-shoreline",
+   "name": "Judge John Sutter Regional Shoreline",
+   "kind": "stop",
+   "lat": 37.82194444444445,
+   "lng": -122.32,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Judge_John_Sutter_Regional_Shoreline"
+  },
+  {
+   "seq": 7,
+   "slug": "emeryville-crescent-state-marine-reserve",
+   "name": "Emeryville Crescent State Marine Reserve",
+   "kind": "stop",
+   "lat": 37.831944444444446,
+   "lng": -122.30666666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Emeryville_Crescent_State_Marine_Reserve"
+  },
+  {
+   "seq": 8,
+   "slug": "cypress-street-viaduct",
+   "name": "Cypress Street Viaduct",
+   "kind": "stop",
+   "lat": 37.8168,
+   "lng": -122.2895,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cypress_Street_Viaduct"
+  },
+  {
+   "seq": 9,
+   "slug": "frog-park-rockridge-temescal-greenbelt",
+   "name": "Frog Park",
+   "kind": "stop",
+   "lat": 37.84166666666667,
+   "lng": -122.2575,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Frog_Park_(Rockridge-Temescal_Greenbelt)"
+  },
+  {
+   "seq": 10,
+   "slug": "california-memorial-stadium",
+   "name": "California Memorial Stadium",
+   "kind": "stop",
+   "lat": 37.87111111111111,
+   "lng": -122.25083333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/California_Memorial_Stadium"
+  },
+  {
+   "seq": 11,
+   "slug": "huckleberry-botanic-regional-preserve",
+   "name": "Huckleberry Botanic Regional Preserve",
+   "kind": "stop",
+   "lat": 37.845,
+   "lng": -122.19,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Huckleberry_Botanic_Regional_Preserve"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

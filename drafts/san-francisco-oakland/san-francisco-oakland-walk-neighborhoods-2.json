@@ -1,0 +1,125 @@
+{
+ "id": "san-francisco-oakland-walk-neighborhoods-2",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Neighborhoods walk 2",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 142,
+ "config": {
+  "job_id": "san-francisco-oakland-walk-neighborhoods-2",
+  "metro_id": "san-francisco-oakland",
+  "theme": "neighborhoods",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Alley_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Women%27s_Athletic_Club_of_Alameda_County",
+   "https://en.wikipedia.org/wiki/Cleveland_Cascade",
+   "https://en.wikipedia.org/wiki/Creative_Growth_Art_Center",
+   "https://en.wikipedia.org/wiki/Glen_Echo_Creek",
+   "https://en.wikipedia.org/wiki/Kaiser_Center",
+   "https://en.wikipedia.org/wiki/Kaiser_Engineering_Building",
+   "https://en.wikipedia.org/wiki/White_Mansion_(Oakland,_California)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "the-alley-oakland-california",
+   "name": "The Alley",
+   "kind": "stop",
+   "lat": 37.8131,
+   "lng": -122.24713,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/The_Alley_(Oakland,_California)"
+  },
+  {
+   "seq": 3,
+   "slug": "creative-growth-art-center",
+   "name": "Creative Growth Art Center",
+   "kind": "stop",
+   "lat": 37.813078,
+   "lng": -122.264202,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Creative_Growth_Art_Center"
+  },
+  {
+   "seq": 4,
+   "slug": "kaiser-center",
+   "name": "Kaiser Center",
+   "kind": "stop",
+   "lat": 37.8088,
+   "lng": -122.2644,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Kaiser_Center"
+  },
+  {
+   "seq": 5,
+   "slug": "kaiser-engineering-building",
+   "name": "Kaiser Engineering Building",
+   "kind": "stop",
+   "lat": 37.80598611111111,
+   "lng": -122.26525833333334,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Kaiser_Engineering_Building"
+  },
+  {
+   "seq": 6,
+   "slug": "glen-echo-creek",
+   "name": "Glen Echo Creek",
+   "kind": "stop",
+   "lat": 37.81062,
+   "lng": -122.26169,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Glen_Echo_Creek"
+  },
+  {
+   "seq": 7,
+   "slug": "women-s-athletic-club-of-alameda-county",
+   "name": "Women's Athletic Club of Alameda County",
+   "kind": "stop",
+   "lat": 37.80777777777777,
+   "lng": -122.25444444444445,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Women%27s_Athletic_Club_of_Alameda_County"
+  },
+  {
+   "seq": 8,
+   "slug": "white-mansion-oakland-california",
+   "name": "White Mansion",
+   "kind": "stop",
+   "lat": 37.79722222222222,
+   "lng": -122.24972222222222,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/White_Mansion_(Oakland,_California)"
+  },
+  {
+   "seq": 9,
+   "slug": "cleveland-cascade",
+   "name": "Cleveland Cascade",
+   "kind": "stop",
+   "lat": 37.80625,
+   "lng": -122.2495,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Cleveland_Cascade"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 50
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-neighborhoods-6",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Neighborhoods drive 6",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 107,
+ "config": {
+  "job_id": "san-francisco-oakland-neighborhoods-6",
+  "metro_id": "san-francisco-oakland",
+  "theme": "neighborhoods",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alameda_County_Building_and_Loan_Association_Building",
+   "https://en.wikipedia.org/wiki/California_Jazz_Conservatory",
+   "https://en.wikipedia.org/wiki/Kaiser_Center_for_the_Arts",
+   "https://en.wikipedia.org/wiki/Key_Route_Inn",
+   "https://en.wikipedia.org/wiki/KNEW_(AM)",
+   "https://en.wikipedia.org/wiki/La_Pe%C3%B1a_Cultural_Center",
+   "https://en.wikipedia.org/wiki/Ladies%27_Relief_Society_Children%27s_Home",
+   "https://en.wikipedia.org/wiki/Lake_Merritt",
+   "https://en.wikipedia.org/wiki/Lake_Temescal",
+   "https://en.wikipedia.org/wiki/Liberty_Hall_(Oakland,_California)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "lake-merritt",
+   "name": "Lake Merritt",
+   "kind": "stop",
+   "lat": 37.8039,
+   "lng": -122.2591,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Merritt"
+  },
+  {
+   "seq": 3,
+   "slug": "kaiser-center-for-the-arts",
+   "name": "Kaiser Center for the Arts",
+   "kind": "stop",
+   "lat": 37.7975,
+   "lng": -122.26166666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kaiser_Center_for_the_Arts"
+  },
+  {
+   "seq": 4,
+   "slug": "key-route-inn",
+   "name": "Key Route Inn",
+   "kind": "stop",
+   "lat": 37.8114,
+   "lng": -122.2667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Key_Route_Inn"
+  },
+  {
+   "seq": 5,
+   "slug": "alameda-county-building-and-loan-association-building",
+   "name": "Alameda County Building and Loan Association Building",
+   "kind": "stop",
+   "lat": 37.80677,
+   "lng": -122.272826,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_County_Building_and_Loan_Association_Building"
+  },
+  {
+   "seq": 6,
+   "slug": "liberty-hall-oakland-california",
+   "name": "Liberty Hall",
+   "kind": "stop",
+   "lat": 37.80638888888888,
+   "lng": -122.29444444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Liberty_Hall_(Oakland,_California)"
+  },
+  {
+   "seq": 7,
+   "slug": "knew-am",
+   "name": "KNEW",
+   "kind": "stop",
+   "lat": 37.82769444444445,
+   "lng": -122.31580555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/KNEW_(AM)"
+  },
+  {
+   "seq": 8,
+   "slug": "california-jazz-conservatory",
+   "name": "California Jazz Conservatory",
+   "kind": "stop",
+   "lat": 37.8712,
+   "lng": -122.2689,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/California_Jazz_Conservatory"
+  },
+  {
+   "seq": 9,
+   "slug": "la-pena-cultural-center",
+   "name": "La Peña Cultural Center",
+   "kind": "stop",
+   "lat": 37.85515,
+   "lng": -122.26584,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/La_Pe%C3%B1a_Cultural_Center"
+  },
+  {
+   "seq": 10,
+   "slug": "lake-temescal",
+   "name": "Lake Temescal",
+   "kind": "stop",
+   "lat": 37.84777777777778,
+   "lng": -122.23138888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Temescal"
+  },
+  {
+   "seq": 11,
+   "slug": "ladies-relief-society-children-s-home",
+   "name": "Ladies' Relief Society Children's Home",
+   "kind": "stop",
+   "lat": 37.832778,
+   "lng": -122.257222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ladies%27_Relief_Society_Children%27s_Home"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

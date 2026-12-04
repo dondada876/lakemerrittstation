@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-art-murals-7",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Art Murals drive 7",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 112,
+ "config": {
+  "job_id": "san-francisco-oakland-art-murals-7",
+  "metro_id": "san-francisco-oakland",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ask.com",
+   "https://en.wikipedia.org/wiki/Berkeley_Community_Theater",
+   "https://en.wikipedia.org/wiki/Berkeley_Jazz_Festival",
+   "https://en.wikipedia.org/wiki/Cathedral_of_Saint_Francis_de_Sales_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Church_of_Ambrosia",
+   "https://en.wikipedia.org/wiki/Coast_Guard_Island",
+   "https://en.wikipedia.org/wiki/College_of_Alameda",
+   "https://en.wikipedia.org/wiki/Croll_Building",
+   "https://en.wikipedia.org/wiki/Cryer_%26_Sons",
+   "https://en.wikipedia.org/wiki/Cypress_Street_Viaduct"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "church-of-ambrosia",
+   "name": "Church of Ambrosia",
+   "kind": "stop",
+   "lat": 37.79145,
+   "lng": -122.25037,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Church_of_Ambrosia"
+  },
+  {
+   "seq": 3,
+   "slug": "coast-guard-island",
+   "name": "Coast Guard Island",
+   "kind": "stop",
+   "lat": 37.782553,
+   "lng": -122.249207,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coast_Guard_Island"
+  },
+  {
+   "seq": 4,
+   "slug": "cryer-sons",
+   "name": "Cryer & Sons",
+   "kind": "stop",
+   "lat": 37.778897,
+   "lng": -122.2431,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cryer_%26_Sons"
+  },
+  {
+   "seq": 5,
+   "slug": "croll-building",
+   "name": "Croll Building",
+   "kind": "stop",
+   "lat": 37.77162777777777,
+   "lng": -122.27658611111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Croll_Building"
+  },
+  {
+   "seq": 6,
+   "slug": "college-of-alameda",
+   "name": "College of Alameda",
+   "kind": "stop",
+   "lat": 37.7822,
+   "lng": -122.2793,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/College_of_Alameda"
+  },
+  {
+   "seq": 7,
+   "slug": "ask-com",
+   "name": "Ask.com",
+   "kind": "stop",
+   "lat": 37.80361111111111,
+   "lng": -122.27527777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ask.com"
+  },
+  {
+   "seq": 8,
+   "slug": "cathedral-of-saint-francis-de-sales-oakland-california",
+   "name": "Cathedral of Saint Francis de Sales",
+   "kind": "stop",
+   "lat": 37.811039,
+   "lng": -122.272747,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cathedral_of_Saint_Francis_de_Sales_(Oakland,_California)"
+  },
+  {
+   "seq": 9,
+   "slug": "cypress-street-viaduct",
+   "name": "Cypress Street Viaduct",
+   "kind": "stop",
+   "lat": 37.8168,
+   "lng": -122.2895,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cypress_Street_Viaduct"
+  },
+  {
+   "seq": 10,
+   "slug": "berkeley-community-theater",
+   "name": "Berkeley Community Theater",
+   "kind": "stop",
+   "lat": 37.86845,
+   "lng": -122.27147,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Community_Theater"
+  },
+  {
+   "seq": 11,
+   "slug": "berkeley-jazz-festival",
+   "name": "Berkeley Jazz Festival",
+   "kind": "stop",
+   "lat": 37.87361111111111,
+   "lng": -122.25416666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Jazz_Festival"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-art-murals-2",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Art Murals drive 2",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 131,
+ "config": {
+  "job_id": "san-francisco-oakland-art-murals-2",
+  "metro_id": "san-francisco-oakland",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/African_American_Museum_and_Library_at_Oakland",
+   "https://en.wikipedia.org/wiki/Oakland_Museum_of_California",
+   "https://en.wikipedia.org/wiki/University_of_California_Museum_of_Paleontology",
+   "https://en.wikipedia.org/wiki/Berkeley_Police_Department",
+   "https://en.wikipedia.org/wiki/Children%27s_Fairyland",
+   "https://en.wikipedia.org/wiki/China_Clipper_flight_departure_site",
+   "https://en.wikipedia.org/wiki/Earthmine",
+   "https://en.wikipedia.org/wiki/I._Magnin_Building",
+   "https://en.wikipedia.org/wiki/MacArthur_Maze",
+   "https://en.wikipedia.org/wiki/Oakland_Charter_Academy"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "children-s-fairyland",
+   "name": "Children's Fairyland",
+   "kind": "stop",
+   "lat": 37.809,
+   "lng": -122.2599,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Children%27s_Fairyland"
+  },
+  {
+   "seq": 3,
+   "slug": "i-magnin-building",
+   "name": "I. Magnin Building",
+   "kind": "stop",
+   "lat": 37.809189,
+   "lng": -122.268324,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/I._Magnin_Building"
+  },
+  {
+   "seq": 4,
+   "slug": "university-of-california-museum-of-paleontology",
+   "name": "University of California Museum of Paleontology",
+   "kind": "stop",
+   "lat": 37.871161111111114,
+   "lng": -122.26201111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/University_of_California_Museum_of_Paleontology"
+  },
+  {
+   "seq": 5,
+   "slug": "berkeley-police-department",
+   "name": "Berkeley Police Department",
+   "kind": "stop",
+   "lat": 37.869925,
+   "lng": -122.272975,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Police_Department"
+  },
+  {
+   "seq": 6,
+   "slug": "earthmine",
+   "name": "Earthmine",
+   "kind": "stop",
+   "lat": 37.86194444444445,
+   "lng": -122.29807777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Earthmine"
+  },
+  {
+   "seq": 7,
+   "slug": "macarthur-maze",
+   "name": "MacArthur Maze",
+   "kind": "stop",
+   "lat": 37.8271,
+   "lng": -122.2911,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/MacArthur_Maze"
+  },
+  {
+   "seq": 8,
+   "slug": "china-clipper-flight-departure-site",
+   "name": "China Clipper flight departure site",
+   "kind": "stop",
+   "lat": 37.786772,
+   "lng": -122.302745,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/China_Clipper_flight_departure_site"
+  },
+  {
+   "seq": 9,
+   "slug": "african-american-museum-and-library-at-oakland",
+   "name": "African American Museum and Library at Oakland",
+   "kind": "stop",
+   "lat": 37.80611111111111,
+   "lng": -122.27638888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/African_American_Museum_and_Library_at_Oakland"
+  },
+  {
+   "seq": 10,
+   "slug": "oakland-museum-of-california",
+   "name": "Oakland Museum of California",
+   "kind": "stop",
+   "lat": 37.7986,
+   "lng": -122.2636,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_Museum_of_California"
+  },
+  {
+   "seq": 11,
+   "slug": "oakland-charter-academy",
+   "name": "Oakland Charter Academy",
+   "kind": "stop",
+   "lat": 37.775138,
+   "lng": -122.213148,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_Charter_Academy"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

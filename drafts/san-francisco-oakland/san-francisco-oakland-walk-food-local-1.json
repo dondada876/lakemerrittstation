@@ -1,0 +1,125 @@
+{
+ "id": "san-francisco-oakland-walk-food-local-1",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Food Local walk 1",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 129,
+ "config": {
+  "job_id": "san-francisco-oakland-walk-food-local-1",
+  "metro_id": "san-francisco-oakland",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ordinaire_(wine_bar)",
+   "https://en.wikipedia.org/wiki/Creative_Growth_Art_Center",
+   "https://en.wikipedia.org/wiki/Kaiser_Center",
+   "https://en.wikipedia.org/wiki/Morcom_Rose_Garden",
+   "https://en.wikipedia.org/wiki/The_Bellevue-Staten",
+   "https://en.wikipedia.org/wiki/Camron-Stanford_House",
+   "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Children%27s_Fairyland"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "the-bellevue-staten",
+   "name": "The Bellevue-Staten",
+   "kind": "stop",
+   "lat": 37.807933,
+   "lng": -122.2538,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/The_Bellevue-Staten"
+  },
+  {
+   "seq": 3,
+   "slug": "camron-stanford-house",
+   "name": "Camron-Stanford House",
+   "kind": "stop",
+   "lat": 37.80138888888889,
+   "lng": -122.2611111111111,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Camron-Stanford_House"
+  },
+  {
+   "seq": 4,
+   "slug": "children-s-fairyland",
+   "name": "Children's Fairyland",
+   "kind": "stop",
+   "lat": 37.809,
+   "lng": -122.2599,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Children%27s_Fairyland"
+  },
+  {
+   "seq": 5,
+   "slug": "kaiser-center",
+   "name": "Kaiser Center",
+   "kind": "stop",
+   "lat": 37.8088,
+   "lng": -122.2644,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Kaiser_Center"
+  },
+  {
+   "seq": 6,
+   "slug": "cathedral-of-christ-the-light-oakland-california",
+   "name": "Cathedral of Christ the Light",
+   "kind": "stop",
+   "lat": 37.8105,
+   "lng": -122.2631,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light_(Oakland,_California)"
+  },
+  {
+   "seq": 7,
+   "slug": "creative-growth-art-center",
+   "name": "Creative Growth Art Center",
+   "kind": "stop",
+   "lat": 37.813078,
+   "lng": -122.264202,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Creative_Growth_Art_Center"
+  },
+  {
+   "seq": 8,
+   "slug": "morcom-rose-garden",
+   "name": "Morcom Rose Garden",
+   "kind": "stop",
+   "lat": 37.819734000000004,
+   "lng": -122.24699722222222,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Morcom_Rose_Garden"
+  },
+  {
+   "seq": 9,
+   "slug": "ordinaire-wine-bar",
+   "name": "Ordinaire",
+   "kind": "stop",
+   "lat": 37.81355555555555,
+   "lng": -122.24641666666666,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Ordinaire_(wine_bar)"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 50
+  }
+ ]
+}

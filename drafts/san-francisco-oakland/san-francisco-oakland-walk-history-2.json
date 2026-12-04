@@ -1,0 +1,125 @@
+{
+ "id": "san-francisco-oakland-walk-history-2",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: History walk 2",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 124,
+ "config": {
+  "job_id": "san-francisco-oakland-walk-history-2",
+  "metro_id": "san-francisco-oakland",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Bellevue-Staten",
+   "https://en.wikipedia.org/wiki/Glen_Echo_Creek",
+   "https://en.wikipedia.org/wiki/Cleveland_Cascade",
+   "https://en.wikipedia.org/wiki/Creative_Growth_Art_Center",
+   "https://en.wikipedia.org/wiki/Kaiser_Engineering_Building",
+   "https://en.wikipedia.org/wiki/Lake_Merritt_Plaza",
+   "https://en.wikipedia.org/wiki/Morcom_Rose_Garden",
+   "https://en.wikipedia.org/wiki/Ordinaire_(wine_bar)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "the-bellevue-staten",
+   "name": "The Bellevue-Staten",
+   "kind": "stop",
+   "lat": 37.807933,
+   "lng": -122.2538,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/The_Bellevue-Staten"
+  },
+  {
+   "seq": 3,
+   "slug": "kaiser-engineering-building",
+   "name": "Kaiser Engineering Building",
+   "kind": "stop",
+   "lat": 37.80598611111111,
+   "lng": -122.26525833333334,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Kaiser_Engineering_Building"
+  },
+  {
+   "seq": 4,
+   "slug": "lake-merritt-plaza",
+   "name": "Lake Merritt Plaza",
+   "kind": "stop",
+   "lat": 37.80778333333333,
+   "lng": -122.26502222222223,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Merritt_Plaza"
+  },
+  {
+   "seq": 5,
+   "slug": "glen-echo-creek",
+   "name": "Glen Echo Creek",
+   "kind": "stop",
+   "lat": 37.81062,
+   "lng": -122.26169,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Glen_Echo_Creek"
+  },
+  {
+   "seq": 6,
+   "slug": "creative-growth-art-center",
+   "name": "Creative Growth Art Center",
+   "kind": "stop",
+   "lat": 37.813078,
+   "lng": -122.264202,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Creative_Growth_Art_Center"
+  },
+  {
+   "seq": 7,
+   "slug": "morcom-rose-garden",
+   "name": "Morcom Rose Garden",
+   "kind": "stop",
+   "lat": 37.819734000000004,
+   "lng": -122.24699722222222,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Morcom_Rose_Garden"
+  },
+  {
+   "seq": 8,
+   "slug": "ordinaire-wine-bar",
+   "name": "Ordinaire",
+   "kind": "stop",
+   "lat": 37.81355555555555,
+   "lng": -122.24641666666666,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Ordinaire_(wine_bar)"
+  },
+  {
+   "seq": 9,
+   "slug": "cleveland-cascade",
+   "name": "Cleveland Cascade",
+   "kind": "stop",
+   "lat": 37.80625,
+   "lng": -122.2495,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Cleveland_Cascade"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 50
+  }
+ ]
+}

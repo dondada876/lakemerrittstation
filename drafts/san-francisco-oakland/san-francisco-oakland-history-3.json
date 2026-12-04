@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-history-3",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: History drive 3",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 117,
+ "config": {
+  "job_id": "san-francisco-oakland-history-3",
+  "metro_id": "san-francisco-oakland",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chamber_of_Commerce_Building_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/Hearst_Gymnasium_for_Women",
+   "https://en.wikipedia.org/wiki/Kahn%27s_Department_Store",
+   "https://en.wikipedia.org/wiki/Pardee_Home",
+   "https://en.wikipedia.org/wiki/St._John%27s_Presbyterian_Church_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/Basilica_of_St._Joseph,_Alameda",
+   "https://en.wikipedia.org/wiki/Camron-Stanford_House",
+   "https://en.wikipedia.org/wiki/Croll_Building",
+   "https://en.wikipedia.org/wiki/Ghost_Ship_warehouse_fire",
+   "https://en.wikipedia.org/wiki/Intertribal_Friendship_House"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "intertribal-friendship-house",
+   "name": "Intertribal Friendship House",
+   "kind": "stop",
+   "lat": 37.795229,
+   "lng": -122.253435,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Intertribal_Friendship_House"
+  },
+  {
+   "seq": 3,
+   "slug": "ghost-ship-warehouse-fire",
+   "name": "Ghost Ship warehouse fire",
+   "kind": "stop",
+   "lat": 37.7777,
+   "lng": -122.2271,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ghost_Ship_warehouse_fire"
+  },
+  {
+   "seq": 4,
+   "slug": "basilica-of-st-joseph-alameda",
+   "name": "Basilica of St. Joseph, Alameda",
+   "kind": "stop",
+   "lat": 37.76638888888889,
+   "lng": -122.25361111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Basilica_of_St._Joseph,_Alameda"
+  },
+  {
+   "seq": 5,
+   "slug": "croll-building",
+   "name": "Croll Building",
+   "kind": "stop",
+   "lat": 37.77162777777777,
+   "lng": -122.27658611111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Croll_Building"
+  },
+  {
+   "seq": 6,
+   "slug": "camron-stanford-house",
+   "name": "Camron-Stanford House",
+   "kind": "stop",
+   "lat": 37.80138888888889,
+   "lng": -122.2611111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Camron-Stanford_House"
+  },
+  {
+   "seq": 7,
+   "slug": "kahn-s-department-store",
+   "name": "Kahn's Department Store",
+   "kind": "stop",
+   "lat": 37.805833,
+   "lng": -122.270833,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kahn%27s_Department_Store"
+  },
+  {
+   "seq": 8,
+   "slug": "pardee-home",
+   "name": "Pardee Home",
+   "kind": "stop",
+   "lat": 37.80475,
+   "lng": -122.27788888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pardee_Home"
+  },
+  {
+   "seq": 9,
+   "slug": "chamber-of-commerce-building-berkeley-california",
+   "name": "Chamber of Commerce Building",
+   "kind": "stop",
+   "lat": 37.870508,
+   "lng": -122.268872,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chamber_of_Commerce_Building_(Berkeley,_California)"
+  },
+  {
+   "seq": 10,
+   "slug": "hearst-gymnasium-for-women",
+   "name": "Hearst Gymnasium for Women",
+   "kind": "stop",
+   "lat": 37.8694,
+   "lng": -122.2568,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hearst_Gymnasium_for_Women"
+  },
+  {
+   "seq": 11,
+   "slug": "st-john-s-presbyterian-church-berkeley-california",
+   "name": "St. John's Presbyterian Church",
+   "kind": "stop",
+   "lat": 37.86222222222222,
+   "lng": -122.2538888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/St._John%27s_Presbyterian_Church_(Berkeley,_California)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

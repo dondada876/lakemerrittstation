@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-scenic-16",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Scenic drive 16",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 100,
+ "config": {
+  "job_id": "san-francisco-oakland-scenic-16",
+  "metro_id": "san-francisco-oakland",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oakland_City_Center",
+   "https://en.wikipedia.org/wiki/Ren%C3%A9_C._Davidson_Courthouse",
+   "https://en.wikipedia.org/wiki/Saint_Mary_Cemetery_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Sather_Gate",
+   "https://en.wikipedia.org/wiki/Shotgun_Players",
+   "https://en.wikipedia.org/wiki/St._John%27s_Presbyterian_Church_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/Temple_Sinai_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/The_Alley_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Trader_Vic%27s",
+   "https://en.wikipedia.org/wiki/UC_Berkeley_Extension"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "rene-c-davidson-courthouse",
+   "name": "René C. Davidson Courthouse",
+   "kind": "stop",
+   "lat": 37.79991666666667,
+   "lng": -122.26298888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ren%C3%A9_C._Davidson_Courthouse"
+  },
+  {
+   "seq": 3,
+   "slug": "oakland-city-center",
+   "name": "Oakland City Center",
+   "kind": "stop",
+   "lat": 37.8041,
+   "lng": -122.2726,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_City_Center"
+  },
+  {
+   "seq": 4,
+   "slug": "trader-vic-s",
+   "name": "Trader Vic's",
+   "kind": "stop",
+   "lat": 37.838,
+   "lng": -122.3078,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Trader_Vic%27s"
+  },
+  {
+   "seq": 5,
+   "slug": "shotgun-players",
+   "name": "Shotgun Players",
+   "kind": "stop",
+   "lat": 37.85457777777778,
+   "lng": -122.27091666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Shotgun_Players"
+  },
+  {
+   "seq": 6,
+   "slug": "uc-berkeley-extension",
+   "name": "UC Berkeley Extension",
+   "kind": "stop",
+   "lat": 37.8721,
+   "lng": -122.2713,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/UC_Berkeley_Extension"
+  },
+  {
+   "seq": 7,
+   "slug": "sather-gate",
+   "name": "Sather Gate",
+   "kind": "stop",
+   "lat": 37.870218,
+   "lng": -122.25948083333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Sather_Gate"
+  },
+  {
+   "seq": 8,
+   "slug": "st-john-s-presbyterian-church-berkeley-california",
+   "name": "St. John's Presbyterian Church",
+   "kind": "stop",
+   "lat": 37.86222222222222,
+   "lng": -122.2538888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/St._John%27s_Presbyterian_Church_(Berkeley,_California)"
+  },
+  {
+   "seq": 9,
+   "slug": "saint-mary-cemetery-oakland-california",
+   "name": "Saint Mary Cemetery",
+   "kind": "stop",
+   "lat": 37.835,
+   "lng": -122.24305555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Saint_Mary_Cemetery_(Oakland,_California)"
+  },
+  {
+   "seq": 10,
+   "slug": "temple-sinai-oakland-california",
+   "name": "Temple Sinai",
+   "kind": "stop",
+   "lat": 37.81666666666667,
+   "lng": -122.26444444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Temple_Sinai_(Oakland,_California)"
+  },
+  {
+   "seq": 11,
+   "slug": "the-alley-oakland-california",
+   "name": "The Alley",
+   "kind": "stop",
+   "lat": 37.8131,
+   "lng": -122.24713,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Alley_(Oakland,_California)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "id": "lake-merritt-fsd-oakland",
+ "station_id": "lake-merritt",
+ "title": "Oakland by FSD: lake, hills and waterfront",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 150,
+ "config": {
+  "theme": "scenic",
+  "fsd": "routes FSD (Supervised) can follow; the driver stays attentive",
+  "before_launch": [
+   "drive once and time it",
+   "confirm parking at Mountain View Cemetery, Chabot and Jack London Square"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Chabot_Space_and_Science_Center",
+   "https://en.wikipedia.org/wiki/Chinatown,_Oakland,_California",
+   "https://en.wikipedia.org/wiki/Fox_Oakland_Theatre",
+   "https://en.wikipedia.org/wiki/Grand_Lake_Theatre",
+   "https://en.wikipedia.org/wiki/Jack_London_Square",
+   "https://en.wikipedia.org/wiki/Joaquin_Miller_Park",
+   "https://en.wikipedia.org/wiki/Lake_Merritt",
+   "https://en.wikipedia.org/wiki/Mountain_View_Cemetery_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Old_Oakland",
+   "https://en.wikipedia.org/wiki/Paramount_Theatre_(Oakland,_California)"
+  ],
+  "narration": "written from the listed sources; read aloud by the voice step"
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station, 500 Grand Ave",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 100,
+   "script": "Welcome to Oakland by FSD. Over about two and a half hours you will go from Lake Merritt up into the Oakland hills, down to the waterfront, and back through downtown's theaters. The car follows the route. You stay attentive behind the wheel, and we tell the stories. Head east on Grand Avenue.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  },
+  {
+   "seq": 2,
+   "slug": "grand-lake-theatre",
+   "name": "Grand Lake Theatre",
+   "kind": "drive_by",
+   "lat": 37.811567,
+   "lng": -122.247341,
+   "trigger_radius_m": 100,
+   "script": "On your left is the Grand Lake Theatre, the historic movie palace at 3200 Grand Avenue that gives this neighborhood its name.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Grand_Lake_Theatre"
+   ]
+  },
+  {
+   "seq": 3,
+   "slug": "mountain-view-cemetery",
+   "name": "Mountain View Cemetery",
+   "kind": "stop",
+   "lat": 37.83527778,
+   "lng": -122.23694444,
+   "trigger_radius_m": 400,
+   "script": "This is Mountain View Cemetery, 226 acres founded in 1863 by East Bay pioneers. It was designed by Frederick Law Olmsted, the landscape architect of New York's Central Park. Many of California's important early figures are buried here. Up on the ridge, grand crypts face the bay and the San Francisco skyline, a stretch people call Millionaires' Row. If you have time, park and walk up for the view.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mountain_View_Cemetery_(Oakland,_California)"
+   ]
+  },
+  {
+   "seq": 4,
+   "slug": "joaquin-miller-park",
+   "name": "Joaquin Miller Park",
+   "kind": "stop",
+   "lat": 37.81116944,
+   "lng": -122.18934444,
+   "trigger_radius_m": 400,
+   "script": "You are in the Oakland hills at Joaquin Miller Park. The poet Joaquin Miller bought this land in the 1880s and named it The Hights, spelled his own way. His house is still preserved in the park. Today it is a large open space park owned by the city.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Joaquin_Miller_Park"
+   ]
+  },
+  {
+   "seq": 5,
+   "slug": "chabot-space-and-science-center",
+   "name": "Chabot Space and Science Center",
+   "kind": "stop",
+   "lat": 37.81861111,
+   "lng": -122.18055556,
+   "trigger_radius_m": 250,
+   "script": "Up on the ridge is the Chabot Space and Science Center. It carries on a public observatory that has taught the Bay Area astronomy since 1883, named for Anthony Chabot, who funded the original Oakland Observatory. It moved here to the edge of Redwood Regional Park in 2000, and it hosts the NASA Ames Visitor Center.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chabot_Space_and_Science_Center"
+   ]
+  },
+  {
+   "seq": 6,
+   "slug": "chinatown",
+   "name": "Oakland Chinatown",
+   "kind": "drive_by",
+   "lat": 37.8,
+   "lng": -122.27027778,
+   "trigger_radius_m": 250,
+   "script": "Now you are downtown in Oakland's Chinatown, centered at 8th and Webster. Chinese immigrants arrived in Oakland in the 1850s, followed by Japanese in the 1890s, Koreans in the 1900s, Filipinos in the 1930s and 40s, and Southeast Asians from the 1970s. Many Asian languages and dialects are spoken on these streets.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinatown,_Oakland,_California"
+   ]
+  },
+  {
+   "seq": 7,
+   "slug": "old-oakland",
+   "name": "Old Oakland",
+   "kind": "drive_by",
+   "lat": 37.80106944,
+   "lng": -122.27388333,
+   "trigger_radius_m": 150,
+   "script": "Across Broadway is Old Oakland, the city's original downtown. In the 1860s the Central Pacific Railroad built its terminus on 7th Street, and by the 1870s elegant brick Victorian hotels rose around it, with tall cast-iron columns and big plate-glass shop windows. Look for Swan's Market and the Leimert Building.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Old_Oakland"
+   ]
+  },
+  {
+   "seq": 8,
+   "slug": "jack-london-square",
+   "name": "Jack London Square",
+   "kind": "stop",
+   "lat": 37.7942,
+   "lng": -122.2747,
+   "trigger_radius_m": 250,
+   "script": "Welcome to the waterfront and Jack London Square, named for the author. Look for Heinold's First and Last Chance Saloon, and the cabin Jack London lived in during the Klondike gold rush, relocated here. Moored next door is the USS Potomac, a former presidential yacht. This is a good place to stop for lunch and a walk along the water.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jack_London_Square"
+   ]
+  },
+  {
+   "seq": 9,
+   "slug": "fox-oakland-theatre",
+   "name": "Fox Oakland Theatre",
+   "kind": "drive_by",
+   "lat": 37.807994,
+   "lng": -122.270158,
+   "trigger_radius_m": 100,
+   "script": "Heading back uptown on Telegraph, the Fox Oakland is on your side. It opened in 1928, showed films until 1970, and came back as a concert hall in 2009.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fox_Oakland_Theatre"
+   ]
+  },
+  {
+   "seq": 10,
+   "slug": "paramount-theatre",
+   "name": "Paramount Theatre",
+   "kind": "drive_by",
+   "lat": 37.809872,
+   "lng": -122.268538,
+   "trigger_radius_m": 100,
+   "script": "On Broadway, the Paramount Theatre: Art Deco by Timothy Pflueger, opened in 1931 as the largest multi-purpose theater on the West Coast. It is home to the Oakland Symphony and the Oakland Ballet.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paramount_Theatre_(Oakland,_California)"
+   ]
+  },
+  {
+   "seq": 11,
+   "slug": "cathedral-of-christ-the-light",
+   "name": "Cathedral of Christ the Light",
+   "kind": "drive_by",
+   "lat": 37.810163,
+   "lng": -122.263199,
+   "trigger_radius_m": 100,
+   "script": "At Grand and Harrison is the Cathedral of Christ the Light, consecrated in 2008, the first cathedral built entirely in the 21st century. It replaced the cathedral lost to the 1989 Loma Prieta earthquake.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light_(Oakland,_California)"
+   ]
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station, 500 Grand Ave",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 100,
+   "script": "And you are home, back at Lake Merritt Station. Thank you for touring Oakland with us. If you have energy left, the Around the Lake walk starts right here.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  }
+ ]
+}

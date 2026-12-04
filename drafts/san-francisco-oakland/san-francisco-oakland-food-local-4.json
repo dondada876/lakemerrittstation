@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-food-local-4",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Food Local drive 4",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 127,
+ "config": {
+  "job_id": "san-francisco-oakland-food-local-4",
+  "metro_id": "san-francisco-oakland",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Downtown_Oakland_Historic_District",
+   "https://en.wikipedia.org/wiki/Oakland%E2%80%93Jack_London_Square_station",
+   "https://en.wikipedia.org/wiki/Chamber_of_Commerce_Building_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/Oakland_Ferry_Terminal",
+   "https://en.wikipedia.org/wiki/Oakland_Long_Wharf",
+   "https://en.wikipedia.org/wiki/Ordinaire_(wine_bar)",
+   "https://en.wikipedia.org/wiki/Alameda_(island)",
+   "https://en.wikipedia.org/wiki/Alameda_Hospital",
+   "https://en.wikipedia.org/wiki/Alameda_Terminal",
+   "https://en.wikipedia.org/wiki/Alameda_Veterans%27_Memorial_Building"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "downtown-oakland-historic-district",
+   "name": "Downtown Oakland Historic District",
+   "kind": "stop",
+   "lat": 37.8044,
+   "lng": -122.2708,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Downtown_Oakland_Historic_District"
+  },
+  {
+   "seq": 3,
+   "slug": "oakland-ferry-terminal",
+   "name": "Oakland Ferry Terminal",
+   "kind": "stop",
+   "lat": 37.795208,
+   "lng": -122.2802275,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_Ferry_Terminal"
+  },
+  {
+   "seq": 4,
+   "slug": "oakland-jack-london-square-station",
+   "name": "Oakland–Jack London Square station",
+   "kind": "stop",
+   "lat": 37.79361111111111,
+   "lng": -122.2713888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland%E2%80%93Jack_London_Square_station"
+  },
+  {
+   "seq": 5,
+   "slug": "alameda-veterans-memorial-building",
+   "name": "Alameda Veterans' Memorial Building",
+   "kind": "stop",
+   "lat": 37.766186,
+   "lng": -122.246475,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Veterans%27_Memorial_Building"
+  },
+  {
+   "seq": 6,
+   "slug": "alameda-hospital",
+   "name": "Alameda Hospital",
+   "kind": "stop",
+   "lat": 37.76277777777778,
+   "lng": -122.2538888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Hospital"
+  },
+  {
+   "seq": 7,
+   "slug": "alameda-island",
+   "name": "Alameda",
+   "kind": "stop",
+   "lat": 37.776666666666664,
+   "lng": -122.27777777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_(island)"
+  },
+  {
+   "seq": 8,
+   "slug": "alameda-terminal",
+   "name": "Alameda Terminal",
+   "kind": "stop",
+   "lat": 37.775777,
+   "lng": -122.304766,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Terminal"
+  },
+  {
+   "seq": 9,
+   "slug": "oakland-long-wharf",
+   "name": "Oakland Long Wharf",
+   "kind": "stop",
+   "lat": 37.81,
+   "lng": -122.326,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_Long_Wharf"
+  },
+  {
+   "seq": 10,
+   "slug": "chamber-of-commerce-building-berkeley-california",
+   "name": "Chamber of Commerce Building",
+   "kind": "stop",
+   "lat": 37.870508,
+   "lng": -122.268872,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chamber_of_Commerce_Building_(Berkeley,_California)"
+  },
+  {
+   "seq": 11,
+   "slug": "ordinaire-wine-bar",
+   "name": "Ordinaire",
+   "kind": "stop",
+   "lat": 37.81355555555555,
+   "lng": -122.24641666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ordinaire_(wine_bar)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

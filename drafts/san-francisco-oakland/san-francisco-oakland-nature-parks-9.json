@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-nature-parks-9",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Nature Parks drive 9",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 109,
+ "config": {
+  "job_id": "san-francisco-oakland-nature-parks-9",
+  "metro_id": "san-francisco-oakland",
+  "theme": "nature-parks",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ordway_Building",
+   "https://en.wikipedia.org/wiki/Seldon_Williams_House",
+   "https://en.wikipedia.org/wiki/South_Berkeley_Community_Church",
+   "https://en.wikipedia.org/wiki/St._Mark%27s_Episcopal_Church_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/Stone_Boat_Yard",
+   "https://en.wikipedia.org/wiki/The_Alley_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/University_of_California,_Berkeley_oak_grove_controversy",
+   "https://en.wikipedia.org/wiki/White_Horse_Inn_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/10th_Street_Market",
+   "https://en.wikipedia.org/wiki/A_Woman%27s_Place_(bookstore)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "stone-boat-yard",
+   "name": "Stone Boat Yard",
+   "kind": "stop",
+   "lat": 37.769854,
+   "lng": -122.23415,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Stone_Boat_Yard"
+  },
+  {
+   "seq": 3,
+   "slug": "10th-street-market",
+   "name": "10th Street Market",
+   "kind": "stop",
+   "lat": 37.802499999999995,
+   "lng": -122.27361111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/10th_Street_Market"
+  },
+  {
+   "seq": 4,
+   "slug": "ordway-building",
+   "name": "Ordway Building",
+   "kind": "stop",
+   "lat": 37.8099,
+   "lng": -122.264,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ordway_Building"
+  },
+  {
+   "seq": 5,
+   "slug": "south-berkeley-community-church",
+   "name": "South Berkeley Community Church",
+   "kind": "stop",
+   "lat": 37.85055555555556,
+   "lng": -122.2713888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/South_Berkeley_Community_Church"
+  },
+  {
+   "seq": 6,
+   "slug": "st-mark-s-episcopal-church-berkeley-california",
+   "name": "St. Mark's Episcopal Church",
+   "kind": "stop",
+   "lat": 37.86794,
+   "lng": -122.26334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/St._Mark%27s_Episcopal_Church_(Berkeley,_California)"
+  },
+  {
+   "seq": 7,
+   "slug": "university-of-california-berkeley-oak-grove-controversy",
+   "name": "University of California, Berkeley oak grove controversy",
+   "kind": "stop",
+   "lat": 37.871072222222224,
+   "lng": -122.25237222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/University_of_California,_Berkeley_oak_grove_controversy"
+  },
+  {
+   "seq": 8,
+   "slug": "seldon-williams-house",
+   "name": "Seldon Williams House",
+   "kind": "stop",
+   "lat": 37.8600458,
+   "lng": -122.245278,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Seldon_Williams_House"
+  },
+  {
+   "seq": 9,
+   "slug": "white-horse-inn-oakland-california",
+   "name": "White Horse Inn",
+   "kind": "stop",
+   "lat": 37.85184070723647,
+   "lng": -122.26046669814927,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/White_Horse_Inn_(Oakland,_California)"
+  },
+  {
+   "seq": 10,
+   "slug": "a-woman-s-place-bookstore",
+   "name": "A Woman's Place",
+   "kind": "stop",
+   "lat": 37.83688888888889,
+   "lng": -122.25108333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/A_Woman%27s_Place_(bookstore)"
+  },
+  {
+   "seq": 11,
+   "slug": "the-alley-oakland-california",
+   "name": "The Alley",
+   "kind": "stop",
+   "lat": 37.8131,
+   "lng": -122.24713,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Alley_(Oakland,_California)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

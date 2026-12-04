@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-nature-parks-3",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Nature Parks drive 3",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 126,
+ "config": {
+  "job_id": "san-francisco-oakland-nature-parks-3",
+  "metro_id": "san-francisco-oakland",
+  "theme": "nature-parks",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pacific_Park_Plaza",
+   "https://en.wikipedia.org/wiki/Park_Street_Bridge",
+   "https://en.wikipedia.org/wiki/Park_Street_Historic_Commercial_District",
+   "https://en.wikipedia.org/wiki/People%27s_Park_(Berkeley)",
+   "https://en.wikipedia.org/wiki/Preservation_Park",
+   "https://en.wikipedia.org/wiki/Raimondi_Park",
+   "https://en.wikipedia.org/wiki/Sausal_Creek_(Alameda_County)",
+   "https://en.wikipedia.org/wiki/Temescal_Creek_(Northern_California)",
+   "https://en.wikipedia.org/wiki/Temescal_Regional_Recreational_Area",
+   "https://en.wikipedia.org/wiki/Chabot_Space_and_Science_Center"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "preservation-park",
+   "name": "Preservation Park",
+   "kind": "stop",
+   "lat": 37.805567,
+   "lng": -122.276975,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Preservation_Park"
+  },
+  {
+   "seq": 3,
+   "slug": "raimondi-park",
+   "name": "Raimondi Park",
+   "kind": "stop",
+   "lat": 37.8161,
+   "lng": -122.2939,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Raimondi_Park"
+  },
+  {
+   "seq": 4,
+   "slug": "temescal-creek-northern-california",
+   "name": "Temescal Creek",
+   "kind": "stop",
+   "lat": 37.83388888888889,
+   "lng": -122.295,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Temescal_Creek_(Northern_California)"
+  },
+  {
+   "seq": 5,
+   "slug": "pacific-park-plaza",
+   "name": "Pacific Park Plaza",
+   "kind": "stop",
+   "lat": 37.841944444444444,
+   "lng": -122.29638888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pacific_Park_Plaza"
+  },
+  {
+   "seq": 6,
+   "slug": "people-s-park-berkeley",
+   "name": "People's Park",
+   "kind": "stop",
+   "lat": 37.86555555555556,
+   "lng": -122.25694444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/People%27s_Park_(Berkeley)"
+  },
+  {
+   "seq": 7,
+   "slug": "temescal-regional-recreational-area",
+   "name": "Temescal Regional Recreational Area",
+   "kind": "stop",
+   "lat": 37.84777777777778,
+   "lng": -122.23138888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Temescal_Regional_Recreational_Area"
+  },
+  {
+   "seq": 8,
+   "slug": "chabot-space-and-science-center",
+   "name": "Chabot Space and Science Center",
+   "kind": "stop",
+   "lat": 37.81861111111112,
+   "lng": -122.18055555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chabot_Space_and_Science_Center"
+  },
+  {
+   "seq": 9,
+   "slug": "sausal-creek-alameda-county",
+   "name": "Sausal Creek",
+   "kind": "stop",
+   "lat": 37.77916666666667,
+   "lng": -122.22722222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Sausal_Creek_(Alameda_County)"
+  },
+  {
+   "seq": 10,
+   "slug": "park-street-bridge",
+   "name": "Park Street Bridge",
+   "kind": "stop",
+   "lat": 37.77168888888889,
+   "lng": -122.23656944444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Park_Street_Bridge"
+  },
+  {
+   "seq": 11,
+   "slug": "park-street-historic-commercial-district",
+   "name": "Park Street Historic Commercial District",
+   "kind": "stop",
+   "lat": 37.764444,
+   "lng": -122.243611,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Park_Street_Historic_Commercial_District"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-scenic-3",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Scenic drive 3",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 127,
+ "config": {
+  "job_id": "san-francisco-oakland-scenic-3",
+  "metro_id": "san-francisco-oakland",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Merritt_station",
+   "https://en.wikipedia.org/wiki/Middle_Harbor_Shoreline_Park",
+   "https://en.wikipedia.org/wiki/Pacific_Park_Plaza",
+   "https://en.wikipedia.org/wiki/Paramount_Theatre_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Park_Street_Historic_Commercial_District",
+   "https://en.wikipedia.org/wiki/Temescal_Regional_Recreational_Area",
+   "https://en.wikipedia.org/wiki/1969_People%27s_Park_protest",
+   "https://en.wikipedia.org/wiki/Alameda_(island)",
+   "https://en.wikipedia.org/wiki/Alameda_Terminal",
+   "https://en.wikipedia.org/wiki/Bay_Street_Emeryville"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "temescal-regional-recreational-area",
+   "name": "Temescal Regional Recreational Area",
+   "kind": "stop",
+   "lat": 37.84777777777778,
+   "lng": -122.23138888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Temescal_Regional_Recreational_Area"
+  },
+  {
+   "seq": 3,
+   "slug": "1969-people-s-park-protest",
+   "name": "1969 People's Park protest",
+   "kind": "stop",
+   "lat": 37.86555555555556,
+   "lng": -122.25694444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1969_People%27s_Park_protest"
+  },
+  {
+   "seq": 4,
+   "slug": "pacific-park-plaza",
+   "name": "Pacific Park Plaza",
+   "kind": "stop",
+   "lat": 37.841944444444444,
+   "lng": -122.29638888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pacific_Park_Plaza"
+  },
+  {
+   "seq": 5,
+   "slug": "bay-street-emeryville",
+   "name": "Bay Street Emeryville",
+   "kind": "stop",
+   "lat": 37.8353,
+   "lng": -122.2922,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bay_Street_Emeryville"
+  },
+  {
+   "seq": 6,
+   "slug": "middle-harbor-shoreline-park",
+   "name": "Middle Harbor Shoreline Park",
+   "kind": "stop",
+   "lat": 37.80583333333333,
+   "lng": -122.32416666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Middle_Harbor_Shoreline_Park"
+  },
+  {
+   "seq": 7,
+   "slug": "alameda-terminal",
+   "name": "Alameda Terminal",
+   "kind": "stop",
+   "lat": 37.775777,
+   "lng": -122.304766,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Terminal"
+  },
+  {
+   "seq": 8,
+   "slug": "alameda-island",
+   "name": "Alameda",
+   "kind": "stop",
+   "lat": 37.776666666666664,
+   "lng": -122.27777777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_(island)"
+  },
+  {
+   "seq": 9,
+   "slug": "park-street-historic-commercial-district",
+   "name": "Park Street Historic Commercial District",
+   "kind": "stop",
+   "lat": 37.764444,
+   "lng": -122.243611,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Park_Street_Historic_Commercial_District"
+  },
+  {
+   "seq": 10,
+   "slug": "lake-merritt-station",
+   "name": "Lake Merritt station",
+   "kind": "stop",
+   "lat": 37.79777,
+   "lng": -122.26659,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Merritt_station"
+  },
+  {
+   "seq": 11,
+   "slug": "paramount-theatre-oakland-california",
+   "name": "Paramount Theatre",
+   "kind": "stop",
+   "lat": 37.809999999999995,
+   "lng": -122.26777777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Paramount_Theatre_(Oakland,_California)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

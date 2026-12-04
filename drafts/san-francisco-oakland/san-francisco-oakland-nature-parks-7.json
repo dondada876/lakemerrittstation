@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-nature-parks-7",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Nature Parks drive 7",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 115,
+ "config": {
+  "job_id": "san-francisco-oakland-nature-parks-7",
+  "metro_id": "san-francisco-oakland",
+  "theme": "nature-parks",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harmon_Gym_(1879)",
+   "https://en.wikipedia.org/wiki/J._Mora_Moss_House",
+   "https://en.wikipedia.org/wiki/Jingletown",
+   "https://en.wikipedia.org/wiki/Joaquin_Miller_House",
+   "https://en.wikipedia.org/wiki/Kaiser_Center",
+   "https://en.wikipedia.org/wiki/Kaiser_Center_for_the_Arts",
+   "https://en.wikipedia.org/wiki/Mountain_View_Cemetery_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Mr._Floppy%27s_Flophouse",
+   "https://en.wikipedia.org/wiki/Oakland_California_Temple",
+   "https://en.wikipedia.org/wiki/Oakland_City_Center"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "kaiser-center",
+   "name": "Kaiser Center",
+   "kind": "stop",
+   "lat": 37.8088,
+   "lng": -122.2644,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kaiser_Center"
+  },
+  {
+   "seq": 3,
+   "slug": "oakland-city-center",
+   "name": "Oakland City Center",
+   "kind": "stop",
+   "lat": 37.8041,
+   "lng": -122.2726,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_City_Center"
+  },
+  {
+   "seq": 4,
+   "slug": "kaiser-center-for-the-arts",
+   "name": "Kaiser Center for the Arts",
+   "kind": "stop",
+   "lat": 37.7975,
+   "lng": -122.26166666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kaiser_Center_for_the_Arts"
+  },
+  {
+   "seq": 5,
+   "slug": "mr-floppy-s-flophouse",
+   "name": "Mr. Floppy's Flophouse",
+   "kind": "stop",
+   "lat": 37.7893,
+   "lng": -122.2485,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mr._Floppy%27s_Flophouse"
+  },
+  {
+   "seq": 6,
+   "slug": "jingletown",
+   "name": "Jingletown",
+   "kind": "stop",
+   "lat": 37.77261111111111,
+   "lng": -122.23225000000001,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Jingletown"
+  },
+  {
+   "seq": 7,
+   "slug": "oakland-california-temple",
+   "name": "Oakland California Temple",
+   "kind": "stop",
+   "lat": 37.8078,
+   "lng": -122.1991,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_California_Temple"
+  },
+  {
+   "seq": 8,
+   "slug": "joaquin-miller-house",
+   "name": "Joaquin Miller House",
+   "kind": "stop",
+   "lat": 37.81067,
+   "lng": -122.19303,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Joaquin_Miller_House"
+  },
+  {
+   "seq": 9,
+   "slug": "mountain-view-cemetery-oakland-california",
+   "name": "Mountain View Cemetery",
+   "kind": "stop",
+   "lat": 37.83527777777778,
+   "lng": -122.23694444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mountain_View_Cemetery_(Oakland,_California)"
+  },
+  {
+   "seq": 10,
+   "slug": "harmon-gym-1879",
+   "name": "Harmon Gym",
+   "kind": "stop",
+   "lat": 37.87031,
+   "lng": -122.260057,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Harmon_Gym_(1879)"
+  },
+  {
+   "seq": 11,
+   "slug": "j-mora-moss-house",
+   "name": "J. Mora Moss House",
+   "kind": "stop",
+   "lat": 37.8238,
+   "lng": -122.2606,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/J._Mora_Moss_House"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

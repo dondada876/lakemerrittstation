@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-scenic-9",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Scenic drive 9",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 135,
+ "config": {
+  "job_id": "san-francisco-oakland-scenic-9",
+  "metro_id": "san-francisco-oakland",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kaiser_Center",
+   "https://en.wikipedia.org/wiki/KNEW_(AM)",
+   "https://en.wikipedia.org/wiki/Seldon_Williams_House",
+   "https://en.wikipedia.org/wiki/Stone_Boat_Yard",
+   "https://en.wikipedia.org/wiki/The_Big_%22C%22",
+   "https://en.wikipedia.org/wiki/United_Engineering_Co.",
+   "https://en.wikipedia.org/wiki/12th_Street_Oakland_City_Center_station",
+   "https://en.wikipedia.org/wiki/Alameda_Mole",
+   "https://en.wikipedia.org/wiki/Alameda_Theatre_(Alameda)",
+   "https://en.wikipedia.org/wiki/AMCO_Chemical"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "seldon-williams-house",
+   "name": "Seldon Williams House",
+   "kind": "stop",
+   "lat": 37.8600458,
+   "lng": -122.245278,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Seldon_Williams_House"
+  },
+  {
+   "seq": 3,
+   "slug": "the-big-c",
+   "name": "The Big \"C\"",
+   "kind": "stop",
+   "lat": 37.8746,
+   "lng": -122.2496,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Big_%22C%22"
+  },
+  {
+   "seq": 4,
+   "slug": "knew-am",
+   "name": "KNEW",
+   "kind": "stop",
+   "lat": 37.82769444444445,
+   "lng": -122.31580555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/KNEW_(AM)"
+  },
+  {
+   "seq": 5,
+   "slug": "alameda-mole",
+   "name": "Alameda Mole",
+   "kind": "stop",
+   "lat": 37.796,
+   "lng": -122.329,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Mole"
+  },
+  {
+   "seq": 6,
+   "slug": "amco-chemical",
+   "name": "AMCO Chemical",
+   "kind": "stop",
+   "lat": 37.802818,
+   "lng": -122.294918,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/AMCO_Chemical"
+  },
+  {
+   "seq": 7,
+   "slug": "united-engineering-co",
+   "name": "United Engineering Co.",
+   "kind": "stop",
+   "lat": 37.79085,
+   "lng": -122.29075,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/United_Engineering_Co."
+  },
+  {
+   "seq": 8,
+   "slug": "alameda-theatre-alameda",
+   "name": "Alameda Theatre",
+   "kind": "stop",
+   "lat": 37.76453,
+   "lng": -122.243348,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Theatre_(Alameda)"
+  },
+  {
+   "seq": 9,
+   "slug": "stone-boat-yard",
+   "name": "Stone Boat Yard",
+   "kind": "stop",
+   "lat": 37.769854,
+   "lng": -122.23415,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Stone_Boat_Yard"
+  },
+  {
+   "seq": 10,
+   "slug": "12th-street-oakland-city-center-station",
+   "name": "12th Street Oakland City Center station",
+   "kind": "stop",
+   "lat": 37.803608,
+   "lng": -122.272006,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/12th_Street_Oakland_City_Center_station"
+  },
+  {
+   "seq": 11,
+   "slug": "kaiser-center",
+   "name": "Kaiser Center",
+   "kind": "stop",
+   "lat": 37.8088,
+   "lng": -122.2644,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kaiser_Center"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

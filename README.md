@@ -12,7 +12,11 @@ database, code and tour format. A new station is a config file, not new code.
 | `stations/*.json` | One file per station: center, radius, airports, planned tours. `_template.json` starts a new one |
 | `tours/*.json` | One file per tour: ordered stops with map points, trigger radius and driving notes |
 | `lib/station.mjs` | Checks for stations and tours, distance math, and which stop a car or walker is at |
-| `tools/to-sql.mjs` | Turns the station and tour files into SQL for the schema |
+| `tools/to-sql.mjs` | Turns the station and tour files into SQL for the schema (`--drafts=<metro>` adds engine drafts) |
+| `catalog/metros.json` | The 50 largest US metro areas, the rollout list |
+| `catalog/themes.json` | The 100 drive tours each metro gets (holiday, history, scenic ...) and 30 walking companions |
+| `engine/` | The tour engine: plan, research, draft, write (below) |
+| `lib/route.mjs` | Picks stops for a theme, spaces them so triggers never overlap, and orders them into a loop |
 | `test/` | `npm test` |
 
 ## Add a station
@@ -21,6 +25,39 @@ database, code and tour format. A new station is a config file, not new code.
 2. Add its tours under `tours/`.
 3. `npm test`, then `node tools/to-sql.mjs > out.sql` and apply `out.sql` (it can be applied again safely).
 4. Collect its station map: the same kind of list `public.lms_places` holds for Lake Merritt.
+
+## Lake Merritt flagship tours
+
+Hand-built and narrated from sourced facts (each tour lists its sources in `config.sources`):
+
+| Tour | Mode | Length | What |
+|---|---|---|---|
+| `lake-merritt-around-the-lake` | walk | 5.4 km, ~110 min | The full loop: Bird Islands and the first wildlife refuge, Fairyland, Camron-Stanford House, the channel, Lakeshore Avenue built on dredged silt, Cleveland Cascade, the Necklace of Lights |
+| `lake-merritt-history` | drive (FSD) | ~35 min | How Oakland made a lake: Rancho San Antonio, the sewer years, Merritt's 1868 dam, City Beautiful, Measure DD |
+| `lake-merritt-holiday-lights` | evening drive (FSD) | ~40 min | Necklace of Lights (lit 1925, dark for the WWII blackout in 1941, relit 1987), Cascade, Cathedral, Paramount (opened December 16, 1931), Fox, Grand Lake |
+| `lake-merritt-local` | walk | ~60 min | Grand Lake businesses from the station map. Each says only its name and address until the business records its own partner segment |
+| `lake-merritt-fsd-oakland` | drive (FSD) | ~150 min | Lake, hills and waterfront: Mountain View Cemetery, Joaquin Miller Park, Chabot, Chinatown, Old Oakland, Jack London Square, the theaters |
+
+## Tour engine: 5,000 tours
+
+Every metro goes through the same four steps. Each step writes files, so a run can stop and pick up again.
+
+```
+node engine/plan.mjs [--sql]                      # 50 metros x 100 drive tours (+ 30 walks) -> tour_jobs
+node engine/research.mjs --metro=<id>             # Wikipedia places + summaries + URLs -> .cache/research/
+node engine/draft.mjs --metro=<id> [--station=]   # route each job: themed stops, spaced, looped -> drafts/<metro>/
+node engine/write.mjs --metro=<id> [--packets]    # narration from the sources only -> scripts in each draft
+node tools/to-sql.mjs --drafts=<id> > out.sql     # load into the database
+```
+
+- Research and draft take a few minutes per metro and cost nothing. San Francisco-Oakland around Lake Merritt Station:
+  455 sourced places, 112 tours drafted, 18 walks skipped where too few places fit.
+- `write.mjs` calls Claude (`claude-opus-5-5`, JSON output checked against a schema, with server-side fallback on a declined
+  request). It needs `npm install` and Anthropic credentials (`ant auth login`, or `ANTHROPIC_API_KEY`). Without them it writes
+  each tour's exact request to `drafts/<metro>/packets/` for another runner or the Batches API.
+- The model only uses facts in the sources it is given, and marks weak stops `keep: false` so they are dropped.
+- Still to build: voice (ElevenLabs), a listen-back check (Deepgram transcribes the audio and it is compared with the script),
+  and a human review pass before a tour is published.
 
 ## Partner packages
 
@@ -59,4 +96,4 @@ car over Bluetooth, so no one touches a screen while driving.
 - Schema, seed and generated SQL are tested against Postgres 16 with PostGIS. They have **not** been applied to
   the production database.
 - Not built yet: public tour player, partner sign-up and Stripe checkout, Medusa store setup, camera edge software,
-  narration and voice.
+  voice, and narration for the engine drafts (it needs API credentials).

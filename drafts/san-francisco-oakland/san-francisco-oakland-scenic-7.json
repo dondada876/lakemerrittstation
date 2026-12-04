@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-scenic-7",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Scenic drive 7",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 121,
+ "config": {
+  "job_id": "san-francisco-oakland-scenic-7",
+  "metro_id": "san-francisco-oakland",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Berkeley_Jazz_Festival",
+   "https://en.wikipedia.org/wiki/Children%27s_Fairyland",
+   "https://en.wikipedia.org/wiki/Claremont_Resort_%26_Club",
+   "https://en.wikipedia.org/wiki/Emeryville_mudflat_sculptures",
+   "https://en.wikipedia.org/wiki/Emeryville_station",
+   "https://en.wikipedia.org/wiki/Evans_Diamond",
+   "https://en.wikipedia.org/wiki/Golden_Gate_Academy",
+   "https://en.wikipedia.org/wiki/Hurley_Marine_Shipyard",
+   "https://en.wikipedia.org/wiki/J._Mora_Moss_House",
+   "https://en.wikipedia.org/wiki/Joaquin_Miller_House"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "children-s-fairyland",
+   "name": "Children's Fairyland",
+   "kind": "stop",
+   "lat": 37.809,
+   "lng": -122.2599,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Children%27s_Fairyland"
+  },
+  {
+   "seq": 3,
+   "slug": "j-mora-moss-house",
+   "name": "J. Mora Moss House",
+   "kind": "stop",
+   "lat": 37.8238,
+   "lng": -122.2606,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/J._Mora_Moss_House"
+  },
+  {
+   "seq": 4,
+   "slug": "emeryville-mudflat-sculptures",
+   "name": "Emeryville mudflat sculptures",
+   "kind": "stop",
+   "lat": 37.835091,
+   "lng": -122.296717,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Emeryville_mudflat_sculptures"
+  },
+  {
+   "seq": 5,
+   "slug": "emeryville-station",
+   "name": "Emeryville station",
+   "kind": "stop",
+   "lat": 37.840682,
+   "lng": -122.292477,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Emeryville_station"
+  },
+  {
+   "seq": 6,
+   "slug": "evans-diamond",
+   "name": "Evans Diamond",
+   "kind": "stop",
+   "lat": 37.86944444444445,
+   "lng": -122.26333333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Evans_Diamond"
+  },
+  {
+   "seq": 7,
+   "slug": "berkeley-jazz-festival",
+   "name": "Berkeley Jazz Festival",
+   "kind": "stop",
+   "lat": 37.87361111111111,
+   "lng": -122.25416666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Jazz_Festival"
+  },
+  {
+   "seq": 8,
+   "slug": "claremont-resort-club",
+   "name": "Claremont Resort & Club",
+   "kind": "stop",
+   "lat": 37.8588,
+   "lng": -122.2418,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Claremont_Resort_%26_Club"
+  },
+  {
+   "seq": 9,
+   "slug": "joaquin-miller-house",
+   "name": "Joaquin Miller House",
+   "kind": "stop",
+   "lat": 37.81067,
+   "lng": -122.19303,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Joaquin_Miller_House"
+  },
+  {
+   "seq": 10,
+   "slug": "golden-gate-academy",
+   "name": "Golden Gate Academy",
+   "kind": "stop",
+   "lat": 37.79944,
+   "lng": -122.18433,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Golden_Gate_Academy"
+  },
+  {
+   "seq": 11,
+   "slug": "hurley-marine-shipyard",
+   "name": "Hurley Marine Shipyard",
+   "kind": "stop",
+   "lat": 37.7895,
+   "lng": -122.264,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hurley_Marine_Shipyard"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-nature-parks-5",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Nature Parks drive 5",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 128,
+ "config": {
+  "job_id": "san-francisco-oakland-nature-parks-5",
+  "metro_id": "san-francisco-oakland",
+  "theme": "nature-parks",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alameda_(island)",
+   "https://en.wikipedia.org/wiki/Altenheim_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/American_Bag_Company_and_Union_Hide_Company",
+   "https://en.wikipedia.org/wiki/Aurelia_Reinhardt_Alumnae_Memorial_House",
+   "https://en.wikipedia.org/wiki/Berkeley_balcony_collapse",
+   "https://en.wikipedia.org/wiki/Caffe_Mediterraneum",
+   "https://en.wikipedia.org/wiki/Camp_Downy",
+   "https://en.wikipedia.org/wiki/Camron-Stanford_House",
+   "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Chapel_of_the_Chimes_(Oakland,_California)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "cathedral-of-christ-the-light-oakland-california",
+   "name": "Cathedral of Christ the Light",
+   "kind": "stop",
+   "lat": 37.8105,
+   "lng": -122.2631,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light_(Oakland,_California)"
+  },
+  {
+   "seq": 3,
+   "slug": "berkeley-balcony-collapse",
+   "name": "Berkeley balcony collapse",
+   "kind": "stop",
+   "lat": 37.86819444444445,
+   "lng": -122.26958333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_balcony_collapse"
+  },
+  {
+   "seq": 4,
+   "slug": "caffe-mediterraneum",
+   "name": "Caffe Mediterraneum",
+   "kind": "stop",
+   "lat": 37.8656,
+   "lng": -122.25841666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Caffe_Mediterraneum"
+  },
+  {
+   "seq": 5,
+   "slug": "chapel-of-the-chimes-oakland-california",
+   "name": "Chapel of the Chimes",
+   "kind": "stop",
+   "lat": 37.83189,
+   "lng": -122.24569,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chapel_of_the_Chimes_(Oakland,_California)"
+  },
+  {
+   "seq": 6,
+   "slug": "altenheim-oakland-california",
+   "name": "Altenheim",
+   "kind": "stop",
+   "lat": 37.800786,
+   "lng": -122.2208,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Altenheim_(Oakland,_California)"
+  },
+  {
+   "seq": 7,
+   "slug": "aurelia-reinhardt-alumnae-memorial-house",
+   "name": "Aurelia Reinhardt Alumnae Memorial House",
+   "kind": "stop",
+   "lat": 37.7826,
+   "lng": -122.1802,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Aurelia_Reinhardt_Alumnae_Memorial_House"
+  },
+  {
+   "seq": 8,
+   "slug": "alameda-island",
+   "name": "Alameda",
+   "kind": "stop",
+   "lat": 37.776666666666664,
+   "lng": -122.27777777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_(island)"
+  },
+  {
+   "seq": 9,
+   "slug": "american-bag-company-and-union-hide-company",
+   "name": "American Bag Company and Union Hide Company",
+   "kind": "stop",
+   "lat": 37.795036,
+   "lng": -122.272156,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/American_Bag_Company_and_Union_Hide_Company"
+  },
+  {
+   "seq": 10,
+   "slug": "camp-downy",
+   "name": "Camp Downy",
+   "kind": "stop",
+   "lat": 37.79555555555555,
+   "lng": -122.26472222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Camp_Downy"
+  },
+  {
+   "seq": 11,
+   "slug": "camron-stanford-house",
+   "name": "Camron-Stanford House",
+   "kind": "stop",
+   "lat": 37.80138888888889,
+   "lng": -122.2611111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Camron-Stanford_House"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

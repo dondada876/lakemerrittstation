@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-art-murals-6",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Art Murals drive 6",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 115,
+ "config": {
+  "job_id": "san-francisco-oakland-art-murals-6",
+  "metro_id": "san-francisco-oakland",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alameda_County_Building_and_Loan_Association_Building",
+   "https://en.wikipedia.org/wiki/Amethod_Public_Schools",
+   "https://en.wikipedia.org/wiki/Berkeley_City_Club",
+   "https://en.wikipedia.org/wiki/Berkeley_City_College",
+   "https://en.wikipedia.org/wiki/Berkeley_Digital_Film_Institute",
+   "https://en.wikipedia.org/wiki/Berkeley_Faculty_Club",
+   "https://en.wikipedia.org/wiki/Campus_of_the_University_of_California,_Berkeley",
+   "https://en.wikipedia.org/wiki/Camron-Stanford_House",
+   "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Chabot_Space_and_Science_Center"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "camron-stanford-house",
+   "name": "Camron-Stanford House",
+   "kind": "stop",
+   "lat": 37.80138888888889,
+   "lng": -122.2611111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Camron-Stanford_House"
+  },
+  {
+   "seq": 3,
+   "slug": "amethod-public-schools",
+   "name": "Amethod Public Schools",
+   "kind": "stop",
+   "lat": 37.801801,
+   "lng": -122.26947,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Amethod_Public_Schools"
+  },
+  {
+   "seq": 4,
+   "slug": "alameda-county-building-and-loan-association-building",
+   "name": "Alameda County Building and Loan Association Building",
+   "kind": "stop",
+   "lat": 37.80677,
+   "lng": -122.272826,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_County_Building_and_Loan_Association_Building"
+  },
+  {
+   "seq": 5,
+   "slug": "cathedral-of-christ-the-light-oakland-california",
+   "name": "Cathedral of Christ the Light",
+   "kind": "stop",
+   "lat": 37.8105,
+   "lng": -122.2631,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light_(Oakland,_California)"
+  },
+  {
+   "seq": 6,
+   "slug": "berkeley-digital-film-institute",
+   "name": "Berkeley Digital Film Institute",
+   "kind": "stop",
+   "lat": 37.858472222222225,
+   "lng": -122.29051111111112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Digital_Film_Institute"
+  },
+  {
+   "seq": 7,
+   "slug": "berkeley-city-college",
+   "name": "Berkeley City College",
+   "kind": "stop",
+   "lat": 37.869826,
+   "lng": -122.269698,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_City_College"
+  },
+  {
+   "seq": 8,
+   "slug": "berkeley-city-club",
+   "name": "Berkeley City Club",
+   "kind": "stop",
+   "lat": 37.8676,
+   "lng": -122.2628,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_City_Club"
+  },
+  {
+   "seq": 9,
+   "slug": "campus-of-the-university-of-california-berkeley",
+   "name": "Campus of the University of California, Berkeley",
+   "kind": "stop",
+   "lat": 37.87411,
+   "lng": -122.26217,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Campus_of_the_University_of_California,_Berkeley"
+  },
+  {
+   "seq": 10,
+   "slug": "berkeley-faculty-club",
+   "name": "Berkeley Faculty Club",
+   "kind": "stop",
+   "lat": 37.871805555555554,
+   "lng": -122.25583333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Faculty_Club"
+  },
+  {
+   "seq": 11,
+   "slug": "chabot-space-and-science-center",
+   "name": "Chabot Space and Science Center",
+   "kind": "stop",
+   "lat": 37.81861111111112,
+   "lng": -122.18055555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chabot_Space_and_Science_Center"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

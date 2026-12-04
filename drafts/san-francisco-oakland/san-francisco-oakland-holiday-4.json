@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-holiday-4",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Holiday drive 4",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 115,
+ "config": {
+  "job_id": "san-francisco-oakland-holiday-4",
+  "metro_id": "san-francisco-oakland",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/First_Unitarian_Church_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/UC_Theatre",
+   "https://en.wikipedia.org/wiki/12th_Street_Oakland_City_Center_station",
+   "https://en.wikipedia.org/wiki/American_Bag_Company_and_Union_Hide_Company",
+   "https://en.wikipedia.org/wiki/Church_of_St._James_the_Apostle",
+   "https://en.wikipedia.org/wiki/Hearst_Greek_Theatre",
+   "https://en.wikipedia.org/wiki/High_Street_Bridge",
+   "https://en.wikipedia.org/wiki/Lake_Merritt_Plaza",
+   "https://en.wikipedia.org/wiki/Mosswood_Park",
+   "https://en.wikipedia.org/wiki/Oakland_Harbor_Light"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "church-of-st-james-the-apostle",
+   "name": "Church of St. James the Apostle",
+   "kind": "stop",
+   "lat": 37.791693,
+   "lng": -122.246069,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Church_of_St._James_the_Apostle"
+  },
+  {
+   "seq": 3,
+   "slug": "high-street-bridge",
+   "name": "High Street Bridge",
+   "kind": "stop",
+   "lat": 37.7645,
+   "lng": -122.225,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/High_Street_Bridge"
+  },
+  {
+   "seq": 4,
+   "slug": "oakland-harbor-light",
+   "name": "Oakland Harbor Light",
+   "kind": "stop",
+   "lat": 37.781335,
+   "lng": -122.243817,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_Harbor_Light"
+  },
+  {
+   "seq": 5,
+   "slug": "american-bag-company-and-union-hide-company",
+   "name": "American Bag Company and Union Hide Company",
+   "kind": "stop",
+   "lat": 37.795036,
+   "lng": -122.272156,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/American_Bag_Company_and_Union_Hide_Company"
+  },
+  {
+   "seq": 6,
+   "slug": "12th-street-oakland-city-center-station",
+   "name": "12th Street Oakland City Center station",
+   "kind": "stop",
+   "lat": 37.803608,
+   "lng": -122.272006,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/12th_Street_Oakland_City_Center_station"
+  },
+  {
+   "seq": 7,
+   "slug": "lake-merritt-plaza",
+   "name": "Lake Merritt Plaza",
+   "kind": "stop",
+   "lat": 37.80778333333333,
+   "lng": -122.26502222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Merritt_Plaza"
+  },
+  {
+   "seq": 8,
+   "slug": "uc-theatre",
+   "name": "UC Theatre",
+   "kind": "stop",
+   "lat": 37.87138888888889,
+   "lng": -122.26972222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/UC_Theatre"
+  },
+  {
+   "seq": 9,
+   "slug": "hearst-greek-theatre",
+   "name": "Hearst Greek Theatre",
+   "kind": "stop",
+   "lat": 37.873694444444446,
+   "lng": -122.25419444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hearst_Greek_Theatre"
+  },
+  {
+   "seq": 10,
+   "slug": "first-unitarian-church-berkeley-california",
+   "name": "First Unitarian Church",
+   "kind": "stop",
+   "lat": 37.868611111111115,
+   "lng": -122.26,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/First_Unitarian_Church_(Berkeley,_California)"
+  },
+  {
+   "seq": 11,
+   "slug": "mosswood-park",
+   "name": "Mosswood Park",
+   "kind": "stop",
+   "lat": 37.823888888888895,
+   "lng": -122.26,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mosswood_Park"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

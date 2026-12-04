@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-music-culture-3",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Music Culture drive 3",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 136,
+ "config": {
+  "job_id": "san-francisco-oakland-music-culture-3",
+  "metro_id": "san-francisco-oakland",
+  "theme": "music-culture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/California_Jazz_Conservatory",
+   "https://en.wikipedia.org/wiki/Berkeley_Faculty_Club",
+   "https://en.wikipedia.org/wiki/Reliance_Athletic_Club",
+   "https://en.wikipedia.org/wiki/Chabot_Space_and_Science_Center",
+   "https://en.wikipedia.org/wiki/Coast_Guard_Island",
+   "https://en.wikipedia.org/wiki/Ellen_Kenna_House",
+   "https://en.wikipedia.org/wiki/Frank_Youell_Field",
+   "https://en.wikipedia.org/wiki/Freeman%27s_Park",
+   "https://en.wikipedia.org/wiki/Jack_London_Square",
+   "https://en.wikipedia.org/wiki/KMKY_(AM)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "frank-youell-field",
+   "name": "Frank Youell Field",
+   "kind": "stop",
+   "lat": 37.794,
+   "lng": -122.263,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Frank_Youell_Field"
+  },
+  {
+   "seq": 3,
+   "slug": "coast-guard-island",
+   "name": "Coast Guard Island",
+   "kind": "stop",
+   "lat": 37.782553,
+   "lng": -122.249207,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coast_Guard_Island"
+  },
+  {
+   "seq": 4,
+   "slug": "ellen-kenna-house",
+   "name": "Ellen Kenna House",
+   "kind": "stop",
+   "lat": 37.79507,
+   "lng": -122.24097,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ellen_Kenna_House"
+  },
+  {
+   "seq": 5,
+   "slug": "chabot-space-and-science-center",
+   "name": "Chabot Space and Science Center",
+   "kind": "stop",
+   "lat": 37.81861111111112,
+   "lng": -122.18055555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chabot_Space_and_Science_Center"
+  },
+  {
+   "seq": 6,
+   "slug": "berkeley-faculty-club",
+   "name": "Berkeley Faculty Club",
+   "kind": "stop",
+   "lat": 37.871805555555554,
+   "lng": -122.25583333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Faculty_Club"
+  },
+  {
+   "seq": 7,
+   "slug": "california-jazz-conservatory",
+   "name": "California Jazz Conservatory",
+   "kind": "stop",
+   "lat": 37.8712,
+   "lng": -122.2689,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/California_Jazz_Conservatory"
+  },
+  {
+   "seq": 8,
+   "slug": "freeman-s-park",
+   "name": "Freeman's Park",
+   "kind": "stop",
+   "lat": 37.843,
+   "lng": -122.284,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Freeman%27s_Park"
+  },
+  {
+   "seq": 9,
+   "slug": "kmky-am",
+   "name": "KMKY",
+   "kind": "stop",
+   "lat": 37.824083333333334,
+   "lng": -122.32052777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/KMKY_(AM)"
+  },
+  {
+   "seq": 10,
+   "slug": "jack-london-square",
+   "name": "Jack London Square",
+   "kind": "stop",
+   "lat": 37.7942,
+   "lng": -122.2747,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Jack_London_Square"
+  },
+  {
+   "seq": 11,
+   "slug": "reliance-athletic-club",
+   "name": "Reliance Athletic Club",
+   "kind": "stop",
+   "lat": 37.807288,
+   "lng": -122.272441,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Reliance_Athletic_Club"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

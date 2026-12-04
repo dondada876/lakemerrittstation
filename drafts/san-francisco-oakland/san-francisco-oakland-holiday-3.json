@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-holiday-3",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Holiday drive 3",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 108,
+ "config": {
+  "job_id": "san-francisco-oakland-holiday-3",
+  "metro_id": "san-francisco-oakland",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/David_Brower_Center",
+   "https://en.wikipedia.org/wiki/Frank_H._Ogawa_Plaza",
+   "https://en.wikipedia.org/wiki/Oakland%E2%80%93Jack_London_Square_station",
+   "https://en.wikipedia.org/wiki/Paramount_Theatre_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/St._John%27s_Presbyterian_Church_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/Church_of_Ambrosia",
+   "https://en.wikipedia.org/wiki/Cypress_Street_Viaduct",
+   "https://en.wikipedia.org/wiki/Emeryville_Public_Market",
+   "https://en.wikipedia.org/wiki/First_Presbyterian_Church_of_Oakland",
+   "https://en.wikipedia.org/wiki/First_Presbyterian_Church_Sanctuary_Building"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "church-of-ambrosia",
+   "name": "Church of Ambrosia",
+   "kind": "stop",
+   "lat": 37.79145,
+   "lng": -122.25037,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Church_of_Ambrosia"
+  },
+  {
+   "seq": 3,
+   "slug": "first-presbyterian-church-sanctuary-building",
+   "name": "First Presbyterian Church Sanctuary Building",
+   "kind": "stop",
+   "lat": 37.76972222222222,
+   "lng": -122.25,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/First_Presbyterian_Church_Sanctuary_Building"
+  },
+  {
+   "seq": 4,
+   "slug": "oakland-jack-london-square-station",
+   "name": "Oakland–Jack London Square station",
+   "kind": "stop",
+   "lat": 37.79361111111111,
+   "lng": -122.2713888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland%E2%80%93Jack_London_Square_station"
+  },
+  {
+   "seq": 5,
+   "slug": "frank-h-ogawa-plaza",
+   "name": "Frank H. Ogawa Plaza",
+   "kind": "stop",
+   "lat": 37.805,
+   "lng": -122.2718,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Frank_H._Ogawa_Plaza"
+  },
+  {
+   "seq": 6,
+   "slug": "paramount-theatre-oakland-california",
+   "name": "Paramount Theatre",
+   "kind": "stop",
+   "lat": 37.809999999999995,
+   "lng": -122.26777777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Paramount_Theatre_(Oakland,_California)"
+  },
+  {
+   "seq": 7,
+   "slug": "first-presbyterian-church-of-oakland",
+   "name": "First Presbyterian Church of Oakland",
+   "kind": "stop",
+   "lat": 37.81547,
+   "lng": -122.26493,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/First_Presbyterian_Church_of_Oakland"
+  },
+  {
+   "seq": 8,
+   "slug": "cypress-street-viaduct",
+   "name": "Cypress Street Viaduct",
+   "kind": "stop",
+   "lat": 37.8168,
+   "lng": -122.2895,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cypress_Street_Viaduct"
+  },
+  {
+   "seq": 9,
+   "slug": "emeryville-public-market",
+   "name": "Emeryville Public Market",
+   "kind": "stop",
+   "lat": 37.841,
+   "lng": -122.2936,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Emeryville_Public_Market"
+  },
+  {
+   "seq": 10,
+   "slug": "david-brower-center",
+   "name": "David Brower Center",
+   "kind": "stop",
+   "lat": 37.86948,
+   "lng": -122.26635,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/David_Brower_Center"
+  },
+  {
+   "seq": 11,
+   "slug": "st-john-s-presbyterian-church-berkeley-california",
+   "name": "St. John's Presbyterian Church",
+   "kind": "stop",
+   "lat": 37.86222222222222,
+   "lng": -122.2538888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/St._John%27s_Presbyterian_Church_(Berkeley,_California)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

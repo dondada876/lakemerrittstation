@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-scenic-2",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Scenic drive 2",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 121,
+ "config": {
+  "job_id": "san-francisco-oakland-scenic-2",
+  "metro_id": "san-francisco-oakland",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Claremont_Canyon_Regional_Preserve",
+   "https://en.wikipedia.org/wiki/Coast_Guard_Island",
+   "https://en.wikipedia.org/wiki/East_Bay_Municipal_Utility_District",
+   "https://en.wikipedia.org/wiki/Frank_Youell_Field",
+   "https://en.wikipedia.org/wiki/Freeman%27s_Park",
+   "https://en.wikipedia.org/wiki/High_Street_Bridge",
+   "https://en.wikipedia.org/wiki/Idora_Park",
+   "https://en.wikipedia.org/wiki/Joaquin_Miller_Park",
+   "https://en.wikipedia.org/wiki/Kehilla_Community_Synagogue",
+   "https://en.wikipedia.org/wiki/Lake_Merritt"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "lake-merritt",
+   "name": "Lake Merritt",
+   "kind": "stop",
+   "lat": 37.8039,
+   "lng": -122.2591,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Merritt"
+  },
+  {
+   "seq": 3,
+   "slug": "frank-youell-field",
+   "name": "Frank Youell Field",
+   "kind": "stop",
+   "lat": 37.794,
+   "lng": -122.263,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Frank_Youell_Field"
+  },
+  {
+   "seq": 4,
+   "slug": "coast-guard-island",
+   "name": "Coast Guard Island",
+   "kind": "stop",
+   "lat": 37.782553,
+   "lng": -122.249207,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coast_Guard_Island"
+  },
+  {
+   "seq": 5,
+   "slug": "high-street-bridge",
+   "name": "High Street Bridge",
+   "kind": "stop",
+   "lat": 37.7645,
+   "lng": -122.225,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/High_Street_Bridge"
+  },
+  {
+   "seq": 6,
+   "slug": "east-bay-municipal-utility-district",
+   "name": "East Bay Municipal Utility District",
+   "kind": "stop",
+   "lat": 37.8,
+   "lng": -122.2,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/East_Bay_Municipal_Utility_District"
+  },
+  {
+   "seq": 7,
+   "slug": "joaquin-miller-park",
+   "name": "Joaquin Miller Park",
+   "kind": "stop",
+   "lat": 37.81116944444444,
+   "lng": -122.18934444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Joaquin_Miller_Park"
+  },
+  {
+   "seq": 8,
+   "slug": "claremont-canyon-regional-preserve",
+   "name": "Claremont Canyon Regional Preserve",
+   "kind": "stop",
+   "lat": 37.865203,
+   "lng": -122.225801,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Claremont_Canyon_Regional_Preserve"
+  },
+  {
+   "seq": 9,
+   "slug": "idora-park",
+   "name": "Idora Park",
+   "kind": "stop",
+   "lat": 37.842394444444444,
+   "lng": -122.26315555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Idora_Park"
+  },
+  {
+   "seq": 10,
+   "slug": "freeman-s-park",
+   "name": "Freeman's Park",
+   "kind": "stop",
+   "lat": 37.843,
+   "lng": -122.284,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Freeman%27s_Park"
+  },
+  {
+   "seq": 11,
+   "slug": "kehilla-community-synagogue",
+   "name": "Kehilla Community Synagogue",
+   "kind": "stop",
+   "lat": 37.820192,
+   "lng": -122.244101,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kehilla_Community_Synagogue"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

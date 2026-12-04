@@ -1,0 +1,125 @@
+{
+ "id": "san-francisco-oakland-walk-holiday-2",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Holiday walk 2",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 126,
+ "config": {
+  "job_id": "san-francisco-oakland-walk-holiday-2",
+  "metro_id": "san-francisco-oakland",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kaiser_Center",
+   "https://en.wikipedia.org/wiki/Cleveland_Cascade",
+   "https://en.wikipedia.org/wiki/Glen_Echo_Creek",
+   "https://en.wikipedia.org/wiki/Kaiser_Engineering_Building",
+   "https://en.wikipedia.org/wiki/Lake_Merritt",
+   "https://en.wikipedia.org/wiki/Ordinaire_(wine_bar)",
+   "https://en.wikipedia.org/wiki/The_Bellevue-Staten",
+   "https://en.wikipedia.org/wiki/White_Mansion_(Oakland,_California)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "ordinaire-wine-bar",
+   "name": "Ordinaire",
+   "kind": "stop",
+   "lat": 37.81355555555555,
+   "lng": -122.24641666666666,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Ordinaire_(wine_bar)"
+  },
+  {
+   "seq": 3,
+   "slug": "cleveland-cascade",
+   "name": "Cleveland Cascade",
+   "kind": "stop",
+   "lat": 37.80625,
+   "lng": -122.2495,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Cleveland_Cascade"
+  },
+  {
+   "seq": 4,
+   "slug": "white-mansion-oakland-california",
+   "name": "White Mansion",
+   "kind": "stop",
+   "lat": 37.79722222222222,
+   "lng": -122.24972222222222,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/White_Mansion_(Oakland,_California)"
+  },
+  {
+   "seq": 5,
+   "slug": "lake-merritt",
+   "name": "Lake Merritt",
+   "kind": "stop",
+   "lat": 37.8039,
+   "lng": -122.2591,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Merritt"
+  },
+  {
+   "seq": 6,
+   "slug": "kaiser-engineering-building",
+   "name": "Kaiser Engineering Building",
+   "kind": "stop",
+   "lat": 37.80598611111111,
+   "lng": -122.26525833333334,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Kaiser_Engineering_Building"
+  },
+  {
+   "seq": 7,
+   "slug": "kaiser-center",
+   "name": "Kaiser Center",
+   "kind": "stop",
+   "lat": 37.8088,
+   "lng": -122.2644,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Kaiser_Center"
+  },
+  {
+   "seq": 8,
+   "slug": "glen-echo-creek",
+   "name": "Glen Echo Creek",
+   "kind": "stop",
+   "lat": 37.81062,
+   "lng": -122.26169,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Glen_Echo_Creek"
+  },
+  {
+   "seq": 9,
+   "slug": "the-bellevue-staten",
+   "name": "The Bellevue-Staten",
+   "kind": "stop",
+   "lat": 37.807933,
+   "lng": -122.2538,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/The_Bellevue-Staten"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 50
+  }
+ ]
+}

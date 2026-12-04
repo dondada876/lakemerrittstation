@@ -1,0 +1,144 @@
+{
+ "id": "lake-merritt-holiday-lights",
+ "station_id": "lake-merritt",
+ "title": "Lake Merritt Holiday Lights: an evening drive",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 40,
+ "config": {
+  "theme": "holiday",
+  "seasonal": "nov-dec",
+  "best_time": "after sunset",
+  "fsd": "routes FSD (Supervised) can follow; the driver stays attentive",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Cleveland_Cascade",
+   "https://en.wikipedia.org/wiki/Fox_Oakland_Theatre",
+   "https://en.wikipedia.org/wiki/Grand_Lake_Theatre",
+   "https://en.wikipedia.org/wiki/Lake_Merritt",
+   "https://en.wikipedia.org/wiki/Paramount_Theatre_(Oakland,_California)"
+  ],
+  "narration": "written from the listed sources; read aloud by the voice step"
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station, 500 Grand Ave",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 100,
+   "script": "Good evening, and welcome to the holiday lights drive. Over the next forty minutes you will circle the lake under its Necklace of Lights, then head downtown to three landmarks that glow after dark. Head toward El Embarcadero.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  },
+  {
+   "seq": 2,
+   "slug": "necklace-of-lights",
+   "name": "The Necklace of Lights at the Pergola",
+   "kind": "drive_by",
+   "lat": 37.809213,
+   "lng": -122.249553,
+   "trigger_radius_m": 80,
+   "script": "Look along the shore. The string of lights circling Lake Merritt is the Necklace of Lights, first switched on in 1925. Then came the war. In 1941 the lights were removed to comply with World War Two blackout rules, keeping the coast dark in case of air raids. They stayed off for more than four decades. The Lake Merritt Breakfast Club campaigned for ten years, and in 1987 the necklace was lit again. Today it changes color for celebrations like Pride.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  },
+  {
+   "seq": 3,
+   "slug": "cleveland-cascade",
+   "name": "Cleveland Cascade",
+   "kind": "drive_by",
+   "lat": 37.806169,
+   "lng": -122.249421,
+   "trigger_radius_m": 80,
+   "script": "On your left, climbing the hill, is the Cleveland Cascade, opened in 1923. When it was new, water ran down three tiers into twenty basins, and at night colored lights in rainbow order lit the falls. It was called one of the few things of its kind in the West.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cleveland_Cascade",
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  },
+  {
+   "seq": 4,
+   "slug": "lakeside-drive",
+   "name": "Lakeside Drive",
+   "kind": "drive_by",
+   "lat": 37.802235,
+   "lng": -122.26156,
+   "trigger_radius_m": 80,
+   "script": "You are on Lakeside Drive, looking back across the water at the whole necklace at once. This is the best view of the lights on the drive. On your right, the old 1909 Municipal Boat House glows on the shore.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  },
+  {
+   "seq": 5,
+   "slug": "cathedral-of-christ-the-light",
+   "name": "Cathedral of Christ the Light",
+   "kind": "drive_by",
+   "lat": 37.810163,
+   "lng": -122.263199,
+   "trigger_radius_m": 100,
+   "script": "Ahead at Grand Avenue is the Cathedral of Christ the Light. It was consecrated on September 25, 2008, the first cathedral built entirely in the 21st century. It replaced Saint Francis de Sales, damaged beyond repair in the 1989 Loma Prieta earthquake. Its architect, Craig Hartman of Skidmore, Owings and Merrill, said he wanted light to filter in the way it filters through a canopy of tall redwoods. At night, that light shines out.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light_(Oakland,_California)"
+   ]
+  },
+  {
+   "seq": 6,
+   "slug": "paramount-theatre",
+   "name": "Paramount Theatre",
+   "kind": "drive_by",
+   "lat": 37.809872,
+   "lng": -122.268538,
+   "trigger_radius_m": 100,
+   "script": "On Broadway is the Paramount Theatre, an Art Deco palace designed by Timothy Pflueger. It opened on December 16, 1931, just in time for the holidays, at a cost of three million dollars. It was the largest multi-purpose theater on the West Coast. Today it is home to the Oakland Symphony and the Oakland Ballet, so look for its lit facade as you pass.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paramount_Theatre_(Oakland,_California)"
+   ]
+  },
+  {
+   "seq": 7,
+   "slug": "fox-oakland-theatre",
+   "name": "Fox Oakland Theatre",
+   "kind": "drive_by",
+   "lat": 37.807994,
+   "lng": -122.270158,
+   "trigger_radius_m": 100,
+   "script": "Around the corner on Telegraph is the Fox Oakland. It opened in 1928 and showed films until 1970, then sat dark for decades. It was restored and reopened as a concert hall on February 5, 2009. Look up at the marquee.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fox_Oakland_Theatre"
+   ]
+  },
+  {
+   "seq": 8,
+   "slug": "grand-lake-theatre",
+   "name": "Grand Lake Theatre",
+   "kind": "drive_by",
+   "lat": 37.811567,
+   "lng": -122.247341,
+   "trigger_radius_m": 100,
+   "script": "Last light of the night: the Grand Lake Theatre, the historic movie palace at Grand Avenue and Lake Park Avenue. Slow down and take in the marquee.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Grand_Lake_Theatre"
+   ]
+  },
+  {
+   "seq": 9,
+   "slug": "end",
+   "name": "Lake Merritt Station, 500 Grand Ave",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 100,
+   "script": "Welcome back to Lake Merritt Station. On Tuesday and Thursday nights the Light Show runs right here. Park, stay a while, and happy holidays from all of us.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  }
+ ]
+}

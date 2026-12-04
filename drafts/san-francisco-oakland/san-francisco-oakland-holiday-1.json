@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-holiday-1",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Holiday drive 1",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 132,
+ "config": {
+  "job_id": "san-francisco-oakland-holiday-1",
+  "metro_id": "san-francisco-oakland",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/10th_Street_Market",
+   "https://en.wikipedia.org/wiki/United_States_lightship_Relief_(WLV-605)",
+   "https://en.wikipedia.org/wiki/Alameda_Theatre_(Alameda)",
+   "https://en.wikipedia.org/wiki/Ascension_Greek_Orthodox_Cathedral_of_Oakland",
+   "https://en.wikipedia.org/wiki/Bay_Street_Emeryville",
+   "https://en.wikipedia.org/wiki/Berkeley_Repertory_Theatre",
+   "https://en.wikipedia.org/wiki/Beth_Eden_Baptist_Church_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Cathedral_of_Saint_Francis_de_Sales_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/First_African_Methodist_Episcopal_Church_(Oakland,_California)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "cathedral-of-christ-the-light-oakland-california",
+   "name": "Cathedral of Christ the Light",
+   "kind": "stop",
+   "lat": 37.8105,
+   "lng": -122.2631,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light_(Oakland,_California)"
+  },
+  {
+   "seq": 3,
+   "slug": "cathedral-of-saint-francis-de-sales-oakland-california",
+   "name": "Cathedral of Saint Francis de Sales",
+   "kind": "stop",
+   "lat": 37.811039,
+   "lng": -122.272747,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cathedral_of_Saint_Francis_de_Sales_(Oakland,_California)"
+  },
+  {
+   "seq": 4,
+   "slug": "10th-street-market",
+   "name": "10th Street Market",
+   "kind": "stop",
+   "lat": 37.802499999999995,
+   "lng": -122.27361111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/10th_Street_Market"
+  },
+  {
+   "seq": 5,
+   "slug": "united-states-lightship-relief-wlv-605",
+   "name": "United States lightship Relief",
+   "kind": "stop",
+   "lat": 37.79568888888889,
+   "lng": -122.28059166666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/United_States_lightship_Relief_(WLV-605)"
+  },
+  {
+   "seq": 6,
+   "slug": "beth-eden-baptist-church-oakland-california",
+   "name": "Beth Eden Baptist Church",
+   "kind": "stop",
+   "lat": 37.806424,
+   "lng": -122.287487,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Beth_Eden_Baptist_Church_(Oakland,_California)"
+  },
+  {
+   "seq": 7,
+   "slug": "first-african-methodist-episcopal-church-oakland-california",
+   "name": "First African Methodist Episcopal Church",
+   "kind": "stop",
+   "lat": 37.825935,
+   "lng": -122.265728,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/First_African_Methodist_Episcopal_Church_(Oakland,_California)"
+  },
+  {
+   "seq": 8,
+   "slug": "bay-street-emeryville",
+   "name": "Bay Street Emeryville",
+   "kind": "stop",
+   "lat": 37.8353,
+   "lng": -122.2922,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bay_Street_Emeryville"
+  },
+  {
+   "seq": 9,
+   "slug": "berkeley-repertory-theatre",
+   "name": "Berkeley Repertory Theatre",
+   "kind": "stop",
+   "lat": 37.87112777777778,
+   "lng": -122.26929722222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Repertory_Theatre"
+  },
+  {
+   "seq": 10,
+   "slug": "ascension-greek-orthodox-cathedral-of-oakland",
+   "name": "Ascension Greek Orthodox Cathedral of Oakland",
+   "kind": "stop",
+   "lat": 37.809578,
+   "lng": -122.20115,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ascension_Greek_Orthodox_Cathedral_of_Oakland"
+  },
+  {
+   "seq": 11,
+   "slug": "alameda-theatre-alameda",
+   "name": "Alameda Theatre",
+   "kind": "stop",
+   "lat": 37.76453,
+   "lng": -122.243348,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Theatre_(Alameda)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-music-culture-1",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Music Culture drive 1",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 115,
+ "config": {
+  "job_id": "san-francisco-oakland-music-culture-1",
+  "metro_id": "san-francisco-oakland",
+  "theme": "music-culture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paramount_Theatre_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Hearst_Greek_Theatre",
+   "https://en.wikipedia.org/wiki/UC_Theatre",
+   "https://en.wikipedia.org/wiki/Alameda_Theatre_(Alameda)",
+   "https://en.wikipedia.org/wiki/The_Jabberwock_(club)",
+   "https://en.wikipedia.org/wiki/Zellerbach_Hall",
+   "https://en.wikipedia.org/wiki/Berkeley_Piano_Club",
+   "https://en.wikipedia.org/wiki/Claremont_Resort_%26_Club",
+   "https://en.wikipedia.org/wiki/Yoshi%27s",
+   "https://en.wikipedia.org/wiki/Children%27s_Fairyland"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "alameda-theatre-alameda",
+   "name": "Alameda Theatre",
+   "kind": "stop",
+   "lat": 37.76453,
+   "lng": -122.243348,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Theatre_(Alameda)"
+  },
+  {
+   "seq": 3,
+   "slug": "yoshi-s",
+   "name": "Yoshi's",
+   "kind": "stop",
+   "lat": 37.7961,
+   "lng": -122.2782,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Yoshi%27s"
+  },
+  {
+   "seq": 4,
+   "slug": "paramount-theatre-oakland-california",
+   "name": "Paramount Theatre",
+   "kind": "stop",
+   "lat": 37.809999999999995,
+   "lng": -122.26777777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Paramount_Theatre_(Oakland,_California)"
+  },
+  {
+   "seq": 5,
+   "slug": "children-s-fairyland",
+   "name": "Children's Fairyland",
+   "kind": "stop",
+   "lat": 37.809,
+   "lng": -122.2599,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Children%27s_Fairyland"
+  },
+  {
+   "seq": 6,
+   "slug": "the-jabberwock-club",
+   "name": "The Jabberwock",
+   "kind": "stop",
+   "lat": 37.85753,
+   "lng": -122.25925,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Jabberwock_(club)"
+  },
+  {
+   "seq": 7,
+   "slug": "uc-theatre",
+   "name": "UC Theatre",
+   "kind": "stop",
+   "lat": 37.87138888888889,
+   "lng": -122.26972222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/UC_Theatre"
+  },
+  {
+   "seq": 8,
+   "slug": "zellerbach-hall",
+   "name": "Zellerbach Hall",
+   "kind": "stop",
+   "lat": 37.86888888888889,
+   "lng": -122.26083333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Zellerbach_Hall"
+  },
+  {
+   "seq": 9,
+   "slug": "hearst-greek-theatre",
+   "name": "Hearst Greek Theatre",
+   "kind": "stop",
+   "lat": 37.873694444444446,
+   "lng": -122.25419444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hearst_Greek_Theatre"
+  },
+  {
+   "seq": 10,
+   "slug": "berkeley-piano-club",
+   "name": "Berkeley Piano Club",
+   "kind": "stop",
+   "lat": 37.866537,
+   "lng": -122.252778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Piano_Club"
+  },
+  {
+   "seq": 11,
+   "slug": "claremont-resort-club",
+   "name": "Claremont Resort & Club",
+   "kind": "stop",
+   "lat": 37.8588,
+   "lng": -122.2418,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Claremont_Resort_%26_Club"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

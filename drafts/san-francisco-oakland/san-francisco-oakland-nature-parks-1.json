@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-nature-parks-1",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Nature Parks drive 1",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 132,
+ "config": {
+  "job_id": "san-francisco-oakland-nature-parks-1",
+  "metro_id": "san-francisco-oakland",
+  "theme": "nature-parks",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lake_Merritt",
+   "https://en.wikipedia.org/wiki/Lake_Temescal",
+   "https://en.wikipedia.org/wiki/Frog_Park_(Rockridge-Temescal_Greenbelt)",
+   "https://en.wikipedia.org/wiki/Glen_Echo_Creek",
+   "https://en.wikipedia.org/wiki/1969_People%27s_Park_protest",
+   "https://en.wikipedia.org/wiki/Aquatic_Park_(Berkeley)",
+   "https://en.wikipedia.org/wiki/Blair_Park_(Piedmont)",
+   "https://en.wikipedia.org/wiki/Chochenyo_Park_(Alameda,_California)",
+   "https://en.wikipedia.org/wiki/Claremont_Canyon_Regional_Preserve",
+   "https://en.wikipedia.org/wiki/Emeryville_Crescent_State_Marine_Reserve"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "blair-park-piedmont",
+   "name": "Blair Park",
+   "kind": "stop",
+   "lat": 37.8297,
+   "lng": -122.228,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Blair_Park_(Piedmont)"
+  },
+  {
+   "seq": 3,
+   "slug": "lake-temescal",
+   "name": "Lake Temescal",
+   "kind": "stop",
+   "lat": 37.84777777777778,
+   "lng": -122.23138888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Temescal"
+  },
+  {
+   "seq": 4,
+   "slug": "claremont-canyon-regional-preserve",
+   "name": "Claremont Canyon Regional Preserve",
+   "kind": "stop",
+   "lat": 37.865203,
+   "lng": -122.225801,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Claremont_Canyon_Regional_Preserve"
+  },
+  {
+   "seq": 5,
+   "slug": "1969-people-s-park-protest",
+   "name": "1969 People's Park protest",
+   "kind": "stop",
+   "lat": 37.86555555555556,
+   "lng": -122.25694444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1969_People%27s_Park_protest"
+  },
+  {
+   "seq": 6,
+   "slug": "aquatic-park-berkeley",
+   "name": "Aquatic Park",
+   "kind": "stop",
+   "lat": 37.856871,
+   "lng": -122.298859,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Aquatic_Park_(Berkeley)"
+  },
+  {
+   "seq": 7,
+   "slug": "emeryville-crescent-state-marine-reserve",
+   "name": "Emeryville Crescent State Marine Reserve",
+   "kind": "stop",
+   "lat": 37.831944444444446,
+   "lng": -122.30666666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Emeryville_Crescent_State_Marine_Reserve"
+  },
+  {
+   "seq": 8,
+   "slug": "frog-park-rockridge-temescal-greenbelt",
+   "name": "Frog Park",
+   "kind": "stop",
+   "lat": 37.84166666666667,
+   "lng": -122.2575,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Frog_Park_(Rockridge-Temescal_Greenbelt)"
+  },
+  {
+   "seq": 9,
+   "slug": "glen-echo-creek",
+   "name": "Glen Echo Creek",
+   "kind": "stop",
+   "lat": 37.81062,
+   "lng": -122.26169,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Glen_Echo_Creek"
+  },
+  {
+   "seq": 10,
+   "slug": "lake-merritt",
+   "name": "Lake Merritt",
+   "kind": "stop",
+   "lat": 37.8039,
+   "lng": -122.2591,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Merritt"
+  },
+  {
+   "seq": 11,
+   "slug": "chochenyo-park-alameda-california",
+   "name": "Chochenyo Park",
+   "kind": "stop",
+   "lat": 37.76111111111111,
+   "lng": -122.24388888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chochenyo_Park_(Alameda,_California)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

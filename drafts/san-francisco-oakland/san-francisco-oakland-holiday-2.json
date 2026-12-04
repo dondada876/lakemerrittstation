@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-holiday-2",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Holiday drive 2",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 108,
+ "config": {
+  "job_id": "san-francisco-oakland-holiday-2",
+  "metro_id": "san-francisco-oakland",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chamber_of_Commerce_Building_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/First_Church_of_Christ,_Scientist_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/Fox_Oakland_Theatre",
+   "https://en.wikipedia.org/wiki/Greek_Orthodox_Church_of_the_Assumption",
+   "https://en.wikipedia.org/wiki/Jack_London_Square",
+   "https://en.wikipedia.org/wiki/North_Oakland_Missionary_Baptist_Church",
+   "https://en.wikipedia.org/wiki/South_Berkeley_Community_Church",
+   "https://en.wikipedia.org/wiki/Trinity_Church_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Brooklyn_Presbyterian_Church_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/China_Clipper_flight_departure_site"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "brooklyn-presbyterian-church-oakland-california",
+   "name": "Brooklyn Presbyterian Church",
+   "kind": "stop",
+   "lat": 37.79125,
+   "lng": -122.247563,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brooklyn_Presbyterian_Church_(Oakland,_California)"
+  },
+  {
+   "seq": 3,
+   "slug": "jack-london-square",
+   "name": "Jack London Square",
+   "kind": "stop",
+   "lat": 37.7942,
+   "lng": -122.2747,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Jack_London_Square"
+  },
+  {
+   "seq": 4,
+   "slug": "china-clipper-flight-departure-site",
+   "name": "China Clipper flight departure site",
+   "kind": "stop",
+   "lat": 37.786772,
+   "lng": -122.302745,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/China_Clipper_flight_departure_site"
+  },
+  {
+   "seq": 5,
+   "slug": "greek-orthodox-church-of-the-assumption",
+   "name": "Greek Orthodox Church of the Assumption",
+   "kind": "stop",
+   "lat": 37.80416666666667,
+   "lng": -122.2786111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Greek_Orthodox_Church_of_the_Assumption"
+  },
+  {
+   "seq": 6,
+   "slug": "fox-oakland-theatre",
+   "name": "Fox Oakland Theatre",
+   "kind": "stop",
+   "lat": 37.80888888888889,
+   "lng": -122.26916666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fox_Oakland_Theatre"
+  },
+  {
+   "seq": 7,
+   "slug": "trinity-church-oakland-california",
+   "name": "Trinity Church",
+   "kind": "stop",
+   "lat": 37.818333333333335,
+   "lng": -122.26694444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Trinity_Church_(Oakland,_California)"
+  },
+  {
+   "seq": 8,
+   "slug": "north-oakland-missionary-baptist-church",
+   "name": "North Oakland Missionary Baptist Church",
+   "kind": "stop",
+   "lat": 37.823422,
+   "lng": -122.279034,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/North_Oakland_Missionary_Baptist_Church"
+  },
+  {
+   "seq": 9,
+   "slug": "south-berkeley-community-church",
+   "name": "South Berkeley Community Church",
+   "kind": "stop",
+   "lat": 37.85055555555556,
+   "lng": -122.2713888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/South_Berkeley_Community_Church"
+  },
+  {
+   "seq": 10,
+   "slug": "chamber-of-commerce-building-berkeley-california",
+   "name": "Chamber of Commerce Building",
+   "kind": "stop",
+   "lat": 37.870508,
+   "lng": -122.268872,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chamber_of_Commerce_Building_(Berkeley,_California)"
+  },
+  {
+   "seq": 11,
+   "slug": "first-church-of-christ-scientist-berkeley-california",
+   "name": "First Church of Christ, Scientist",
+   "kind": "stop",
+   "lat": 37.86576388888889,
+   "lng": -122.25604166666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/First_Church_of_Christ,_Scientist_(Berkeley,_California)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

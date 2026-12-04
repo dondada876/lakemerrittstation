@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-architecture-3",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Architecture drive 3",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 107,
+ "config": {
+  "job_id": "san-francisco-oakland-architecture-3",
+  "metro_id": "san-francisco-oakland",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Durant_Hall",
+   "https://en.wikipedia.org/wiki/Fox_Oakland_Theatre",
+   "https://en.wikipedia.org/wiki/Tribune_Tower_(Oakland)",
+   "https://en.wikipedia.org/wiki/Alameda_City_Hall",
+   "https://en.wikipedia.org/wiki/Berkeley_Repertory_Theatre",
+   "https://en.wikipedia.org/wiki/Barrington_Hall_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/First_Presbyterian_Church_Sanctuary_Building",
+   "https://en.wikipedia.org/wiki/Hanlon_Dry_Dock_and_Shipbuilding",
+   "https://en.wikipedia.org/wiki/Lake_Merritt_station",
+   "https://en.wikipedia.org/wiki/Lothlorien_(co-op)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "alameda-city-hall",
+   "name": "Alameda City Hall",
+   "kind": "stop",
+   "lat": 37.76638888888889,
+   "lng": -122.24305555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_City_Hall"
+  },
+  {
+   "seq": 3,
+   "slug": "first-presbyterian-church-sanctuary-building",
+   "name": "First Presbyterian Church Sanctuary Building",
+   "kind": "stop",
+   "lat": 37.76972222222222,
+   "lng": -122.25,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/First_Presbyterian_Church_Sanctuary_Building"
+  },
+  {
+   "seq": 4,
+   "slug": "hanlon-dry-dock-and-shipbuilding",
+   "name": "Hanlon Dry Dock and Shipbuilding",
+   "kind": "stop",
+   "lat": 37.78894,
+   "lng": -122.26242,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hanlon_Dry_Dock_and_Shipbuilding"
+  },
+  {
+   "seq": 5,
+   "slug": "lake-merritt-station",
+   "name": "Lake Merritt station",
+   "kind": "stop",
+   "lat": 37.79777,
+   "lng": -122.26659,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Merritt_station"
+  },
+  {
+   "seq": 6,
+   "slug": "tribune-tower-oakland",
+   "name": "Tribune Tower",
+   "kind": "stop",
+   "lat": 37.8031,
+   "lng": -122.2705,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Tribune_Tower_(Oakland)"
+  },
+  {
+   "seq": 7,
+   "slug": "fox-oakland-theatre",
+   "name": "Fox Oakland Theatre",
+   "kind": "stop",
+   "lat": 37.80888888888889,
+   "lng": -122.26916666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fox_Oakland_Theatre"
+  },
+  {
+   "seq": 8,
+   "slug": "barrington-hall-berkeley-california",
+   "name": "Barrington Hall",
+   "kind": "stop",
+   "lat": 37.86468055555556,
+   "lng": -122.26225833333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Barrington_Hall_(Berkeley,_California)"
+  },
+  {
+   "seq": 9,
+   "slug": "berkeley-repertory-theatre",
+   "name": "Berkeley Repertory Theatre",
+   "kind": "stop",
+   "lat": 37.87112777777778,
+   "lng": -122.26929722222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Repertory_Theatre"
+  },
+  {
+   "seq": 10,
+   "slug": "durant-hall",
+   "name": "Durant Hall",
+   "kind": "stop",
+   "lat": 37.871258,
+   "lng": -122.260128,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Durant_Hall"
+  },
+  {
+   "seq": 11,
+   "slug": "lothlorien-co-op",
+   "name": "Lothlorien",
+   "kind": "stop",
+   "lat": 37.867777777777775,
+   "lng": -122.24944444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lothlorien_(co-op)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

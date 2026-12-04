@@ -1,0 +1,132 @@
+{
+ "id": "lake-merritt-history",
+ "station_id": "lake-merritt",
+ "title": "How Oakland Made a Lake: a history drive",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 35,
+ "config": {
+  "theme": "history",
+  "audience": "everyone",
+  "fsd": "routes FSD (Supervised) can follow; the driver stays attentive",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Camron-Stanford_House",
+   "https://en.wikipedia.org/wiki/Children%27s_Fairyland",
+   "https://en.wikipedia.org/wiki/Cleveland_Cascade",
+   "https://en.wikipedia.org/wiki/Kaiser_Center_for_the_Arts",
+   "https://en.wikipedia.org/wiki/Lake_Merritt"
+  ],
+  "narration": "written from the listed sources; read aloud by the voice step"
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station, 500 Grand Ave",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 100,
+   "script": "Welcome to the history drive. In about half an hour you will circle Lake Merritt and hear how a tidal swamp, a sewer and a duck hunting ground became the lake at the center of Oakland. Keep your eyes on the road. Everything here is told so you can listen and drive. Head west on Grand Avenue.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  },
+  {
+   "seq": 2,
+   "slug": "lakeside-park",
+   "name": "Lakeside Park",
+   "kind": "drive_by",
+   "lat": 37.808759,
+   "lng": -122.260255,
+   "trigger_radius_m": 100,
+   "script": "On your left is Lakeside Park. In 1810, this whole basin and 44,800 acres around it were granted to Sergeant Luis Maria Peralta as Rancho San Antonio. The Ohlone people who had lived along these shores had been removed to Mission San Jose. Later, squatters moved in, and Oakland grew up on the old rancho. In 1870 the lake became the first official wildlife refuge in North America. Behind those trees is Children's Fairyland, built in 1950, which Walt Disney visited while he was planning Disneyland.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Merritt",
+    "https://en.wikipedia.org/wiki/Children%27s_Fairyland"
+   ]
+  },
+  {
+   "seq": 3,
+   "slug": "municipal-boat-house",
+   "name": "The 1909 Municipal Boat House",
+   "kind": "drive_by",
+   "lat": 37.802235,
+   "lng": -122.26156,
+   "trigger_radius_m": 60,
+   "script": "Turn onto Lakeside Drive. On your left on the water is the Municipal Boat House, built in 1909 and reborn in 2008 as Lake Chalet. That was part of Measure DD, a 2002 parks bond that Oakland voters passed with 80 percent of the vote.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  },
+  {
+   "seq": 4,
+   "slug": "camron-stanford-house",
+   "name": "Camron-Stanford House",
+   "kind": "drive_by",
+   "lat": 37.801444,
+   "lng": -122.262189,
+   "trigger_radius_m": 60,
+   "script": "Just past it, the white Victorian is the Camron-Stanford House, built in 1876. Rich families built mansions all around this lake after Samuel Merritt's dam made it a showpiece. This is the only one still standing.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Camron-Stanford_House",
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  },
+  {
+   "seq": 5,
+   "slug": "civic-auditorium",
+   "name": "Henry J. Kaiser Center for the Arts",
+   "kind": "drive_by",
+   "lat": 37.797578,
+   "lng": -122.26157,
+   "trigger_radius_m": 120,
+   "script": "Ahead at the south end is the old Oakland Civic Auditorium, finished in 1915. It belongs to the City Beautiful era, roughly 1893 to 1915, when Oakland decided its lake would be a park instead of a backyard. Today it is the Henry J. Kaiser Center for the Arts.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kaiser_Center_for_the_Arts",
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  },
+  {
+   "seq": 6,
+   "slug": "lake-merritt-channel",
+   "name": "Lake Merritt Channel",
+   "kind": "drive_by",
+   "lat": 37.792969,
+   "lng": -122.261785,
+   "trigger_radius_m": 150,
+   "script": "You are crossing the channel. This is where it all began. Oakland incorporated in 1852 and used the estuary as its sewer. In 1868, Samuel Merritt, mayor from 1867 to 1869, paid for a dam between the estuary and the bay. The water rose, the tide stopped swinging, and the lagoon became a lake that now bears his name. Measure DD rebuilt this channel so the lake and the bay could breathe together again.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  },
+  {
+   "seq": 7,
+   "slug": "lakeshore-avenue",
+   "name": "Lakeshore Avenue",
+   "kind": "drive_by",
+   "lat": 37.806169,
+   "lng": -122.249421,
+   "trigger_radius_m": 100,
+   "script": "You are driving on the lake. When Merritt's dam cut off the tide, silt piled up. Dredging started in 1891, and the mud was heaped along this eastern shore to make a foundation for a road. That road is Lakeshore Avenue. On your right is the Cleveland Cascade, a 250-foot stairway of waterfalls from 1923 by Howard Gilkey. Out on the water to your left are the Bird Islands, built from that same dredged silt.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Merritt",
+    "https://en.wikipedia.org/wiki/Cleveland_Cascade"
+   ]
+  },
+  {
+   "seq": 8,
+   "slug": "end",
+   "name": "Lake Merritt Station, 500 Grand Ave",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 100,
+   "script": "As you come back to the station, look at the lamp posts circling the shore. That is the Necklace of Lights, first lit in 1925. In 1941 the lights were taken down for World War Two blackout rules, and the lake stayed dark until 1987, when a long community campaign brought them back. Thanks for driving with us.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  }
+ ]
+}

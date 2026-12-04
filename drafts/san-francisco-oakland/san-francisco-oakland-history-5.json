@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-history-5",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: History drive 5",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 123,
+ "config": {
+  "job_id": "san-francisco-oakland-history-5",
+  "metro_id": "san-francisco-oakland",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/California_Hall_(UC_Berkeley)",
+   "https://en.wikipedia.org/wiki/Golden_Sheaf_Bakery",
+   "https://en.wikipedia.org/wiki/International_House_Berkeley",
+   "https://en.wikipedia.org/wiki/Oakland_Museum_of_California",
+   "https://en.wikipedia.org/wiki/Trinity_Church_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/United_States_lightship_Relief_(WLV-605)",
+   "https://en.wikipedia.org/wiki/USS_Hornet_Sea,_Air_%26_Space_Museum",
+   "https://en.wikipedia.org/wiki/White_Mansion_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/10th_Street_Market",
+   "https://en.wikipedia.org/wiki/Alameda_City_Hall"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "international-house-berkeley",
+   "name": "International House Berkeley",
+   "kind": "stop",
+   "lat": 37.86952222222222,
+   "lng": -122.25200833333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/International_House_Berkeley"
+  },
+  {
+   "seq": 3,
+   "slug": "california-hall-uc-berkeley",
+   "name": "California Hall",
+   "kind": "stop",
+   "lat": 37.87188888888889,
+   "lng": -122.26038888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/California_Hall_(UC_Berkeley)"
+  },
+  {
+   "seq": 4,
+   "slug": "golden-sheaf-bakery",
+   "name": "Golden Sheaf Bakery",
+   "kind": "stop",
+   "lat": 37.87138888888889,
+   "lng": -122.26861111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Golden_Sheaf_Bakery"
+  },
+  {
+   "seq": 5,
+   "slug": "trinity-church-oakland-california",
+   "name": "Trinity Church",
+   "kind": "stop",
+   "lat": 37.818333333333335,
+   "lng": -122.26694444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Trinity_Church_(Oakland,_California)"
+  },
+  {
+   "seq": 6,
+   "slug": "10th-street-market",
+   "name": "10th Street Market",
+   "kind": "stop",
+   "lat": 37.802499999999995,
+   "lng": -122.27361111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/10th_Street_Market"
+  },
+  {
+   "seq": 7,
+   "slug": "united-states-lightship-relief-wlv-605",
+   "name": "United States lightship Relief",
+   "kind": "stop",
+   "lat": 37.79568888888889,
+   "lng": -122.28059166666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/United_States_lightship_Relief_(WLV-605)"
+  },
+  {
+   "seq": 8,
+   "slug": "uss-hornet-sea-air-space-museum",
+   "name": "USS Hornet Sea, Air & Space Museum",
+   "kind": "stop",
+   "lat": 37.77254166666667,
+   "lng": -122.30284166666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/USS_Hornet_Sea,_Air_%26_Space_Museum"
+  },
+  {
+   "seq": 9,
+   "slug": "alameda-city-hall",
+   "name": "Alameda City Hall",
+   "kind": "stop",
+   "lat": 37.76638888888889,
+   "lng": -122.24305555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_City_Hall"
+  },
+  {
+   "seq": 10,
+   "slug": "white-mansion-oakland-california",
+   "name": "White Mansion",
+   "kind": "stop",
+   "lat": 37.79722222222222,
+   "lng": -122.24972222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/White_Mansion_(Oakland,_California)"
+  },
+  {
+   "seq": 11,
+   "slug": "oakland-museum-of-california",
+   "name": "Oakland Museum of California",
+   "kind": "stop",
+   "lat": 37.7986,
+   "lng": -122.2636,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_Museum_of_California"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

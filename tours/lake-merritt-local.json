@@ -1,0 +1,151 @@
+{
+ "id": "lake-merritt-local",
+ "station_id": "lake-merritt",
+ "title": "Grand Lake Local: a walk through the neighborhood",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 60,
+ "config": {
+  "theme": "food-local",
+  "partner_status": "businesses are prospects from the station map; partner segments pending",
+  "note": "Business stops say only the name and address until each business approves its own segment.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cleveland_Cascade",
+   "https://en.wikipedia.org/wiki/Grand_Lake_Theatre",
+   "https://en.wikipedia.org/wiki/Lake_Merritt"
+  ],
+  "narration": "written from the listed sources; read aloud by the voice step"
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station, 500 Grand Ave",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 30,
+   "script": "Welcome to Grand Lake Local, a short walk through the shops and kitchens just up Grand Avenue from the station. Each stop is a neighborhood business. Partners on the Lake Merritt Station network have offers waiting for you in the app.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  },
+  {
+   "seq": 2,
+   "slug": "comal-next-door",
+   "name": "Comal Next Door",
+   "kind": "stop",
+   "lat": 37.8090437,
+   "lng": -122.2504428,
+   "trigger_radius_m": 25,
+   "script": "First stop, a few doors from the station: Comal Next Door at 550 Grand Avenue.",
+   "sources": [],
+   "lms_place_id": "osm:node:4049329115",
+   "notes": "Partner segment: recorded with the business at onboarding (offer, menu highlight, booking link)."
+  },
+  {
+   "seq": 3,
+   "slug": "splash-pad-park",
+   "name": "Splash Pad Park",
+   "kind": "stop",
+   "lat": 37.810572,
+   "lng": -122.247441,
+   "trigger_radius_m": 40,
+   "script": "This little plaza is Splash Pad Park, where Grand Avenue meets Lake Park Avenue a gathering spot for the neighborhood.",
+   "sources": []
+  },
+  {
+   "seq": 4,
+   "slug": "grand-lake-theatre",
+   "name": "Grand Lake Theatre",
+   "kind": "stop",
+   "lat": 37.811567,
+   "lng": -122.247341,
+   "trigger_radius_m": 40,
+   "script": "Across the street is the Grand Lake Theatre, the historic movie palace at 3200 Grand Avenue. The whole neighborhood takes its name from this end of the lake and this theater.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Grand_Lake_Theatre"
+   ]
+  },
+  {
+   "seq": 5,
+   "slug": "bake-sum",
+   "name": "Bake Sum",
+   "kind": "stop",
+   "lat": 37.8125903,
+   "lng": -122.2475075,
+   "trigger_radius_m": 25,
+   "script": "Up the block at 3249 Grand Avenue is Bake Sum.",
+   "sources": [],
+   "lms_place_id": "osm:node:9958226497",
+   "notes": "Partner segment: recorded with the business at onboarding (offer, menu highlight, booking link)."
+  },
+  {
+   "seq": 6,
+   "slug": "almond-and-oak",
+   "name": "Almond & Oak",
+   "kind": "stop",
+   "lat": 37.8130397,
+   "lng": -122.24727,
+   "trigger_radius_m": 25,
+   "script": "A few steps on, at 3311 Grand Avenue, is Almond and Oak.",
+   "sources": [],
+   "lms_place_id": "osm:node:4432119616",
+   "notes": "Partner segment: recorded with the business at onboarding (offer, menu highlight, booking link)."
+  },
+  {
+   "seq": 7,
+   "slug": "ordinaire",
+   "name": "Ordinaire Wine Shop & Wine Bar",
+   "kind": "stop",
+   "lat": 37.8135625,
+   "lng": -122.246435,
+   "trigger_radius_m": 25,
+   "script": "Across Grand at 3354 is Ordinaire, a wine shop and wine bar.",
+   "sources": [],
+   "lms_place_id": "osm:node:4432119635",
+   "notes": "Partner segment: recorded with the business at onboarding (offer, menu highlight, booking link)."
+  },
+  {
+   "seq": 8,
+   "slug": "rico-rico-vegano",
+   "name": "Rico Rico Vegano",
+   "kind": "stop",
+   "lat": 37.8104514,
+   "lng": -122.246339,
+   "trigger_radius_m": 25,
+   "script": "Now turn down to Rand Avenue. At 677 Rand is Rico Rico Vegano.",
+   "sources": [],
+   "lms_place_id": "osm:node:11501414106",
+   "notes": "Partner segment: recorded with the business at onboarding (offer, menu highlight, booking link)."
+  },
+  {
+   "seq": 9,
+   "slug": "cleveland-cascade",
+   "name": "Cleveland Cascade",
+   "kind": "stop",
+   "lat": 37.806169,
+   "lng": -122.249421,
+   "trigger_radius_m": 50,
+   "script": "Follow Lakeshore Avenue down to the water. On your left is the Cleveland Cascade, a 250-foot stairway designed in 1923 by Howard Gilkey, once a three-tiered waterfall lit at night in rainbow colors. The road under your feet was built on silt dredged from the lake starting in 1891.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cleveland_Cascade",
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Lake Merritt Station, 500 Grand Ave",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 30,
+   "script": "That is Grand Lake. Back at the station, take the Around the Lake walk next, or book the drive version and let the car do the work.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  }
+ ]
+}

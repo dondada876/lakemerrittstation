@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-nature-parks-2",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Nature Parks drive 2",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 116,
+ "config": {
+  "job_id": "san-francisco-oakland-nature-parks-2",
+  "metro_id": "san-francisco-oakland",
+  "theme": "nature-parks",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Idora_Park",
+   "https://en.wikipedia.org/wiki/Freeman%27s_Park",
+   "https://en.wikipedia.org/wiki/Joaquin_Miller_Park",
+   "https://en.wikipedia.org/wiki/Lake_Merritt_Plaza",
+   "https://en.wikipedia.org/wiki/Lake_Merritt_station",
+   "https://en.wikipedia.org/wiki/Middle_Harbor_Shoreline_Park",
+   "https://en.wikipedia.org/wiki/Morcom_Rose_Garden",
+   "https://en.wikipedia.org/wiki/Mosswood_Park",
+   "https://en.wikipedia.org/wiki/Oakland_Ballpark",
+   "https://en.wikipedia.org/wiki/Oaks_Park_(stadium)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "joaquin-miller-park",
+   "name": "Joaquin Miller Park",
+   "kind": "stop",
+   "lat": 37.81116944444444,
+   "lng": -122.18934444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Joaquin_Miller_Park"
+  },
+  {
+   "seq": 3,
+   "slug": "morcom-rose-garden",
+   "name": "Morcom Rose Garden",
+   "kind": "stop",
+   "lat": 37.819734000000004,
+   "lng": -122.24699722222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Morcom_Rose_Garden"
+  },
+  {
+   "seq": 4,
+   "slug": "mosswood-park",
+   "name": "Mosswood Park",
+   "kind": "stop",
+   "lat": 37.823888888888895,
+   "lng": -122.26,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mosswood_Park"
+  },
+  {
+   "seq": 5,
+   "slug": "idora-park",
+   "name": "Idora Park",
+   "kind": "stop",
+   "lat": 37.842394444444444,
+   "lng": -122.26315555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Idora_Park"
+  },
+  {
+   "seq": 6,
+   "slug": "freeman-s-park",
+   "name": "Freeman's Park",
+   "kind": "stop",
+   "lat": 37.843,
+   "lng": -122.284,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Freeman%27s_Park"
+  },
+  {
+   "seq": 7,
+   "slug": "oaks-park-stadium",
+   "name": "Oaks Park",
+   "kind": "stop",
+   "lat": 37.83305555555556,
+   "lng": -122.28166666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oaks_Park_(stadium)"
+  },
+  {
+   "seq": 8,
+   "slug": "middle-harbor-shoreline-park",
+   "name": "Middle Harbor Shoreline Park",
+   "kind": "stop",
+   "lat": 37.80583333333333,
+   "lng": -122.32416666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Middle_Harbor_Shoreline_Park"
+  },
+  {
+   "seq": 9,
+   "slug": "oakland-ballpark",
+   "name": "Oakland Ballpark",
+   "kind": "stop",
+   "lat": 37.79575,
+   "lng": -122.28334166666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_Ballpark"
+  },
+  {
+   "seq": 10,
+   "slug": "lake-merritt-station",
+   "name": "Lake Merritt station",
+   "kind": "stop",
+   "lat": 37.79777,
+   "lng": -122.26659,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Merritt_station"
+  },
+  {
+   "seq": 11,
+   "slug": "lake-merritt-plaza",
+   "name": "Lake Merritt Plaza",
+   "kind": "stop",
+   "lat": 37.80778333333333,
+   "lng": -122.26502222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Merritt_Plaza"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

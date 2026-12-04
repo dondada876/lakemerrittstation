@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-food-local-1",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Food Local drive 1",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 125,
+ "config": {
+  "job_id": "san-francisco-oakland-food-local-1",
+  "metro_id": "san-francisco-oakland",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/10th_Street_Market",
+   "https://en.wikipedia.org/wiki/Harrison_and_Fifteenth_Streets_Historic_District",
+   "https://en.wikipedia.org/wiki/Park_Street_Historic_Commercial_District",
+   "https://en.wikipedia.org/wiki/Jack_London_Square",
+   "https://en.wikipedia.org/wiki/Bay_Street_Emeryville",
+   "https://en.wikipedia.org/wiki/East_Bay_Municipal_Utility_District",
+   "https://en.wikipedia.org/wiki/Golden_Sheaf_Bakery",
+   "https://en.wikipedia.org/wiki/Rockridge_Market_Hall",
+   "https://en.wikipedia.org/wiki/San_Pablo_Arts_District",
+   "https://en.wikipedia.org/wiki/Commis_(restaurant)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "harrison-and-fifteenth-streets-historic-district",
+   "name": "Harrison and Fifteenth Streets Historic District",
+   "kind": "stop",
+   "lat": 37.803889,
+   "lng": -122.266389,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Harrison_and_Fifteenth_Streets_Historic_District"
+  },
+  {
+   "seq": 3,
+   "slug": "10th-street-market",
+   "name": "10th Street Market",
+   "kind": "stop",
+   "lat": 37.802499999999995,
+   "lng": -122.27361111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/10th_Street_Market"
+  },
+  {
+   "seq": 4,
+   "slug": "jack-london-square",
+   "name": "Jack London Square",
+   "kind": "stop",
+   "lat": 37.7942,
+   "lng": -122.2747,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Jack_London_Square"
+  },
+  {
+   "seq": 5,
+   "slug": "park-street-historic-commercial-district",
+   "name": "Park Street Historic Commercial District",
+   "kind": "stop",
+   "lat": 37.764444,
+   "lng": -122.243611,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Park_Street_Historic_Commercial_District"
+  },
+  {
+   "seq": 6,
+   "slug": "east-bay-municipal-utility-district",
+   "name": "East Bay Municipal Utility District",
+   "kind": "stop",
+   "lat": 37.8,
+   "lng": -122.2,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/East_Bay_Municipal_Utility_District"
+  },
+  {
+   "seq": 7,
+   "slug": "rockridge-market-hall",
+   "name": "Rockridge Market Hall",
+   "kind": "stop",
+   "lat": 37.843786111111115,
+   "lng": -122.25185,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Rockridge_Market_Hall"
+  },
+  {
+   "seq": 8,
+   "slug": "golden-sheaf-bakery",
+   "name": "Golden Sheaf Bakery",
+   "kind": "stop",
+   "lat": 37.87138888888889,
+   "lng": -122.26861111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Golden_Sheaf_Bakery"
+  },
+  {
+   "seq": 9,
+   "slug": "san-pablo-arts-district",
+   "name": "San Pablo Arts District",
+   "kind": "stop",
+   "lat": 37.83836,
+   "lng": -122.284822,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/San_Pablo_Arts_District"
+  },
+  {
+   "seq": 10,
+   "slug": "bay-street-emeryville",
+   "name": "Bay Street Emeryville",
+   "kind": "stop",
+   "lat": 37.8353,
+   "lng": -122.2922,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bay_Street_Emeryville"
+  },
+  {
+   "seq": 11,
+   "slug": "commis-restaurant",
+   "name": "Commis",
+   "kind": "stop",
+   "lat": 37.82472222222223,
+   "lng": -122.25488888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Commis_(restaurant)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

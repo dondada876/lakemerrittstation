@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-food-local-3",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Food Local drive 3",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 118,
+ "config": {
+  "job_id": "san-francisco-oakland-food-local-3",
+  "metro_id": "san-francisco-oakland",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/12th_Street_Oakland_City_Center_station",
+   "https://en.wikipedia.org/wiki/American_Bag_Company_and_Union_Hide_Company",
+   "https://en.wikipedia.org/wiki/Posey_and_Webster_Street_Tubes",
+   "https://en.wikipedia.org/wiki/Berkeley_balcony_collapse",
+   "https://en.wikipedia.org/wiki/Chochenyo_Park_(Alameda,_California)",
+   "https://en.wikipedia.org/wiki/College_of_Alameda",
+   "https://en.wikipedia.org/wiki/Ellen_Kenna_House",
+   "https://en.wikipedia.org/wiki/Emeryville_Crescent_State_Marine_Reserve",
+   "https://en.wikipedia.org/wiki/Freeman%27s_Park",
+   "https://en.wikipedia.org/wiki/Kaiser_Center_for_the_Arts"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "kaiser-center-for-the-arts",
+   "name": "Kaiser Center for the Arts",
+   "kind": "stop",
+   "lat": 37.7975,
+   "lng": -122.26166666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kaiser_Center_for_the_Arts"
+  },
+  {
+   "seq": 3,
+   "slug": "ellen-kenna-house",
+   "name": "Ellen Kenna House",
+   "kind": "stop",
+   "lat": 37.79507,
+   "lng": -122.24097,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ellen_Kenna_House"
+  },
+  {
+   "seq": 4,
+   "slug": "chochenyo-park-alameda-california",
+   "name": "Chochenyo Park",
+   "kind": "stop",
+   "lat": 37.76111111111111,
+   "lng": -122.24388888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chochenyo_Park_(Alameda,_California)"
+  },
+  {
+   "seq": 5,
+   "slug": "college-of-alameda",
+   "name": "College of Alameda",
+   "kind": "stop",
+   "lat": 37.7822,
+   "lng": -122.2793,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/College_of_Alameda"
+  },
+  {
+   "seq": 6,
+   "slug": "posey-and-webster-street-tubes",
+   "name": "Posey and Webster Street Tubes",
+   "kind": "stop",
+   "lat": 37.78777777777778,
+   "lng": -122.27722222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Posey_and_Webster_Street_Tubes"
+  },
+  {
+   "seq": 7,
+   "slug": "american-bag-company-and-union-hide-company",
+   "name": "American Bag Company and Union Hide Company",
+   "kind": "stop",
+   "lat": 37.795036,
+   "lng": -122.272156,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/American_Bag_Company_and_Union_Hide_Company"
+  },
+  {
+   "seq": 8,
+   "slug": "12th-street-oakland-city-center-station",
+   "name": "12th Street Oakland City Center station",
+   "kind": "stop",
+   "lat": 37.803608,
+   "lng": -122.272006,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/12th_Street_Oakland_City_Center_station"
+  },
+  {
+   "seq": 9,
+   "slug": "emeryville-crescent-state-marine-reserve",
+   "name": "Emeryville Crescent State Marine Reserve",
+   "kind": "stop",
+   "lat": 37.831944444444446,
+   "lng": -122.30666666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Emeryville_Crescent_State_Marine_Reserve"
+  },
+  {
+   "seq": 10,
+   "slug": "freeman-s-park",
+   "name": "Freeman's Park",
+   "kind": "stop",
+   "lat": 37.843,
+   "lng": -122.284,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Freeman%27s_Park"
+  },
+  {
+   "seq": 11,
+   "slug": "berkeley-balcony-collapse",
+   "name": "Berkeley balcony collapse",
+   "kind": "stop",
+   "lat": 37.86819444444445,
+   "lng": -122.26958333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_balcony_collapse"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-scenic-12",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Scenic drive 12",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 125,
+ "config": {
+  "job_id": "san-francisco-oakland-scenic-12",
+  "metro_id": "san-francisco-oakland",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ordway_Building",
+   "https://en.wikipedia.org/wiki/Campbell_Hall_(UC_Berkeley)",
+   "https://en.wikipedia.org/wiki/Diocese_of_Oakland",
+   "https://en.wikipedia.org/wiki/Emeryville_Shellmound",
+   "https://en.wikipedia.org/wiki/First_Church_of_Christ,_Scientist_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/Fleet_and_Industrial_Supply_Center,_Oakland",
+   "https://en.wikipedia.org/wiki/Fruitvale_station",
+   "https://en.wikipedia.org/wiki/General_Engineering_%26_Dry_Dock_Company",
+   "https://en.wikipedia.org/wiki/Haas_Pavilion",
+   "https://en.wikipedia.org/wiki/Highland_Hospital_(Oakland,_California)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "diocese-of-oakland",
+   "name": "Diocese of Oakland",
+   "kind": "stop",
+   "lat": 37.80444444444444,
+   "lng": -122.27083333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Diocese_of_Oakland"
+  },
+  {
+   "seq": 3,
+   "slug": "ordway-building",
+   "name": "Ordway Building",
+   "kind": "stop",
+   "lat": 37.8099,
+   "lng": -122.264,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ordway_Building"
+  },
+  {
+   "seq": 4,
+   "slug": "first-church-of-christ-scientist-berkeley-california",
+   "name": "First Church of Christ, Scientist",
+   "kind": "stop",
+   "lat": 37.86576388888889,
+   "lng": -122.25604166666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/First_Church_of_Christ,_Scientist_(Berkeley,_California)"
+  },
+  {
+   "seq": 5,
+   "slug": "campbell-hall-uc-berkeley",
+   "name": "Campbell Hall",
+   "kind": "stop",
+   "lat": 37.873199,
+   "lng": -122.257063,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Campbell_Hall_(UC_Berkeley)"
+  },
+  {
+   "seq": 6,
+   "slug": "haas-pavilion",
+   "name": "Haas Pavilion",
+   "kind": "stop",
+   "lat": 37.8694,
+   "lng": -122.262,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Haas_Pavilion"
+  },
+  {
+   "seq": 7,
+   "slug": "emeryville-shellmound",
+   "name": "Emeryville Shellmound",
+   "kind": "stop",
+   "lat": 37.834,
+   "lng": -122.29263,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Emeryville_Shellmound"
+  },
+  {
+   "seq": 8,
+   "slug": "fleet-and-industrial-supply-center-oakland",
+   "name": "Fleet and Industrial Supply Center, Oakland",
+   "kind": "stop",
+   "lat": 37.80277777777778,
+   "lng": -122.31638888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fleet_and_Industrial_Supply_Center,_Oakland"
+  },
+  {
+   "seq": 9,
+   "slug": "general-engineering-dry-dock-company",
+   "name": "General Engineering & Dry Dock Company",
+   "kind": "stop",
+   "lat": 37.775815,
+   "lng": -122.250845,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/General_Engineering_%26_Dry_Dock_Company"
+  },
+  {
+   "seq": 10,
+   "slug": "fruitvale-station",
+   "name": "Fruitvale station",
+   "kind": "stop",
+   "lat": 37.7748,
+   "lng": -122.2241,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fruitvale_station"
+  },
+  {
+   "seq": 11,
+   "slug": "highland-hospital-oakland-california",
+   "name": "Highland Hospital",
+   "kind": "stop",
+   "lat": 37.7983,
+   "lng": -122.2316,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Highland_Hospital_(Oakland,_California)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

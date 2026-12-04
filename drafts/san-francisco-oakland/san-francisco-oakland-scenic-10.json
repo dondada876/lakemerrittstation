@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-scenic-10",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Scenic drive 10",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 112,
+ "config": {
+  "job_id": "san-francisco-oakland-scenic-10",
+  "metro_id": "san-francisco-oakland",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Key_Route_Inn",
+   "https://en.wikipedia.org/wiki/University_of_California,_Berkeley_oak_grove_controversy",
+   "https://en.wikipedia.org/wiki/Berkeley_Digital_Film_Institute",
+   "https://en.wikipedia.org/wiki/Berkeley_Historic_Civic_Center_District",
+   "https://en.wikipedia.org/wiki/Berkeley_Seismological_Laboratory",
+   "https://en.wikipedia.org/wiki/Caffe_Mediterraneum",
+   "https://en.wikipedia.org/wiki/Caldecott_Tunnel",
+   "https://en.wikipedia.org/wiki/California_Cotton_Mills_Company_Factory",
+   "https://en.wikipedia.org/wiki/California_Hotel",
+   "https://en.wikipedia.org/wiki/Camron-Stanford_House"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "caldecott-tunnel",
+   "name": "Caldecott Tunnel",
+   "kind": "stop",
+   "lat": 37.8548,
+   "lng": -122.2166,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Caldecott_Tunnel"
+  },
+  {
+   "seq": 3,
+   "slug": "university-of-california-berkeley-oak-grove-controversy",
+   "name": "University of California, Berkeley oak grove controversy",
+   "kind": "stop",
+   "lat": 37.871072222222224,
+   "lng": -122.25237222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/University_of_California,_Berkeley_oak_grove_controversy"
+  },
+  {
+   "seq": 4,
+   "slug": "caffe-mediterraneum",
+   "name": "Caffe Mediterraneum",
+   "kind": "stop",
+   "lat": 37.8656,
+   "lng": -122.25841666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Caffe_Mediterraneum"
+  },
+  {
+   "seq": 5,
+   "slug": "berkeley-seismological-laboratory",
+   "name": "Berkeley Seismological Laboratory",
+   "kind": "stop",
+   "lat": 37.8735,
+   "lng": -122.261,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Seismological_Laboratory"
+  },
+  {
+   "seq": 6,
+   "slug": "berkeley-historic-civic-center-district",
+   "name": "Berkeley Historic Civic Center District",
+   "kind": "stop",
+   "lat": 37.86944444444445,
+   "lng": -122.27027777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Historic_Civic_Center_District"
+  },
+  {
+   "seq": 7,
+   "slug": "berkeley-digital-film-institute",
+   "name": "Berkeley Digital Film Institute",
+   "kind": "stop",
+   "lat": 37.858472222222225,
+   "lng": -122.29051111111112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Digital_Film_Institute"
+  },
+  {
+   "seq": 8,
+   "slug": "california-hotel",
+   "name": "California Hotel",
+   "kind": "stop",
+   "lat": 37.8261,
+   "lng": -122.2785,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/California_Hotel"
+  },
+  {
+   "seq": 9,
+   "slug": "key-route-inn",
+   "name": "Key Route Inn",
+   "kind": "stop",
+   "lat": 37.8114,
+   "lng": -122.2667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Key_Route_Inn"
+  },
+  {
+   "seq": 10,
+   "slug": "camron-stanford-house",
+   "name": "Camron-Stanford House",
+   "kind": "stop",
+   "lat": 37.80138888888889,
+   "lng": -122.2611111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Camron-Stanford_House"
+  },
+  {
+   "seq": 11,
+   "slug": "california-cotton-mills-company-factory",
+   "name": "California Cotton Mills Company Factory",
+   "kind": "stop",
+   "lat": 37.78155,
+   "lng": -122.238056,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/California_Cotton_Mills_Company_Factory"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

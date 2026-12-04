@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-food-local-5",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Food Local drive 5",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 100,
+ "config": {
+  "job_id": "san-francisco-oakland-food-local-5",
+  "metro_id": "san-francisco-oakland",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alameda_County_Building_and_Loan_Association_Building",
+   "https://en.wikipedia.org/wiki/David_Brower_Center",
+   "https://en.wikipedia.org/wiki/Oakland_Asian_Cultural_Center",
+   "https://en.wikipedia.org/wiki/Old_Berkeley_City_Hall",
+   "https://en.wikipedia.org/wiki/Yoshi%27s",
+   "https://en.wikipedia.org/wiki/Amtrak_Oakland_Maintenance_Facility",
+   "https://en.wikipedia.org/wiki/Aquatic_Park_(Berkeley)",
+   "https://en.wikipedia.org/wiki/Berkeley_Inn",
+   "https://en.wikipedia.org/wiki/Berkeley_Zen_Center",
+   "https://en.wikipedia.org/wiki/Beth_Eden_Baptist_Church_(Oakland,_California)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "alameda-county-building-and-loan-association-building",
+   "name": "Alameda County Building and Loan Association Building",
+   "kind": "stop",
+   "lat": 37.80677,
+   "lng": -122.272826,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_County_Building_and_Loan_Association_Building"
+  },
+  {
+   "seq": 3,
+   "slug": "oakland-asian-cultural-center",
+   "name": "Oakland Asian Cultural Center",
+   "kind": "stop",
+   "lat": 37.80045472222222,
+   "lng": -122.2717025,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_Asian_Cultural_Center"
+  },
+  {
+   "seq": 4,
+   "slug": "yoshi-s",
+   "name": "Yoshi's",
+   "kind": "stop",
+   "lat": 37.7961,
+   "lng": -122.2782,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Yoshi%27s"
+  },
+  {
+   "seq": 5,
+   "slug": "amtrak-oakland-maintenance-facility",
+   "name": "Amtrak Oakland Maintenance Facility",
+   "kind": "stop",
+   "lat": 37.8013,
+   "lng": -122.2934,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Amtrak_Oakland_Maintenance_Facility"
+  },
+  {
+   "seq": 6,
+   "slug": "beth-eden-baptist-church-oakland-california",
+   "name": "Beth Eden Baptist Church",
+   "kind": "stop",
+   "lat": 37.806424,
+   "lng": -122.287487,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Beth_Eden_Baptist_Church_(Oakland,_California)"
+  },
+  {
+   "seq": 7,
+   "slug": "aquatic-park-berkeley",
+   "name": "Aquatic Park",
+   "kind": "stop",
+   "lat": 37.856871,
+   "lng": -122.298859,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Aquatic_Park_(Berkeley)"
+  },
+  {
+   "seq": 8,
+   "slug": "berkeley-zen-center",
+   "name": "Berkeley Zen Center",
+   "kind": "stop",
+   "lat": 37.85654,
+   "lng": -122.269917,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Zen_Center"
+  },
+  {
+   "seq": 9,
+   "slug": "old-berkeley-city-hall",
+   "name": "Old Berkeley City Hall",
+   "kind": "stop",
+   "lat": 37.8691,
+   "lng": -122.2733,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Old_Berkeley_City_Hall"
+  },
+  {
+   "seq": 10,
+   "slug": "david-brower-center",
+   "name": "David Brower Center",
+   "kind": "stop",
+   "lat": 37.86948,
+   "lng": -122.26635,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/David_Brower_Center"
+  },
+  {
+   "seq": 11,
+   "slug": "berkeley-inn",
+   "name": "Berkeley Inn",
+   "kind": "stop",
+   "lat": 37.8662,
+   "lng": -122.2585,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Inn"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-architecture-1",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Architecture drive 1",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 128,
+ "config": {
+  "job_id": "san-francisco-oakland-architecture-1",
+  "metro_id": "san-francisco-oakland",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oakland_City_Hall",
+   "https://en.wikipedia.org/wiki/Alameda_Theatre_(Alameda)",
+   "https://en.wikipedia.org/wiki/Bowles_Hall",
+   "https://en.wikipedia.org/wiki/Chamber_of_Commerce_Building_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/Paramount_Theatre_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/California_Hall_(UC_Berkeley)",
+   "https://en.wikipedia.org/wiki/Emeryville_station",
+   "https://en.wikipedia.org/wiki/Kaiser_Center_for_the_Arts",
+   "https://en.wikipedia.org/wiki/Liberty_Hall_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Naval_Air_Station_Alameda"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "bowles-hall",
+   "name": "Bowles Hall",
+   "kind": "stop",
+   "lat": 37.87336111111111,
+   "lng": -122.25291666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bowles_Hall"
+  },
+  {
+   "seq": 3,
+   "slug": "california-hall-uc-berkeley",
+   "name": "California Hall",
+   "kind": "stop",
+   "lat": 37.87188888888889,
+   "lng": -122.26038888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/California_Hall_(UC_Berkeley)"
+  },
+  {
+   "seq": 4,
+   "slug": "chamber-of-commerce-building-berkeley-california",
+   "name": "Chamber of Commerce Building",
+   "kind": "stop",
+   "lat": 37.870508,
+   "lng": -122.268872,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chamber_of_Commerce_Building_(Berkeley,_California)"
+  },
+  {
+   "seq": 5,
+   "slug": "emeryville-station",
+   "name": "Emeryville station",
+   "kind": "stop",
+   "lat": 37.840682,
+   "lng": -122.292477,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Emeryville_station"
+  },
+  {
+   "seq": 6,
+   "slug": "liberty-hall-oakland-california",
+   "name": "Liberty Hall",
+   "kind": "stop",
+   "lat": 37.80638888888888,
+   "lng": -122.29444444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Liberty_Hall_(Oakland,_California)"
+  },
+  {
+   "seq": 7,
+   "slug": "naval-air-station-alameda",
+   "name": "Naval Air Station Alameda",
+   "kind": "stop",
+   "lat": 37.78611111111111,
+   "lng": -122.31861111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Naval_Air_Station_Alameda"
+  },
+  {
+   "seq": 8,
+   "slug": "alameda-theatre-alameda",
+   "name": "Alameda Theatre",
+   "kind": "stop",
+   "lat": 37.76453,
+   "lng": -122.243348,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Theatre_(Alameda)"
+  },
+  {
+   "seq": 9,
+   "slug": "kaiser-center-for-the-arts",
+   "name": "Kaiser Center for the Arts",
+   "kind": "stop",
+   "lat": 37.7975,
+   "lng": -122.26166666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kaiser_Center_for_the_Arts"
+  },
+  {
+   "seq": 10,
+   "slug": "oakland-city-hall",
+   "name": "Oakland City Hall",
+   "kind": "stop",
+   "lat": 37.8053,
+   "lng": -122.2725,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_City_Hall"
+  },
+  {
+   "seq": 11,
+   "slug": "paramount-theatre-oakland-california",
+   "name": "Paramount Theatre",
+   "kind": "stop",
+   "lat": 37.809999999999995,
+   "lng": -122.26777777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Paramount_Theatre_(Oakland,_California)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-neighborhoods-1",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Neighborhoods drive 1",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 125,
+ "config": {
+  "job_id": "san-francisco-oakland-neighborhoods-1",
+  "metro_id": "san-francisco-oakland",
+  "theme": "neighborhoods",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Downtown_Oakland",
+   "https://en.wikipedia.org/wiki/East_Bay_Municipal_Utility_District",
+   "https://en.wikipedia.org/wiki/Jack_London_Square",
+   "https://en.wikipedia.org/wiki/Park_Street_Historic_Commercial_District",
+   "https://en.wikipedia.org/wiki/San_Pablo_Arts_District",
+   "https://en.wikipedia.org/wiki/Berkeley_Historic_Civic_Center_District",
+   "https://en.wikipedia.org/wiki/Peralta_Community_College_District",
+   "https://en.wikipedia.org/wiki/Rochdale_Village_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/Ellen_Kenna_House",
+   "https://en.wikipedia.org/wiki/Ghost_Ship_warehouse_fire"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "east-bay-municipal-utility-district",
+   "name": "East Bay Municipal Utility District",
+   "kind": "stop",
+   "lat": 37.8,
+   "lng": -122.2,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/East_Bay_Municipal_Utility_District"
+  },
+  {
+   "seq": 3,
+   "slug": "ghost-ship-warehouse-fire",
+   "name": "Ghost Ship warehouse fire",
+   "kind": "stop",
+   "lat": 37.7777,
+   "lng": -122.2271,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ghost_Ship_warehouse_fire"
+  },
+  {
+   "seq": 4,
+   "slug": "park-street-historic-commercial-district",
+   "name": "Park Street Historic Commercial District",
+   "kind": "stop",
+   "lat": 37.764444,
+   "lng": -122.243611,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Park_Street_Historic_Commercial_District"
+  },
+  {
+   "seq": 5,
+   "slug": "ellen-kenna-house",
+   "name": "Ellen Kenna House",
+   "kind": "stop",
+   "lat": 37.79507,
+   "lng": -122.24097,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ellen_Kenna_House"
+  },
+  {
+   "seq": 6,
+   "slug": "peralta-community-college-district",
+   "name": "Peralta Community College District",
+   "kind": "stop",
+   "lat": 37.79388888888889,
+   "lng": -122.25888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Peralta_Community_College_District"
+  },
+  {
+   "seq": 7,
+   "slug": "jack-london-square",
+   "name": "Jack London Square",
+   "kind": "stop",
+   "lat": 37.7942,
+   "lng": -122.2747,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Jack_London_Square"
+  },
+  {
+   "seq": 8,
+   "slug": "downtown-oakland",
+   "name": "Downtown Oakland",
+   "kind": "stop",
+   "lat": 37.80436,
+   "lng": -122.27114,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Downtown_Oakland"
+  },
+  {
+   "seq": 9,
+   "slug": "san-pablo-arts-district",
+   "name": "San Pablo Arts District",
+   "kind": "stop",
+   "lat": 37.83836,
+   "lng": -122.284822,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/San_Pablo_Arts_District"
+  },
+  {
+   "seq": 10,
+   "slug": "berkeley-historic-civic-center-district",
+   "name": "Berkeley Historic Civic Center District",
+   "kind": "stop",
+   "lat": 37.86944444444445,
+   "lng": -122.27027777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Historic_Civic_Center_District"
+  },
+  {
+   "seq": 11,
+   "slug": "rochdale-village-berkeley-california",
+   "name": "Rochdale Village",
+   "kind": "stop",
+   "lat": 37.865833333333335,
+   "lng": -122.25944444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Rochdale_Village_(Berkeley,_California)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

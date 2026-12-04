@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-scenic-13",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Scenic drive 13",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 106,
+ "config": {
+  "job_id": "san-francisco-oakland-scenic-13",
+  "metro_id": "san-francisco-oakland",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/19th_Street_Oakland_station",
+   "https://en.wikipedia.org/wiki/First_Unitarian_Church_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/Integrated_Support_Command_Alameda",
+   "https://en.wikipedia.org/wiki/Intertribal_Friendship_House",
+   "https://en.wikipedia.org/wiki/Jack_London_Square",
+   "https://en.wikipedia.org/wiki/Kaiser_Center_for_the_Arts",
+   "https://en.wikipedia.org/wiki/Liberty_Hall_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Lothlorien_(co-op)",
+   "https://en.wikipedia.org/wiki/Marcus_Books",
+   "https://en.wikipedia.org/wiki/Museum_of_Art_and_Digital_Entertainment"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "lothlorien-co-op",
+   "name": "Lothlorien",
+   "kind": "stop",
+   "lat": 37.867777777777775,
+   "lng": -122.24944444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lothlorien_(co-op)"
+  },
+  {
+   "seq": 3,
+   "slug": "first-unitarian-church-berkeley-california",
+   "name": "First Unitarian Church",
+   "kind": "stop",
+   "lat": 37.868611111111115,
+   "lng": -122.26,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/First_Unitarian_Church_(Berkeley,_California)"
+  },
+  {
+   "seq": 4,
+   "slug": "marcus-books",
+   "name": "Marcus Books",
+   "kind": "stop",
+   "lat": 37.829124,
+   "lng": -122.268304,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Marcus_Books"
+  },
+  {
+   "seq": 5,
+   "slug": "19th-street-oakland-station",
+   "name": "19th Street Oakland station",
+   "kind": "stop",
+   "lat": 37.8079,
+   "lng": -122.269,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/19th_Street_Oakland_station"
+  },
+  {
+   "seq": 6,
+   "slug": "museum-of-art-and-digital-entertainment",
+   "name": "Museum of Art and Digital Entertainment",
+   "kind": "stop",
+   "lat": 37.80217243187641,
+   "lng": -122.27327765569068,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_of_Art_and_Digital_Entertainment"
+  },
+  {
+   "seq": 7,
+   "slug": "liberty-hall-oakland-california",
+   "name": "Liberty Hall",
+   "kind": "stop",
+   "lat": 37.80638888888888,
+   "lng": -122.29444444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Liberty_Hall_(Oakland,_California)"
+  },
+  {
+   "seq": 8,
+   "slug": "jack-london-square",
+   "name": "Jack London Square",
+   "kind": "stop",
+   "lat": 37.7942,
+   "lng": -122.2747,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Jack_London_Square"
+  },
+  {
+   "seq": 9,
+   "slug": "kaiser-center-for-the-arts",
+   "name": "Kaiser Center for the Arts",
+   "kind": "stop",
+   "lat": 37.7975,
+   "lng": -122.26166666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kaiser_Center_for_the_Arts"
+  },
+  {
+   "seq": 10,
+   "slug": "integrated-support-command-alameda",
+   "name": "Integrated Support Command Alameda",
+   "kind": "stop",
+   "lat": 37.782553,
+   "lng": -122.249207,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Integrated_Support_Command_Alameda"
+  },
+  {
+   "seq": 11,
+   "slug": "intertribal-friendship-house",
+   "name": "Intertribal Friendship House",
+   "kind": "stop",
+   "lat": 37.795229,
+   "lng": -122.253435,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Intertribal_Friendship_House"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

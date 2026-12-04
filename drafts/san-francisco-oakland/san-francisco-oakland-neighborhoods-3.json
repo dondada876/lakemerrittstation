@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-neighborhoods-3",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Neighborhoods drive 3",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 128,
+ "config": {
+  "job_id": "san-francisco-oakland-neighborhoods-3",
+  "metro_id": "san-francisco-oakland",
+  "theme": "neighborhoods",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Downtown_Oakland_Historic_District",
+   "https://en.wikipedia.org/wiki/American_Bag_Company_and_Union_Hide_Company",
+   "https://en.wikipedia.org/wiki/Alameda_Naval_Hospital",
+   "https://en.wikipedia.org/wiki/Alameda_Veterans%27_Memorial_Building",
+   "https://en.wikipedia.org/wiki/Alfred_H._Cohen_House",
+   "https://en.wikipedia.org/wiki/Amtrak_Oakland_Maintenance_Facility",
+   "https://en.wikipedia.org/wiki/Berkeley_balcony_collapse",
+   "https://en.wikipedia.org/wiki/California_Cotton_Mills_Company_Factory",
+   "https://en.wikipedia.org/wiki/Chochenyo_Park_(Alameda,_California)",
+   "https://en.wikipedia.org/wiki/Claremont_Canyon_Regional_Preserve"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "california-cotton-mills-company-factory",
+   "name": "California Cotton Mills Company Factory",
+   "kind": "stop",
+   "lat": 37.78155,
+   "lng": -122.238056,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/California_Cotton_Mills_Company_Factory"
+  },
+  {
+   "seq": 3,
+   "slug": "alfred-h-cohen-house",
+   "name": "Alfred H. Cohen House",
+   "kind": "stop",
+   "lat": 37.77972222222222,
+   "lng": -122.22666666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alfred_H._Cohen_House"
+  },
+  {
+   "seq": 4,
+   "slug": "chochenyo-park-alameda-california",
+   "name": "Chochenyo Park",
+   "kind": "stop",
+   "lat": 37.76111111111111,
+   "lng": -122.24388888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chochenyo_Park_(Alameda,_California)"
+  },
+  {
+   "seq": 5,
+   "slug": "alameda-veterans-memorial-building",
+   "name": "Alameda Veterans' Memorial Building",
+   "kind": "stop",
+   "lat": 37.766186,
+   "lng": -122.246475,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Veterans%27_Memorial_Building"
+  },
+  {
+   "seq": 6,
+   "slug": "alameda-naval-hospital",
+   "name": "Alameda Naval Hospital",
+   "kind": "stop",
+   "lat": 37.79125,
+   "lng": -122.280856,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Naval_Hospital"
+  },
+  {
+   "seq": 7,
+   "slug": "amtrak-oakland-maintenance-facility",
+   "name": "Amtrak Oakland Maintenance Facility",
+   "kind": "stop",
+   "lat": 37.8013,
+   "lng": -122.2934,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Amtrak_Oakland_Maintenance_Facility"
+  },
+  {
+   "seq": 8,
+   "slug": "american-bag-company-and-union-hide-company",
+   "name": "American Bag Company and Union Hide Company",
+   "kind": "stop",
+   "lat": 37.795036,
+   "lng": -122.272156,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/American_Bag_Company_and_Union_Hide_Company"
+  },
+  {
+   "seq": 9,
+   "slug": "downtown-oakland-historic-district",
+   "name": "Downtown Oakland Historic District",
+   "kind": "stop",
+   "lat": 37.8044,
+   "lng": -122.2708,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Downtown_Oakland_Historic_District"
+  },
+  {
+   "seq": 10,
+   "slug": "berkeley-balcony-collapse",
+   "name": "Berkeley balcony collapse",
+   "kind": "stop",
+   "lat": 37.86819444444445,
+   "lng": -122.26958333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_balcony_collapse"
+  },
+  {
+   "seq": 11,
+   "slug": "claremont-canyon-regional-preserve",
+   "name": "Claremont Canyon Regional Preserve",
+   "kind": "stop",
+   "lat": 37.865203,
+   "lng": -122.225801,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Claremont_Canyon_Regional_Preserve"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

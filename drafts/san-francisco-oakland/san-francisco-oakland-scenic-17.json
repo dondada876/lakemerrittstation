@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-scenic-17",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Scenic drive 17",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 96,
+ "config": {
+  "job_id": "san-francisco-oakland-scenic-17",
+  "metro_id": "san-francisco-oakland",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oakland_City_Hall",
+   "https://en.wikipedia.org/wiki/South_Berkeley_Community_Church",
+   "https://en.wikipedia.org/wiki/St._Mark%27s_Episcopal_Church_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/United_States_lightship_Relief_(WLV-605)",
+   "https://en.wikipedia.org/wiki/University_of_California,_Berkeley",
+   "https://en.wikipedia.org/wiki/Wat_Mongkolratanaram",
+   "https://en.wikipedia.org/wiki/West_Oakland_station",
+   "https://en.wikipedia.org/wiki/Weston_Havens_House",
+   "https://en.wikipedia.org/wiki/White_Horse_Inn_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/A_Woman%27s_Place_(bookstore)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "oakland-city-hall",
+   "name": "Oakland City Hall",
+   "kind": "stop",
+   "lat": 37.8053,
+   "lng": -122.2725,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_City_Hall"
+  },
+  {
+   "seq": 3,
+   "slug": "united-states-lightship-relief-wlv-605",
+   "name": "United States lightship Relief",
+   "kind": "stop",
+   "lat": 37.79568888888889,
+   "lng": -122.28059166666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/United_States_lightship_Relief_(WLV-605)"
+  },
+  {
+   "seq": 4,
+   "slug": "west-oakland-station",
+   "name": "West Oakland station",
+   "kind": "stop",
+   "lat": 37.8049,
+   "lng": -122.2951,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/West_Oakland_station"
+  },
+  {
+   "seq": 5,
+   "slug": "south-berkeley-community-church",
+   "name": "South Berkeley Community Church",
+   "kind": "stop",
+   "lat": 37.85055555555556,
+   "lng": -122.2713888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/South_Berkeley_Community_Church"
+  },
+  {
+   "seq": 6,
+   "slug": "wat-mongkolratanaram",
+   "name": "Wat Mongkolratanaram",
+   "kind": "stop",
+   "lat": 37.85630277777778,
+   "lng": -122.27068333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Wat_Mongkolratanaram"
+  },
+  {
+   "seq": 7,
+   "slug": "st-mark-s-episcopal-church-berkeley-california",
+   "name": "St. Mark's Episcopal Church",
+   "kind": "stop",
+   "lat": 37.86794,
+   "lng": -122.26334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/St._Mark%27s_Episcopal_Church_(Berkeley,_California)"
+  },
+  {
+   "seq": 8,
+   "slug": "university-of-california-berkeley",
+   "name": "University of California, Berkeley",
+   "kind": "stop",
+   "lat": 37.8719,
+   "lng": -122.2583,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/University_of_California,_Berkeley"
+  },
+  {
+   "seq": 9,
+   "slug": "weston-havens-house",
+   "name": "Weston Havens House",
+   "kind": "stop",
+   "lat": 37.87083333333334,
+   "lng": -122.24722222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Weston_Havens_House"
+  },
+  {
+   "seq": 10,
+   "slug": "white-horse-inn-oakland-california",
+   "name": "White Horse Inn",
+   "kind": "stop",
+   "lat": 37.85184070723647,
+   "lng": -122.26046669814927,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/White_Horse_Inn_(Oakland,_California)"
+  },
+  {
+   "seq": 11,
+   "slug": "a-woman-s-place-bookstore",
+   "name": "A Woman's Place",
+   "kind": "stop",
+   "lat": 37.83688888888889,
+   "lng": -122.25108333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/A_Woman%27s_Place_(bookstore)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-nature-parks-8",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Nature Parks drive 8",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 140,
+ "config": {
+  "job_id": "san-francisco-oakland-nature-parks-8",
+  "metro_id": "san-francisco-oakland",
+  "theme": "nature-parks",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oakland_Estuary",
+   "https://en.wikipedia.org/wiki/Oakland_Wye",
+   "https://en.wikipedia.org/wiki/Oaksterdam,_Oakland",
+   "https://en.wikipedia.org/wiki/Ordinaire_(wine_bar)",
+   "https://en.wikipedia.org/wiki/Pardee_Home",
+   "https://en.wikipedia.org/wiki/Qilombo",
+   "https://en.wikipedia.org/wiki/Ren%C3%A9_C._Davidson_Courthouse",
+   "https://en.wikipedia.org/wiki/San_Leandro_Bay",
+   "https://en.wikipedia.org/wiki/Sather_Gate",
+   "https://en.wikipedia.org/wiki/Sawtooth_Building"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "san-leandro-bay",
+   "name": "San Leandro Bay",
+   "kind": "stop",
+   "lat": 37.752,
+   "lng": -122.221,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/San_Leandro_Bay"
+  },
+  {
+   "seq": 3,
+   "slug": "rene-c-davidson-courthouse",
+   "name": "René C. Davidson Courthouse",
+   "kind": "stop",
+   "lat": 37.79991666666667,
+   "lng": -122.26298888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ren%C3%A9_C._Davidson_Courthouse"
+  },
+  {
+   "seq": 4,
+   "slug": "oakland-wye",
+   "name": "Oakland Wye",
+   "kind": "stop",
+   "lat": 37.8008,
+   "lng": -122.2729,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_Wye"
+  },
+  {
+   "seq": 5,
+   "slug": "pardee-home",
+   "name": "Pardee Home",
+   "kind": "stop",
+   "lat": 37.80475,
+   "lng": -122.27788888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pardee_Home"
+  },
+  {
+   "seq": 6,
+   "slug": "oaksterdam-oakland",
+   "name": "Oaksterdam, Oakland",
+   "kind": "stop",
+   "lat": 37.80721,
+   "lng": -122.26917,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oaksterdam,_Oakland"
+  },
+  {
+   "seq": 7,
+   "slug": "qilombo",
+   "name": "Qilombo",
+   "kind": "stop",
+   "lat": 37.8138,
+   "lng": -122.2747,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Qilombo"
+  },
+  {
+   "seq": 8,
+   "slug": "oakland-estuary",
+   "name": "Oakland Estuary",
+   "kind": "stop",
+   "lat": 37.79472777777777,
+   "lng": -122.31525555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_Estuary"
+  },
+  {
+   "seq": 9,
+   "slug": "sawtooth-building",
+   "name": "Sawtooth Building",
+   "kind": "stop",
+   "lat": 37.859346,
+   "lng": -122.292411,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Sawtooth_Building"
+  },
+  {
+   "seq": 10,
+   "slug": "sather-gate",
+   "name": "Sather Gate",
+   "kind": "stop",
+   "lat": 37.870218,
+   "lng": -122.25948083333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Sather_Gate"
+  },
+  {
+   "seq": 11,
+   "slug": "ordinaire-wine-bar",
+   "name": "Ordinaire",
+   "kind": "stop",
+   "lat": 37.81355555555555,
+   "lng": -122.24641666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ordinaire_(wine_bar)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-scenic-8",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Scenic drive 8",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 118,
+ "config": {
+  "job_id": "san-francisco-oakland-scenic-8",
+  "metro_id": "san-francisco-oakland",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Glen_Echo_Creek",
+   "https://en.wikipedia.org/wiki/KIQI",
+   "https://en.wikipedia.org/wiki/KMKY_(AM)",
+   "https://en.wikipedia.org/wiki/MacArthur_Maze",
+   "https://en.wikipedia.org/wiki/Moore_Dry_Dock_Company",
+   "https://en.wikipedia.org/wiki/Oakland_Army_Base",
+   "https://en.wikipedia.org/wiki/Oakland_California_Temple",
+   "https://en.wikipedia.org/wiki/Oakland_Long_Wharf",
+   "https://en.wikipedia.org/wiki/Oakland_Wye",
+   "https://en.wikipedia.org/wiki/Roberts_Regional_Recreation_Area"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "glen-echo-creek",
+   "name": "Glen Echo Creek",
+   "kind": "stop",
+   "lat": 37.81062,
+   "lng": -122.26169,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Glen_Echo_Creek"
+  },
+  {
+   "seq": 3,
+   "slug": "macarthur-maze",
+   "name": "MacArthur Maze",
+   "kind": "stop",
+   "lat": 37.8271,
+   "lng": -122.2911,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/MacArthur_Maze"
+  },
+  {
+   "seq": 4,
+   "slug": "kiqi",
+   "name": "KIQI",
+   "kind": "stop",
+   "lat": 37.82602777777778,
+   "lng": -122.31136111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/KIQI"
+  },
+  {
+   "seq": 5,
+   "slug": "kmky-am",
+   "name": "KMKY",
+   "kind": "stop",
+   "lat": 37.824083333333334,
+   "lng": -122.32052777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/KMKY_(AM)"
+  },
+  {
+   "seq": 6,
+   "slug": "oakland-long-wharf",
+   "name": "Oakland Long Wharf",
+   "kind": "stop",
+   "lat": 37.81,
+   "lng": -122.326,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_Long_Wharf"
+  },
+  {
+   "seq": 7,
+   "slug": "oakland-army-base",
+   "name": "Oakland Army Base",
+   "kind": "stop",
+   "lat": 37.81666666666667,
+   "lng": -122.30055555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_Army_Base"
+  },
+  {
+   "seq": 8,
+   "slug": "moore-dry-dock-company",
+   "name": "Moore Dry Dock Company",
+   "kind": "stop",
+   "lat": 37.79697222222222,
+   "lng": -122.29013888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Moore_Dry_Dock_Company"
+  },
+  {
+   "seq": 9,
+   "slug": "oakland-wye",
+   "name": "Oakland Wye",
+   "kind": "stop",
+   "lat": 37.8008,
+   "lng": -122.2729,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_Wye"
+  },
+  {
+   "seq": 10,
+   "slug": "oakland-california-temple",
+   "name": "Oakland California Temple",
+   "kind": "stop",
+   "lat": 37.8078,
+   "lng": -122.1991,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_California_Temple"
+  },
+  {
+   "seq": 11,
+   "slug": "roberts-regional-recreation-area",
+   "name": "Roberts Regional Recreation Area",
+   "kind": "stop",
+   "lat": 37.81279166666666,
+   "lng": -122.17465277777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Roberts_Regional_Recreation_Area"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

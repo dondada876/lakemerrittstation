@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-holiday-6",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Holiday drive 6",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 109,
+ "config": {
+  "job_id": "san-francisco-oakland-holiday-6",
+  "metro_id": "san-francisco-oakland",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cathedral_Building",
+   "https://en.wikipedia.org/wiki/St._Mark%27s_Episcopal_Church_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/Coast_Guard_Island",
+   "https://en.wikipedia.org/wiki/Ellen_Kenna_House",
+   "https://en.wikipedia.org/wiki/Emeryville_station",
+   "https://en.wikipedia.org/wiki/Freeman%27s_Park",
+   "https://en.wikipedia.org/wiki/Kaiser_Center_for_the_Arts",
+   "https://en.wikipedia.org/wiki/Leimert_Bridge",
+   "https://en.wikipedia.org/wiki/Morcom_Rose_Garden",
+   "https://en.wikipedia.org/wiki/Mr._Floppy%27s_Flophouse"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "leimert-bridge",
+   "name": "Leimert Bridge",
+   "kind": "stop",
+   "lat": 37.81228333333333,
+   "lng": -122.213325,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Leimert_Bridge"
+  },
+  {
+   "seq": 3,
+   "slug": "ellen-kenna-house",
+   "name": "Ellen Kenna House",
+   "kind": "stop",
+   "lat": 37.79507,
+   "lng": -122.24097,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ellen_Kenna_House"
+  },
+  {
+   "seq": 4,
+   "slug": "mr-floppy-s-flophouse",
+   "name": "Mr. Floppy's Flophouse",
+   "kind": "stop",
+   "lat": 37.7893,
+   "lng": -122.2485,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mr._Floppy%27s_Flophouse"
+  },
+  {
+   "seq": 5,
+   "slug": "coast-guard-island",
+   "name": "Coast Guard Island",
+   "kind": "stop",
+   "lat": 37.782553,
+   "lng": -122.249207,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coast_Guard_Island"
+  },
+  {
+   "seq": 6,
+   "slug": "kaiser-center-for-the-arts",
+   "name": "Kaiser Center for the Arts",
+   "kind": "stop",
+   "lat": 37.7975,
+   "lng": -122.26166666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kaiser_Center_for_the_Arts"
+  },
+  {
+   "seq": 7,
+   "slug": "cathedral-building",
+   "name": "Cathedral Building",
+   "kind": "stop",
+   "lat": 37.80618055555555,
+   "lng": -122.27025833333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cathedral_Building"
+  },
+  {
+   "seq": 8,
+   "slug": "emeryville-station",
+   "name": "Emeryville station",
+   "kind": "stop",
+   "lat": 37.840682,
+   "lng": -122.292477,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Emeryville_station"
+  },
+  {
+   "seq": 9,
+   "slug": "freeman-s-park",
+   "name": "Freeman's Park",
+   "kind": "stop",
+   "lat": 37.843,
+   "lng": -122.284,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Freeman%27s_Park"
+  },
+  {
+   "seq": 10,
+   "slug": "st-mark-s-episcopal-church-berkeley-california",
+   "name": "St. Mark's Episcopal Church",
+   "kind": "stop",
+   "lat": 37.86794,
+   "lng": -122.26334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/St._Mark%27s_Episcopal_Church_(Berkeley,_California)"
+  },
+  {
+   "seq": 11,
+   "slug": "morcom-rose-garden",
+   "name": "Morcom Rose Garden",
+   "kind": "stop",
+   "lat": 37.819734000000004,
+   "lng": -122.24699722222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Morcom_Rose_Garden"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

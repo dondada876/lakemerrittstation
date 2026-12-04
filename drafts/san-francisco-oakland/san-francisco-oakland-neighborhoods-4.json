@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-neighborhoods-4",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Neighborhoods drive 4",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 110,
+ "config": {
+  "job_id": "san-francisco-oakland-neighborhoods-4",
+  "metro_id": "san-francisco-oakland",
+  "theme": "neighborhoods",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oakland_Asian_Cultural_Center",
+   "https://en.wikipedia.org/wiki/Oaksterdam,_Oakland",
+   "https://en.wikipedia.org/wiki/Berkeley_City_College",
+   "https://en.wikipedia.org/wiki/Claremont_Resort_%26_Club",
+   "https://en.wikipedia.org/wiki/College_of_Alameda",
+   "https://en.wikipedia.org/wiki/Cypress_Street_Viaduct",
+   "https://en.wikipedia.org/wiki/Edward_F._Niehaus_House",
+   "https://en.wikipedia.org/wiki/Emeryville_Crescent_State_Marine_Reserve",
+   "https://en.wikipedia.org/wiki/Frank_Youell_Field",
+   "https://en.wikipedia.org/wiki/Freeman%27s_Park"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "oaksterdam-oakland",
+   "name": "Oaksterdam, Oakland",
+   "kind": "stop",
+   "lat": 37.80721,
+   "lng": -122.26917,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oaksterdam,_Oakland"
+  },
+  {
+   "seq": 3,
+   "slug": "oakland-asian-cultural-center",
+   "name": "Oakland Asian Cultural Center",
+   "kind": "stop",
+   "lat": 37.80045472222222,
+   "lng": -122.2717025,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_Asian_Cultural_Center"
+  },
+  {
+   "seq": 4,
+   "slug": "frank-youell-field",
+   "name": "Frank Youell Field",
+   "kind": "stop",
+   "lat": 37.794,
+   "lng": -122.263,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Frank_Youell_Field"
+  },
+  {
+   "seq": 5,
+   "slug": "college-of-alameda",
+   "name": "College of Alameda",
+   "kind": "stop",
+   "lat": 37.7822,
+   "lng": -122.2793,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/College_of_Alameda"
+  },
+  {
+   "seq": 6,
+   "slug": "cypress-street-viaduct",
+   "name": "Cypress Street Viaduct",
+   "kind": "stop",
+   "lat": 37.8168,
+   "lng": -122.2895,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cypress_Street_Viaduct"
+  },
+  {
+   "seq": 7,
+   "slug": "emeryville-crescent-state-marine-reserve",
+   "name": "Emeryville Crescent State Marine Reserve",
+   "kind": "stop",
+   "lat": 37.831944444444446,
+   "lng": -122.30666666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Emeryville_Crescent_State_Marine_Reserve"
+  },
+  {
+   "seq": 8,
+   "slug": "freeman-s-park",
+   "name": "Freeman's Park",
+   "kind": "stop",
+   "lat": 37.843,
+   "lng": -122.284,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Freeman%27s_Park"
+  },
+  {
+   "seq": 9,
+   "slug": "edward-f-niehaus-house",
+   "name": "Edward F. Niehaus House",
+   "kind": "stop",
+   "lat": 37.862094,
+   "lng": -122.295211,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Edward_F._Niehaus_House"
+  },
+  {
+   "seq": 10,
+   "slug": "berkeley-city-college",
+   "name": "Berkeley City College",
+   "kind": "stop",
+   "lat": 37.869826,
+   "lng": -122.269698,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_City_College"
+  },
+  {
+   "seq": 11,
+   "slug": "claremont-resort-club",
+   "name": "Claremont Resort & Club",
+   "kind": "stop",
+   "lat": 37.8588,
+   "lng": -122.2418,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Claremont_Resort_%26_Club"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

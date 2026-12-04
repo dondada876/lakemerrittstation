@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-food-local-6",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Food Local drive 6",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 108,
+ "config": {
+  "job_id": "san-francisco-oakland-food-local-6",
+  "metro_id": "san-francisco-oakland",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Clay_Building",
+   "https://en.wikipedia.org/wiki/Oaksterdam,_Oakland",
+   "https://en.wikipedia.org/wiki/Western_Pacific_Depot",
+   "https://en.wikipedia.org/wiki/Alameda_Naval_Hospital",
+   "https://en.wikipedia.org/wiki/Berkeley_City_Club",
+   "https://en.wikipedia.org/wiki/Berkeley_City_College",
+   "https://en.wikipedia.org/wiki/Claremont_Canyon_Regional_Preserve",
+   "https://en.wikipedia.org/wiki/Claremont_Resort_%26_Club",
+   "https://en.wikipedia.org/wiki/Coast_Guard_Island",
+   "https://en.wikipedia.org/wiki/Creative_Growth_Art_Center"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "coast-guard-island",
+   "name": "Coast Guard Island",
+   "kind": "stop",
+   "lat": 37.782553,
+   "lng": -122.249207,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coast_Guard_Island"
+  },
+  {
+   "seq": 3,
+   "slug": "alameda-naval-hospital",
+   "name": "Alameda Naval Hospital",
+   "kind": "stop",
+   "lat": 37.79125,
+   "lng": -122.280856,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Naval_Hospital"
+  },
+  {
+   "seq": 4,
+   "slug": "western-pacific-depot",
+   "name": "Western Pacific Depot",
+   "kind": "stop",
+   "lat": 37.7972,
+   "lng": -122.27666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Western_Pacific_Depot"
+  },
+  {
+   "seq": 5,
+   "slug": "clay-building",
+   "name": "Clay Building",
+   "kind": "stop",
+   "lat": 37.802778,
+   "lng": -122.275278,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Clay_Building"
+  },
+  {
+   "seq": 6,
+   "slug": "oaksterdam-oakland",
+   "name": "Oaksterdam, Oakland",
+   "kind": "stop",
+   "lat": 37.80721,
+   "lng": -122.26917,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oaksterdam,_Oakland"
+  },
+  {
+   "seq": 7,
+   "slug": "creative-growth-art-center",
+   "name": "Creative Growth Art Center",
+   "kind": "stop",
+   "lat": 37.813078,
+   "lng": -122.264202,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Creative_Growth_Art_Center"
+  },
+  {
+   "seq": 8,
+   "slug": "berkeley-city-college",
+   "name": "Berkeley City College",
+   "kind": "stop",
+   "lat": 37.869826,
+   "lng": -122.269698,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_City_College"
+  },
+  {
+   "seq": 9,
+   "slug": "berkeley-city-club",
+   "name": "Berkeley City Club",
+   "kind": "stop",
+   "lat": 37.8676,
+   "lng": -122.2628,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_City_Club"
+  },
+  {
+   "seq": 10,
+   "slug": "claremont-resort-club",
+   "name": "Claremont Resort & Club",
+   "kind": "stop",
+   "lat": 37.8588,
+   "lng": -122.2418,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Claremont_Resort_%26_Club"
+  },
+  {
+   "seq": 11,
+   "slug": "claremont-canyon-regional-preserve",
+   "name": "Claremont Canyon Regional Preserve",
+   "kind": "stop",
+   "lat": 37.865203,
+   "lng": -122.225801,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Claremont_Canyon_Regional_Preserve"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

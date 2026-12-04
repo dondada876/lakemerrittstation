@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-scenic-19",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Scenic drive 19",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 130,
+ "config": {
+  "job_id": "san-francisco-oakland-scenic-19",
+  "metro_id": "san-francisco-oakland",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Samuel_Merritt_University",
+   "https://en.wikipedia.org/wiki/Alameda_Free_Library",
+   "https://en.wikipedia.org/wiki/Alfred_H._Cohen_House",
+   "https://en.wikipedia.org/wiki/Alibris",
+   "https://en.wikipedia.org/wiki/Almanac_Beer_Company",
+   "https://en.wikipedia.org/wiki/Altenheim_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/American_Bag_Company_and_Union_Hide_Company",
+   "https://en.wikipedia.org/wiki/Amtrak_Oakland_Maintenance_Facility",
+   "https://en.wikipedia.org/wiki/Ascension_Greek_Orthodox_Cathedral_of_Oakland",
+   "https://en.wikipedia.org/wiki/Aurelia_Reinhardt_Alumnae_Memorial_House"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "ascension-greek-orthodox-cathedral-of-oakland",
+   "name": "Ascension Greek Orthodox Cathedral of Oakland",
+   "kind": "stop",
+   "lat": 37.809578,
+   "lng": -122.20115,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ascension_Greek_Orthodox_Cathedral_of_Oakland"
+  },
+  {
+   "seq": 3,
+   "slug": "aurelia-reinhardt-alumnae-memorial-house",
+   "name": "Aurelia Reinhardt Alumnae Memorial House",
+   "kind": "stop",
+   "lat": 37.7826,
+   "lng": -122.1802,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Aurelia_Reinhardt_Alumnae_Memorial_House"
+  },
+  {
+   "seq": 4,
+   "slug": "altenheim-oakland-california",
+   "name": "Altenheim",
+   "kind": "stop",
+   "lat": 37.800786,
+   "lng": -122.2208,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Altenheim_(Oakland,_California)"
+  },
+  {
+   "seq": 5,
+   "slug": "alfred-h-cohen-house",
+   "name": "Alfred H. Cohen House",
+   "kind": "stop",
+   "lat": 37.77972222222222,
+   "lng": -122.22666666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alfred_H._Cohen_House"
+  },
+  {
+   "seq": 6,
+   "slug": "alameda-free-library",
+   "name": "Alameda Free Library",
+   "kind": "stop",
+   "lat": 37.76583333333333,
+   "lng": -122.2425,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Free_Library"
+  },
+  {
+   "seq": 7,
+   "slug": "almanac-beer-company",
+   "name": "Almanac Beer Company",
+   "kind": "stop",
+   "lat": 37.7834,
+   "lng": -122.2991,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Almanac_Beer_Company"
+  },
+  {
+   "seq": 8,
+   "slug": "amtrak-oakland-maintenance-facility",
+   "name": "Amtrak Oakland Maintenance Facility",
+   "kind": "stop",
+   "lat": 37.8013,
+   "lng": -122.2934,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Amtrak_Oakland_Maintenance_Facility"
+  },
+  {
+   "seq": 9,
+   "slug": "american-bag-company-and-union-hide-company",
+   "name": "American Bag Company and Union Hide Company",
+   "kind": "stop",
+   "lat": 37.795036,
+   "lng": -122.272156,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/American_Bag_Company_and_Union_Hide_Company"
+  },
+  {
+   "seq": 10,
+   "slug": "samuel-merritt-university",
+   "name": "Samuel Merritt University",
+   "kind": "stop",
+   "lat": 37.80333333333333,
+   "lng": -122.27361111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Samuel_Merritt_University"
+  },
+  {
+   "seq": 11,
+   "slug": "alibris",
+   "name": "Alibris",
+   "kind": "stop",
+   "lat": 37.83416666666667,
+   "lng": -122.28509166666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alibris"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

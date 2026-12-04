@@ -1,0 +1,125 @@
+{
+ "id": "san-francisco-oakland-walk-neighborhoods-1",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Neighborhoods walk 1",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 120,
+ "config": {
+  "job_id": "san-francisco-oakland-walk-neighborhoods-1",
+  "metro_id": "san-francisco-oakland",
+  "theme": "neighborhoods",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Bellevue-Staten",
+   "https://en.wikipedia.org/wiki/Grand_Lake_Theatre",
+   "https://en.wikipedia.org/wiki/Lake_Merritt",
+   "https://en.wikipedia.org/wiki/Morcom_Rose_Garden",
+   "https://en.wikipedia.org/wiki/Ordinaire_(wine_bar)",
+   "https://en.wikipedia.org/wiki/Camron-Stanford_House",
+   "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Children%27s_Fairyland"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "the-bellevue-staten",
+   "name": "The Bellevue-Staten",
+   "kind": "stop",
+   "lat": 37.807933,
+   "lng": -122.2538,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/The_Bellevue-Staten"
+  },
+  {
+   "seq": 3,
+   "slug": "lake-merritt",
+   "name": "Lake Merritt",
+   "kind": "stop",
+   "lat": 37.8039,
+   "lng": -122.2591,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Merritt"
+  },
+  {
+   "seq": 4,
+   "slug": "camron-stanford-house",
+   "name": "Camron-Stanford House",
+   "kind": "stop",
+   "lat": 37.80138888888889,
+   "lng": -122.2611111111111,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Camron-Stanford_House"
+  },
+  {
+   "seq": 5,
+   "slug": "children-s-fairyland",
+   "name": "Children's Fairyland",
+   "kind": "stop",
+   "lat": 37.809,
+   "lng": -122.2599,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Children%27s_Fairyland"
+  },
+  {
+   "seq": 6,
+   "slug": "cathedral-of-christ-the-light-oakland-california",
+   "name": "Cathedral of Christ the Light",
+   "kind": "stop",
+   "lat": 37.8105,
+   "lng": -122.2631,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light_(Oakland,_California)"
+  },
+  {
+   "seq": 7,
+   "slug": "morcom-rose-garden",
+   "name": "Morcom Rose Garden",
+   "kind": "stop",
+   "lat": 37.819734000000004,
+   "lng": -122.24699722222222,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Morcom_Rose_Garden"
+  },
+  {
+   "seq": 8,
+   "slug": "ordinaire-wine-bar",
+   "name": "Ordinaire",
+   "kind": "stop",
+   "lat": 37.81355555555555,
+   "lng": -122.24641666666666,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Ordinaire_(wine_bar)"
+  },
+  {
+   "seq": 9,
+   "slug": "grand-lake-theatre",
+   "name": "Grand Lake Theatre",
+   "kind": "stop",
+   "lat": 37.81145,
+   "lng": -122.24747,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Grand_Lake_Theatre"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 50
+  }
+ ]
+}

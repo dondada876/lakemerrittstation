@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-history-10",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: History drive 10",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 113,
+ "config": {
+  "job_id": "san-francisco-oakland-history-10",
+  "metro_id": "san-francisco-oakland",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Moses_Hall",
+   "https://en.wikipedia.org/wiki/Preservation_Park",
+   "https://en.wikipedia.org/wiki/Triple_Rock_Brewery_and_Alehouse",
+   "https://en.wikipedia.org/wiki/California_Hotel",
+   "https://en.wikipedia.org/wiki/California_Memorial_Stadium",
+   "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Central_Pacific_Railroad_Depot_(Oakland)",
+   "https://en.wikipedia.org/wiki/Chapel_of_the_Chimes_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/China_Clipper_flight_departure_site",
+   "https://en.wikipedia.org/wiki/Church_of_St._James_the_Apostle"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "church-of-st-james-the-apostle",
+   "name": "Church of St. James the Apostle",
+   "kind": "stop",
+   "lat": 37.791693,
+   "lng": -122.246069,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Church_of_St._James_the_Apostle"
+  },
+  {
+   "seq": 3,
+   "slug": "china-clipper-flight-departure-site",
+   "name": "China Clipper flight departure site",
+   "kind": "stop",
+   "lat": 37.786772,
+   "lng": -122.302745,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/China_Clipper_flight_departure_site"
+  },
+  {
+   "seq": 4,
+   "slug": "central-pacific-railroad-depot-oakland",
+   "name": "Central Pacific Railroad Depot",
+   "kind": "stop",
+   "lat": 37.799863,
+   "lng": -122.274693,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Central_Pacific_Railroad_Depot_(Oakland)"
+  },
+  {
+   "seq": 5,
+   "slug": "preservation-park",
+   "name": "Preservation Park",
+   "kind": "stop",
+   "lat": 37.805567,
+   "lng": -122.276975,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Preservation_Park"
+  },
+  {
+   "seq": 6,
+   "slug": "cathedral-of-christ-the-light-oakland-california",
+   "name": "Cathedral of Christ the Light",
+   "kind": "stop",
+   "lat": 37.8105,
+   "lng": -122.2631,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light_(Oakland,_California)"
+  },
+  {
+   "seq": 7,
+   "slug": "california-hotel",
+   "name": "California Hotel",
+   "kind": "stop",
+   "lat": 37.8261,
+   "lng": -122.2785,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/California_Hotel"
+  },
+  {
+   "seq": 8,
+   "slug": "triple-rock-brewery-and-alehouse",
+   "name": "Triple Rock Brewery and Alehouse",
+   "kind": "stop",
+   "lat": 37.873422,
+   "lng": -122.268702,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Triple_Rock_Brewery_and_Alehouse"
+  },
+  {
+   "seq": 9,
+   "slug": "moses-hall",
+   "name": "Moses Hall",
+   "kind": "stop",
+   "lat": 37.871,
+   "lng": -122.25809,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Moses_Hall"
+  },
+  {
+   "seq": 10,
+   "slug": "california-memorial-stadium",
+   "name": "California Memorial Stadium",
+   "kind": "stop",
+   "lat": 37.87111111111111,
+   "lng": -122.25083333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/California_Memorial_Stadium"
+  },
+  {
+   "seq": 11,
+   "slug": "chapel-of-the-chimes-oakland-california",
+   "name": "Chapel of the Chimes",
+   "kind": "stop",
+   "lat": 37.83189,
+   "lng": -122.24569,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chapel_of_the_Chimes_(Oakland,_California)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

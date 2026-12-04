@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-holiday-9",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Holiday drive 9",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 137,
+ "config": {
+  "job_id": "san-francisco-oakland-holiday-9",
+  "metro_id": "san-francisco-oakland",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oakland_City_Center",
+   "https://en.wikipedia.org/wiki/Caffe_Mediterraneum",
+   "https://en.wikipedia.org/wiki/California_Concordia_College",
+   "https://en.wikipedia.org/wiki/Chabot_Space_and_Science_Center",
+   "https://en.wikipedia.org/wiki/Children%27s_Fairyland",
+   "https://en.wikipedia.org/wiki/Chochenyo_Park_(Alameda,_California)",
+   "https://en.wikipedia.org/wiki/College_of_Alameda",
+   "https://en.wikipedia.org/wiki/Corder_Building",
+   "https://en.wikipedia.org/wiki/Croll_Building",
+   "https://en.wikipedia.org/wiki/Cryer_%26_Sons"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "children-s-fairyland",
+   "name": "Children's Fairyland",
+   "kind": "stop",
+   "lat": 37.809,
+   "lng": -122.2599,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Children%27s_Fairyland"
+  },
+  {
+   "seq": 3,
+   "slug": "oakland-city-center",
+   "name": "Oakland City Center",
+   "kind": "stop",
+   "lat": 37.8041,
+   "lng": -122.2726,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_City_Center"
+  },
+  {
+   "seq": 4,
+   "slug": "college-of-alameda",
+   "name": "College of Alameda",
+   "kind": "stop",
+   "lat": 37.7822,
+   "lng": -122.2793,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/College_of_Alameda"
+  },
+  {
+   "seq": 5,
+   "slug": "croll-building",
+   "name": "Croll Building",
+   "kind": "stop",
+   "lat": 37.77162777777777,
+   "lng": -122.27658611111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Croll_Building"
+  },
+  {
+   "seq": 6,
+   "slug": "chochenyo-park-alameda-california",
+   "name": "Chochenyo Park",
+   "kind": "stop",
+   "lat": 37.76111111111111,
+   "lng": -122.24388888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chochenyo_Park_(Alameda,_California)"
+  },
+  {
+   "seq": 7,
+   "slug": "cryer-sons",
+   "name": "Cryer & Sons",
+   "kind": "stop",
+   "lat": 37.778897,
+   "lng": -122.2431,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cryer_%26_Sons"
+  },
+  {
+   "seq": 8,
+   "slug": "california-concordia-college",
+   "name": "California Concordia College",
+   "kind": "stop",
+   "lat": 37.7725,
+   "lng": -122.1825,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/California_Concordia_College"
+  },
+  {
+   "seq": 9,
+   "slug": "chabot-space-and-science-center",
+   "name": "Chabot Space and Science Center",
+   "kind": "stop",
+   "lat": 37.81861111111112,
+   "lng": -122.18055555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chabot_Space_and_Science_Center"
+  },
+  {
+   "seq": 10,
+   "slug": "caffe-mediterraneum",
+   "name": "Caffe Mediterraneum",
+   "kind": "stop",
+   "lat": 37.8656,
+   "lng": -122.25841666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Caffe_Mediterraneum"
+  },
+  {
+   "seq": 11,
+   "slug": "corder-building",
+   "name": "Corder Building",
+   "kind": "stop",
+   "lat": 37.867092,
+   "lng": -122.268047,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Corder_Building"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

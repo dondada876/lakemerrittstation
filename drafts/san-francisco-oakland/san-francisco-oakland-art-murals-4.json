@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-art-murals-4",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Art Murals drive 4",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 135,
+ "config": {
+  "job_id": "san-francisco-oakland-art-murals-4",
+  "metro_id": "san-francisco-oakland",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/19th_Street_Oakland_station",
+   "https://en.wikipedia.org/wiki/David_Brower_Center",
+   "https://en.wikipedia.org/wiki/Pacific_Reserve_Fleet,_Alameda",
+   "https://en.wikipedia.org/wiki/Preservation_Park",
+   "https://en.wikipedia.org/wiki/South_Hall_(UC_Berkeley)",
+   "https://en.wikipedia.org/wiki/Alameda_Community_Learning_Center",
+   "https://en.wikipedia.org/wiki/Alameda_Hospital",
+   "https://en.wikipedia.org/wiki/Alameda_Mole",
+   "https://en.wikipedia.org/wiki/Alameda_Naval_Hospital",
+   "https://en.wikipedia.org/wiki/Alameda_Theatre_(Alameda)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "alameda-theatre-alameda",
+   "name": "Alameda Theatre",
+   "kind": "stop",
+   "lat": 37.76453,
+   "lng": -122.243348,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Theatre_(Alameda)"
+  },
+  {
+   "seq": 3,
+   "slug": "alameda-hospital",
+   "name": "Alameda Hospital",
+   "kind": "stop",
+   "lat": 37.76277777777778,
+   "lng": -122.2538888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Hospital"
+  },
+  {
+   "seq": 4,
+   "slug": "pacific-reserve-fleet-alameda",
+   "name": "Pacific Reserve Fleet, Alameda",
+   "kind": "stop",
+   "lat": 37.77254166666667,
+   "lng": -122.30284166666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pacific_Reserve_Fleet,_Alameda"
+  },
+  {
+   "seq": 5,
+   "slug": "alameda-mole",
+   "name": "Alameda Mole",
+   "kind": "stop",
+   "lat": 37.796,
+   "lng": -122.329,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Mole"
+  },
+  {
+   "seq": 6,
+   "slug": "alameda-community-learning-center",
+   "name": "Alameda Community Learning Center",
+   "kind": "stop",
+   "lat": 37.779,
+   "lng": -122.2875,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Community_Learning_Center"
+  },
+  {
+   "seq": 7,
+   "slug": "alameda-naval-hospital",
+   "name": "Alameda Naval Hospital",
+   "kind": "stop",
+   "lat": 37.79125,
+   "lng": -122.280856,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Naval_Hospital"
+  },
+  {
+   "seq": 8,
+   "slug": "preservation-park",
+   "name": "Preservation Park",
+   "kind": "stop",
+   "lat": 37.805567,
+   "lng": -122.276975,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Preservation_Park"
+  },
+  {
+   "seq": 9,
+   "slug": "19th-street-oakland-station",
+   "name": "19th Street Oakland station",
+   "kind": "stop",
+   "lat": 37.8079,
+   "lng": -122.269,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/19th_Street_Oakland_station"
+  },
+  {
+   "seq": 10,
+   "slug": "david-brower-center",
+   "name": "David Brower Center",
+   "kind": "stop",
+   "lat": 37.86948,
+   "lng": -122.26635,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/David_Brower_Center"
+  },
+  {
+   "seq": 11,
+   "slug": "south-hall-uc-berkeley",
+   "name": "South Hall",
+   "kind": "stop",
+   "lat": 37.87132777777778,
+   "lng": -122.25849722222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/South_Hall_(UC_Berkeley)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

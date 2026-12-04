@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-history-2",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: History drive 2",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 124,
+ "config": {
+  "job_id": "san-francisco-oakland-history-2",
+  "metro_id": "san-francisco-oakland",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Berkeley_City_Club",
+   "https://en.wikipedia.org/wiki/Berkeley_Historic_Civic_Center_District",
+   "https://en.wikipedia.org/wiki/Berkeley_Piano_Club",
+   "https://en.wikipedia.org/wiki/Dunns_Block",
+   "https://en.wikipedia.org/wiki/Ellen_Kenna_House",
+   "https://en.wikipedia.org/wiki/Hotel_Menlo",
+   "https://en.wikipedia.org/wiki/Joaquin_Miller_House",
+   "https://en.wikipedia.org/wiki/African_American_Museum_and_Library_at_Oakland",
+   "https://en.wikipedia.org/wiki/Alameda_Naval_Air_Museum",
+   "https://en.wikipedia.org/wiki/American_Bag_Company_and_Union_Hide_Company"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "ellen-kenna-house",
+   "name": "Ellen Kenna House",
+   "kind": "stop",
+   "lat": 37.79507,
+   "lng": -122.24097,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ellen_Kenna_House"
+  },
+  {
+   "seq": 3,
+   "slug": "joaquin-miller-house",
+   "name": "Joaquin Miller House",
+   "kind": "stop",
+   "lat": 37.81067,
+   "lng": -122.19303,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Joaquin_Miller_House"
+  },
+  {
+   "seq": 4,
+   "slug": "berkeley-piano-club",
+   "name": "Berkeley Piano Club",
+   "kind": "stop",
+   "lat": 37.866537,
+   "lng": -122.252778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Piano_Club"
+  },
+  {
+   "seq": 5,
+   "slug": "berkeley-city-club",
+   "name": "Berkeley City Club",
+   "kind": "stop",
+   "lat": 37.8676,
+   "lng": -122.2628,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_City_Club"
+  },
+  {
+   "seq": 6,
+   "slug": "berkeley-historic-civic-center-district",
+   "name": "Berkeley Historic Civic Center District",
+   "kind": "stop",
+   "lat": 37.86944444444445,
+   "lng": -122.27027777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Historic_Civic_Center_District"
+  },
+  {
+   "seq": 7,
+   "slug": "african-american-museum-and-library-at-oakland",
+   "name": "African American Museum and Library at Oakland",
+   "kind": "stop",
+   "lat": 37.80611111111111,
+   "lng": -122.27638888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/African_American_Museum_and_Library_at_Oakland"
+  },
+  {
+   "seq": 8,
+   "slug": "alameda-naval-air-museum",
+   "name": "Alameda Naval Air Museum",
+   "kind": "stop",
+   "lat": 37.7814,
+   "lng": -122.2992,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Naval_Air_Museum"
+  },
+  {
+   "seq": 9,
+   "slug": "american-bag-company-and-union-hide-company",
+   "name": "American Bag Company and Union Hide Company",
+   "kind": "stop",
+   "lat": 37.795036,
+   "lng": -122.272156,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/American_Bag_Company_and_Union_Hide_Company"
+  },
+  {
+   "seq": 10,
+   "slug": "dunns-block",
+   "name": "Dunns Block",
+   "kind": "stop",
+   "lat": 37.800556,
+   "lng": -122.275556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Dunns_Block"
+  },
+  {
+   "seq": 11,
+   "slug": "hotel-menlo",
+   "name": "Hotel Menlo",
+   "kind": "stop",
+   "lat": 37.802778,
+   "lng": -122.26888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hotel_Menlo"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

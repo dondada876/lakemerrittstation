@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-neighborhoods-7",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Neighborhoods drive 7",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 94,
+ "config": {
+  "job_id": "san-francisco-oakland-neighborhoods-7",
+  "metro_id": "san-francisco-oakland",
+  "theme": "neighborhoods",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chamber_of_Commerce_Building_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/Frank_H._Ogawa_Plaza",
+   "https://en.wikipedia.org/wiki/Laney_College",
+   "https://en.wikipedia.org/wiki/Marcus_Books",
+   "https://en.wikipedia.org/wiki/McClymonds_Educational_Complex",
+   "https://en.wikipedia.org/wiki/Morcom_Rose_Garden",
+   "https://en.wikipedia.org/wiki/Mosswood_Park",
+   "https://en.wikipedia.org/wiki/Mr._Floppy%27s_Flophouse",
+   "https://en.wikipedia.org/wiki/Oakland_Ashram",
+   "https://en.wikipedia.org/wiki/Oakland_Buddha"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "oakland-buddha",
+   "name": "Oakland Buddha",
+   "kind": "stop",
+   "lat": 37.7947,
+   "lng": -122.2442,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_Buddha"
+  },
+  {
+   "seq": 3,
+   "slug": "mr-floppy-s-flophouse",
+   "name": "Mr. Floppy's Flophouse",
+   "kind": "stop",
+   "lat": 37.7893,
+   "lng": -122.2485,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mr._Floppy%27s_Flophouse"
+  },
+  {
+   "seq": 4,
+   "slug": "laney-college",
+   "name": "Laney College",
+   "kind": "stop",
+   "lat": 37.79637,
+   "lng": -122.2628,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Laney_College"
+  },
+  {
+   "seq": 5,
+   "slug": "frank-h-ogawa-plaza",
+   "name": "Frank H. Ogawa Plaza",
+   "kind": "stop",
+   "lat": 37.805,
+   "lng": -122.2718,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Frank_H._Ogawa_Plaza"
+  },
+  {
+   "seq": 6,
+   "slug": "mcclymonds-educational-complex",
+   "name": "McClymonds Educational Complex",
+   "kind": "stop",
+   "lat": 37.81800555555556,
+   "lng": -122.27861944444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/McClymonds_Educational_Complex"
+  },
+  {
+   "seq": 7,
+   "slug": "oakland-ashram",
+   "name": "Oakland Ashram",
+   "kind": "stop",
+   "lat": 37.8412,
+   "lng": -122.2833,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_Ashram"
+  },
+  {
+   "seq": 8,
+   "slug": "chamber-of-commerce-building-berkeley-california",
+   "name": "Chamber of Commerce Building",
+   "kind": "stop",
+   "lat": 37.870508,
+   "lng": -122.268872,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chamber_of_Commerce_Building_(Berkeley,_California)"
+  },
+  {
+   "seq": 9,
+   "slug": "marcus-books",
+   "name": "Marcus Books",
+   "kind": "stop",
+   "lat": 37.829124,
+   "lng": -122.268304,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Marcus_Books"
+  },
+  {
+   "seq": 10,
+   "slug": "mosswood-park",
+   "name": "Mosswood Park",
+   "kind": "stop",
+   "lat": 37.823888888888895,
+   "lng": -122.26,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mosswood_Park"
+  },
+  {
+   "seq": 11,
+   "slug": "morcom-rose-garden",
+   "name": "Morcom Rose Garden",
+   "kind": "stop",
+   "lat": 37.819734000000004,
+   "lng": -122.24699722222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Morcom_Rose_Garden"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

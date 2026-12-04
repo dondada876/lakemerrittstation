@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-holiday-10",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Holiday drive 10",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 124,
+ "config": {
+  "job_id": "san-francisco-oakland-holiday-10",
+  "metro_id": "san-francisco-oakland",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alameda_County_Building_and_Loan_Association_Building",
+   "https://en.wikipedia.org/wiki/Central_Pacific_Railroad_Depot_(Oakland)",
+   "https://en.wikipedia.org/wiki/Creative_Growth_Art_Center",
+   "https://en.wikipedia.org/wiki/East_Bay_Municipal_Utility_District",
+   "https://en.wikipedia.org/wiki/Emeryville_Crescent_State_Marine_Reserve",
+   "https://en.wikipedia.org/wiki/Frank_Youell_Field",
+   "https://en.wikipedia.org/wiki/Golden_Gate_Academy",
+   "https://en.wikipedia.org/wiki/Golden_Sheaf_Bakery",
+   "https://en.wikipedia.org/wiki/Harmon_Gym_(1879)",
+   "https://en.wikipedia.org/wiki/Heinold%27s_First_and_Last_Chance_Saloon"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "east-bay-municipal-utility-district",
+   "name": "East Bay Municipal Utility District",
+   "kind": "stop",
+   "lat": 37.8,
+   "lng": -122.2,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/East_Bay_Municipal_Utility_District"
+  },
+  {
+   "seq": 3,
+   "slug": "golden-gate-academy",
+   "name": "Golden Gate Academy",
+   "kind": "stop",
+   "lat": 37.79944,
+   "lng": -122.18433,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Golden_Gate_Academy"
+  },
+  {
+   "seq": 4,
+   "slug": "harmon-gym-1879",
+   "name": "Harmon Gym",
+   "kind": "stop",
+   "lat": 37.87031,
+   "lng": -122.260057,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Harmon_Gym_(1879)"
+  },
+  {
+   "seq": 5,
+   "slug": "golden-sheaf-bakery",
+   "name": "Golden Sheaf Bakery",
+   "kind": "stop",
+   "lat": 37.87138888888889,
+   "lng": -122.26861111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Golden_Sheaf_Bakery"
+  },
+  {
+   "seq": 6,
+   "slug": "emeryville-crescent-state-marine-reserve",
+   "name": "Emeryville Crescent State Marine Reserve",
+   "kind": "stop",
+   "lat": 37.831944444444446,
+   "lng": -122.30666666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Emeryville_Crescent_State_Marine_Reserve"
+  },
+  {
+   "seq": 7,
+   "slug": "alameda-county-building-and-loan-association-building",
+   "name": "Alameda County Building and Loan Association Building",
+   "kind": "stop",
+   "lat": 37.80677,
+   "lng": -122.272826,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_County_Building_and_Loan_Association_Building"
+  },
+  {
+   "seq": 8,
+   "slug": "central-pacific-railroad-depot-oakland",
+   "name": "Central Pacific Railroad Depot",
+   "kind": "stop",
+   "lat": 37.799863,
+   "lng": -122.274693,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Central_Pacific_Railroad_Depot_(Oakland)"
+  },
+  {
+   "seq": 9,
+   "slug": "heinold-s-first-and-last-chance-saloon",
+   "name": "Heinold's First and Last Chance Saloon",
+   "kind": "stop",
+   "lat": 37.793749999999996,
+   "lng": -122.27458333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Heinold%27s_First_and_Last_Chance_Saloon"
+  },
+  {
+   "seq": 10,
+   "slug": "frank-youell-field",
+   "name": "Frank Youell Field",
+   "kind": "stop",
+   "lat": 37.794,
+   "lng": -122.263,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Frank_Youell_Field"
+  },
+  {
+   "seq": 11,
+   "slug": "creative-growth-art-center",
+   "name": "Creative Growth Art Center",
+   "kind": "stop",
+   "lat": 37.813078,
+   "lng": -122.264202,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Creative_Growth_Art_Center"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-history-11",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: History drive 11",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 116,
+ "config": {
+  "job_id": "san-francisco-oakland-history-11",
+  "metro_id": "san-francisco-oakland",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sather_Gate",
+   "https://en.wikipedia.org/wiki/Congregation_Beth_Israel_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/Cryer_%26_Sons",
+   "https://en.wikipedia.org/wiki/David_Brower_Center",
+   "https://en.wikipedia.org/wiki/Downtown_Oakland",
+   "https://en.wikipedia.org/wiki/Emeryville_Shellmound",
+   "https://en.wikipedia.org/wiki/First_Presbyterian_Church_of_Oakland",
+   "https://en.wikipedia.org/wiki/Fleet_and_Industrial_Supply_Center,_Oakland",
+   "https://en.wikipedia.org/wiki/Hanlon_Dry_Dock_and_Shipbuilding",
+   "https://en.wikipedia.org/wiki/La_Pe%C3%B1a_Cultural_Center"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "cryer-sons",
+   "name": "Cryer & Sons",
+   "kind": "stop",
+   "lat": 37.778897,
+   "lng": -122.2431,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cryer_%26_Sons"
+  },
+  {
+   "seq": 3,
+   "slug": "hanlon-dry-dock-and-shipbuilding",
+   "name": "Hanlon Dry Dock and Shipbuilding",
+   "kind": "stop",
+   "lat": 37.78894,
+   "lng": -122.26242,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hanlon_Dry_Dock_and_Shipbuilding"
+  },
+  {
+   "seq": 4,
+   "slug": "fleet-and-industrial-supply-center-oakland",
+   "name": "Fleet and Industrial Supply Center, Oakland",
+   "kind": "stop",
+   "lat": 37.80277777777778,
+   "lng": -122.31638888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fleet_and_Industrial_Supply_Center,_Oakland"
+  },
+  {
+   "seq": 5,
+   "slug": "emeryville-shellmound",
+   "name": "Emeryville Shellmound",
+   "kind": "stop",
+   "lat": 37.834,
+   "lng": -122.29263,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Emeryville_Shellmound"
+  },
+  {
+   "seq": 6,
+   "slug": "congregation-beth-israel-berkeley-california",
+   "name": "Congregation Beth Israel",
+   "kind": "stop",
+   "lat": 37.86609,
+   "lng": -122.27791,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Congregation_Beth_Israel_(Berkeley,_California)"
+  },
+  {
+   "seq": 7,
+   "slug": "david-brower-center",
+   "name": "David Brower Center",
+   "kind": "stop",
+   "lat": 37.86948,
+   "lng": -122.26635,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/David_Brower_Center"
+  },
+  {
+   "seq": 8,
+   "slug": "sather-gate",
+   "name": "Sather Gate",
+   "kind": "stop",
+   "lat": 37.870218,
+   "lng": -122.25948083333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Sather_Gate"
+  },
+  {
+   "seq": 9,
+   "slug": "la-pena-cultural-center",
+   "name": "La Peña Cultural Center",
+   "kind": "stop",
+   "lat": 37.85515,
+   "lng": -122.26584,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/La_Pe%C3%B1a_Cultural_Center"
+  },
+  {
+   "seq": 10,
+   "slug": "first-presbyterian-church-of-oakland",
+   "name": "First Presbyterian Church of Oakland",
+   "kind": "stop",
+   "lat": 37.81547,
+   "lng": -122.26493,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/First_Presbyterian_Church_of_Oakland"
+  },
+  {
+   "seq": 11,
+   "slug": "downtown-oakland",
+   "name": "Downtown Oakland",
+   "kind": "stop",
+   "lat": 37.80436,
+   "lng": -122.27114,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Downtown_Oakland"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

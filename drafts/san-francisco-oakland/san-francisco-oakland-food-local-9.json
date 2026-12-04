@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-food-local-9",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Food Local drive 9",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 131,
+ "config": {
+  "job_id": "san-francisco-oakland-food-local-9",
+  "metro_id": "san-francisco-oakland",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oakland_City_Center",
+   "https://en.wikipedia.org/wiki/First_Unitarian_Church_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/Ghost_Ship_warehouse_fire",
+   "https://en.wikipedia.org/wiki/Kaiser_Center",
+   "https://en.wikipedia.org/wiki/KNEW_(AM)",
+   "https://en.wikipedia.org/wiki/Lake_Merritt_station",
+   "https://en.wikipedia.org/wiki/Lake_Temescal",
+   "https://en.wikipedia.org/wiki/Leimert_Bridge",
+   "https://en.wikipedia.org/wiki/Lothlorien_(co-op)",
+   "https://en.wikipedia.org/wiki/Marcus_Books"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "marcus-books",
+   "name": "Marcus Books",
+   "kind": "stop",
+   "lat": 37.829124,
+   "lng": -122.268304,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Marcus_Books"
+  },
+  {
+   "seq": 3,
+   "slug": "lake-temescal",
+   "name": "Lake Temescal",
+   "kind": "stop",
+   "lat": 37.84777777777778,
+   "lng": -122.23138888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Temescal"
+  },
+  {
+   "seq": 4,
+   "slug": "lothlorien-co-op",
+   "name": "Lothlorien",
+   "kind": "stop",
+   "lat": 37.867777777777775,
+   "lng": -122.24944444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lothlorien_(co-op)"
+  },
+  {
+   "seq": 5,
+   "slug": "first-unitarian-church-berkeley-california",
+   "name": "First Unitarian Church",
+   "kind": "stop",
+   "lat": 37.868611111111115,
+   "lng": -122.26,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/First_Unitarian_Church_(Berkeley,_California)"
+  },
+  {
+   "seq": 6,
+   "slug": "knew-am",
+   "name": "KNEW",
+   "kind": "stop",
+   "lat": 37.82769444444445,
+   "lng": -122.31580555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/KNEW_(AM)"
+  },
+  {
+   "seq": 7,
+   "slug": "oakland-city-center",
+   "name": "Oakland City Center",
+   "kind": "stop",
+   "lat": 37.8041,
+   "lng": -122.2726,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_City_Center"
+  },
+  {
+   "seq": 8,
+   "slug": "kaiser-center",
+   "name": "Kaiser Center",
+   "kind": "stop",
+   "lat": 37.8088,
+   "lng": -122.2644,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kaiser_Center"
+  },
+  {
+   "seq": 9,
+   "slug": "lake-merritt-station",
+   "name": "Lake Merritt station",
+   "kind": "stop",
+   "lat": 37.79777,
+   "lng": -122.26659,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Merritt_station"
+  },
+  {
+   "seq": 10,
+   "slug": "ghost-ship-warehouse-fire",
+   "name": "Ghost Ship warehouse fire",
+   "kind": "stop",
+   "lat": 37.7777,
+   "lng": -122.2271,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ghost_Ship_warehouse_fire"
+  },
+  {
+   "seq": 11,
+   "slug": "leimert-bridge",
+   "name": "Leimert Bridge",
+   "kind": "stop",
+   "lat": 37.81228333333333,
+   "lng": -122.213325,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Leimert_Bridge"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

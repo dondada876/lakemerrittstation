@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-family-2",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Family drive 2",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 136,
+ "config": {
+  "job_id": "san-francisco-oakland-family-2",
+  "metro_id": "san-francisco-oakland",
+  "theme": "family",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/University_of_California_Museum_of_Paleontology",
+   "https://en.wikipedia.org/wiki/African_American_Museum_and_Library_at_Oakland",
+   "https://en.wikipedia.org/wiki/Mills_College_Art_Museum",
+   "https://en.wikipedia.org/wiki/UCSF_Benioff_Children%27s_Hospital",
+   "https://en.wikipedia.org/wiki/USS_Hornet_Sea,_Air_%26_Space_Museum",
+   "https://en.wikipedia.org/wiki/Lake_Merritt",
+   "https://en.wikipedia.org/wiki/Blair_Park_(Piedmont)",
+   "https://en.wikipedia.org/wiki/California_Cotton_Mills_Company_Factory",
+   "https://en.wikipedia.org/wiki/First_Church_of_Christ,_Scientist_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/Ghost_Ship_warehouse_fire"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "ucsf-benioff-children-s-hospital",
+   "name": "UCSF Benioff Children's Hospital",
+   "kind": "stop",
+   "lat": 37.8372,
+   "lng": -122.267,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/UCSF_Benioff_Children%27s_Hospital"
+  },
+  {
+   "seq": 3,
+   "slug": "university-of-california-museum-of-paleontology",
+   "name": "University of California Museum of Paleontology",
+   "kind": "stop",
+   "lat": 37.871161111111114,
+   "lng": -122.26201111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/University_of_California_Museum_of_Paleontology"
+  },
+  {
+   "seq": 4,
+   "slug": "first-church-of-christ-scientist-berkeley-california",
+   "name": "First Church of Christ, Scientist",
+   "kind": "stop",
+   "lat": 37.86576388888889,
+   "lng": -122.25604166666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/First_Church_of_Christ,_Scientist_(Berkeley,_California)"
+  },
+  {
+   "seq": 5,
+   "slug": "blair-park-piedmont",
+   "name": "Blair Park",
+   "kind": "stop",
+   "lat": 37.8297,
+   "lng": -122.228,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Blair_Park_(Piedmont)"
+  },
+  {
+   "seq": 6,
+   "slug": "mills-college-art-museum",
+   "name": "Mills College Art Museum",
+   "kind": "stop",
+   "lat": 37.7833,
+   "lng": -122.1819,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mills_College_Art_Museum"
+  },
+  {
+   "seq": 7,
+   "slug": "ghost-ship-warehouse-fire",
+   "name": "Ghost Ship warehouse fire",
+   "kind": "stop",
+   "lat": 37.7777,
+   "lng": -122.2271,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ghost_Ship_warehouse_fire"
+  },
+  {
+   "seq": 8,
+   "slug": "california-cotton-mills-company-factory",
+   "name": "California Cotton Mills Company Factory",
+   "kind": "stop",
+   "lat": 37.78155,
+   "lng": -122.238056,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/California_Cotton_Mills_Company_Factory"
+  },
+  {
+   "seq": 9,
+   "slug": "uss-hornet-sea-air-space-museum",
+   "name": "USS Hornet Sea, Air & Space Museum",
+   "kind": "stop",
+   "lat": 37.77254166666667,
+   "lng": -122.30284166666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/USS_Hornet_Sea,_Air_%26_Space_Museum"
+  },
+  {
+   "seq": 10,
+   "slug": "african-american-museum-and-library-at-oakland",
+   "name": "African American Museum and Library at Oakland",
+   "kind": "stop",
+   "lat": 37.80611111111111,
+   "lng": -122.27638888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/African_American_Museum_and_Library_at_Oakland"
+  },
+  {
+   "seq": 11,
+   "slug": "lake-merritt",
+   "name": "Lake Merritt",
+   "kind": "stop",
+   "lat": 37.8039,
+   "lng": -122.2591,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Merritt"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

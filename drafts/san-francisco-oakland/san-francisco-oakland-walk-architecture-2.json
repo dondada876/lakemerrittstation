@@ -1,0 +1,125 @@
+{
+ "id": "san-francisco-oakland-walk-architecture-2",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Architecture walk 2",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 112,
+ "config": {
+  "job_id": "san-francisco-oakland-walk-architecture-2",
+  "metro_id": "san-francisco-oakland",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ordway_Building",
+   "https://en.wikipedia.org/wiki/Lake_Merritt_Plaza",
+   "https://en.wikipedia.org/wiki/Women%27s_Athletic_Club_of_Alameda_County",
+   "https://en.wikipedia.org/wiki/Cleveland_Cascade",
+   "https://en.wikipedia.org/wiki/Creative_Growth_Art_Center",
+   "https://en.wikipedia.org/wiki/Glen_Echo_Creek",
+   "https://en.wikipedia.org/wiki/Lake_Merritt",
+   "https://en.wikipedia.org/wiki/Ordinaire_(wine_bar)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "ordinaire-wine-bar",
+   "name": "Ordinaire",
+   "kind": "stop",
+   "lat": 37.81355555555555,
+   "lng": -122.24641666666666,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Ordinaire_(wine_bar)"
+  },
+  {
+   "seq": 3,
+   "slug": "cleveland-cascade",
+   "name": "Cleveland Cascade",
+   "kind": "stop",
+   "lat": 37.80625,
+   "lng": -122.2495,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Cleveland_Cascade"
+  },
+  {
+   "seq": 4,
+   "slug": "lake-merritt",
+   "name": "Lake Merritt",
+   "kind": "stop",
+   "lat": 37.8039,
+   "lng": -122.2591,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Merritt"
+  },
+  {
+   "seq": 5,
+   "slug": "lake-merritt-plaza",
+   "name": "Lake Merritt Plaza",
+   "kind": "stop",
+   "lat": 37.80778333333333,
+   "lng": -122.26502222222223,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Merritt_Plaza"
+  },
+  {
+   "seq": 6,
+   "slug": "ordway-building",
+   "name": "Ordway Building",
+   "kind": "stop",
+   "lat": 37.8099,
+   "lng": -122.264,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Ordway_Building"
+  },
+  {
+   "seq": 7,
+   "slug": "creative-growth-art-center",
+   "name": "Creative Growth Art Center",
+   "kind": "stop",
+   "lat": 37.813078,
+   "lng": -122.264202,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Creative_Growth_Art_Center"
+  },
+  {
+   "seq": 8,
+   "slug": "glen-echo-creek",
+   "name": "Glen Echo Creek",
+   "kind": "stop",
+   "lat": 37.81062,
+   "lng": -122.26169,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Glen_Echo_Creek"
+  },
+  {
+   "seq": 9,
+   "slug": "women-s-athletic-club-of-alameda-county",
+   "name": "Women's Athletic Club of Alameda County",
+   "kind": "stop",
+   "lat": 37.80777777777777,
+   "lng": -122.25444444444445,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Women%27s_Athletic_Club_of_Alameda_County"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 50
+  }
+ ]
+}

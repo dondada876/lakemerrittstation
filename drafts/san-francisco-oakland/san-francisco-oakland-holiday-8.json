@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-holiday-8",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Holiday drive 8",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 117,
+ "config": {
+  "job_id": "san-francisco-oakland-holiday-8",
+  "metro_id": "san-francisco-oakland",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harrison_and_Fifteenth_Streets_Historic_District",
+   "https://en.wikipedia.org/wiki/Oakland_Asian_Cultural_Center",
+   "https://en.wikipedia.org/wiki/African_American_Museum_and_Library_at_Oakland",
+   "https://en.wikipedia.org/wiki/Alameda_Naval_Hospital",
+   "https://en.wikipedia.org/wiki/Aquatic_Park_(Berkeley)",
+   "https://en.wikipedia.org/wiki/Basilica_of_St._Joseph,_Alameda",
+   "https://en.wikipedia.org/wiki/Berkeley_balcony_collapse",
+   "https://en.wikipedia.org/wiki/Berkeley_Inn",
+   "https://en.wikipedia.org/wiki/Berkeley_Jazz_Festival",
+   "https://en.wikipedia.org/wiki/Berkeley_Zen_Center"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "basilica-of-st-joseph-alameda",
+   "name": "Basilica of St. Joseph, Alameda",
+   "kind": "stop",
+   "lat": 37.76638888888889,
+   "lng": -122.25361111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Basilica_of_St._Joseph,_Alameda"
+  },
+  {
+   "seq": 3,
+   "slug": "alameda-naval-hospital",
+   "name": "Alameda Naval Hospital",
+   "kind": "stop",
+   "lat": 37.79125,
+   "lng": -122.280856,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Naval_Hospital"
+  },
+  {
+   "seq": 4,
+   "slug": "oakland-asian-cultural-center",
+   "name": "Oakland Asian Cultural Center",
+   "kind": "stop",
+   "lat": 37.80045472222222,
+   "lng": -122.2717025,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_Asian_Cultural_Center"
+  },
+  {
+   "seq": 5,
+   "slug": "harrison-and-fifteenth-streets-historic-district",
+   "name": "Harrison and Fifteenth Streets Historic District",
+   "kind": "stop",
+   "lat": 37.803889,
+   "lng": -122.266389,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Harrison_and_Fifteenth_Streets_Historic_District"
+  },
+  {
+   "seq": 6,
+   "slug": "african-american-museum-and-library-at-oakland",
+   "name": "African American Museum and Library at Oakland",
+   "kind": "stop",
+   "lat": 37.80611111111111,
+   "lng": -122.27638888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/African_American_Museum_and_Library_at_Oakland"
+  },
+  {
+   "seq": 7,
+   "slug": "aquatic-park-berkeley",
+   "name": "Aquatic Park",
+   "kind": "stop",
+   "lat": 37.856871,
+   "lng": -122.298859,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Aquatic_Park_(Berkeley)"
+  },
+  {
+   "seq": 8,
+   "slug": "berkeley-balcony-collapse",
+   "name": "Berkeley balcony collapse",
+   "kind": "stop",
+   "lat": 37.86819444444445,
+   "lng": -122.26958333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_balcony_collapse"
+  },
+  {
+   "seq": 9,
+   "slug": "berkeley-jazz-festival",
+   "name": "Berkeley Jazz Festival",
+   "kind": "stop",
+   "lat": 37.87361111111111,
+   "lng": -122.25416666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Jazz_Festival"
+  },
+  {
+   "seq": 10,
+   "slug": "berkeley-inn",
+   "name": "Berkeley Inn",
+   "kind": "stop",
+   "lat": 37.8662,
+   "lng": -122.2585,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Inn"
+  },
+  {
+   "seq": 11,
+   "slug": "berkeley-zen-center",
+   "name": "Berkeley Zen Center",
+   "kind": "stop",
+   "lat": 37.85654,
+   "lng": -122.269917,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Zen_Center"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

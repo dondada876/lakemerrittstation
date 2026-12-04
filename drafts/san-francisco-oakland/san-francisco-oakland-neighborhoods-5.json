@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-neighborhoods-5",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Neighborhoods drive 5",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 140,
+ "config": {
+  "job_id": "san-francisco-oakland-neighborhoods-5",
+  "metro_id": "san-francisco-oakland",
+  "theme": "neighborhoods",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/10th_Street_Market",
+   "https://en.wikipedia.org/wiki/19th_Street_Oakland_station",
+   "https://en.wikipedia.org/wiki/Berkeley_Community_Theater",
+   "https://en.wikipedia.org/wiki/Frog_Park_(Rockridge-Temescal_Greenbelt)",
+   "https://en.wikipedia.org/wiki/Fruitvale_station",
+   "https://en.wikipedia.org/wiki/Heinold%27s_First_and_Last_Chance_Saloon",
+   "https://en.wikipedia.org/wiki/Hotel_Oakland",
+   "https://en.wikipedia.org/wiki/Huckleberry_Botanic_Regional_Preserve",
+   "https://en.wikipedia.org/wiki/Integrated_Support_Command_Alameda",
+   "https://en.wikipedia.org/wiki/Judge_John_Sutter_Regional_Shoreline"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "integrated-support-command-alameda",
+   "name": "Integrated Support Command Alameda",
+   "kind": "stop",
+   "lat": 37.782553,
+   "lng": -122.249207,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Integrated_Support_Command_Alameda"
+  },
+  {
+   "seq": 3,
+   "slug": "fruitvale-station",
+   "name": "Fruitvale station",
+   "kind": "stop",
+   "lat": 37.7748,
+   "lng": -122.2241,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fruitvale_station"
+  },
+  {
+   "seq": 4,
+   "slug": "huckleberry-botanic-regional-preserve",
+   "name": "Huckleberry Botanic Regional Preserve",
+   "kind": "stop",
+   "lat": 37.845,
+   "lng": -122.19,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Huckleberry_Botanic_Regional_Preserve"
+  },
+  {
+   "seq": 5,
+   "slug": "frog-park-rockridge-temescal-greenbelt",
+   "name": "Frog Park",
+   "kind": "stop",
+   "lat": 37.84166666666667,
+   "lng": -122.2575,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Frog_Park_(Rockridge-Temescal_Greenbelt)"
+  },
+  {
+   "seq": 6,
+   "slug": "berkeley-community-theater",
+   "name": "Berkeley Community Theater",
+   "kind": "stop",
+   "lat": 37.86845,
+   "lng": -122.27147,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Community_Theater"
+  },
+  {
+   "seq": 7,
+   "slug": "judge-john-sutter-regional-shoreline",
+   "name": "Judge John Sutter Regional Shoreline",
+   "kind": "stop",
+   "lat": 37.82194444444445,
+   "lng": -122.32,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Judge_John_Sutter_Regional_Shoreline"
+  },
+  {
+   "seq": 8,
+   "slug": "heinold-s-first-and-last-chance-saloon",
+   "name": "Heinold's First and Last Chance Saloon",
+   "kind": "stop",
+   "lat": 37.793749999999996,
+   "lng": -122.27458333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Heinold%27s_First_and_Last_Chance_Saloon"
+  },
+  {
+   "seq": 9,
+   "slug": "10th-street-market",
+   "name": "10th Street Market",
+   "kind": "stop",
+   "lat": 37.802499999999995,
+   "lng": -122.27361111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/10th_Street_Market"
+  },
+  {
+   "seq": 10,
+   "slug": "19th-street-oakland-station",
+   "name": "19th Street Oakland station",
+   "kind": "stop",
+   "lat": 37.8079,
+   "lng": -122.269,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/19th_Street_Oakland_station"
+  },
+  {
+   "seq": 11,
+   "slug": "hotel-oakland",
+   "name": "Hotel Oakland",
+   "kind": "stop",
+   "lat": 37.802499999999995,
+   "lng": -122.26611111111112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hotel_Oakland"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

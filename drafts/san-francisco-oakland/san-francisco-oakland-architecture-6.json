@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-architecture-6",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Architecture drive 6",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 109,
+ "config": {
+  "job_id": "san-francisco-oakland-architecture-6",
+  "metro_id": "san-francisco-oakland",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zellerbach_Hall",
+   "https://en.wikipedia.org/wiki/Hearst_Memorial_Mining_Building",
+   "https://en.wikipedia.org/wiki/Ronald_V._Dellums_Federal_Building",
+   "https://en.wikipedia.org/wiki/19th_Street_Oakland_station",
+   "https://en.wikipedia.org/wiki/Berkeley_Community_Theater",
+   "https://en.wikipedia.org/wiki/Brooklyn_Presbyterian_Church_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Chapel_of_the_Chimes_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Claremont_Resort_%26_Club",
+   "https://en.wikipedia.org/wiki/Ghost_Ship_warehouse_fire",
+   "https://en.wikipedia.org/wiki/Hurley_Marine_Shipyard"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "brooklyn-presbyterian-church-oakland-california",
+   "name": "Brooklyn Presbyterian Church",
+   "kind": "stop",
+   "lat": 37.79125,
+   "lng": -122.247563,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brooklyn_Presbyterian_Church_(Oakland,_California)"
+  },
+  {
+   "seq": 3,
+   "slug": "ghost-ship-warehouse-fire",
+   "name": "Ghost Ship warehouse fire",
+   "kind": "stop",
+   "lat": 37.7777,
+   "lng": -122.2271,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ghost_Ship_warehouse_fire"
+  },
+  {
+   "seq": 4,
+   "slug": "hurley-marine-shipyard",
+   "name": "Hurley Marine Shipyard",
+   "kind": "stop",
+   "lat": 37.7895,
+   "lng": -122.264,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hurley_Marine_Shipyard"
+  },
+  {
+   "seq": 5,
+   "slug": "ronald-v-dellums-federal-building",
+   "name": "Ronald V. Dellums Federal Building",
+   "kind": "stop",
+   "lat": 37.80472222222222,
+   "lng": -122.27472222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ronald_V._Dellums_Federal_Building"
+  },
+  {
+   "seq": 6,
+   "slug": "19th-street-oakland-station",
+   "name": "19th Street Oakland station",
+   "kind": "stop",
+   "lat": 37.8079,
+   "lng": -122.269,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/19th_Street_Oakland_station"
+  },
+  {
+   "seq": 7,
+   "slug": "berkeley-community-theater",
+   "name": "Berkeley Community Theater",
+   "kind": "stop",
+   "lat": 37.86845,
+   "lng": -122.27147,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Community_Theater"
+  },
+  {
+   "seq": 8,
+   "slug": "zellerbach-hall",
+   "name": "Zellerbach Hall",
+   "kind": "stop",
+   "lat": 37.86888888888889,
+   "lng": -122.26083333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Zellerbach_Hall"
+  },
+  {
+   "seq": 9,
+   "slug": "hearst-memorial-mining-building",
+   "name": "Hearst Memorial Mining Building",
+   "kind": "stop",
+   "lat": 37.8742,
+   "lng": -122.2571,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hearst_Memorial_Mining_Building"
+  },
+  {
+   "seq": 10,
+   "slug": "claremont-resort-club",
+   "name": "Claremont Resort & Club",
+   "kind": "stop",
+   "lat": 37.8588,
+   "lng": -122.2418,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Claremont_Resort_%26_Club"
+  },
+  {
+   "seq": 11,
+   "slug": "chapel-of-the-chimes-oakland-california",
+   "name": "Chapel of the Chimes",
+   "kind": "stop",
+   "lat": 37.83189,
+   "lng": -122.24569,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chapel_of_the_Chimes_(Oakland,_California)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

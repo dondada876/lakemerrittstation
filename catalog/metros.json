@@ -1,0 +1,359 @@
+{
+ "note": "The 50 most populous US metro areas, in approximate order from recent Census estimates. Check the order against the latest estimates before ranking ad spend. Swap in a destination metro (for example Honolulu or New Orleans) by editing this list.",
+ "metros": [
+  {
+   "rank": 1,
+   "id": "new-york",
+   "name": "New York",
+   "primary_city": "New York City",
+   "state": "NY"
+  },
+  {
+   "rank": 2,
+   "id": "los-angeles",
+   "name": "Los Angeles",
+   "primary_city": "Los Angeles",
+   "state": "CA"
+  },
+  {
+   "rank": 3,
+   "id": "chicago",
+   "name": "Chicago",
+   "primary_city": "Chicago",
+   "state": "IL"
+  },
+  {
+   "rank": 4,
+   "id": "dallas-fort-worth",
+   "name": "Dallas–Fort Worth",
+   "primary_city": "Dallas",
+   "state": "TX"
+  },
+  {
+   "rank": 5,
+   "id": "houston",
+   "name": "Houston",
+   "primary_city": "Houston",
+   "state": "TX"
+  },
+  {
+   "rank": 6,
+   "id": "atlanta",
+   "name": "Atlanta",
+   "primary_city": "Atlanta",
+   "state": "GA"
+  },
+  {
+   "rank": 7,
+   "id": "washington-dc",
+   "name": "Washington",
+   "primary_city": "Washington",
+   "state": "DC"
+  },
+  {
+   "rank": 8,
+   "id": "philadelphia",
+   "name": "Philadelphia",
+   "primary_city": "Philadelphia",
+   "state": "PA"
+  },
+  {
+   "rank": 9,
+   "id": "miami",
+   "name": "Miami",
+   "primary_city": "Miami",
+   "state": "FL"
+  },
+  {
+   "rank": 10,
+   "id": "phoenix",
+   "name": "Phoenix",
+   "primary_city": "Phoenix",
+   "state": "AZ"
+  },
+  {
+   "rank": 11,
+   "id": "boston",
+   "name": "Boston",
+   "primary_city": "Boston",
+   "state": "MA"
+  },
+  {
+   "rank": 12,
+   "id": "riverside-san-bernardino",
+   "name": "Riverside–San Bernardino",
+   "primary_city": "Riverside",
+   "state": "CA"
+  },
+  {
+   "rank": 13,
+   "id": "san-francisco-oakland",
+   "name": "San Francisco–Oakland",
+   "primary_city": "San Francisco",
+   "state": "CA",
+   "stations": [
+    "lake-merritt",
+    "san-francisco"
+   ]
+  },
+  {
+   "rank": 14,
+   "id": "detroit",
+   "name": "Detroit",
+   "primary_city": "Detroit",
+   "state": "MI"
+  },
+  {
+   "rank": 15,
+   "id": "seattle",
+   "name": "Seattle",
+   "primary_city": "Seattle",
+   "state": "WA"
+  },
+  {
+   "rank": 16,
+   "id": "minneapolis-st-paul",
+   "name": "Minneapolis–St. Paul",
+   "primary_city": "Minneapolis",
+   "state": "MN"
+  },
+  {
+   "rank": 17,
+   "id": "tampa",
+   "name": "Tampa Bay",
+   "primary_city": "Tampa",
+   "state": "FL"
+  },
+  {
+   "rank": 18,
+   "id": "san-diego",
+   "name": "San Diego",
+   "primary_city": "San Diego",
+   "state": "CA"
+  },
+  {
+   "rank": 19,
+   "id": "denver",
+   "name": "Denver",
+   "primary_city": "Denver",
+   "state": "CO"
+  },
+  {
+   "rank": 20,
+   "id": "orlando",
+   "name": "Orlando",
+   "primary_city": "Orlando",
+   "state": "FL"
+  },
+  {
+   "rank": 21,
+   "id": "charlotte",
+   "name": "Charlotte",
+   "primary_city": "Charlotte",
+   "state": "NC"
+  },
+  {
+   "rank": 22,
+   "id": "baltimore",
+   "name": "Baltimore",
+   "primary_city": "Baltimore",
+   "state": "MD"
+  },
+  {
+   "rank": 23,
+   "id": "st-louis",
+   "name": "St. Louis",
+   "primary_city": "St. Louis",
+   "state": "MO"
+  },
+  {
+   "rank": 24,
+   "id": "san-antonio",
+   "name": "San Antonio",
+   "primary_city": "San Antonio",
+   "state": "TX"
+  },
+  {
+   "rank": 25,
+   "id": "austin",
+   "name": "Austin",
+   "primary_city": "Austin",
+   "state": "TX"
+  },
+  {
+   "rank": 26,
+   "id": "portland",
+   "name": "Portland",
+   "primary_city": "Portland",
+   "state": "OR"
+  },
+  {
+   "rank": 27,
+   "id": "sacramento",
+   "name": "Sacramento",
+   "primary_city": "Sacramento",
+   "state": "CA"
+  },
+  {
+   "rank": 28,
+   "id": "pittsburgh",
+   "name": "Pittsburgh",
+   "primary_city": "Pittsburgh",
+   "state": "PA"
+  },
+  {
+   "rank": 29,
+   "id": "las-vegas",
+   "name": "Las Vegas",
+   "primary_city": "Las Vegas",
+   "state": "NV"
+  },
+  {
+   "rank": 30,
+   "id": "cincinnati",
+   "name": "Cincinnati",
+   "primary_city": "Cincinnati",
+   "state": "OH"
+  },
+  {
+   "rank": 31,
+   "id": "kansas-city",
+   "name": "Kansas City",
+   "primary_city": "Kansas City",
+   "state": "MO"
+  },
+  {
+   "rank": 32,
+   "id": "columbus",
+   "name": "Columbus",
+   "primary_city": "Columbus",
+   "state": "OH"
+  },
+  {
+   "rank": 33,
+   "id": "indianapolis",
+   "name": "Indianapolis",
+   "primary_city": "Indianapolis",
+   "state": "IN"
+  },
+  {
+   "rank": 34,
+   "id": "cleveland",
+   "name": "Cleveland",
+   "primary_city": "Cleveland",
+   "state": "OH"
+  },
+  {
+   "rank": 35,
+   "id": "nashville",
+   "name": "Nashville",
+   "primary_city": "Nashville",
+   "state": "TN"
+  },
+  {
+   "rank": 36,
+   "id": "san-jose",
+   "name": "San Jose",
+   "primary_city": "San Jose",
+   "state": "CA"
+  },
+  {
+   "rank": 37,
+   "id": "virginia-beach",
+   "name": "Virginia Beach–Norfolk",
+   "primary_city": "Virginia Beach",
+   "state": "VA"
+  },
+  {
+   "rank": 38,
+   "id": "jacksonville",
+   "name": "Jacksonville",
+   "primary_city": "Jacksonville",
+   "state": "FL"
+  },
+  {
+   "rank": 39,
+   "id": "providence",
+   "name": "Providence",
+   "primary_city": "Providence",
+   "state": "RI"
+  },
+  {
+   "rank": 40,
+   "id": "raleigh",
+   "name": "Raleigh",
+   "primary_city": "Raleigh",
+   "state": "NC"
+  },
+  {
+   "rank": 41,
+   "id": "milwaukee",
+   "name": "Milwaukee",
+   "primary_city": "Milwaukee",
+   "state": "WI"
+  },
+  {
+   "rank": 42,
+   "id": "oklahoma-city",
+   "name": "Oklahoma City",
+   "primary_city": "Oklahoma City",
+   "state": "OK"
+  },
+  {
+   "rank": 43,
+   "id": "louisville",
+   "name": "Louisville",
+   "primary_city": "Louisville",
+   "state": "KY"
+  },
+  {
+   "rank": 44,
+   "id": "memphis",
+   "name": "Memphis",
+   "primary_city": "Memphis",
+   "state": "TN"
+  },
+  {
+   "rank": 45,
+   "id": "richmond",
+   "name": "Richmond",
+   "primary_city": "Richmond",
+   "state": "VA"
+  },
+  {
+   "rank": 46,
+   "id": "salt-lake-city",
+   "name": "Salt Lake City",
+   "primary_city": "Salt Lake City",
+   "state": "UT"
+  },
+  {
+   "rank": 47,
+   "id": "birmingham",
+   "name": "Birmingham",
+   "primary_city": "Birmingham",
+   "state": "AL"
+  },
+  {
+   "rank": 48,
+   "id": "fresno",
+   "name": "Fresno",
+   "primary_city": "Fresno",
+   "state": "CA"
+  },
+  {
+   "rank": 49,
+   "id": "hartford",
+   "name": "Hartford",
+   "primary_city": "Hartford",
+   "state": "CT"
+  },
+  {
+   "rank": 50,
+   "id": "buffalo",
+   "name": "Buffalo",
+   "primary_city": "Buffalo",
+   "state": "NY"
+  }
+ ]
+}

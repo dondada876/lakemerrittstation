@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-history-15",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: History drive 15",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 119,
+ "config": {
+  "job_id": "san-francisco-oakland-history-15",
+  "metro_id": "san-francisco-oakland",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Berkeley_Center_for_Right-Wing_Studies",
+   "https://en.wikipedia.org/wiki/Security_Bank_and_Trust_Company_Building",
+   "https://en.wikipedia.org/wiki/Studio_Building_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/Almanac_Beer_Company",
+   "https://en.wikipedia.org/wiki/Berkeley_Buddhist_Monastery",
+   "https://en.wikipedia.org/wiki/Berkeley_Inn",
+   "https://en.wikipedia.org/wiki/Camino_of_Rancho_San_Antonio",
+   "https://en.wikipedia.org/wiki/Children%27s_Fairyland",
+   "https://en.wikipedia.org/wiki/Chochenyo_Park_(Alameda,_California)",
+   "https://en.wikipedia.org/wiki/Church_of_Ambrosia"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "church-of-ambrosia",
+   "name": "Church of Ambrosia",
+   "kind": "stop",
+   "lat": 37.79145,
+   "lng": -122.25037,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Church_of_Ambrosia"
+  },
+  {
+   "seq": 3,
+   "slug": "chochenyo-park-alameda-california",
+   "name": "Chochenyo Park",
+   "kind": "stop",
+   "lat": 37.76111111111111,
+   "lng": -122.24388888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chochenyo_Park_(Alameda,_California)"
+  },
+  {
+   "seq": 4,
+   "slug": "almanac-beer-company",
+   "name": "Almanac Beer Company",
+   "kind": "stop",
+   "lat": 37.7834,
+   "lng": -122.2991,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Almanac_Beer_Company"
+  },
+  {
+   "seq": 5,
+   "slug": "security-bank-and-trust-company-building",
+   "name": "Security Bank and Trust Company Building",
+   "kind": "stop",
+   "lat": 37.80222,
+   "lng": -122.27194,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Security_Bank_and_Trust_Company_Building"
+  },
+  {
+   "seq": 6,
+   "slug": "children-s-fairyland",
+   "name": "Children's Fairyland",
+   "kind": "stop",
+   "lat": 37.809,
+   "lng": -122.2599,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Children%27s_Fairyland"
+  },
+  {
+   "seq": 7,
+   "slug": "berkeley-buddhist-monastery",
+   "name": "Berkeley Buddhist Monastery",
+   "kind": "stop",
+   "lat": 37.86655,
+   "lng": -122.27383,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Buddhist_Monastery"
+  },
+  {
+   "seq": 8,
+   "slug": "studio-building-berkeley-california",
+   "name": "Studio Building",
+   "kind": "stop",
+   "lat": 37.87178055555555,
+   "lng": -122.26754444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Studio_Building_(Berkeley,_California)"
+  },
+  {
+   "seq": 9,
+   "slug": "berkeley-center-for-right-wing-studies",
+   "name": "Berkeley Center for Right-Wing Studies",
+   "kind": "stop",
+   "lat": 37.8719,
+   "lng": -122.2582,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Center_for_Right-Wing_Studies"
+  },
+  {
+   "seq": 10,
+   "slug": "berkeley-inn",
+   "name": "Berkeley Inn",
+   "kind": "stop",
+   "lat": 37.8662,
+   "lng": -122.2585,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Inn"
+  },
+  {
+   "seq": 11,
+   "slug": "camino-of-rancho-san-antonio",
+   "name": "Camino of Rancho San Antonio",
+   "kind": "stop",
+   "lat": 37.824444,
+   "lng": -122.258889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Camino_of_Rancho_San_Antonio"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

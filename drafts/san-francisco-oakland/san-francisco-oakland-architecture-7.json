@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-architecture-7",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Architecture drive 7",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 136,
+ "config": {
+  "job_id": "san-francisco-oakland-architecture-7",
+  "metro_id": "san-francisco-oakland",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Campbell_Hall_(UC_Berkeley)",
+   "https://en.wikipedia.org/wiki/Security_Bank_and_Trust_Company_Building",
+   "https://en.wikipedia.org/wiki/Cathedral_of_Saint_Francis_de_Sales_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Downtown_Berkeley_station",
+   "https://en.wikipedia.org/wiki/Kaiser_Center",
+   "https://en.wikipedia.org/wiki/Berkeley_Inn",
+   "https://en.wikipedia.org/wiki/J._Mora_Moss_House",
+   "https://en.wikipedia.org/wiki/Jack_London_Square",
+   "https://en.wikipedia.org/wiki/KNEW_(AM)",
+   "https://en.wikipedia.org/wiki/Margaret_Carnegie_Library"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "j-mora-moss-house",
+   "name": "J. Mora Moss House",
+   "kind": "stop",
+   "lat": 37.8238,
+   "lng": -122.2606,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/J._Mora_Moss_House"
+  },
+  {
+   "seq": 3,
+   "slug": "berkeley-inn",
+   "name": "Berkeley Inn",
+   "kind": "stop",
+   "lat": 37.8662,
+   "lng": -122.2585,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Inn"
+  },
+  {
+   "seq": 4,
+   "slug": "campbell-hall-uc-berkeley",
+   "name": "Campbell Hall",
+   "kind": "stop",
+   "lat": 37.873199,
+   "lng": -122.257063,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Campbell_Hall_(UC_Berkeley)"
+  },
+  {
+   "seq": 5,
+   "slug": "downtown-berkeley-station",
+   "name": "Downtown Berkeley station",
+   "kind": "stop",
+   "lat": 37.869799,
+   "lng": -122.268197,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Downtown_Berkeley_station"
+  },
+  {
+   "seq": 6,
+   "slug": "knew-am",
+   "name": "KNEW",
+   "kind": "stop",
+   "lat": 37.82769444444445,
+   "lng": -122.31580555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/KNEW_(AM)"
+  },
+  {
+   "seq": 7,
+   "slug": "cathedral-of-saint-francis-de-sales-oakland-california",
+   "name": "Cathedral of Saint Francis de Sales",
+   "kind": "stop",
+   "lat": 37.811039,
+   "lng": -122.272747,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cathedral_of_Saint_Francis_de_Sales_(Oakland,_California)"
+  },
+  {
+   "seq": 8,
+   "slug": "kaiser-center",
+   "name": "Kaiser Center",
+   "kind": "stop",
+   "lat": 37.8088,
+   "lng": -122.2644,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kaiser_Center"
+  },
+  {
+   "seq": 9,
+   "slug": "security-bank-and-trust-company-building",
+   "name": "Security Bank and Trust Company Building",
+   "kind": "stop",
+   "lat": 37.80222,
+   "lng": -122.27194,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Security_Bank_and_Trust_Company_Building"
+  },
+  {
+   "seq": 10,
+   "slug": "jack-london-square",
+   "name": "Jack London Square",
+   "kind": "stop",
+   "lat": 37.7942,
+   "lng": -122.2747,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Jack_London_Square"
+  },
+  {
+   "seq": 11,
+   "slug": "margaret-carnegie-library",
+   "name": "Margaret Carnegie Library",
+   "kind": "stop",
+   "lat": 37.7791,
+   "lng": -122.1816,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Margaret_Carnegie_Library"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

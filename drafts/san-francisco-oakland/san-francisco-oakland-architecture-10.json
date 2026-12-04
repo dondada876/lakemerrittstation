@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-architecture-10",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Architecture drive 10",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 122,
+ "config": {
+  "job_id": "san-francisco-oakland-architecture-10",
+  "metro_id": "san-francisco-oakland",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Giannini_Hall",
+   "https://en.wikipedia.org/wiki/Senior_Hall_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/Clorox_Building",
+   "https://en.wikipedia.org/wiki/Lake_Merritt_Plaza",
+   "https://en.wikipedia.org/wiki/Wat_Mongkolratanaram",
+   "https://en.wikipedia.org/wiki/Alameda_(island)",
+   "https://en.wikipedia.org/wiki/Alameda_Naval_Air_Museum",
+   "https://en.wikipedia.org/wiki/Alameda_Terminal",
+   "https://en.wikipedia.org/wiki/Alameda_Works_Shipyard",
+   "https://en.wikipedia.org/wiki/Alfred_H._Cohen_House"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "alfred-h-cohen-house",
+   "name": "Alfred H. Cohen House",
+   "kind": "stop",
+   "lat": 37.77972222222222,
+   "lng": -122.22666666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alfred_H._Cohen_House"
+  },
+  {
+   "seq": 3,
+   "slug": "alameda-island",
+   "name": "Alameda",
+   "kind": "stop",
+   "lat": 37.776666666666664,
+   "lng": -122.27777777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_(island)"
+  },
+  {
+   "seq": 4,
+   "slug": "alameda-terminal",
+   "name": "Alameda Terminal",
+   "kind": "stop",
+   "lat": 37.775777,
+   "lng": -122.304766,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Terminal"
+  },
+  {
+   "seq": 5,
+   "slug": "alameda-naval-air-museum",
+   "name": "Alameda Naval Air Museum",
+   "kind": "stop",
+   "lat": 37.7814,
+   "lng": -122.2992,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Naval_Air_Museum"
+  },
+  {
+   "seq": 6,
+   "slug": "alameda-works-shipyard",
+   "name": "Alameda Works Shipyard",
+   "kind": "stop",
+   "lat": 37.786944444444444,
+   "lng": -122.27527777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Works_Shipyard"
+  },
+  {
+   "seq": 7,
+   "slug": "clorox-building",
+   "name": "Clorox Building",
+   "kind": "stop",
+   "lat": 37.8034,
+   "lng": -122.2724,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Clorox_Building"
+  },
+  {
+   "seq": 8,
+   "slug": "lake-merritt-plaza",
+   "name": "Lake Merritt Plaza",
+   "kind": "stop",
+   "lat": 37.80778333333333,
+   "lng": -122.26502222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Merritt_Plaza"
+  },
+  {
+   "seq": 9,
+   "slug": "wat-mongkolratanaram",
+   "name": "Wat Mongkolratanaram",
+   "kind": "stop",
+   "lat": 37.85630277777778,
+   "lng": -122.27068333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Wat_Mongkolratanaram"
+  },
+  {
+   "seq": 10,
+   "slug": "giannini-hall",
+   "name": "Giannini Hall",
+   "kind": "stop",
+   "lat": 37.873544,
+   "lng": -122.262361,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Giannini_Hall"
+  },
+  {
+   "seq": 11,
+   "slug": "senior-hall-berkeley-california",
+   "name": "Senior Hall",
+   "kind": "stop",
+   "lat": 37.871944444444445,
+   "lng": -122.25444444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Senior_Hall_(Berkeley,_California)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

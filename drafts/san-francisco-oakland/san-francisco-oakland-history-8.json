@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-history-8",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: History drive 8",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 111,
+ "config": {
+  "job_id": "san-francisco-oakland-history-8",
+  "metro_id": "san-francisco-oakland",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hilgard_Hall",
+   "https://en.wikipedia.org/wiki/Berkeley_Faculty_Club",
+   "https://en.wikipedia.org/wiki/Greek_Orthodox_Church_of_the_Assumption",
+   "https://en.wikipedia.org/wiki/Masonic_Temple_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/Mr._Floppy%27s_Flophouse",
+   "https://en.wikipedia.org/wiki/Old_Berkeley_City_Hall",
+   "https://en.wikipedia.org/wiki/Patten_University",
+   "https://en.wikipedia.org/wiki/Ren%C3%A9_C._Davidson_Courthouse",
+   "https://en.wikipedia.org/wiki/Saint_Mary_Cemetery_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Seldon_Williams_House"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "greek-orthodox-church-of-the-assumption",
+   "name": "Greek Orthodox Church of the Assumption",
+   "kind": "stop",
+   "lat": 37.80416666666667,
+   "lng": -122.2786111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Greek_Orthodox_Church_of_the_Assumption"
+  },
+  {
+   "seq": 3,
+   "slug": "rene-c-davidson-courthouse",
+   "name": "René C. Davidson Courthouse",
+   "kind": "stop",
+   "lat": 37.79991666666667,
+   "lng": -122.26298888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ren%C3%A9_C._Davidson_Courthouse"
+  },
+  {
+   "seq": 4,
+   "slug": "mr-floppy-s-flophouse",
+   "name": "Mr. Floppy's Flophouse",
+   "kind": "stop",
+   "lat": 37.7893,
+   "lng": -122.2485,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mr._Floppy%27s_Flophouse"
+  },
+  {
+   "seq": 5,
+   "slug": "patten-university",
+   "name": "Patten University",
+   "kind": "stop",
+   "lat": 37.78638888888889,
+   "lng": -122.21944444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Patten_University"
+  },
+  {
+   "seq": 6,
+   "slug": "saint-mary-cemetery-oakland-california",
+   "name": "Saint Mary Cemetery",
+   "kind": "stop",
+   "lat": 37.835,
+   "lng": -122.24305555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Saint_Mary_Cemetery_(Oakland,_California)"
+  },
+  {
+   "seq": 7,
+   "slug": "seldon-williams-house",
+   "name": "Seldon Williams House",
+   "kind": "stop",
+   "lat": 37.8600458,
+   "lng": -122.245278,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Seldon_Williams_House"
+  },
+  {
+   "seq": 8,
+   "slug": "berkeley-faculty-club",
+   "name": "Berkeley Faculty Club",
+   "kind": "stop",
+   "lat": 37.871805555555554,
+   "lng": -122.25583333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Faculty_Club"
+  },
+  {
+   "seq": 9,
+   "slug": "hilgard-hall",
+   "name": "Hilgard Hall",
+   "kind": "stop",
+   "lat": 37.8733,
+   "lng": -122.2634,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hilgard_Hall"
+  },
+  {
+   "seq": 10,
+   "slug": "masonic-temple-berkeley-california",
+   "name": "Masonic Temple",
+   "kind": "stop",
+   "lat": 37.86805555555556,
+   "lng": -122.26611111111112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Masonic_Temple_(Berkeley,_California)"
+  },
+  {
+   "seq": 11,
+   "slug": "old-berkeley-city-hall",
+   "name": "Old Berkeley City Hall",
+   "kind": "stop",
+   "lat": 37.8691,
+   "lng": -122.2733,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Old_Berkeley_City_Hall"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

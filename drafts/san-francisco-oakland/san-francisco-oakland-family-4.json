@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-family-4",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Family drive 4",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 129,
+ "config": {
+  "job_id": "san-francisco-oakland-family-4",
+  "metro_id": "san-francisco-oakland",
+  "theme": "family",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Helen_Wills_Neuroscience_Institute",
+   "https://en.wikipedia.org/wiki/Hearst_Gymnasium_for_Women",
+   "https://en.wikipedia.org/wiki/Kaiser_Center_for_the_Arts",
+   "https://en.wikipedia.org/wiki/Lincoln_University_(California)",
+   "https://en.wikipedia.org/wiki/Pardee_Home",
+   "https://en.wikipedia.org/wiki/Roberts_Regional_Recreation_Area",
+   "https://en.wikipedia.org/wiki/The_Rainbow_Sign",
+   "https://en.wikipedia.org/wiki/United_States_lightship_Relief_(WLV-605)",
+   "https://en.wikipedia.org/wiki/A_Woman%27s_Place_(bookstore)",
+   "https://en.wikipedia.org/wiki/Alameda_(island)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "kaiser-center-for-the-arts",
+   "name": "Kaiser Center for the Arts",
+   "kind": "stop",
+   "lat": 37.7975,
+   "lng": -122.26166666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kaiser_Center_for_the_Arts"
+  },
+  {
+   "seq": 3,
+   "slug": "alameda-island",
+   "name": "Alameda",
+   "kind": "stop",
+   "lat": 37.776666666666664,
+   "lng": -122.27777777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_(island)"
+  },
+  {
+   "seq": 4,
+   "slug": "united-states-lightship-relief-wlv-605",
+   "name": "United States lightship Relief",
+   "kind": "stop",
+   "lat": 37.79568888888889,
+   "lng": -122.28059166666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/United_States_lightship_Relief_(WLV-605)"
+  },
+  {
+   "seq": 5,
+   "slug": "pardee-home",
+   "name": "Pardee Home",
+   "kind": "stop",
+   "lat": 37.80475,
+   "lng": -122.27788888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pardee_Home"
+  },
+  {
+   "seq": 6,
+   "slug": "lincoln-university-california",
+   "name": "Lincoln University",
+   "kind": "stop",
+   "lat": 37.80479444444444,
+   "lng": -122.26958055555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lincoln_University_(California)"
+  },
+  {
+   "seq": 7,
+   "slug": "a-woman-s-place-bookstore",
+   "name": "A Woman's Place",
+   "kind": "stop",
+   "lat": 37.83688888888889,
+   "lng": -122.25108333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/A_Woman%27s_Place_(bookstore)"
+  },
+  {
+   "seq": 8,
+   "slug": "the-rainbow-sign",
+   "name": "The Rainbow Sign",
+   "kind": "stop",
+   "lat": 37.8599,
+   "lng": -122.2719,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Rainbow_Sign"
+  },
+  {
+   "seq": 9,
+   "slug": "helen-wills-neuroscience-institute",
+   "name": "Helen Wills Neuroscience Institute",
+   "kind": "stop",
+   "lat": 37.874157,
+   "lng": -122.263925,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Helen_Wills_Neuroscience_Institute"
+  },
+  {
+   "seq": 10,
+   "slug": "hearst-gymnasium-for-women",
+   "name": "Hearst Gymnasium for Women",
+   "kind": "stop",
+   "lat": 37.8694,
+   "lng": -122.2568,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hearst_Gymnasium_for_Women"
+  },
+  {
+   "seq": 11,
+   "slug": "roberts-regional-recreation-area",
+   "name": "Roberts Regional Recreation Area",
+   "kind": "stop",
+   "lat": 37.81279166666666,
+   "lng": -122.17465277777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Roberts_Regional_Recreation_Area"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

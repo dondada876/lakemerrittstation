@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-scenic-14",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Scenic drive 14",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 133,
+ "config": {
+  "job_id": "san-francisco-oakland-scenic-14",
+  "metro_id": "san-francisco-oakland",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Downtown_Oakland",
+   "https://en.wikipedia.org/wiki/Murder_of_Nia_Wilson",
+   "https://en.wikipedia.org/wiki/Museum_of_Vertebrate_Zoology",
+   "https://en.wikipedia.org/wiki/Naval_Air_Station_Alameda",
+   "https://en.wikipedia.org/wiki/Nexus_Audio_Recording_Studio",
+   "https://en.wikipedia.org/wiki/Oakland_Ashram",
+   "https://en.wikipedia.org/wiki/Oakland_Charter_Academy",
+   "https://en.wikipedia.org/wiki/Oakland_Estuary",
+   "https://en.wikipedia.org/wiki/Oakland_Ferry_Terminal"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "museum-of-vertebrate-zoology",
+   "name": "Museum of Vertebrate Zoology",
+   "kind": "stop",
+   "lat": 37.87111111111111,
+   "lng": -122.26194444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_of_Vertebrate_Zoology"
+  },
+  {
+   "seq": 3,
+   "slug": "oakland-ashram",
+   "name": "Oakland Ashram",
+   "kind": "stop",
+   "lat": 37.8412,
+   "lng": -122.2833,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_Ashram"
+  },
+  {
+   "seq": 4,
+   "slug": "murder-of-nia-wilson",
+   "name": "Murder of Nia Wilson",
+   "kind": "stop",
+   "lat": 37.82826,
+   "lng": -122.267275,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Murder_of_Nia_Wilson"
+  },
+  {
+   "seq": 5,
+   "slug": "cathedral-of-christ-the-light-oakland-california",
+   "name": "Cathedral of Christ the Light",
+   "kind": "stop",
+   "lat": 37.8105,
+   "lng": -122.2631,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light_(Oakland,_California)"
+  },
+  {
+   "seq": 6,
+   "slug": "downtown-oakland",
+   "name": "Downtown Oakland",
+   "kind": "stop",
+   "lat": 37.80436,
+   "lng": -122.27114,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Downtown_Oakland"
+  },
+  {
+   "seq": 7,
+   "slug": "oakland-estuary",
+   "name": "Oakland Estuary",
+   "kind": "stop",
+   "lat": 37.79472777777777,
+   "lng": -122.31525555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_Estuary"
+  },
+  {
+   "seq": 8,
+   "slug": "naval-air-station-alameda",
+   "name": "Naval Air Station Alameda",
+   "kind": "stop",
+   "lat": 37.78611111111111,
+   "lng": -122.31861111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Naval_Air_Station_Alameda"
+  },
+  {
+   "seq": 9,
+   "slug": "oakland-ferry-terminal",
+   "name": "Oakland Ferry Terminal",
+   "kind": "stop",
+   "lat": 37.795208,
+   "lng": -122.2802275,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_Ferry_Terminal"
+  },
+  {
+   "seq": 10,
+   "slug": "nexus-audio-recording-studio",
+   "name": "Nexus Audio Recording Studio",
+   "kind": "stop",
+   "lat": 37.786332,
+   "lng": -122.24202,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Nexus_Audio_Recording_Studio"
+  },
+  {
+   "seq": 11,
+   "slug": "oakland-charter-academy",
+   "name": "Oakland Charter Academy",
+   "kind": "stop",
+   "lat": 37.775138,
+   "lng": -122.213148,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_Charter_Academy"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

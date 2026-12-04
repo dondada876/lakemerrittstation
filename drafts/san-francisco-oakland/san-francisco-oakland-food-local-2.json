@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-food-local-2",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Food Local drive 2",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 114,
+ "config": {
+  "job_id": "san-francisco-oakland-food-local-2",
+  "metro_id": "san-francisco-oakland",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/19th_Street_Oakland_station",
+   "https://en.wikipedia.org/wiki/Heinold%27s_First_and_Last_Chance_Saloon",
+   "https://en.wikipedia.org/wiki/Old_Oakland",
+   "https://en.wikipedia.org/wiki/Berkeley_Historic_Civic_Center_District",
+   "https://en.wikipedia.org/wiki/Cypress_Street_Viaduct",
+   "https://en.wikipedia.org/wiki/Emeryville_Public_Market",
+   "https://en.wikipedia.org/wiki/High_Street_Bridge",
+   "https://en.wikipedia.org/wiki/Mr._Floppy%27s_Flophouse",
+   "https://en.wikipedia.org/wiki/Park_Street_Bridge",
+   "https://en.wikipedia.org/wiki/Peralta_Community_College_District"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "high-street-bridge",
+   "name": "High Street Bridge",
+   "kind": "stop",
+   "lat": 37.7645,
+   "lng": -122.225,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/High_Street_Bridge"
+  },
+  {
+   "seq": 3,
+   "slug": "park-street-bridge",
+   "name": "Park Street Bridge",
+   "kind": "stop",
+   "lat": 37.77168888888889,
+   "lng": -122.23656944444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Park_Street_Bridge"
+  },
+  {
+   "seq": 4,
+   "slug": "mr-floppy-s-flophouse",
+   "name": "Mr. Floppy's Flophouse",
+   "kind": "stop",
+   "lat": 37.7893,
+   "lng": -122.2485,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mr._Floppy%27s_Flophouse"
+  },
+  {
+   "seq": 5,
+   "slug": "peralta-community-college-district",
+   "name": "Peralta Community College District",
+   "kind": "stop",
+   "lat": 37.79388888888889,
+   "lng": -122.25888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Peralta_Community_College_District"
+  },
+  {
+   "seq": 6,
+   "slug": "heinold-s-first-and-last-chance-saloon",
+   "name": "Heinold's First and Last Chance Saloon",
+   "kind": "stop",
+   "lat": 37.793749999999996,
+   "lng": -122.27458333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Heinold%27s_First_and_Last_Chance_Saloon"
+  },
+  {
+   "seq": 7,
+   "slug": "old-oakland",
+   "name": "Old Oakland",
+   "kind": "stop",
+   "lat": 37.801069444444444,
+   "lng": -122.27388333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Old_Oakland"
+  },
+  {
+   "seq": 8,
+   "slug": "19th-street-oakland-station",
+   "name": "19th Street Oakland station",
+   "kind": "stop",
+   "lat": 37.8079,
+   "lng": -122.269,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/19th_Street_Oakland_station"
+  },
+  {
+   "seq": 9,
+   "slug": "cypress-street-viaduct",
+   "name": "Cypress Street Viaduct",
+   "kind": "stop",
+   "lat": 37.8168,
+   "lng": -122.2895,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cypress_Street_Viaduct"
+  },
+  {
+   "seq": 10,
+   "slug": "emeryville-public-market",
+   "name": "Emeryville Public Market",
+   "kind": "stop",
+   "lat": 37.841,
+   "lng": -122.2936,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Emeryville_Public_Market"
+  },
+  {
+   "seq": 11,
+   "slug": "berkeley-historic-civic-center-district",
+   "name": "Berkeley Historic Civic Center District",
+   "kind": "stop",
+   "lat": 37.86944444444445,
+   "lng": -122.27027777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Historic_Civic_Center_District"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

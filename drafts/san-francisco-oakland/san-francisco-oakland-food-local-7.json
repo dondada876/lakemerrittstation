@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-food-local-7",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Food Local drive 7",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 111,
+ "config": {
+  "job_id": "san-francisco-oakland-food-local-7",
+  "metro_id": "san-francisco-oakland",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cosecha",
+   "https://en.wikipedia.org/wiki/Uptown_Oakland",
+   "https://en.wikipedia.org/wiki/Berkeley_Community_Theater",
+   "https://en.wikipedia.org/wiki/Caffe_Mediterraneum",
+   "https://en.wikipedia.org/wiki/Croll_Building",
+   "https://en.wikipedia.org/wiki/Cryer_%26_Sons",
+   "https://en.wikipedia.org/wiki/Eat_Real_Festival",
+   "https://en.wikipedia.org/wiki/Emeryville_station",
+   "https://en.wikipedia.org/wiki/Fentons_Creamery",
+   "https://en.wikipedia.org/wiki/Fikscue"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "cryer-sons",
+   "name": "Cryer & Sons",
+   "kind": "stop",
+   "lat": 37.778897,
+   "lng": -122.2431,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cryer_%26_Sons"
+  },
+  {
+   "seq": 3,
+   "slug": "fikscue",
+   "name": "Fikscue",
+   "kind": "stop",
+   "lat": 37.7683,
+   "lng": -122.2389,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fikscue"
+  },
+  {
+   "seq": 4,
+   "slug": "croll-building",
+   "name": "Croll Building",
+   "kind": "stop",
+   "lat": 37.77162777777777,
+   "lng": -122.27658611111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Croll_Building"
+  },
+  {
+   "seq": 5,
+   "slug": "eat-real-festival",
+   "name": "Eat Real Festival",
+   "kind": "stop",
+   "lat": 37.79512,
+   "lng": -122.27777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Eat_Real_Festival"
+  },
+  {
+   "seq": 6,
+   "slug": "cosecha",
+   "name": "Cosecha",
+   "kind": "stop",
+   "lat": 37.80171111111111,
+   "lng": -122.27506944444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cosecha"
+  },
+  {
+   "seq": 7,
+   "slug": "uptown-oakland",
+   "name": "Uptown Oakland",
+   "kind": "stop",
+   "lat": 37.809377777777776,
+   "lng": -122.27070833333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Uptown_Oakland"
+  },
+  {
+   "seq": 8,
+   "slug": "emeryville-station",
+   "name": "Emeryville station",
+   "kind": "stop",
+   "lat": 37.840682,
+   "lng": -122.292477,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Emeryville_station"
+  },
+  {
+   "seq": 9,
+   "slug": "berkeley-community-theater",
+   "name": "Berkeley Community Theater",
+   "kind": "stop",
+   "lat": 37.86845,
+   "lng": -122.27147,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Community_Theater"
+  },
+  {
+   "seq": 10,
+   "slug": "caffe-mediterraneum",
+   "name": "Caffe Mediterraneum",
+   "kind": "stop",
+   "lat": 37.8656,
+   "lng": -122.25841666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Caffe_Mediterraneum"
+  },
+  {
+   "seq": 11,
+   "slug": "fentons-creamery",
+   "name": "Fentons Creamery",
+   "kind": "stop",
+   "lat": 37.82805555555556,
+   "lng": -122.25,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fentons_Creamery"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

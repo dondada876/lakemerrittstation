@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Turns stations/*.json and tours/*.json into SQL for the station_network schema.
 //   node tools/to-sql.mjs > /tmp/stations-and-tours.sql
+//   node tools/to-sql.mjs --drafts=san-francisco-oakland   also includes engine drafts (and a station row for the metro)
 // Exits non-zero, writing nothing, if any station or tour fails its checks.
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -10,7 +11,7 @@ import { checkStation, checkTour, routeMeters } from '../lib/station.mjs';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const load = (dir) =>
   readdirSync(join(root, dir))
-    .filter((f) => f.endsWith('.json') && !f.startsWith('_'))
+    .filter((f) => f.endsWith('.json') && !f.startsWith('_') && !f.startsWith('.'))
     .sort()
     .map((f) => JSON.parse(readFileSync(join(root, dir, f), 'utf8')));
 
@@ -43,9 +44,10 @@ export function buildSql(stations, tours) {
     );
     for (const s of t.stops) {
       out.push(
-        `insert into station_network.tour_stops (tour_id, seq, slug, name, kind, location, trigger_radius_m, venue_slug, business_id, sponsored, notes) values ` +
+        `insert into station_network.tour_stops (tour_id, seq, slug, name, kind, location, trigger_radius_m, venue_slug, business_id, sponsored, lms_place_id, script, notes) values ` +
           `(${q(t.id)}, ${s.seq}, ${q(s.slug)}, ${q(s.name)}, ${q(s.kind)}, ${point(s)}, ${Number(s.trigger_radius_m)}, ` +
-          `${q(s.venue_slug)}, ${s.business_id ? `${q(s.business_id)}::uuid` : 'null'}, ${s.sponsored ? 'true' : 'false'}, ${q(s.notes)});`,
+          `${q(s.venue_slug)}, ${s.business_id ? `${q(s.business_id)}::uuid` : 'null'}, ${s.sponsored ? 'true' : 'false'}, ` +
+          `${q(s.lms_place_id)}, ${q(s.script)}, ${q(s.notes)});`,
       );
     }
   }
@@ -55,7 +57,21 @@ export function buildSql(stations, tours) {
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   try {
-    process.stdout.write(buildSql(load('stations'), load('tours')));
+    const stations = load('stations');
+    const tours = load('tours');
+    const drafts = process.argv.find((a) => a.startsWith('--drafts='))?.split('=')[1];
+    if (drafts) {
+      const extra = load(join('drafts', drafts));
+      for (const t of extra) {
+        if (!stations.some((s) => s.id === t.station_id)) {
+          const metro = JSON.parse(readFileSync(join(root, 'catalog/metros.json'), 'utf8')).metros.find((m) => m.id === t.station_id);
+          const s0 = t.stops[0];
+          stations.push({ id: t.station_id, name: metro?.name ?? t.station_id, center: { lat: s0.lat, lng: s0.lng }, radius_m: 20000 });
+        }
+      }
+      tours.push(...extra);
+    }
+    process.stdout.write(buildSql(stations, tours));
   } catch (e) {
     process.stderr.write(`${e.message}\n`);
     process.exit(1);

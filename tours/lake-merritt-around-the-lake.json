@@ -1,0 +1,211 @@
+{
+ "id": "lake-merritt-around-the-lake",
+ "station_id": "lake-merritt",
+ "title": "Around Lake Merritt: the full loop on foot",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 110,
+ "config": {
+  "theme": "nature-parks",
+  "audience": "everyone",
+  "best_time": "daylight",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Camron-Stanford_House",
+   "https://en.wikipedia.org/wiki/Children%27s_Fairyland",
+   "https://en.wikipedia.org/wiki/Cleveland_Cascade",
+   "https://en.wikipedia.org/wiki/Kaiser_Center_for_the_Arts",
+   "https://en.wikipedia.org/wiki/Lake_Merritt",
+   "https://en.wikipedia.org/wiki/Oakland_Museum_of_California",
+   "https://en.wikipedia.org/wiki/The_Bellevue-Staten"
+  ],
+  "narration": "written from the listed sources; read aloud by the voice step"
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station, 500 Grand Ave",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 40,
+   "script": "Welcome to Lake Merritt Station. Over the next three and a half miles you will walk all the way around Lake Merritt, the lake in the middle of Oakland. It covers 155 acres and is 3.4 miles around. It was not always a lake. It began as a tidal lagoon, an arm of the bay that rose and fell with the tide, ringed by about a thousand acres of wetlands where the Ohlone people fished, hunted and gathered food. Head west along Bellevue Avenue with the water on your left. The story starts as you walk.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  },
+  {
+   "seq": 2,
+   "slug": "bellevue-staten",
+   "name": "The Bellevue-Staten",
+   "kind": "stop",
+   "lat": 37.80793,
+   "lng": -122.2538,
+   "trigger_radius_m": 40,
+   "script": "Look up at the tower on the corner of Bellevue and Staten Avenues. The Bellevue-Staten went up in 1929, fourteen stories of Art Deco and Spanish Colonial design by Herman Carl Baumann, an architect born right here in Oakland. If it looks familiar, you are not alone. It resembles the apartment building in the 1984 movie Ghostbusters so closely that locals call it the Ghostbusters Building. It has been on the National Register of Historic Places since 1991.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Bellevue-Staten"
+   ]
+  },
+  {
+   "seq": 3,
+   "slug": "rotary-nature-center",
+   "name": "Rotary Nature Center and the Bird Islands",
+   "kind": "stop",
+   "lat": 37.807147,
+   "lng": -122.255965,
+   "trigger_radius_m": 50,
+   "script": "You are at the Rotary Nature Center. Out on the water are the Bird Islands, five of them, built between 1925 and 1956 from silt dredged off the lake bottom. Here is the bigger story. In 1869, Mayor Samuel Merritt wanted to protect the birds from duck hunters and stop the noise and danger of gunfire so close to the city. The next year, in 1870, the state legislature made Lake Merritt a wildlife refuge, the first in North America. No hunting at all, and fishing only by hook and line. That is why the lake is a National Historic Landmark. Watch for herons and egrets, and pelicans late in summer.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  },
+  {
+   "seq": 4,
+   "slug": "sailboat-house",
+   "name": "Lake Merritt Boating Center",
+   "kind": "stop",
+   "lat": 37.805018,
+   "lng": -122.257743,
+   "trigger_radius_m": 50,
+   "script": "This is the boating center. Look at the water itself. It is brackish, part fresh and part salt, because the lake is still connected to the bay through a channel at its south end. In 1868 Samuel Merritt paid for a dam between the estuary and the bay so the water level could be controlled. The water rose, grew less salty, and the lagoon became a lake. Bat rays and gobies live down there.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  },
+  {
+   "seq": 5,
+   "slug": "gardens-at-lake-merritt",
+   "name": "The Gardens at Lake Merritt",
+   "kind": "stop",
+   "lat": 37.806413,
+   "lng": -122.258365,
+   "trigger_radius_m": 50,
+   "script": "On your right are the Gardens at Lake Merritt, a botanical garden inside Lakeside Park. All of this point of land was once Adams Point, lined with houses. During the City Beautiful years, from 1893 to 1915, the city cleared the houses, planted lawns and imported trees, and turned it into the park you are walking through. Look for the lake's iconic plant, the New Zealand tea tree.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  },
+  {
+   "seq": 6,
+   "slug": "childrens-fairyland",
+   "name": "Children's Fairyland",
+   "kind": "stop",
+   "lat": 37.808759,
+   "lng": -122.260255,
+   "trigger_radius_m": 60,
+   "script": "Ahead is Children's Fairyland, ten acres of storybook sets, small rides and animals. A local service club, the Lake Merritt Breakfast Club, built it in 1950, and it became one of the earliest themed amusement parks in the country. That same year Walt Disney toured parks for ideas for what became Disneyland. He came here, and he hired Fairyland's first director, Dorothy Manes. Inside is the Open Storybook Puppet Theater, the oldest puppet theater in the United States that has never stopped running.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Children%27s_Fairyland"
+   ]
+  },
+  {
+   "seq": 7,
+   "slug": "lake-chalet",
+   "name": "The 1909 Municipal Boat House",
+   "kind": "stop",
+   "lat": 37.802235,
+   "lng": -122.26156,
+   "trigger_radius_m": 40,
+   "script": "Cross to Lakeside Drive. The building on the water was the Municipal Boat House, built in 1909. In 2008 it was renovated into the Lake Chalet restaurant, part of the Measure DD work. In 2002 Oakland voters passed Measure DD, a 198 million dollar parks bond, with 80 percent of the vote. Much of the shoreline you are walking was rebuilt with that money.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  },
+  {
+   "seq": 8,
+   "slug": "camron-stanford-house",
+   "name": "Camron-Stanford House",
+   "kind": "stop",
+   "lat": 37.801444,
+   "lng": -122.262189,
+   "trigger_radius_m": 40,
+   "script": "This Italianate Victorian was built in 1876. Tax records suggest Samuel Merritt himself built it to promote his new lake. A year later it passed to Alice Camron, who bought it with an inheritance from her father, the California pioneer John Marsh. Fine homes once lined this shore. This is the only one left. In the early 1900s it became the city's first museum.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Camron-Stanford_House",
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  },
+  {
+   "seq": 9,
+   "slug": "lake-merritt-amphitheater",
+   "name": "Lake Merritt Amphitheater",
+   "kind": "stop",
+   "lat": 37.799045,
+   "lng": -122.26068,
+   "trigger_radius_m": 50,
+   "script": "Take a seat on the amphitheater steps if you like. Look across the lake to the far shore. That road, Lakeshore Avenue, is built on the lake itself. Merritt's dam stopped the tides that once flushed the lagoon, so silt kept building up. Dredging began in 1891, and the silt was piled along the eastern shore to make a foundation for the road. You will walk on it soon.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  },
+  {
+   "seq": 10,
+   "slug": "kaiser-center-for-the-arts",
+   "name": "Henry J. Kaiser Center for the Arts and the Oakland Museum",
+   "kind": "stop",
+   "lat": 37.797578,
+   "lng": -122.26157,
+   "trigger_radius_m": 50,
+   "script": "The grand building ahead opened in 1915 as the Oakland Civic Auditorium, a Beaux-Arts landmark by architect John J. Donovan with a 5,492-seat arena. After a 1984 renovation it was renamed for the industrialist Henry J. Kaiser. Just behind it, at 1000 Oak Street, is the Oakland Museum of California, with more than 1.8 million objects telling the story of California.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kaiser_Center_for_the_Arts",
+    "https://en.wikipedia.org/wiki/Oakland_Museum_of_California"
+   ]
+  },
+  {
+   "seq": 11,
+   "slug": "channel-park",
+   "name": "Lake Merritt Channel",
+   "kind": "stop",
+   "lat": 37.792969,
+   "lng": -122.261785,
+   "trigger_radius_m": 80,
+   "script": "This is the channel, the lake's link to the estuary and the bay. Here is the part of the story people forget. After Oakland incorporated in 1852, the estuary became the city's sewer. For years the lake was something to hold your nose at. The fix took more than a century: sewers, dredging and, most recently, Measure DD, which cut 12th Street down and reopened this waterfront to people on foot and on bikes. Now turn north and follow Lakeshore Avenue up the east shore.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  },
+  {
+   "seq": 12,
+   "slug": "cleveland-cascade",
+   "name": "Cleveland Cascade",
+   "kind": "stop",
+   "lat": 37.806169,
+   "lng": -122.249421,
+   "trigger_radius_m": 50,
+   "script": "On your right is the Cleveland Cascade, a 250-foot stairway climbing the hill. It opened in 1923, designed by landscape architect Howard Gilkey. Water once tumbled down three tiers of waterfalls into twenty basins and a pool at the bottom, between twin stairs running from Merritt Avenue down to Lakeshore. At night, colored lights in rainbow order lit the falls. When it opened, the city called it one of the few things of this kind in the West. Climb it if your legs are willing.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cleveland_Cascade",
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  },
+  {
+   "seq": 13,
+   "slug": "lake-merritt-pergola",
+   "name": "The Pergola at El Embarcadero",
+   "kind": "stop",
+   "lat": 37.809213,
+   "lng": -122.249553,
+   "trigger_radius_m": 60,
+   "script": "This colonnade is the pergola, built in 1913 in the Mission Revival style at the lake's northeastern tip. Look at the lamp posts ringing the shore. In 1925 the Necklace of Lights was turned on around the lake. In 1941 the lights came down to meet World War Two blackout rules, part of keeping the coast dark in case of air raids. The lake stayed dark for more than forty years, until a decade-long campaign by the same Breakfast Club that built Fairyland got them lit again in 1987.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  },
+  {
+   "seq": 14,
+   "slug": "end",
+   "name": "Lake Merritt Station, 500 Grand Ave",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 40,
+   "script": "You are back at Lake Merritt Station, three and a half miles and a century and a half of stories later. Come back after dark to see the Necklace of Lights, and on Tuesday and Thursday nights join the Light Show at the station. If you came by car, the drive version of this tour picks up where your feet left off.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Merritt"
+   ]
+  }
+ ]
+}

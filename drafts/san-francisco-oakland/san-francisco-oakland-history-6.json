@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-history-6",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: History drive 6",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 134,
+ "config": {
+  "job_id": "san-francisco-oakland-history-6",
+  "metro_id": "san-francisco-oakland",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Essig_Museum_of_Entomology",
+   "https://en.wikipedia.org/wiki/Alameda_County_Building_and_Loan_Association_Building",
+   "https://en.wikipedia.org/wiki/Alameda_Veterans%27_Memorial_Building",
+   "https://en.wikipedia.org/wiki/Alameda_Works_Shipyard",
+   "https://en.wikipedia.org/wiki/Aurelia_Reinhardt_Alumnae_Memorial_House",
+   "https://en.wikipedia.org/wiki/Berkeley_Zen_Center",
+   "https://en.wikipedia.org/wiki/Bowles_Hall",
+   "https://en.wikipedia.org/wiki/Brooklyn_Presbyterian_Church_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Caffe_Mediterraneum",
+   "https://en.wikipedia.org/wiki/Corder_Building"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "aurelia-reinhardt-alumnae-memorial-house",
+   "name": "Aurelia Reinhardt Alumnae Memorial House",
+   "kind": "stop",
+   "lat": 37.7826,
+   "lng": -122.1802,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Aurelia_Reinhardt_Alumnae_Memorial_House"
+  },
+  {
+   "seq": 3,
+   "slug": "alameda-veterans-memorial-building",
+   "name": "Alameda Veterans' Memorial Building",
+   "kind": "stop",
+   "lat": 37.766186,
+   "lng": -122.246475,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Veterans%27_Memorial_Building"
+  },
+  {
+   "seq": 4,
+   "slug": "brooklyn-presbyterian-church-oakland-california",
+   "name": "Brooklyn Presbyterian Church",
+   "kind": "stop",
+   "lat": 37.79125,
+   "lng": -122.247563,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brooklyn_Presbyterian_Church_(Oakland,_California)"
+  },
+  {
+   "seq": 5,
+   "slug": "alameda-works-shipyard",
+   "name": "Alameda Works Shipyard",
+   "kind": "stop",
+   "lat": 37.786944444444444,
+   "lng": -122.27527777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Works_Shipyard"
+  },
+  {
+   "seq": 6,
+   "slug": "alameda-county-building-and-loan-association-building",
+   "name": "Alameda County Building and Loan Association Building",
+   "kind": "stop",
+   "lat": 37.80677,
+   "lng": -122.272826,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_County_Building_and_Loan_Association_Building"
+  },
+  {
+   "seq": 7,
+   "slug": "berkeley-zen-center",
+   "name": "Berkeley Zen Center",
+   "kind": "stop",
+   "lat": 37.85654,
+   "lng": -122.269917,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Zen_Center"
+  },
+  {
+   "seq": 8,
+   "slug": "corder-building",
+   "name": "Corder Building",
+   "kind": "stop",
+   "lat": 37.867092,
+   "lng": -122.268047,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Corder_Building"
+  },
+  {
+   "seq": 9,
+   "slug": "essig-museum-of-entomology",
+   "name": "Essig Museum of Entomology",
+   "kind": "stop",
+   "lat": 37.8713,
+   "lng": -122.2621,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Essig_Museum_of_Entomology"
+  },
+  {
+   "seq": 10,
+   "slug": "bowles-hall",
+   "name": "Bowles Hall",
+   "kind": "stop",
+   "lat": 37.87336111111111,
+   "lng": -122.25291666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bowles_Hall"
+  },
+  {
+   "seq": 11,
+   "slug": "caffe-mediterraneum",
+   "name": "Caffe Mediterraneum",
+   "kind": "stop",
+   "lat": 37.8656,
+   "lng": -122.25841666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Caffe_Mediterraneum"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

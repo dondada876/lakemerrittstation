@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-art-murals-1",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Art Murals drive 1",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 139,
+ "config": {
+  "job_id": "san-francisco-oakland-art-murals-1",
+  "metro_id": "san-francisco-oakland",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mills_College_Art_Museum",
+   "https://en.wikipedia.org/wiki/Museum_of_Art_and_Digital_Entertainment",
+   "https://en.wikipedia.org/wiki/Creative_Growth_Art_Center",
+   "https://en.wikipedia.org/wiki/Emeryville_mudflat_sculptures",
+   "https://en.wikipedia.org/wiki/Essig_Museum_of_Entomology",
+   "https://en.wikipedia.org/wiki/Kaiser_Center_for_the_Arts",
+   "https://en.wikipedia.org/wiki/Magnes_Collection_of_Jewish_Art_and_Life",
+   "https://en.wikipedia.org/wiki/Alameda_Naval_Air_Museum",
+   "https://en.wikipedia.org/wiki/Berkeley_Fire_Department",
+   "https://en.wikipedia.org/wiki/California_College_of_the_Arts"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "creative-growth-art-center",
+   "name": "Creative Growth Art Center",
+   "kind": "stop",
+   "lat": 37.813078,
+   "lng": -122.264202,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Creative_Growth_Art_Center"
+  },
+  {
+   "seq": 3,
+   "slug": "california-college-of-the-arts",
+   "name": "California College of the Arts",
+   "kind": "stop",
+   "lat": 37.83593,
+   "lng": -122.2503,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/California_College_of_the_Arts"
+  },
+  {
+   "seq": 4,
+   "slug": "magnes-collection-of-jewish-art-and-life",
+   "name": "Magnes Collection of Jewish Art and Life",
+   "kind": "stop",
+   "lat": 37.8592,
+   "lng": -122.248,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Magnes_Collection_of_Jewish_Art_and_Life"
+  },
+  {
+   "seq": 5,
+   "slug": "essig-museum-of-entomology",
+   "name": "Essig Museum of Entomology",
+   "kind": "stop",
+   "lat": 37.8713,
+   "lng": -122.2621,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Essig_Museum_of_Entomology"
+  },
+  {
+   "seq": 6,
+   "slug": "berkeley-fire-department",
+   "name": "Berkeley Fire Department",
+   "kind": "stop",
+   "lat": 37.87,
+   "lng": -122.27,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Fire_Department"
+  },
+  {
+   "seq": 7,
+   "slug": "emeryville-mudflat-sculptures",
+   "name": "Emeryville mudflat sculptures",
+   "kind": "stop",
+   "lat": 37.835091,
+   "lng": -122.296717,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Emeryville_mudflat_sculptures"
+  },
+  {
+   "seq": 8,
+   "slug": "alameda-naval-air-museum",
+   "name": "Alameda Naval Air Museum",
+   "kind": "stop",
+   "lat": 37.7814,
+   "lng": -122.2992,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Naval_Air_Museum"
+  },
+  {
+   "seq": 9,
+   "slug": "museum-of-art-and-digital-entertainment",
+   "name": "Museum of Art and Digital Entertainment",
+   "kind": "stop",
+   "lat": 37.80217243187641,
+   "lng": -122.27327765569068,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_of_Art_and_Digital_Entertainment"
+  },
+  {
+   "seq": 10,
+   "slug": "kaiser-center-for-the-arts",
+   "name": "Kaiser Center for the Arts",
+   "kind": "stop",
+   "lat": 37.7975,
+   "lng": -122.26166666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kaiser_Center_for_the_Arts"
+  },
+  {
+   "seq": 11,
+   "slug": "mills-college-art-museum",
+   "name": "Mills College Art Museum",
+   "kind": "stop",
+   "lat": 37.7833,
+   "lng": -122.1819,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mills_College_Art_Museum"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-music-culture-4",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Music Culture drive 4",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 97,
+ "config": {
+  "job_id": "san-francisco-oakland-music-culture-4",
+  "metro_id": "san-francisco-oakland",
+  "theme": "music-culture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Berkeley_Community_Theater",
+   "https://en.wikipedia.org/wiki/College_Women%27s_Club",
+   "https://en.wikipedia.org/wiki/Morcom_Rose_Garden",
+   "https://en.wikipedia.org/wiki/Nexus_Audio_Recording_Studio",
+   "https://en.wikipedia.org/wiki/Oakland_Ballet",
+   "https://en.wikipedia.org/wiki/Oakland_City_Center",
+   "https://en.wikipedia.org/wiki/Oaks_Park_(stadium)",
+   "https://en.wikipedia.org/wiki/Shotgun_Players",
+   "https://en.wikipedia.org/wiki/St._John%27s_Presbyterian_Church_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/A_Woman%27s_Place_(bookstore)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "morcom-rose-garden",
+   "name": "Morcom Rose Garden",
+   "kind": "stop",
+   "lat": 37.819734000000004,
+   "lng": -122.24699722222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Morcom_Rose_Garden"
+  },
+  {
+   "seq": 3,
+   "slug": "a-woman-s-place-bookstore",
+   "name": "A Woman's Place",
+   "kind": "stop",
+   "lat": 37.83688888888889,
+   "lng": -122.25108333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/A_Woman%27s_Place_(bookstore)"
+  },
+  {
+   "seq": 4,
+   "slug": "st-john-s-presbyterian-church-berkeley-california",
+   "name": "St. John's Presbyterian Church",
+   "kind": "stop",
+   "lat": 37.86222222222222,
+   "lng": -122.2538888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/St._John%27s_Presbyterian_Church_(Berkeley,_California)"
+  },
+  {
+   "seq": 5,
+   "slug": "college-women-s-club",
+   "name": "College Women's Club",
+   "kind": "stop",
+   "lat": 37.869222,
+   "lng": -122.255514,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/College_Women%27s_Club"
+  },
+  {
+   "seq": 6,
+   "slug": "berkeley-community-theater",
+   "name": "Berkeley Community Theater",
+   "kind": "stop",
+   "lat": 37.86845,
+   "lng": -122.27147,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Community_Theater"
+  },
+  {
+   "seq": 7,
+   "slug": "shotgun-players",
+   "name": "Shotgun Players",
+   "kind": "stop",
+   "lat": 37.85457777777778,
+   "lng": -122.27091666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Shotgun_Players"
+  },
+  {
+   "seq": 8,
+   "slug": "oaks-park-stadium",
+   "name": "Oaks Park",
+   "kind": "stop",
+   "lat": 37.83305555555556,
+   "lng": -122.28166666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oaks_Park_(stadium)"
+  },
+  {
+   "seq": 9,
+   "slug": "oakland-ballet",
+   "name": "Oakland Ballet",
+   "kind": "stop",
+   "lat": 37.8111,
+   "lng": -122.2671,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_Ballet"
+  },
+  {
+   "seq": 10,
+   "slug": "oakland-city-center",
+   "name": "Oakland City Center",
+   "kind": "stop",
+   "lat": 37.8041,
+   "lng": -122.2726,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_City_Center"
+  },
+  {
+   "seq": 11,
+   "slug": "nexus-audio-recording-studio",
+   "name": "Nexus Audio Recording Studio",
+   "kind": "stop",
+   "lat": 37.786332,
+   "lng": -122.24202,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Nexus_Audio_Recording_Studio"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

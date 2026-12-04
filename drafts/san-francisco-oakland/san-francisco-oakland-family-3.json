@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-family-3",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Family drive 3",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 114,
+ "config": {
+  "job_id": "san-francisco-oakland-family-3",
+  "metro_id": "san-francisco-oakland",
+  "theme": "family",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Essig_Museum_of_Entomology",
+   "https://en.wikipedia.org/wiki/Alameda_County_Building_and_Loan_Association_Building",
+   "https://en.wikipedia.org/wiki/Camron-Stanford_House",
+   "https://en.wikipedia.org/wiki/Harold_E._Jones_Child_Study_Center",
+   "https://en.wikipedia.org/wiki/Idora_Park",
+   "https://en.wikipedia.org/wiki/Magnes_Collection_of_Jewish_Art_and_Life",
+   "https://en.wikipedia.org/wiki/Molecular_Foundry",
+   "https://en.wikipedia.org/wiki/Mosswood_Park",
+   "https://en.wikipedia.org/wiki/Pacific_Reserve_Fleet,_Alameda",
+   "https://en.wikipedia.org/wiki/Raimondi_Park"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "mosswood-park",
+   "name": "Mosswood Park",
+   "kind": "stop",
+   "lat": 37.823888888888895,
+   "lng": -122.26,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mosswood_Park"
+  },
+  {
+   "seq": 3,
+   "slug": "magnes-collection-of-jewish-art-and-life",
+   "name": "Magnes Collection of Jewish Art and Life",
+   "kind": "stop",
+   "lat": 37.8592,
+   "lng": -122.248,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Magnes_Collection_of_Jewish_Art_and_Life"
+  },
+  {
+   "seq": 4,
+   "slug": "molecular-foundry",
+   "name": "Molecular Foundry",
+   "kind": "stop",
+   "lat": 37.8749,
+   "lng": -122.2425,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Molecular_Foundry"
+  },
+  {
+   "seq": 5,
+   "slug": "essig-museum-of-entomology",
+   "name": "Essig Museum of Entomology",
+   "kind": "stop",
+   "lat": 37.8713,
+   "lng": -122.2621,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Essig_Museum_of_Entomology"
+  },
+  {
+   "seq": 6,
+   "slug": "harold-e-jones-child-study-center",
+   "name": "Harold E. Jones Child Study Center",
+   "kind": "stop",
+   "lat": 37.86573611111111,
+   "lng": -122.26431388888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Harold_E._Jones_Child_Study_Center"
+  },
+  {
+   "seq": 7,
+   "slug": "idora-park",
+   "name": "Idora Park",
+   "kind": "stop",
+   "lat": 37.842394444444444,
+   "lng": -122.26315555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Idora_Park"
+  },
+  {
+   "seq": 8,
+   "slug": "raimondi-park",
+   "name": "Raimondi Park",
+   "kind": "stop",
+   "lat": 37.8161,
+   "lng": -122.2939,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Raimondi_Park"
+  },
+  {
+   "seq": 9,
+   "slug": "pacific-reserve-fleet-alameda",
+   "name": "Pacific Reserve Fleet, Alameda",
+   "kind": "stop",
+   "lat": 37.77254166666667,
+   "lng": -122.30284166666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pacific_Reserve_Fleet,_Alameda"
+  },
+  {
+   "seq": 10,
+   "slug": "alameda-county-building-and-loan-association-building",
+   "name": "Alameda County Building and Loan Association Building",
+   "kind": "stop",
+   "lat": 37.80677,
+   "lng": -122.272826,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_County_Building_and_Loan_Association_Building"
+  },
+  {
+   "seq": 11,
+   "slug": "camron-stanford-house",
+   "name": "Camron-Stanford House",
+   "kind": "stop",
+   "lat": 37.80138888888889,
+   "lng": -122.2611111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Camron-Stanford_House"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

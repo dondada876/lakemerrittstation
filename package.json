@@ -4,6 +4,13 @@
   "type": "module",
   "scripts": {
     "test": "node --test test/*.test.mjs",
-    "sql": "node tools/to-sql.mjs"
+    "sql": "node tools/to-sql.mjs",
+    "plan": "node engine/plan.mjs",
+    "research": "node engine/research.mjs",
+    "draft": "node engine/draft.mjs",
+    "write": "node engine/write.mjs"
+  },
+  "optionalDependencies": {
+    "@anthropic-ai/sdk": "*"
   }
 }

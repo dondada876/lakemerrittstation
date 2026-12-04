@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-architecture-5",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Architecture drive 5",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 126,
+ "config": {
+  "job_id": "san-francisco-oakland-architecture-5",
+  "metro_id": "san-francisco-oakland",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Moses_Hall",
+   "https://en.wikipedia.org/wiki/Alameda_County_Building_and_Loan_Association_Building",
+   "https://en.wikipedia.org/wiki/Ordway_Building",
+   "https://en.wikipedia.org/wiki/UC_Theatre",
+   "https://en.wikipedia.org/wiki/Old_Oakland",
+   "https://en.wikipedia.org/wiki/The_Chandler_Building",
+   "https://en.wikipedia.org/wiki/Alameda_Naval_Hospital",
+   "https://en.wikipedia.org/wiki/Altenheim_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/American_Bag_Company_and_Union_Hide_Company",
+   "https://en.wikipedia.org/wiki/Aurelia_Reinhardt_Alumnae_Memorial_House"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "american-bag-company-and-union-hide-company",
+   "name": "American Bag Company and Union Hide Company",
+   "kind": "stop",
+   "lat": 37.795036,
+   "lng": -122.272156,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/American_Bag_Company_and_Union_Hide_Company"
+  },
+  {
+   "seq": 3,
+   "slug": "alameda-naval-hospital",
+   "name": "Alameda Naval Hospital",
+   "kind": "stop",
+   "lat": 37.79125,
+   "lng": -122.280856,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Naval_Hospital"
+  },
+  {
+   "seq": 4,
+   "slug": "old-oakland",
+   "name": "Old Oakland",
+   "kind": "stop",
+   "lat": 37.801069444444444,
+   "lng": -122.27388333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Old_Oakland"
+  },
+  {
+   "seq": 5,
+   "slug": "alameda-county-building-and-loan-association-building",
+   "name": "Alameda County Building and Loan Association Building",
+   "kind": "stop",
+   "lat": 37.80677,
+   "lng": -122.272826,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_County_Building_and_Loan_Association_Building"
+  },
+  {
+   "seq": 6,
+   "slug": "ordway-building",
+   "name": "Ordway Building",
+   "kind": "stop",
+   "lat": 37.8099,
+   "lng": -122.264,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ordway_Building"
+  },
+  {
+   "seq": 7,
+   "slug": "uc-theatre",
+   "name": "UC Theatre",
+   "kind": "stop",
+   "lat": 37.87138888888889,
+   "lng": -122.26972222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/UC_Theatre"
+  },
+  {
+   "seq": 8,
+   "slug": "moses-hall",
+   "name": "Moses Hall",
+   "kind": "stop",
+   "lat": 37.871,
+   "lng": -122.25809,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Moses_Hall"
+  },
+  {
+   "seq": 9,
+   "slug": "the-chandler-building",
+   "name": "The Chandler Building",
+   "kind": "stop",
+   "lat": 37.86525,
+   "lng": -122.25871388888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Chandler_Building"
+  },
+  {
+   "seq": 10,
+   "slug": "aurelia-reinhardt-alumnae-memorial-house",
+   "name": "Aurelia Reinhardt Alumnae Memorial House",
+   "kind": "stop",
+   "lat": 37.7826,
+   "lng": -122.1802,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Aurelia_Reinhardt_Alumnae_Memorial_House"
+  },
+  {
+   "seq": 11,
+   "slug": "altenheim-oakland-california",
+   "name": "Altenheim",
+   "kind": "stop",
+   "lat": 37.800786,
+   "lng": -122.2208,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Altenheim_(Oakland,_California)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

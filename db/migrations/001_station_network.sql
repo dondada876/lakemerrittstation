@@ -147,11 +147,29 @@ create table station_network.tour_stops (
   venue_slug        text,                       -- tev_catalog.venues.slug when it is a catalog venue
   business_id       uuid references station_network.businesses(id) on delete set null,
   sponsored         boolean not null default false,   -- shown and spoken as "Featured partner"
+  lms_place_id      text,                       -- public.lms_places.id for a business on the station map
+  script            text,                       -- narration spoken at this stop
   notes             text,
   primary key (tour_id, seq),
   unique (tour_id, slug),
   check (not sponsored or business_id is not null)
 );
+
+-- The production line: one row per planned tour (50 metros x 100 drive tours = 5,000 rows, plus walk companions).
+create table station_network.tour_jobs (
+  id           text primary key check (id ~ '^[a-z0-9-]{2,80}$'),
+  metro_id     text not null,
+  theme        text not null,
+  variant      integer not null default 1,
+  mode         text not null check (mode in ('drive', 'walk', 'bike', 'transit')),
+  stage        text not null default 'planned'
+               check (stage in ('planned', 'researched', 'drafted', 'checked', 'voiced', 'approved', 'live', 'failed')),
+  attempts     integer not null default 0,
+  last_error   text,
+  updated_at   timestamptz not null default now(),
+  unique (metro_id, theme, mode, variant)
+);
+create index on station_network.tour_jobs (stage, metro_id);
 
 -- Sales list: businesses on the station map, ranked for outreach. Reads public.lms_places.
 create view station_network.v_prospects as
@@ -187,6 +205,7 @@ alter table station_network.capacity_zones        enable row level security;
 alter table station_network.availability_signals  enable row level security;
 alter table station_network.tours                 enable row level security;
 alter table station_network.tour_stops            enable row level security;
+alter table station_network.tour_jobs             enable row level security;
 alter view  station_network.v_prospects set (security_invoker = true);
 revoke all on schema station_network from anon, authenticated;
 

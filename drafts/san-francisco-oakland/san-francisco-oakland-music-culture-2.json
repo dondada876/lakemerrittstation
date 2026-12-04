@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-music-culture-2",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Music Culture drive 2",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 121,
+ "config": {
+  "job_id": "san-francisco-oakland-music-culture-2",
+  "metro_id": "san-francisco-oakland",
+  "theme": "music-culture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fox_Oakland_Theatre",
+   "https://en.wikipedia.org/wiki/Berkeley_Jazz_Festival",
+   "https://en.wikipedia.org/wiki/Berkeley_Repertory_Theatre",
+   "https://en.wikipedia.org/wiki/Berkeley_City_Club",
+   "https://en.wikipedia.org/wiki/Ghost_Ship_warehouse_fire",
+   "https://en.wikipedia.org/wiki/Kaiser_Center_for_the_Arts",
+   "https://en.wikipedia.org/wiki/Mosswood_Park",
+   "https://en.wikipedia.org/wiki/Oakland_California_Temple",
+   "https://en.wikipedia.org/wiki/Bay_Street_Emeryville",
+   "https://en.wikipedia.org/wiki/Berkeley_Digital_Film_Institute"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "mosswood-park",
+   "name": "Mosswood Park",
+   "kind": "stop",
+   "lat": 37.823888888888895,
+   "lng": -122.26,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mosswood_Park"
+  },
+  {
+   "seq": 3,
+   "slug": "bay-street-emeryville",
+   "name": "Bay Street Emeryville",
+   "kind": "stop",
+   "lat": 37.8353,
+   "lng": -122.2922,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bay_Street_Emeryville"
+  },
+  {
+   "seq": 4,
+   "slug": "berkeley-digital-film-institute",
+   "name": "Berkeley Digital Film Institute",
+   "kind": "stop",
+   "lat": 37.858472222222225,
+   "lng": -122.29051111111112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Digital_Film_Institute"
+  },
+  {
+   "seq": 5,
+   "slug": "berkeley-repertory-theatre",
+   "name": "Berkeley Repertory Theatre",
+   "kind": "stop",
+   "lat": 37.87112777777778,
+   "lng": -122.26929722222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Repertory_Theatre"
+  },
+  {
+   "seq": 6,
+   "slug": "berkeley-city-club",
+   "name": "Berkeley City Club",
+   "kind": "stop",
+   "lat": 37.8676,
+   "lng": -122.2628,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_City_Club"
+  },
+  {
+   "seq": 7,
+   "slug": "berkeley-jazz-festival",
+   "name": "Berkeley Jazz Festival",
+   "kind": "stop",
+   "lat": 37.87361111111111,
+   "lng": -122.25416666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Berkeley_Jazz_Festival"
+  },
+  {
+   "seq": 8,
+   "slug": "oakland-california-temple",
+   "name": "Oakland California Temple",
+   "kind": "stop",
+   "lat": 37.8078,
+   "lng": -122.1991,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oakland_California_Temple"
+  },
+  {
+   "seq": 9,
+   "slug": "ghost-ship-warehouse-fire",
+   "name": "Ghost Ship warehouse fire",
+   "kind": "stop",
+   "lat": 37.7777,
+   "lng": -122.2271,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ghost_Ship_warehouse_fire"
+  },
+  {
+   "seq": 10,
+   "slug": "kaiser-center-for-the-arts",
+   "name": "Kaiser Center for the Arts",
+   "kind": "stop",
+   "lat": 37.7975,
+   "lng": -122.26166666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kaiser_Center_for_the_Arts"
+  },
+  {
+   "seq": 11,
+   "slug": "fox-oakland-theatre",
+   "name": "Fox Oakland Theatre",
+   "kind": "stop",
+   "lat": 37.80888888888889,
+   "lng": -122.26916666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fox_Oakland_Theatre"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-history-12",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: History drive 12",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 127,
+ "config": {
+  "job_id": "san-francisco-oakland-history-12",
+  "metro_id": "san-francisco-oakland",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Senior_Hall_(Berkeley,_California)",
+   "https://en.wikipedia.org/wiki/University_House,_Berkeley",
+   "https://en.wikipedia.org/wiki/Fox_Oakland_Theatre",
+   "https://en.wikipedia.org/wiki/Lake_Merritt",
+   "https://en.wikipedia.org/wiki/Laney_College",
+   "https://en.wikipedia.org/wiki/Leimert_Bridge",
+   "https://en.wikipedia.org/wiki/Lothlorien_(co-op)",
+   "https://en.wikipedia.org/wiki/Magnes_Collection_of_Jewish_Art_and_Life",
+   "https://en.wikipedia.org/wiki/Margaret_Carnegie_Library",
+   "https://en.wikipedia.org/wiki/Masonic_Temple_and_Lodge_(Alameda,_California)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "fox-oakland-theatre",
+   "name": "Fox Oakland Theatre",
+   "kind": "stop",
+   "lat": 37.80888888888889,
+   "lng": -122.26916666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fox_Oakland_Theatre"
+  },
+  {
+   "seq": 3,
+   "slug": "university-house-berkeley",
+   "name": "University House, Berkeley",
+   "kind": "stop",
+   "lat": 37.8745,
+   "lng": -122.2623,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/University_House,_Berkeley"
+  },
+  {
+   "seq": 4,
+   "slug": "senior-hall-berkeley-california",
+   "name": "Senior Hall",
+   "kind": "stop",
+   "lat": 37.871944444444445,
+   "lng": -122.25444444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Senior_Hall_(Berkeley,_California)"
+  },
+  {
+   "seq": 5,
+   "slug": "lothlorien-co-op",
+   "name": "Lothlorien",
+   "kind": "stop",
+   "lat": 37.867777777777775,
+   "lng": -122.24944444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lothlorien_(co-op)"
+  },
+  {
+   "seq": 6,
+   "slug": "magnes-collection-of-jewish-art-and-life",
+   "name": "Magnes Collection of Jewish Art and Life",
+   "kind": "stop",
+   "lat": 37.8592,
+   "lng": -122.248,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Magnes_Collection_of_Jewish_Art_and_Life"
+  },
+  {
+   "seq": 7,
+   "slug": "leimert-bridge",
+   "name": "Leimert Bridge",
+   "kind": "stop",
+   "lat": 37.81228333333333,
+   "lng": -122.213325,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Leimert_Bridge"
+  },
+  {
+   "seq": 8,
+   "slug": "margaret-carnegie-library",
+   "name": "Margaret Carnegie Library",
+   "kind": "stop",
+   "lat": 37.7791,
+   "lng": -122.1816,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Margaret_Carnegie_Library"
+  },
+  {
+   "seq": 9,
+   "slug": "masonic-temple-and-lodge-alameda-california",
+   "name": "Masonic Temple and Lodge",
+   "kind": "stop",
+   "lat": 37.763333333333335,
+   "lng": -122.24277777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Masonic_Temple_and_Lodge_(Alameda,_California)"
+  },
+  {
+   "seq": 10,
+   "slug": "laney-college",
+   "name": "Laney College",
+   "kind": "stop",
+   "lat": 37.79637,
+   "lng": -122.2628,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Laney_College"
+  },
+  {
+   "seq": 11,
+   "slug": "lake-merritt",
+   "name": "Lake Merritt",
+   "kind": "stop",
+   "lat": 37.8039,
+   "lng": -122.2591,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Merritt"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

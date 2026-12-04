@@ -1,0 +1,176 @@
+{
+ "note": "100 FSD drive tours per metro, plus walking companions that lead into a drive.",
+ "drive": [
+  {
+   "theme": "holiday",
+   "count": 10,
+   "seasonal": "nov-dec",
+   "keywords": [
+    "light",
+    "lights",
+    "theatre",
+    "theater",
+    "cathedral",
+    "church",
+    "plaza",
+    "square",
+    "market",
+    "tree"
+   ]
+  },
+  {
+   "theme": "history",
+   "count": 15,
+   "keywords": [
+    "historic",
+    "history",
+    "founded",
+    "built",
+    "landmark",
+    "national register",
+    "museum",
+    "house",
+    "fort",
+    "mission",
+    "cemetery"
+   ]
+  },
+  {
+   "theme": "scenic",
+   "count": 20,
+   "keywords": [
+    "park",
+    "lake",
+    "bridge",
+    "beach",
+    "overlook",
+    "viewpoint",
+    "hill",
+    "mount",
+    "bay",
+    "river",
+    "trail",
+    "coast"
+   ]
+  },
+  {
+   "theme": "food-local",
+   "count": 10,
+   "keywords": [
+    "market",
+    "restaurant",
+    "saloon",
+    "bakery",
+    "district",
+    "street",
+    "square"
+   ]
+  },
+  {
+   "theme": "art-murals",
+   "count": 8,
+   "keywords": [
+    "mural",
+    "art",
+    "gallery",
+    "sculpture",
+    "museum",
+    "public art"
+   ]
+  },
+  {
+   "theme": "architecture",
+   "count": 10,
+   "keywords": [
+    "building",
+    "tower",
+    "art deco",
+    "architect",
+    "theatre",
+    "theater",
+    "station",
+    "hall",
+    "cathedral"
+   ]
+  },
+  {
+   "theme": "nature-parks",
+   "count": 10,
+   "keywords": [
+    "park",
+    "garden",
+    "refuge",
+    "wildlife",
+    "lake",
+    "creek",
+    "forest",
+    "regional park"
+   ]
+  },
+  {
+   "theme": "music-culture",
+   "count": 5,
+   "keywords": [
+    "theatre",
+    "theater",
+    "music",
+    "jazz",
+    "blues",
+    "concert",
+    "club",
+    "auditorium"
+   ]
+  },
+  {
+   "theme": "neighborhoods",
+   "count": 7,
+   "keywords": [
+    "neighborhood",
+    "district",
+    "chinatown",
+    "village",
+    "heights",
+    "square"
+   ]
+  },
+  {
+   "theme": "family",
+   "count": 5,
+   "keywords": [
+    "zoo",
+    "children",
+    "science",
+    "aquarium",
+    "amusement",
+    "playground",
+    "museum"
+   ]
+  }
+ ],
+ "walk_companions": [
+  {
+   "theme": "holiday",
+   "count": 4
+  },
+  {
+   "theme": "history",
+   "count": 6
+  },
+  {
+   "theme": "food-local",
+   "count": 6
+  },
+  {
+   "theme": "art-murals",
+   "count": 6
+  },
+  {
+   "theme": "architecture",
+   "count": 4
+  },
+  {
+   "theme": "neighborhoods",
+   "count": 4
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-history-14",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: History drive 14",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 123,
+ "config": {
+  "job_id": "san-francisco-oakland-history-14",
+  "metro_id": "san-francisco-oakland",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/University_of_California_Museum_of_Paleontology",
+   "https://en.wikipedia.org/wiki/Ronald_V._Dellums_Federal_Building",
+   "https://en.wikipedia.org/wiki/Stern_Hall_(Berkeley)",
+   "https://en.wikipedia.org/wiki/Stone_Boat_Yard",
+   "https://en.wikipedia.org/wiki/The_Chandler_Building",
+   "https://en.wikipedia.org/wiki/UC_Theatre",
+   "https://en.wikipedia.org/wiki/USS_Potomac_(AG-25)",
+   "https://en.wikipedia.org/wiki/Alameda_Community_Learning_Center",
+   "https://en.wikipedia.org/wiki/Alameda_Hospital",
+   "https://en.wikipedia.org/wiki/Alameda_Terminal"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "stone-boat-yard",
+   "name": "Stone Boat Yard",
+   "kind": "stop",
+   "lat": 37.769854,
+   "lng": -122.23415,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Stone_Boat_Yard"
+  },
+  {
+   "seq": 3,
+   "slug": "alameda-hospital",
+   "name": "Alameda Hospital",
+   "kind": "stop",
+   "lat": 37.76277777777778,
+   "lng": -122.2538888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Hospital"
+  },
+  {
+   "seq": 4,
+   "slug": "alameda-community-learning-center",
+   "name": "Alameda Community Learning Center",
+   "kind": "stop",
+   "lat": 37.779,
+   "lng": -122.2875,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Community_Learning_Center"
+  },
+  {
+   "seq": 5,
+   "slug": "alameda-terminal",
+   "name": "Alameda Terminal",
+   "kind": "stop",
+   "lat": 37.775777,
+   "lng": -122.304766,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alameda_Terminal"
+  },
+  {
+   "seq": 6,
+   "slug": "uss-potomac-ag-25",
+   "name": "USS Potomac",
+   "kind": "stop",
+   "lat": 37.79527777777778,
+   "lng": -122.28011111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/USS_Potomac_(AG-25)"
+  },
+  {
+   "seq": 7,
+   "slug": "ronald-v-dellums-federal-building",
+   "name": "Ronald V. Dellums Federal Building",
+   "kind": "stop",
+   "lat": 37.80472222222222,
+   "lng": -122.27472222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ronald_V._Dellums_Federal_Building"
+  },
+  {
+   "seq": 8,
+   "slug": "uc-theatre",
+   "name": "UC Theatre",
+   "kind": "stop",
+   "lat": 37.87138888888889,
+   "lng": -122.26972222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/UC_Theatre"
+  },
+  {
+   "seq": 9,
+   "slug": "university-of-california-museum-of-paleontology",
+   "name": "University of California Museum of Paleontology",
+   "kind": "stop",
+   "lat": 37.871161111111114,
+   "lng": -122.26201111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/University_of_California_Museum_of_Paleontology"
+  },
+  {
+   "seq": 10,
+   "slug": "stern-hall-berkeley",
+   "name": "Stern Hall",
+   "kind": "stop",
+   "lat": 37.874852777777775,
+   "lng": -122.25545833333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Stern_Hall_(Berkeley)"
+  },
+  {
+   "seq": 11,
+   "slug": "the-chandler-building",
+   "name": "The Chandler Building",
+   "kind": "stop",
+   "lat": 37.86525,
+   "lng": -122.25871388888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Chandler_Building"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "san-francisco-oakland-scenic-1",
+ "station_id": "lake-merritt",
+ "title": "San Francisco–Oakland: Scenic drive 1",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 136,
+ "config": {
+  "job_id": "san-francisco-oakland-scenic-1",
+  "metro_id": "san-francisco-oakland",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Park_Street_Bridge",
+   "https://en.wikipedia.org/wiki/Bay_Farm_Island_Bridge",
+   "https://en.wikipedia.org/wiki/Lake_Temescal",
+   "https://en.wikipedia.org/wiki/Leimert_Bridge",
+   "https://en.wikipedia.org/wiki/Radio_Beach",
+   "https://en.wikipedia.org/wiki/Aquatic_Park_(Berkeley)",
+   "https://en.wikipedia.org/wiki/Mountain_View_Cemetery_(Oakland,_California)",
+   "https://en.wikipedia.org/wiki/Oaks_Park_(stadium)",
+   "https://en.wikipedia.org/wiki/Raimondi_Park",
+   "https://en.wikipedia.org/wiki/Blair_Park_(Piedmont)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Lake Merritt Station",
+   "kind": "start",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "park-street-bridge",
+   "name": "Park Street Bridge",
+   "kind": "stop",
+   "lat": 37.77168888888889,
+   "lng": -122.23656944444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Park_Street_Bridge"
+  },
+  {
+   "seq": 3,
+   "slug": "bay-farm-island-bridge",
+   "name": "Bay Farm Island Bridge",
+   "kind": "stop",
+   "lat": 37.748924,
+   "lng": -122.236383,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bay_Farm_Island_Bridge"
+  },
+  {
+   "seq": 4,
+   "slug": "leimert-bridge",
+   "name": "Leimert Bridge",
+   "kind": "stop",
+   "lat": 37.81228333333333,
+   "lng": -122.213325,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Leimert_Bridge"
+  },
+  {
+   "seq": 5,
+   "slug": "blair-park-piedmont",
+   "name": "Blair Park",
+   "kind": "stop",
+   "lat": 37.8297,
+   "lng": -122.228,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Blair_Park_(Piedmont)"
+  },
+  {
+   "seq": 6,
+   "slug": "mountain-view-cemetery-oakland-california",
+   "name": "Mountain View Cemetery",
+   "kind": "stop",
+   "lat": 37.83527777777778,
+   "lng": -122.23694444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mountain_View_Cemetery_(Oakland,_California)"
+  },
+  {
+   "seq": 7,
+   "slug": "lake-temescal",
+   "name": "Lake Temescal",
+   "kind": "stop",
+   "lat": 37.84777777777778,
+   "lng": -122.23138888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Temescal"
+  },
+  {
+   "seq": 8,
+   "slug": "aquatic-park-berkeley",
+   "name": "Aquatic Park",
+   "kind": "stop",
+   "lat": 37.856871,
+   "lng": -122.298859,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Aquatic_Park_(Berkeley)"
+  },
+  {
+   "seq": 9,
+   "slug": "radio-beach",
+   "name": "Radio Beach",
+   "kind": "stop",
+   "lat": 37.82557,
+   "lng": -122.31728,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Radio_Beach"
+  },
+  {
+   "seq": 10,
+   "slug": "raimondi-park",
+   "name": "Raimondi Park",
+   "kind": "stop",
+   "lat": 37.8161,
+   "lng": -122.2939,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Raimondi_Park"
+  },
+  {
+   "seq": 11,
+   "slug": "oaks-park-stadium",
+   "name": "Oaks Park",
+   "kind": "stop",
+   "lat": 37.83305555555556,
+   "lng": -122.28166666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Oaks_Park_(stadium)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Lake Merritt Station",
+   "kind": "end",
+   "lat": 37.808744,
+   "lng": -122.251542,
+   "trigger_radius_m": 150
+  }
+ ]
+}
