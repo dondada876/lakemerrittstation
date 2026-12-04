@@ -1,0 +1,147 @@
+{
+ "id": "miami-architecture-1",
+ "station_id": "miami",
+ "title": "Miami: Architecture drive 1",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 124,
+ "config": {
+  "job_id": "miami-architecture-1",
+  "metro_id": "miami",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lincoln_Theatre_(Miami_Beach,_Florida)",
+   "https://en.wikipedia.org/wiki/Freedom_Tower_(Miami)",
+   "https://en.wikipedia.org/wiki/Ace_Theatre",
+   "https://en.wikipedia.org/wiki/Historic_Overtown/Lyric_Theatre_station",
+   "https://en.wikipedia.org/wiki/Panorama_Tower",
+   "https://en.wikipedia.org/wiki/Tower_Theater_(Miami,_Florida)",
+   "https://en.wikipedia.org/wiki/Coral_Gables_City_Hall",
+   "https://en.wikipedia.org/wiki/Douglas_Road_station",
+   "https://en.wikipedia.org/wiki/Fire_Station_No._2_(Miami,_Florida)",
+   "https://en.wikipedia.org/wiki/Adrienne_Arsht_Center_station"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "tower-theater-miami-florida",
+   "name": "Tower Theater",
+   "kind": "stop",
+   "lat": 25.76567222222222,
+   "lng": -80.2194638888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Tower_Theater_(Miami,_Florida)"
+  },
+  {
+   "seq": 3,
+   "slug": "coral-gables-city-hall",
+   "name": "Coral Gables City Hall",
+   "kind": "stop",
+   "lat": 25.748611111111114,
+   "lng": -80.26361111111112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coral_Gables_City_Hall"
+  },
+  {
+   "seq": 4,
+   "slug": "douglas-road-station",
+   "name": "Douglas Road station",
+   "kind": "stop",
+   "lat": 25.732499999999998,
+   "lng": -80.25472222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Douglas_Road_station"
+  },
+  {
+   "seq": 5,
+   "slug": "ace-theatre",
+   "name": "Ace Theatre",
+   "kind": "stop",
+   "lat": 25.7275,
+   "lng": -80.25222222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ace_Theatre"
+  },
+  {
+   "seq": 6,
+   "slug": "panorama-tower",
+   "name": "Panorama Tower",
+   "kind": "stop",
+   "lat": 25.763062,
+   "lng": -80.19037,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Panorama_Tower"
+  },
+  {
+   "seq": 7,
+   "slug": "lincoln-theatre-miami-beach-florida",
+   "name": "Lincoln Theatre",
+   "kind": "stop",
+   "lat": 25.7907777,
+   "lng": -80.133969,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lincoln_Theatre_(Miami_Beach,_Florida)"
+  },
+  {
+   "seq": 8,
+   "slug": "adrienne-arsht-center-station",
+   "name": "Adrienne Arsht Center station",
+   "kind": "stop",
+   "lat": 25.789166666666667,
+   "lng": -80.18805555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Adrienne_Arsht_Center_station"
+  },
+  {
+   "seq": 9,
+   "slug": "fire-station-no-2-miami-florida",
+   "name": "Fire Station No. 2",
+   "kind": "stop",
+   "lat": 25.78853,
+   "lng": -80.19436,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fire_Station_No._2_(Miami,_Florida)"
+  },
+  {
+   "seq": 10,
+   "slug": "historic-overtown-lyric-theatre-station",
+   "name": "Historic Overtown/Lyric Theatre station",
+   "kind": "stop",
+   "lat": 25.780833333333334,
+   "lng": -80.19611111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Historic_Overtown/Lyric_Theatre_station"
+  },
+  {
+   "seq": 11,
+   "slug": "freedom-tower-miami",
+   "name": "Freedom Tower",
+   "kind": "stop",
+   "lat": 25.779999999999998,
+   "lng": -80.18972222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Freedom_Tower_(Miami)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

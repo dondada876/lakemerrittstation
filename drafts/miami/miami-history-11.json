@@ -1,0 +1,147 @@
+{
+ "id": "miami-history-11",
+ "station_id": "miami",
+ "title": "Miami: History drive 11",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 176,
+ "config": {
+  "job_id": "miami-history-11",
+  "metro_id": "miami",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ten_Museum_Park",
+   "https://en.wikipedia.org/wiki/Fire_Station_No._4_(Miami,_Florida)",
+   "https://en.wikipedia.org/wiki/Hialeah_Market_station",
+   "https://en.wikipedia.org/wiki/Hialeah_Park_Race_Track",
+   "https://en.wikipedia.org/wiki/Hotel_Deauville_(Miami)",
+   "https://en.wikipedia.org/wiki/I._and_E._Greenwald_Steam_Engine_No._1058",
+   "https://en.wikipedia.org/wiki/J_%26_S_Building",
+   "https://en.wikipedia.org/wiki/La_Gorce_Island",
+   "https://en.wikipedia.org/wiki/Lincoln_Memorial_Park",
+   "https://en.wikipedia.org/wiki/Little_Havana"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "j-s-building",
+   "name": "J & S Building",
+   "kind": "stop",
+   "lat": 25.783093833333332,
+   "lng": -80.198256,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/J_%26_S_Building"
+  },
+  {
+   "seq": 3,
+   "slug": "ten-museum-park",
+   "name": "Ten Museum Park",
+   "kind": "stop",
+   "lat": 25.7846,
+   "lng": -80.19,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ten_Museum_Park"
+  },
+  {
+   "seq": 4,
+   "slug": "hotel-deauville-miami",
+   "name": "Hotel Deauville",
+   "kind": "stop",
+   "lat": 25.85069,
+   "lng": -80.12011,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hotel_Deauville_(Miami)"
+  },
+  {
+   "seq": 5,
+   "slug": "la-gorce-island",
+   "name": "La Gorce Island",
+   "kind": "stop",
+   "lat": 25.84812,
+   "lng": -80.129106,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/La_Gorce_Island"
+  },
+  {
+   "seq": 6,
+   "slug": "hialeah-park-race-track",
+   "name": "Hialeah Park Race Track",
+   "kind": "stop",
+   "lat": 25.848055555555554,
+   "lng": -80.27833333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hialeah_Park_Race_Track"
+  },
+  {
+   "seq": 7,
+   "slug": "hialeah-market-station",
+   "name": "Hialeah Market station",
+   "kind": "stop",
+   "lat": 25.811666666666667,
+   "lng": -80.25888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hialeah_Market_station"
+  },
+  {
+   "seq": 8,
+   "slug": "i-and-e-greenwald-steam-engine-no-1058",
+   "name": "I. and E. Greenwald Steam Engine No. 1058",
+   "kind": "stop",
+   "lat": 25.733006999999997,
+   "lng": -80.257743,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/I._and_E._Greenwald_Steam_Engine_No._1058"
+  },
+  {
+   "seq": 9,
+   "slug": "lincoln-memorial-park",
+   "name": "Lincoln Memorial Park",
+   "kind": "stop",
+   "lat": 25.724999999999998,
+   "lng": -80.25277777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lincoln_Memorial_Park"
+  },
+  {
+   "seq": 10,
+   "slug": "little-havana",
+   "name": "Little Havana",
+   "kind": "stop",
+   "lat": 25.772577777777776,
+   "lng": -80.2145888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Little_Havana"
+  },
+  {
+   "seq": 11,
+   "slug": "fire-station-no-4-miami-florida",
+   "name": "Fire Station No. 4",
+   "kind": "stop",
+   "lat": 25.764166666666668,
+   "lng": -80.19333333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fire_Station_No._4_(Miami,_Florida)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

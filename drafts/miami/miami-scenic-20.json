@@ -1,0 +1,147 @@
+{
+ "id": "miami-scenic-20",
+ "station_id": "miami",
+ "title": "Miami: Scenic drive 20",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 195,
+ "config": {
+  "job_id": "miami-scenic-20",
+  "metro_id": "miami",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012_Sony_Ericsson_Open",
+   "https://en.wikipedia.org/wiki/Brickell_City_Centre_station",
+   "https://en.wikipedia.org/wiki/Casa_Casuarina",
+   "https://en.wikipedia.org/wiki/CBT_Technology_Institute",
+   "https://en.wikipedia.org/wiki/Chalk%27s_Ocean_Airways_Flight_101",
+   "https://en.wikipedia.org/wiki/Clune_Building",
+   "https://en.wikipedia.org/wiki/Coconut_Grove",
+   "https://en.wikipedia.org/wiki/Coconut_Grove_Convention_Center",
+   "https://en.wikipedia.org/wiki/Colony_Theatre",
+   "https://en.wikipedia.org/wiki/David_Castillo_Gallery"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "brickell-city-centre-station",
+   "name": "Brickell City Centre station",
+   "kind": "stop",
+   "lat": 25.766666666666666,
+   "lng": -80.19194444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_City_Centre_station"
+  },
+  {
+   "seq": 3,
+   "slug": "colony-theatre",
+   "name": "Colony Theatre",
+   "kind": "stop",
+   "lat": 25.79029,
+   "lng": -80.13979,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Colony_Theatre"
+  },
+  {
+   "seq": 4,
+   "slug": "casa-casuarina",
+   "name": "Casa Casuarina",
+   "kind": "stop",
+   "lat": 25.782,
+   "lng": -80.13061111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Casa_Casuarina"
+  },
+  {
+   "seq": 5,
+   "slug": "chalk-s-ocean-airways-flight-101",
+   "name": "Chalk's Ocean Airways Flight 101",
+   "kind": "stop",
+   "lat": 25.760555555555555,
+   "lng": -80.12388888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chalk%27s_Ocean_Airways_Flight_101"
+  },
+  {
+   "seq": 6,
+   "slug": "2012-sony-ericsson-open",
+   "name": "2012 Sony Ericsson Open",
+   "kind": "stop",
+   "lat": 25.708055555555553,
+   "lng": -80.1588888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/2012_Sony_Ericsson_Open"
+  },
+  {
+   "seq": 7,
+   "slug": "coconut-grove-convention-center",
+   "name": "Coconut Grove Convention Center",
+   "kind": "stop",
+   "lat": 25.728391,
+   "lng": -80.236465,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coconut_Grove_Convention_Center"
+  },
+  {
+   "seq": 8,
+   "slug": "coconut-grove",
+   "name": "Coconut Grove",
+   "kind": "stop",
+   "lat": 25.716666666666665,
+   "lng": -80.25,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coconut_Grove"
+  },
+  {
+   "seq": 9,
+   "slug": "cbt-technology-institute",
+   "name": "CBT Technology Institute",
+   "kind": "stop",
+   "lat": 25.768549,
+   "lng": -80.3396827,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/CBT_Technology_Institute"
+  },
+  {
+   "seq": 10,
+   "slug": "clune-building",
+   "name": "Clune Building",
+   "kind": "stop",
+   "lat": 25.82138888888889,
+   "lng": -80.28138888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Clune_Building"
+  },
+  {
+   "seq": 11,
+   "slug": "david-castillo-gallery",
+   "name": "David Castillo Gallery",
+   "kind": "stop",
+   "lat": 25.8131,
+   "lng": -80.1915,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/David_Castillo_Gallery"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

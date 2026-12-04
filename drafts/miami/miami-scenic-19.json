@@ -1,0 +1,147 @@
+{
+ "id": "miami-scenic-19",
+ "station_id": "miami",
+ "title": "Miami: Scenic drive 19",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 159,
+ "config": {
+  "job_id": "miami-scenic-19",
+  "metro_id": "miami",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Waldorf_Astoria_Miami",
+   "https://en.wikipedia.org/wiki/2011_Sony_Ericsson_Open",
+   "https://en.wikipedia.org/wiki/Adrienne_Arsht_Center_for_the_Performing_Arts",
+   "https://en.wikipedia.org/wiki/Beth_Jacob_Social_Hall_and_Congregation",
+   "https://en.wikipedia.org/wiki/Bird_Key_(Miami)",
+   "https://en.wikipedia.org/wiki/Brickell_City_Centre",
+   "https://en.wikipedia.org/wiki/Brickell_Key",
+   "https://en.wikipedia.org/wiki/Cameo_Theater",
+   "https://en.wikipedia.org/wiki/Camp_Biscayne",
+   "https://en.wikipedia.org/wiki/Casa_Faena"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "brickell-city-centre",
+   "name": "Brickell City Centre",
+   "kind": "stop",
+   "lat": 25.767159,
+   "lng": -80.193087,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_City_Centre"
+  },
+  {
+   "seq": 3,
+   "slug": "camp-biscayne",
+   "name": "Camp Biscayne",
+   "kind": "stop",
+   "lat": 25.7251,
+   "lng": -80.2411,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Camp_Biscayne"
+  },
+  {
+   "seq": 4,
+   "slug": "2011-sony-ericsson-open",
+   "name": "2011 Sony Ericsson Open",
+   "kind": "stop",
+   "lat": 25.708055555555553,
+   "lng": -80.1588888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/2011_Sony_Ericsson_Open"
+  },
+  {
+   "seq": 5,
+   "slug": "brickell-key",
+   "name": "Brickell Key",
+   "kind": "stop",
+   "lat": 25.766288,
+   "lng": -80.185152,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Key"
+  },
+  {
+   "seq": 6,
+   "slug": "beth-jacob-social-hall-and-congregation",
+   "name": "Beth Jacob Social Hall and Congregation",
+   "kind": "stop",
+   "lat": 25.772222222222222,
+   "lng": -80.13444444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Beth_Jacob_Social_Hall_and_Congregation"
+  },
+  {
+   "seq": 7,
+   "slug": "cameo-theater",
+   "name": "Cameo Theater",
+   "kind": "stop",
+   "lat": 25.7871,
+   "lng": -80.13144,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cameo_Theater"
+  },
+  {
+   "seq": 8,
+   "slug": "casa-faena",
+   "name": "Casa Faena",
+   "kind": "stop",
+   "lat": 25.809234,
+   "lng": -80.123862,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Casa_Faena"
+  },
+  {
+   "seq": 9,
+   "slug": "bird-key-miami",
+   "name": "Bird Key",
+   "kind": "stop",
+   "lat": 25.839180555555554,
+   "lng": -80.16833333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bird_Key_(Miami)"
+  },
+  {
+   "seq": 10,
+   "slug": "adrienne-arsht-center-for-the-performing-arts",
+   "name": "Adrienne Arsht Center for the Performing Arts",
+   "kind": "stop",
+   "lat": 25.7876332,
+   "lng": -80.1920912,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Adrienne_Arsht_Center_for_the_Performing_Arts"
+  },
+  {
+   "seq": 11,
+   "slug": "waldorf-astoria-miami",
+   "name": "Waldorf Astoria Miami",
+   "kind": "stop",
+   "lat": 25.7775,
+   "lng": -80.1888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Waldorf_Astoria_Miami"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

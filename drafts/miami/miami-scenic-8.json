@@ -1,0 +1,147 @@
+{
+ "id": "miami-scenic-8",
+ "station_id": "miami",
+ "title": "Miami: Scenic drive 8",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 200,
+ "config": {
+  "job_id": "miami-scenic-8",
+  "metro_id": "miami",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Collins_Waterfront_Architectural_District",
+   "https://en.wikipedia.org/wiki/Crandon_Park",
+   "https://en.wikipedia.org/wiki/Eden_Roc_Miami_Beach_Hotel",
+   "https://en.wikipedia.org/wiki/Estiatorio_Milos_Miami_Beach",
+   "https://en.wikipedia.org/wiki/Faena_Hotel_Miami_Beach",
+   "https://en.wikipedia.org/wiki/Government_Cut",
+   "https://en.wikipedia.org/wiki/Hialeah_Park_Race_Track",
+   "https://en.wikipedia.org/wiki/Lake_Osceola_(Coral_Gables)",
+   "https://en.wikipedia.org/wiki/Latitude_on_the_River",
+   "https://en.wikipedia.org/wiki/Lincoln_Memorial_Park"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "latitude-on-the-river",
+   "name": "Latitude on the River",
+   "kind": "stop",
+   "lat": 25.768192,
+   "lng": -80.197116,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Latitude_on_the_River"
+  },
+  {
+   "seq": 3,
+   "slug": "hialeah-park-race-track",
+   "name": "Hialeah Park Race Track",
+   "kind": "stop",
+   "lat": 25.848055555555554,
+   "lng": -80.27833333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hialeah_Park_Race_Track"
+  },
+  {
+   "seq": 4,
+   "slug": "lake-osceola-coral-gables",
+   "name": "Lake Osceola",
+   "kind": "stop",
+   "lat": 25.7184,
+   "lng": -80.2793,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Osceola_(Coral_Gables)"
+  },
+  {
+   "seq": 5,
+   "slug": "lincoln-memorial-park",
+   "name": "Lincoln Memorial Park",
+   "kind": "stop",
+   "lat": 25.724999999999998,
+   "lng": -80.25277777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lincoln_Memorial_Park"
+  },
+  {
+   "seq": 6,
+   "slug": "crandon-park",
+   "name": "Crandon Park",
+   "kind": "stop",
+   "lat": 25.710219444444444,
+   "lng": -80.15642222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Crandon_Park"
+  },
+  {
+   "seq": 7,
+   "slug": "government-cut",
+   "name": "Government Cut",
+   "kind": "stop",
+   "lat": 25.7631025,
+   "lng": -80.1323461,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Government_Cut"
+  },
+  {
+   "seq": 8,
+   "slug": "estiatorio-milos-miami-beach",
+   "name": "Estiatorio Milos Miami Beach",
+   "kind": "stop",
+   "lat": 25.769888055555555,
+   "lng": -80.13542166666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Estiatorio_Milos_Miami_Beach"
+  },
+  {
+   "seq": 9,
+   "slug": "collins-waterfront-architectural-district",
+   "name": "Collins Waterfront Architectural District",
+   "kind": "stop",
+   "lat": 25.79527777777778,
+   "lng": -80.13138888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Collins_Waterfront_Architectural_District"
+  },
+  {
+   "seq": 10,
+   "slug": "faena-hotel-miami-beach",
+   "name": "Faena Hotel Miami Beach",
+   "kind": "stop",
+   "lat": 25.807329,
+   "lng": -80.123034,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Faena_Hotel_Miami_Beach"
+  },
+  {
+   "seq": 11,
+   "slug": "eden-roc-miami-beach-hotel",
+   "name": "Eden Roc Miami Beach Hotel",
+   "kind": "stop",
+   "lat": 25.819575,
+   "lng": -80.12231666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Eden_Roc_Miami_Beach_Hotel"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

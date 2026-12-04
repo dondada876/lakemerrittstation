@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-architecture-1",
+ "station_id": "miami",
+ "title": "Miami: Architecture walk 1",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 115,
+ "config": {
+  "job_id": "miami-walk-architecture-1",
+  "metro_id": "miami",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Freedom_Tower_(Miami)",
+   "https://en.wikipedia.org/wiki/Historic_Overtown/Lyric_Theatre_station",
+   "https://en.wikipedia.org/wiki/Panorama_Tower",
+   "https://en.wikipedia.org/wiki/Miami_Tower",
+   "https://en.wikipedia.org/wiki/One_Biscayne_Tower",
+   "https://en.wikipedia.org/wiki/Alfred_I._DuPont_Building",
+   "https://en.wikipedia.org/wiki/Axis_at_Brickell_Village",
+   "https://en.wikipedia.org/wiki/Brickell_Bayview_Center"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "brickell-bayview-center",
+   "name": "Brickell Bayview Center",
+   "kind": "stop",
+   "lat": 25.7657,
+   "lng": -80.1948,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Bayview_Center"
+  },
+  {
+   "seq": 3,
+   "slug": "axis-at-brickell-village",
+   "name": "Axis at Brickell Village",
+   "kind": "stop",
+   "lat": 25.763331,
+   "lng": -80.194258,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Axis_at_Brickell_Village"
+  },
+  {
+   "seq": 4,
+   "slug": "panorama-tower",
+   "name": "Panorama Tower",
+   "kind": "stop",
+   "lat": 25.763062,
+   "lng": -80.19037,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Panorama_Tower"
+  },
+  {
+   "seq": 5,
+   "slug": "miami-tower",
+   "name": "Miami Tower",
+   "kind": "stop",
+   "lat": 25.772,
+   "lng": -80.1912,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Tower"
+  },
+  {
+   "seq": 6,
+   "slug": "alfred-i-dupont-building",
+   "name": "Alfred I. DuPont Building",
+   "kind": "stop",
+   "lat": 25.7745,
+   "lng": -80.1906,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Alfred_I._DuPont_Building"
+  },
+  {
+   "seq": 7,
+   "slug": "one-biscayne-tower",
+   "name": "One Biscayne Tower",
+   "kind": "stop",
+   "lat": 25.773984,
+   "lng": -80.187989,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/One_Biscayne_Tower"
+  },
+  {
+   "seq": 8,
+   "slug": "freedom-tower-miami",
+   "name": "Freedom Tower",
+   "kind": "stop",
+   "lat": 25.779999999999998,
+   "lng": -80.18972222222223,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Freedom_Tower_(Miami)"
+  },
+  {
+   "seq": 9,
+   "slug": "historic-overtown-lyric-theatre-station",
+   "name": "Historic Overtown/Lyric Theatre station",
+   "kind": "stop",
+   "lat": 25.780833333333334,
+   "lng": -80.19611111111111,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Historic_Overtown/Lyric_Theatre_station"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

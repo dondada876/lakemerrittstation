@@ -1,0 +1,181 @@
+{
+ "id": "miami-open-world-drive",
+ "station_id": "miami",
+ "title": "Miami Open-World Drive: the real city behind the games",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 183,
+ "config": {
+  "collection": "open-world",
+  "theme": "open-world",
+  "seasonal": "nov-dec",
+  "pitch": "Drive the neon, beaches, causeways and Art Deco streets that open-world games turned into a fictional city. Holiday edition with lights and food stops.",
+  "metro_id": "miami",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Miami_Beach_Architectural_District",
+   "https://en.wikipedia.org/wiki/South_Beach",
+   "https://en.wikipedia.org/wiki/MacArthur_Causeway",
+   "https://en.wikipedia.org/wiki/PortMiami",
+   "https://en.wikipedia.org/wiki/Bayside_Marketplace",
+   "https://en.wikipedia.org/wiki/Freedom_Tower_(Miami)",
+   "https://en.wikipedia.org/wiki/Brickell",
+   "https://en.wikipedia.org/wiki/Rickenbacker_Causeway",
+   "https://en.wikipedia.org/wiki/Vizcaya_Museum_and_Gardens",
+   "https://en.wikipedia.org/wiki/Coconut_Grove",
+   "https://en.wikipedia.org/wiki/Little_Havana",
+   "https://en.wikipedia.org/wiki/Wynwood",
+   "https://en.wikipedia.org/wiki/Miami_Design_District"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami International Airport",
+   "kind": "start",
+   "lat": 25.7959,
+   "lng": -80.287,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "coconut-grove",
+   "name": "Coconut Grove",
+   "kind": "stop",
+   "lat": 25.71666667,
+   "lng": -80.25,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coconut_Grove"
+  },
+  {
+   "seq": 3,
+   "slug": "vizcaya-museum-and-gardens",
+   "name": "Vizcaya Museum and Gardens",
+   "kind": "stop",
+   "lat": 25.74361111111111,
+   "lng": -80.21027777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Vizcaya_Museum_and_Gardens"
+  },
+  {
+   "seq": 4,
+   "slug": "brickell",
+   "name": "Brickell",
+   "kind": "stop",
+   "lat": 25.758,
+   "lng": -80.193,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell"
+  },
+  {
+   "seq": 5,
+   "slug": "rickenbacker-causeway",
+   "name": "Rickenbacker Causeway",
+   "kind": "stop",
+   "lat": 25.7335608,
+   "lng": -80.1623748,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Rickenbacker_Causeway"
+  },
+  {
+   "seq": 6,
+   "slug": "south-beach",
+   "name": "South Beach",
+   "kind": "stop",
+   "lat": 25.781875,
+   "lng": -80.136262,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/South_Beach"
+  },
+  {
+   "seq": 7,
+   "slug": "miami-beach-architectural-district",
+   "name": "Miami Beach Architectural District",
+   "kind": "stop",
+   "lat": 25.785833333333336,
+   "lng": -80.13416666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Beach_Architectural_District"
+  },
+  {
+   "seq": 8,
+   "slug": "macarthur-causeway",
+   "name": "MacArthur Causeway",
+   "kind": "stop",
+   "lat": 25.77777777777778,
+   "lng": -80.16444444444446,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/MacArthur_Causeway"
+  },
+  {
+   "seq": 9,
+   "slug": "portmiami",
+   "name": "PortMiami",
+   "kind": "stop",
+   "lat": 25.774166666666666,
+   "lng": -80.17111111111112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/PortMiami"
+  },
+  {
+   "seq": 10,
+   "slug": "bayside-marketplace",
+   "name": "Bayside Marketplace",
+   "kind": "stop",
+   "lat": 25.77831,
+   "lng": -80.186452,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bayside_Marketplace"
+  },
+  {
+   "seq": 11,
+   "slug": "freedom-tower-miami",
+   "name": "Freedom Tower",
+   "kind": "stop",
+   "lat": 25.779999999999998,
+   "lng": -80.18972222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Freedom_Tower_(Miami)"
+  },
+  {
+   "seq": 12,
+   "slug": "little-havana",
+   "name": "Little Havana",
+   "kind": "stop",
+   "lat": 25.772577777777776,
+   "lng": -80.2145888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Little_Havana"
+  },
+  {
+   "seq": 13,
+   "slug": "wynwood",
+   "name": "Wynwood",
+   "kind": "stop",
+   "lat": 25.804,
+   "lng": -80.199,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Wynwood"
+  },
+  {
+   "seq": 14,
+   "slug": "miami-design-district",
+   "name": "Miami Design District",
+   "kind": "stop",
+   "lat": 25.816666666666666,
+   "lng": -80.2,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Design_District"
+  },
+  {
+   "seq": 15,
+   "slug": "end",
+   "name": "Miami International Airport",
+   "kind": "end",
+   "lat": 25.7959,
+   "lng": -80.287,
+   "trigger_radius_m": 150
+  }
+ ]
+}

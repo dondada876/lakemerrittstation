@@ -1,0 +1,147 @@
+{
+ "id": "miami-music-culture-5",
+ "station_id": "miami",
+ "title": "Miami: Music Culture drive 5",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 185,
+ "config": {
+  "job_id": "miami-music-culture-5",
+  "metro_id": "miami",
+  "theme": "music-culture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/First_Coconut_Grove_Schoolhouse",
+   "https://en.wikipedia.org/wiki/Flamingo_Field",
+   "https://en.wikipedia.org/wiki/Freedom_Tower_(Miami)",
+   "https://en.wikipedia.org/wiki/G._Carl_Adams_House",
+   "https://en.wikipedia.org/wiki/Grove_Isle",
+   "https://en.wikipedia.org/wiki/Haitian_Heritage_Museum",
+   "https://en.wikipedia.org/wiki/Latin_Songwriters_Hall_of_Fame",
+   "https://en.wikipedia.org/wiki/Margaret_Pace_Park",
+   "https://en.wikipedia.org/wiki/Miami_Coliseum",
+   "https://en.wikipedia.org/wiki/Miami_Hoshuko"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "freedom-tower-miami",
+   "name": "Freedom Tower",
+   "kind": "stop",
+   "lat": 25.779999999999998,
+   "lng": -80.18972222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Freedom_Tower_(Miami)"
+  },
+  {
+   "seq": 3,
+   "slug": "margaret-pace-park",
+   "name": "Margaret Pace Park",
+   "kind": "stop",
+   "lat": 25.794,
+   "lng": -80.186,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Margaret_Pace_Park"
+  },
+  {
+   "seq": 4,
+   "slug": "haitian-heritage-museum",
+   "name": "Haitian Heritage Museum",
+   "kind": "stop",
+   "lat": 25.814722222222223,
+   "lng": -80.19027777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Haitian_Heritage_Museum"
+  },
+  {
+   "seq": 5,
+   "slug": "latin-songwriters-hall-of-fame",
+   "name": "Latin Songwriters Hall of Fame",
+   "kind": "stop",
+   "lat": 25.792,
+   "lng": -80.13681,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Latin_Songwriters_Hall_of_Fame"
+  },
+  {
+   "seq": 6,
+   "slug": "flamingo-field",
+   "name": "Flamingo Field",
+   "kind": "stop",
+   "lat": 25.785833333333336,
+   "lng": -80.13777777777779,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Flamingo_Field"
+  },
+  {
+   "seq": 7,
+   "slug": "grove-isle",
+   "name": "Grove Isle",
+   "kind": "stop",
+   "lat": 25.7359339,
+   "lng": -80.2186599,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Grove_Isle"
+  },
+  {
+   "seq": 8,
+   "slug": "first-coconut-grove-schoolhouse",
+   "name": "First Coconut Grove Schoolhouse",
+   "kind": "stop",
+   "lat": 25.723515,
+   "lng": -80.247809,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/First_Coconut_Grove_Schoolhouse"
+  },
+  {
+   "seq": 9,
+   "slug": "miami-hoshuko",
+   "name": "Miami Hoshuko",
+   "kind": "stop",
+   "lat": 25.755,
+   "lng": -80.3371,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Hoshuko"
+  },
+  {
+   "seq": 10,
+   "slug": "g-carl-adams-house",
+   "name": "G. Carl Adams House",
+   "kind": "stop",
+   "lat": 25.815,
+   "lng": -80.29666666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/G._Carl_Adams_House"
+  },
+  {
+   "seq": 11,
+   "slug": "miami-coliseum",
+   "name": "Miami Coliseum",
+   "kind": "stop",
+   "lat": 25.7572,
+   "lng": -80.25553,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Coliseum"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "miami-nature-parks-7",
+ "station_id": "miami",
+ "title": "Miami: Nature Parks drive 7",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 166,
+ "config": {
+  "job_id": "miami-nature-parks-7",
+  "metro_id": "miami",
+  "theme": "nature-parks",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/1974_Miami_DEA_building_collapse",
+   "https://en.wikipedia.org/wiki/2010_Sony_Ericsson_Open",
+   "https://en.wikipedia.org/wiki/Allison_Island",
+   "https://en.wikipedia.org/wiki/Belle_Isle_(Miami_Beach)",
+   "https://en.wikipedia.org/wiki/Biscayne_Point",
+   "https://en.wikipedia.org/wiki/Blue_and_Green_Diamond",
+   "https://en.wikipedia.org/wiki/Brickell_Avenue",
+   "https://en.wikipedia.org/wiki/Brickell_House",
+   "https://en.wikipedia.org/wiki/Cape_Florida_Light",
+   "https://en.wikipedia.org/wiki/Citigroup_Center_(Miami)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "1974-miami-dea-building-collapse",
+   "name": "1974 Miami DEA building collapse",
+   "kind": "stop",
+   "lat": 25.786,
+   "lng": -80.191,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1974_Miami_DEA_building_collapse"
+  },
+  {
+   "seq": 3,
+   "slug": "biscayne-point",
+   "name": "Biscayne Point",
+   "kind": "stop",
+   "lat": 25.865557,
+   "lng": -80.129213,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Biscayne_Point"
+  },
+  {
+   "seq": 4,
+   "slug": "allison-island",
+   "name": "Allison Island",
+   "kind": "stop",
+   "lat": 25.845977,
+   "lng": -80.123806,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Allison_Island"
+  },
+  {
+   "seq": 5,
+   "slug": "blue-and-green-diamond",
+   "name": "Blue and Green Diamond",
+   "kind": "stop",
+   "lat": 25.822834,
+   "lng": -80.121411,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Blue_and_Green_Diamond"
+  },
+  {
+   "seq": 6,
+   "slug": "belle-isle-miami-beach",
+   "name": "Belle Isle",
+   "kind": "stop",
+   "lat": 25.791193,
+   "lng": -80.148112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Belle_Isle_(Miami_Beach)"
+  },
+  {
+   "seq": 7,
+   "slug": "2010-sony-ericsson-open",
+   "name": "2010 Sony Ericsson Open",
+   "kind": "stop",
+   "lat": 25.708055555555553,
+   "lng": -80.1588888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/2010_Sony_Ericsson_Open"
+  },
+  {
+   "seq": 8,
+   "slug": "cape-florida-light",
+   "name": "Cape Florida Light",
+   "kind": "stop",
+   "lat": 25.66658888888889,
+   "lng": -80.15596388888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cape_Florida_Light"
+  },
+  {
+   "seq": 9,
+   "slug": "brickell-house",
+   "name": "Brickell House",
+   "kind": "stop",
+   "lat": 25.76037235,
+   "lng": -80.190197235,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_House"
+  },
+  {
+   "seq": 10,
+   "slug": "brickell-avenue",
+   "name": "Brickell Avenue",
+   "kind": "stop",
+   "lat": 25.766233,
+   "lng": -80.190711,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Avenue"
+  },
+  {
+   "seq": 11,
+   "slug": "citigroup-center-miami",
+   "name": "Citigroup Center",
+   "kind": "stop",
+   "lat": 25.77222,
+   "lng": -80.186748,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Citigroup_Center_(Miami)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

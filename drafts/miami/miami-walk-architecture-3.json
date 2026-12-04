@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-architecture-3",
+ "station_id": "miami",
+ "title": "Miami: Architecture walk 3",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 89,
+ "config": {
+  "job_id": "miami-walk-architecture-3",
+  "metro_id": "miami",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olympia_Theater_(Miami)",
+   "https://en.wikipedia.org/wiki/50_Biscayne",
+   "https://en.wikipedia.org/wiki/500_Brickell",
+   "https://en.wikipedia.org/wiki/Asia_(Miami)",
+   "https://en.wikipedia.org/wiki/Avenue_on_Brickell",
+   "https://en.wikipedia.org/wiki/Bayfront_Park_station",
+   "https://en.wikipedia.org/wiki/Brickell_City_Centre_station",
+   "https://en.wikipedia.org/wiki/Brickell_Heights"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "olympia-theater-miami",
+   "name": "Olympia Theater",
+   "kind": "stop",
+   "lat": 25.7742,
+   "lng": -80.19051683333333,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Olympia_Theater_(Miami)"
+  },
+  {
+   "seq": 3,
+   "slug": "50-biscayne",
+   "name": "50 Biscayne",
+   "kind": "stop",
+   "lat": 25.774921,
+   "lng": -80.18804,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/50_Biscayne"
+  },
+  {
+   "seq": 4,
+   "slug": "bayfront-park-station",
+   "name": "Bayfront Park station",
+   "kind": "stop",
+   "lat": 25.773055555555555,
+   "lng": -80.18722222222223,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Bayfront_Park_station"
+  },
+  {
+   "seq": 5,
+   "slug": "asia-miami",
+   "name": "Asia",
+   "kind": "stop",
+   "lat": 25.769349,
+   "lng": -80.185631,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Asia_(Miami)"
+  },
+  {
+   "seq": 6,
+   "slug": "avenue-on-brickell",
+   "name": "Avenue on Brickell",
+   "kind": "stop",
+   "lat": 25.763055555555557,
+   "lng": -80.19194444444445,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Avenue_on_Brickell"
+  },
+  {
+   "seq": 7,
+   "slug": "brickell-heights",
+   "name": "Brickell Heights",
+   "kind": "stop",
+   "lat": 25.765857348584166,
+   "lng": -80.19407301482386,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Heights"
+  },
+  {
+   "seq": 8,
+   "slug": "brickell-city-centre-station",
+   "name": "Brickell City Centre station",
+   "kind": "stop",
+   "lat": 25.766666666666666,
+   "lng": -80.19194444444445,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_City_Centre_station"
+  },
+  {
+   "seq": 9,
+   "slug": "500-brickell",
+   "name": "500 Brickell",
+   "kind": "stop",
+   "lat": 25.76845,
+   "lng": -80.19019,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/500_Brickell"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

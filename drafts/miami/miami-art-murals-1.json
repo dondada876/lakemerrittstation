@@ -1,0 +1,147 @@
+{
+ "id": "miami-art-murals-1",
+ "station_id": "miami",
+ "title": "Miami: Art Murals drive 1",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 113,
+ "config": {
+  "job_id": "miami-art-murals-1",
+  "metro_id": "miami",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/World_Erotic_Art_Museum",
+   "https://en.wikipedia.org/wiki/Minna_(sculpture)",
+   "https://en.wikipedia.org/wiki/The_Cat_(sculpture)",
+   "https://en.wikipedia.org/wiki/American_Museum_of_the_Cuban_Diaspora",
+   "https://en.wikipedia.org/wiki/Bass_Museum",
+   "https://en.wikipedia.org/wiki/David_Castillo_Gallery",
+   "https://en.wikipedia.org/wiki/Museum_Park_(Miami)",
+   "https://en.wikipedia.org/wiki/Wynwood_Art_District",
+   "https://en.wikipedia.org/wiki/Adrienne_Arsht_Center_for_the_Performing_Arts",
+   "https://en.wikipedia.org/wiki/Arts_%26_Entertainment_District"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "american-museum-of-the-cuban-diaspora",
+   "name": "American Museum of the Cuban Diaspora",
+   "kind": "stop",
+   "lat": 25.7508,
+   "lng": -80.2143,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/American_Museum_of_the_Cuban_Diaspora"
+  },
+  {
+   "seq": 3,
+   "slug": "the-cat-sculpture",
+   "name": "The Cat",
+   "kind": "stop",
+   "lat": 25.79188,
+   "lng": -80.21419,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Cat_(sculpture)"
+  },
+  {
+   "seq": 4,
+   "slug": "wynwood-art-district",
+   "name": "Wynwood Art District",
+   "kind": "stop",
+   "lat": 25.800569444444445,
+   "lng": -80.19902222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Wynwood_Art_District"
+  },
+  {
+   "seq": 5,
+   "slug": "arts-entertainment-district",
+   "name": "Arts & Entertainment District",
+   "kind": "stop",
+   "lat": 25.798964,
+   "lng": -80.189552,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Arts_%26_Entertainment_District"
+  },
+  {
+   "seq": 6,
+   "slug": "david-castillo-gallery",
+   "name": "David Castillo Gallery",
+   "kind": "stop",
+   "lat": 25.8131,
+   "lng": -80.1915,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/David_Castillo_Gallery"
+  },
+  {
+   "seq": 7,
+   "slug": "minna-sculpture",
+   "name": "Minna",
+   "kind": "stop",
+   "lat": 25.7943,
+   "lng": -80.1353,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Minna_(sculpture)"
+  },
+  {
+   "seq": 8,
+   "slug": "bass-museum",
+   "name": "Bass Museum",
+   "kind": "stop",
+   "lat": 25.7973966,
+   "lng": -80.1299536,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bass_Museum"
+  },
+  {
+   "seq": 9,
+   "slug": "world-erotic-art-museum",
+   "name": "World Erotic Art Museum",
+   "kind": "stop",
+   "lat": 25.783295,
+   "lng": -80.132102,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/World_Erotic_Art_Museum"
+  },
+  {
+   "seq": 10,
+   "slug": "museum-park-miami",
+   "name": "Museum Park",
+   "kind": "stop",
+   "lat": 25.784,
+   "lng": -80.187,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_Park_(Miami)"
+  },
+  {
+   "seq": 11,
+   "slug": "adrienne-arsht-center-for-the-performing-arts",
+   "name": "Adrienne Arsht Center for the Performing Arts",
+   "kind": "stop",
+   "lat": 25.7876332,
+   "lng": -80.1920912,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Adrienne_Arsht_Center_for_the_Performing_Arts"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

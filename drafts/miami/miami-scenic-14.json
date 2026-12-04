@@ -1,0 +1,147 @@
+{
+ "id": "miami-scenic-14",
+ "station_id": "miami",
+ "title": "Miami: Scenic drive 14",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 150,
+ "config": {
+  "job_id": "miami-scenic-14",
+  "metro_id": "miami",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/SLS_South_Beach_Hotel",
+   "https://en.wikipedia.org/wiki/Carbonell_Condominium",
+   "https://en.wikipedia.org/wiki/Holocaust_Memorial_of_the_Greater_Miami_Jewish_Federation",
+   "https://en.wikipedia.org/wiki/Isle_of_Normandy",
+   "https://en.wikipedia.org/wiki/Julia_Tuttle_Causeway_sex_offender_colony",
+   "https://en.wikipedia.org/wiki/Kaseya_Center",
+   "https://en.wikipedia.org/wiki/Key_Colony_(condominium)",
+   "https://en.wikipedia.org/wiki/La_Gorce_Island",
+   "https://en.wikipedia.org/wiki/Little_Havana",
+   "https://en.wikipedia.org/wiki/Miami_Seaquarium"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "carbonell-condominium",
+   "name": "Carbonell Condominium",
+   "kind": "stop",
+   "lat": 25.76925,
+   "lng": -80.18695,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Carbonell_Condominium"
+  },
+  {
+   "seq": 3,
+   "slug": "miami-seaquarium",
+   "name": "Miami Seaquarium",
+   "kind": "stop",
+   "lat": 25.733,
+   "lng": -80.165525,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Seaquarium"
+  },
+  {
+   "seq": 4,
+   "slug": "key-colony-condominium",
+   "name": "Key Colony",
+   "kind": "stop",
+   "lat": 25.697222222222223,
+   "lng": -80.15944444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Key_Colony_(condominium)"
+  },
+  {
+   "seq": 5,
+   "slug": "sls-south-beach-hotel",
+   "name": "SLS South Beach Hotel",
+   "kind": "stop",
+   "lat": 25.792076,
+   "lng": -80.129667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/SLS_South_Beach_Hotel"
+  },
+  {
+   "seq": 6,
+   "slug": "holocaust-memorial-of-the-greater-miami-jewish-federation",
+   "name": "Holocaust Memorial of the Greater Miami Jewish Federation",
+   "kind": "stop",
+   "lat": 25.795506,
+   "lng": -80.136219,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Holocaust_Memorial_of_the_Greater_Miami_Jewish_Federation"
+  },
+  {
+   "seq": 7,
+   "slug": "la-gorce-island",
+   "name": "La Gorce Island",
+   "kind": "stop",
+   "lat": 25.84812,
+   "lng": -80.129106,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/La_Gorce_Island"
+  },
+  {
+   "seq": 8,
+   "slug": "isle-of-normandy",
+   "name": "Isle of Normandy",
+   "kind": "stop",
+   "lat": 25.853,
+   "lng": -80.135,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Isle_of_Normandy"
+  },
+  {
+   "seq": 9,
+   "slug": "julia-tuttle-causeway-sex-offender-colony",
+   "name": "Julia Tuttle Causeway sex offender colony",
+   "kind": "stop",
+   "lat": 25.8105,
+   "lng": -80.1735,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Julia_Tuttle_Causeway_sex_offender_colony"
+  },
+  {
+   "seq": 10,
+   "slug": "kaseya-center",
+   "name": "Kaseya Center",
+   "kind": "stop",
+   "lat": 25.781388888888888,
+   "lng": -80.18805555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kaseya_Center"
+  },
+  {
+   "seq": 11,
+   "slug": "little-havana",
+   "name": "Little Havana",
+   "kind": "stop",
+   "lat": 25.772577777777776,
+   "lng": -80.2145888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Little_Havana"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

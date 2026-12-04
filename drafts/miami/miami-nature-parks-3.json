@@ -1,0 +1,147 @@
+{
+ "id": "miami-nature-parks-3",
+ "station_id": "miami",
+ "title": "Miami: Nature Parks drive 3",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 188,
+ "config": {
+  "job_id": "miami-nature-parks-3",
+  "metro_id": "miami",
+  "theme": "nature-parks",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bayfront_Park_station",
+   "https://en.wikipedia.org/wiki/Hialeah_Park_Race_Track",
+   "https://en.wikipedia.org/wiki/Indian_Creek_(Miami_Beach)",
+   "https://en.wikipedia.org/wiki/Lake_Osceola_(Coral_Gables)",
+   "https://en.wikipedia.org/wiki/Lincoln_Memorial_Park",
+   "https://en.wikipedia.org/wiki/LoanDepot_Park",
+   "https://en.wikipedia.org/wiki/Lummus_Park_Historic_District",
+   "https://en.wikipedia.org/wiki/Lummus_Park,_Miami_Beach",
+   "https://en.wikipedia.org/wiki/Miami_Beach_Botanical_Garden",
+   "https://en.wikipedia.org/wiki/Museum_Park_(Miami)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "bayfront-park-station",
+   "name": "Bayfront Park station",
+   "kind": "stop",
+   "lat": 25.773055555555555,
+   "lng": -80.18722222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bayfront_Park_station"
+  },
+  {
+   "seq": 3,
+   "slug": "lummus-park-miami-beach",
+   "name": "Lummus Park, Miami Beach",
+   "kind": "stop",
+   "lat": 25.78042,
+   "lng": -80.1299,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lummus_Park,_Miami_Beach"
+  },
+  {
+   "seq": 4,
+   "slug": "miami-beach-botanical-garden",
+   "name": "Miami Beach Botanical Garden",
+   "kind": "stop",
+   "lat": 25.795805555555557,
+   "lng": -80.13569444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Beach_Botanical_Garden"
+  },
+  {
+   "seq": 5,
+   "slug": "indian-creek-miami-beach",
+   "name": "Indian Creek",
+   "kind": "stop",
+   "lat": 25.820136,
+   "lng": -80.123506,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Indian_Creek_(Miami_Beach)"
+  },
+  {
+   "seq": 6,
+   "slug": "museum-park-miami",
+   "name": "Museum Park",
+   "kind": "stop",
+   "lat": 25.784,
+   "lng": -80.187,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_Park_(Miami)"
+  },
+  {
+   "seq": 7,
+   "slug": "hialeah-park-race-track",
+   "name": "Hialeah Park Race Track",
+   "kind": "stop",
+   "lat": 25.848055555555554,
+   "lng": -80.27833333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hialeah_Park_Race_Track"
+  },
+  {
+   "seq": 8,
+   "slug": "lake-osceola-coral-gables",
+   "name": "Lake Osceola",
+   "kind": "stop",
+   "lat": 25.7184,
+   "lng": -80.2793,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Osceola_(Coral_Gables)"
+  },
+  {
+   "seq": 9,
+   "slug": "lincoln-memorial-park",
+   "name": "Lincoln Memorial Park",
+   "kind": "stop",
+   "lat": 25.724999999999998,
+   "lng": -80.25277777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lincoln_Memorial_Park"
+  },
+  {
+   "seq": 10,
+   "slug": "loandepot-park",
+   "name": "LoanDepot Park",
+   "kind": "stop",
+   "lat": 25.778055555555554,
+   "lng": -80.21972222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/LoanDepot_Park"
+  },
+  {
+   "seq": 11,
+   "slug": "lummus-park-historic-district",
+   "name": "Lummus Park Historic District",
+   "kind": "stop",
+   "lat": 25.776944444444442,
+   "lng": -80.20138888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lummus_Park_Historic_District"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

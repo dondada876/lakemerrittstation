@@ -1,0 +1,147 @@
+{
+ "id": "miami-food-local-8",
+ "station_id": "miami",
+ "title": "Miami: Food Local drive 8",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 150,
+ "config": {
+  "job_id": "miami-food-local-8",
+  "metro_id": "miami",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brickell_City_Centre_station",
+   "https://en.wikipedia.org/wiki/Infinity_at_Brickell",
+   "https://en.wikipedia.org/wiki/Adrienne_Arsht_Center_station",
+   "https://en.wikipedia.org/wiki/Bal_Harbour_Shops",
+   "https://en.wikipedia.org/wiki/Bayfront_Park",
+   "https://en.wikipedia.org/wiki/Bayshore_(Miami_Beach)",
+   "https://en.wikipedia.org/wiki/Bethany_Seventh-day_Adventist_Church",
+   "https://en.wikipedia.org/wiki/Bird_Key_(Miami)",
+   "https://en.wikipedia.org/wiki/Biscayne_Beach",
+   "https://en.wikipedia.org/wiki/Biscayne_Point"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "infinity-at-brickell",
+   "name": "Infinity at Brickell",
+   "kind": "stop",
+   "lat": 25.76103,
+   "lng": -80.19415,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Infinity_at_Brickell"
+  },
+  {
+   "seq": 3,
+   "slug": "brickell-city-centre-station",
+   "name": "Brickell City Centre station",
+   "kind": "stop",
+   "lat": 25.766666666666666,
+   "lng": -80.19194444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_City_Centre_station"
+  },
+  {
+   "seq": 4,
+   "slug": "bayfront-park",
+   "name": "Bayfront Park",
+   "kind": "stop",
+   "lat": 25.775,
+   "lng": -80.186,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bayfront_Park"
+  },
+  {
+   "seq": 5,
+   "slug": "adrienne-arsht-center-station",
+   "name": "Adrienne Arsht Center station",
+   "kind": "stop",
+   "lat": 25.789166666666667,
+   "lng": -80.18805555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Adrienne_Arsht_Center_station"
+  },
+  {
+   "seq": 6,
+   "slug": "biscayne-beach",
+   "name": "Biscayne Beach",
+   "kind": "stop",
+   "lat": 25.8049,
+   "lng": -80.1855,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Biscayne_Beach"
+  },
+  {
+   "seq": 7,
+   "slug": "bayshore-miami-beach",
+   "name": "Bayshore",
+   "kind": "stop",
+   "lat": 25.807464,
+   "lng": -80.132217,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bayshore_(Miami_Beach)"
+  },
+  {
+   "seq": 8,
+   "slug": "biscayne-point",
+   "name": "Biscayne Point",
+   "kind": "stop",
+   "lat": 25.865557,
+   "lng": -80.129213,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Biscayne_Point"
+  },
+  {
+   "seq": 9,
+   "slug": "bal-harbour-shops",
+   "name": "Bal Harbour Shops",
+   "kind": "stop",
+   "lat": 25.88825,
+   "lng": -80.12519,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bal_Harbour_Shops"
+  },
+  {
+   "seq": 10,
+   "slug": "bird-key-miami",
+   "name": "Bird Key",
+   "kind": "stop",
+   "lat": 25.839180555555554,
+   "lng": -80.16833333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bird_Key_(Miami)"
+  },
+  {
+   "seq": 11,
+   "slug": "bethany-seventh-day-adventist-church",
+   "name": "Bethany Seventh-day Adventist Church",
+   "kind": "stop",
+   "lat": 25.82006,
+   "lng": -80.23901,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bethany_Seventh-day_Adventist_Church"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

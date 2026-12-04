@@ -1,0 +1,147 @@
+{
+ "id": "miami-scenic-10",
+ "station_id": "miami",
+ "title": "Miami: Scenic drive 10",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 119,
+ "config": {
+  "job_id": "miami-scenic-10",
+  "metro_id": "miami",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greystone_Miami_Beach",
+   "https://en.wikipedia.org/wiki/Lincoln_Theatre_(Miami_Beach,_Florida)",
+   "https://en.wikipedia.org/wiki/Miami_Beach_Police_Department",
+   "https://en.wikipedia.org/wiki/Midtown_Miami",
+   "https://en.wikipedia.org/wiki/Mount_Zion_Baptist_Church_(Miami)",
+   "https://en.wikipedia.org/wiki/Museum_Park_station",
+   "https://en.wikipedia.org/wiki/North_Beach_(Miami_Beach)",
+   "https://en.wikipedia.org/wiki/Ocean_Drive_(South_Beach)",
+   "https://en.wikipedia.org/wiki/Picnic_Islands",
+   "https://en.wikipedia.org/wiki/PortMiami"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "mount-zion-baptist-church-miami",
+   "name": "Mount Zion Baptist Church",
+   "kind": "stop",
+   "lat": 25.782875999999998,
+   "lng": -80.19990583333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mount_Zion_Baptist_Church_(Miami)"
+  },
+  {
+   "seq": 3,
+   "slug": "museum-park-station",
+   "name": "Museum Park station",
+   "kind": "stop",
+   "lat": 25.785833333333336,
+   "lng": -80.18777777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_Park_station"
+  },
+  {
+   "seq": 4,
+   "slug": "picnic-islands",
+   "name": "Picnic Islands",
+   "kind": "stop",
+   "lat": 25.798408333333334,
+   "lng": -80.17684444444446,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Picnic_Islands"
+  },
+  {
+   "seq": 5,
+   "slug": "midtown-miami",
+   "name": "Midtown Miami",
+   "kind": "stop",
+   "lat": 25.807302777777778,
+   "lng": -80.19324444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Midtown_Miami"
+  },
+  {
+   "seq": 6,
+   "slug": "north-beach-miami-beach",
+   "name": "North Beach",
+   "kind": "stop",
+   "lat": 25.8594,
+   "lng": -80.1281,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/North_Beach_(Miami_Beach)"
+  },
+  {
+   "seq": 7,
+   "slug": "greystone-miami-beach",
+   "name": "Greystone Miami Beach",
+   "kind": "stop",
+   "lat": 25.79557,
+   "lng": -80.12947,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Greystone_Miami_Beach"
+  },
+  {
+   "seq": 8,
+   "slug": "lincoln-theatre-miami-beach-florida",
+   "name": "Lincoln Theatre",
+   "kind": "stop",
+   "lat": 25.7907777,
+   "lng": -80.133969,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lincoln_Theatre_(Miami_Beach,_Florida)"
+  },
+  {
+   "seq": 9,
+   "slug": "miami-beach-police-department",
+   "name": "Miami Beach Police Department",
+   "kind": "stop",
+   "lat": 25.782437,
+   "lng": -80.133229,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Beach_Police_Department"
+  },
+  {
+   "seq": 10,
+   "slug": "ocean-drive-south-beach",
+   "name": "Ocean Drive",
+   "kind": "stop",
+   "lat": 25.776755,
+   "lng": -80.131434,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ocean_Drive_(South_Beach)"
+  },
+  {
+   "seq": 11,
+   "slug": "portmiami",
+   "name": "PortMiami",
+   "kind": "stop",
+   "lat": 25.774166666666666,
+   "lng": -80.17111111111112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/PortMiami"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

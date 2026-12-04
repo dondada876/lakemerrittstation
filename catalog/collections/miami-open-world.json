@@ -1,0 +1,15 @@
+{
+ "id": "miami-open-world-drive",
+ "metro_id": "miami",
+ "title": "Miami Open-World Drive: the real city behind the games",
+ "mode": "drive",
+ "tier": "fsd",
+ "start": { "name": "Miami International Airport", "lat": 25.7959, "lng": -80.287 },
+ "pitch": "Drive the neon, beaches, causeways and Art Deco streets that open-world games turned into a fictional city. Holiday edition with lights and food stops.",
+ "seeds": [
+  "Miami Beach Architectural District", "South Beach", "MacArthur Causeway", "PortMiami",
+  "Bayside Marketplace", "Freedom Tower (Miami)", "Brickell", "Rickenbacker Causeway", "Vizcaya Museum and Gardens",
+  "Coconut Grove, Miami", "Little Havana", "Wynwood", "Miami Design District"
+ ],
+ "config": { "collection": "open-world", "theme": "open-world", "seasonal": "nov-dec" }
+}

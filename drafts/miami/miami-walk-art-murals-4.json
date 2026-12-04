@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-art-murals-4",
+ "station_id": "miami",
+ "title": "Miami: Art Murals walk 4",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 123,
+ "config": {
+  "job_id": "miami-walk-art-murals-4",
+  "metro_id": "miami",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brickell_City_Centre_station",
+   "https://en.wikipedia.org/wiki/EPIC_Miami_Residences_and_Hotel",
+   "https://en.wikipedia.org/wiki/Knight_Center_station",
+   "https://en.wikipedia.org/wiki/Lummus_Park_Historic_District",
+   "https://en.wikipedia.org/wiki/Lyric_Theater_(Miami)",
+   "https://en.wikipedia.org/wiki/Marquis_Miami",
+   "https://en.wikipedia.org/wiki/McAllister_Hotel",
+   "https://en.wikipedia.org/wiki/Miami_Riverwalk"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "miami-riverwalk",
+   "name": "Miami Riverwalk",
+   "kind": "stop",
+   "lat": 25.7691,
+   "lng": -80.1952,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Riverwalk"
+  },
+  {
+   "seq": 3,
+   "slug": "brickell-city-centre-station",
+   "name": "Brickell City Centre station",
+   "kind": "stop",
+   "lat": 25.766666666666666,
+   "lng": -80.19194444444445,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_City_Centre_station"
+  },
+  {
+   "seq": 4,
+   "slug": "epic-miami-residences-and-hotel",
+   "name": "EPIC Miami Residences and Hotel",
+   "kind": "stop",
+   "lat": 25.770534,
+   "lng": -80.189335,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/EPIC_Miami_Residences_and_Hotel"
+  },
+  {
+   "seq": 5,
+   "slug": "knight-center-station",
+   "name": "Knight Center station",
+   "kind": "stop",
+   "lat": 25.771666666666665,
+   "lng": -80.19111111111111,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Knight_Center_station"
+  },
+  {
+   "seq": 6,
+   "slug": "mcallister-hotel",
+   "name": "McAllister Hotel",
+   "kind": "stop",
+   "lat": 25.774921,
+   "lng": -80.18804,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/McAllister_Hotel"
+  },
+  {
+   "seq": 7,
+   "slug": "marquis-miami",
+   "name": "Marquis Miami",
+   "kind": "stop",
+   "lat": 25.785235,
+   "lng": -80.190062,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Marquis_Miami"
+  },
+  {
+   "seq": 8,
+   "slug": "lyric-theater-miami",
+   "name": "Lyric Theater",
+   "kind": "stop",
+   "lat": 25.781888888888886,
+   "lng": -80.19800000000001,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Lyric_Theater_(Miami)"
+  },
+  {
+   "seq": 9,
+   "slug": "lummus-park-historic-district",
+   "name": "Lummus Park Historic District",
+   "kind": "stop",
+   "lat": 25.776944444444442,
+   "lng": -80.20138888888889,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Lummus_Park_Historic_District"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

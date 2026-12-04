@@ -1,0 +1,147 @@
+{
+ "id": "miami-holiday-7",
+ "station_id": "miami",
+ "title": "Miami: Holiday drive 7",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 209,
+ "config": {
+  "job_id": "miami-holiday-7",
+  "metro_id": "miami",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mermaid_(Lichtenstein)",
+   "https://en.wikipedia.org/wiki/Miami_International_Airport",
+   "https://en.wikipedia.org/wiki/Miami_Stadium",
+   "https://en.wikipedia.org/wiki/Miami_Worldcenter_station",
+   "https://en.wikipedia.org/wiki/Midtown_Miami_Residences",
+   "https://en.wikipedia.org/wiki/North_Beach_(Miami_Beach)",
+   "https://en.wikipedia.org/wiki/Overtown_(Miami)",
+   "https://en.wikipedia.org/wiki/Pinecrest_Gardens",
+   "https://en.wikipedia.org/wiki/Southeast_Financial_Center",
+   "https://en.wikipedia.org/wiki/Thee_Image_Club"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "southeast-financial-center",
+   "name": "Southeast Financial Center",
+   "kind": "stop",
+   "lat": 25.772255,
+   "lng": -80.187677,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Southeast_Financial_Center"
+  },
+  {
+   "seq": 3,
+   "slug": "miami-worldcenter-station",
+   "name": "Miami Worldcenter station",
+   "kind": "stop",
+   "lat": 25.78222222222222,
+   "lng": -80.19055555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Worldcenter_station"
+  },
+  {
+   "seq": 4,
+   "slug": "overtown-miami",
+   "name": "Overtown",
+   "kind": "stop",
+   "lat": 25.78747777777778,
+   "lng": -80.20064444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Overtown_(Miami)"
+  },
+  {
+   "seq": 5,
+   "slug": "mermaid-lichtenstein",
+   "name": "Mermaid",
+   "kind": "stop",
+   "lat": 25.792524,
+   "lng": -80.132736,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mermaid_(Lichtenstein)"
+  },
+  {
+   "seq": 6,
+   "slug": "thee-image-club",
+   "name": "Thee Image Club",
+   "kind": "stop",
+   "lat": 25.8532,
+   "lng": -80.1206,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Thee_Image_Club"
+  },
+  {
+   "seq": 7,
+   "slug": "north-beach-miami-beach",
+   "name": "North Beach",
+   "kind": "stop",
+   "lat": 25.8594,
+   "lng": -80.1281,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/North_Beach_(Miami_Beach)"
+  },
+  {
+   "seq": 8,
+   "slug": "midtown-miami-residences",
+   "name": "Midtown Miami Residences",
+   "kind": "stop",
+   "lat": 25.808333333333334,
+   "lng": -80.19222222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Midtown_Miami_Residences"
+  },
+  {
+   "seq": 9,
+   "slug": "miami-stadium",
+   "name": "Miami Stadium",
+   "kind": "stop",
+   "lat": 25.79907,
+   "lng": -80.210978,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Stadium"
+  },
+  {
+   "seq": 10,
+   "slug": "miami-international-airport",
+   "name": "Miami International Airport",
+   "kind": "stop",
+   "lat": 25.793333333333337,
+   "lng": -80.29055555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_International_Airport"
+  },
+  {
+   "seq": 11,
+   "slug": "pinecrest-gardens",
+   "name": "Pinecrest Gardens",
+   "kind": "stop",
+   "lat": 25.669444444444444,
+   "lng": -80.28583333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pinecrest_Gardens"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

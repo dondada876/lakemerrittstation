@@ -1,0 +1,147 @@
+{
+ "id": "miami-scenic-4",
+ "station_id": "miami",
+ "title": "Miami: Scenic drive 4",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 124,
+ "config": {
+  "job_id": "miami-scenic-4",
+  "metro_id": "miami",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/South_Beach",
+   "https://en.wikipedia.org/wiki/Brickell_Avenue_Bridge",
+   "https://en.wikipedia.org/wiki/Mount_Sinai_Medical_Center_(Miami)",
+   "https://en.wikipedia.org/wiki/Museum_Park_(Miami)",
+   "https://en.wikipedia.org/wiki/Palm_Island_(Miami_Beach)",
+   "https://en.wikipedia.org/wiki/Para%C3%ADso_Bay",
+   "https://en.wikipedia.org/wiki/Peacock_Park",
+   "https://en.wikipedia.org/wiki/Quantum_on_the_Bay",
+   "https://en.wikipedia.org/wiki/Raleigh_Hotel_(Miami_Beach)",
+   "https://en.wikipedia.org/wiki/Simpson_Park_Hammock"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "museum-park-miami",
+   "name": "Museum Park",
+   "kind": "stop",
+   "lat": 25.784,
+   "lng": -80.187,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_Park_(Miami)"
+  },
+  {
+   "seq": 3,
+   "slug": "quantum-on-the-bay",
+   "name": "Quantum on the Bay",
+   "kind": "stop",
+   "lat": 25.794846,
+   "lng": -80.187275,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Quantum_on_the_Bay"
+  },
+  {
+   "seq": 4,
+   "slug": "paraiso-bay",
+   "name": "Paraíso Bay",
+   "kind": "stop",
+   "lat": 25.8062,
+   "lng": -80.1862,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Para%C3%ADso_Bay"
+  },
+  {
+   "seq": 5,
+   "slug": "mount-sinai-medical-center-miami",
+   "name": "Mount Sinai Medical Center",
+   "kind": "stop",
+   "lat": 25.813055555555557,
+   "lng": -80.14083333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mount_Sinai_Medical_Center_(Miami)"
+  },
+  {
+   "seq": 6,
+   "slug": "raleigh-hotel-miami-beach",
+   "name": "Raleigh Hotel",
+   "kind": "stop",
+   "lat": 25.79372,
+   "lng": -80.12902,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Raleigh_Hotel_(Miami_Beach)"
+  },
+  {
+   "seq": 7,
+   "slug": "south-beach",
+   "name": "South Beach",
+   "kind": "stop",
+   "lat": 25.781875,
+   "lng": -80.136262,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/South_Beach"
+  },
+  {
+   "seq": 8,
+   "slug": "palm-island-miami-beach",
+   "name": "Palm Island",
+   "kind": "stop",
+   "lat": 25.779979,
+   "lng": -80.162344,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Palm_Island_(Miami_Beach)"
+  },
+  {
+   "seq": 9,
+   "slug": "brickell-avenue-bridge",
+   "name": "Brickell Avenue Bridge",
+   "kind": "stop",
+   "lat": 25.769821,
+   "lng": -80.18727,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Avenue_Bridge"
+  },
+  {
+   "seq": 10,
+   "slug": "simpson-park-hammock",
+   "name": "Simpson Park Hammock",
+   "kind": "stop",
+   "lat": 25.759,
+   "lng": -80.196,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Simpson_Park_Hammock"
+  },
+  {
+   "seq": 11,
+   "slug": "peacock-park",
+   "name": "Peacock Park",
+   "kind": "stop",
+   "lat": 25.725,
+   "lng": -80.24,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Peacock_Park"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

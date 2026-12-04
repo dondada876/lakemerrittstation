@@ -1,0 +1,147 @@
+{
+ "id": "miami-holiday-10",
+ "station_id": "miami",
+ "title": "Miami: Holiday drive 10",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 183,
+ "config": {
+  "job_id": "miami-holiday-10",
+  "metro_id": "miami",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/1450_Brickell",
+   "https://en.wikipedia.org/wiki/Brickell_Bayview_Center",
+   "https://en.wikipedia.org/wiki/Brownsville_station",
+   "https://en.wikipedia.org/wiki/Burger_King",
+   "https://en.wikipedia.org/wiki/Caballero_Rivero_Woodlawn_Park_North_Cemetery_and_Mausoleum",
+   "https://en.wikipedia.org/wiki/Calle_Ocho_Festival",
+   "https://en.wikipedia.org/wiki/Camp_Biscayne",
+   "https://en.wikipedia.org/wiki/Canyon_Ranch_Miami_Beach",
+   "https://en.wikipedia.org/wiki/Citigroup_Center_(Miami)",
+   "https://en.wikipedia.org/wiki/Cobb_Stadium"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "citigroup-center-miami",
+   "name": "Citigroup Center",
+   "kind": "stop",
+   "lat": 25.77222,
+   "lng": -80.186748,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Citigroup_Center_(Miami)"
+  },
+  {
+   "seq": 3,
+   "slug": "canyon-ranch-miami-beach",
+   "name": "Canyon Ranch Miami Beach",
+   "kind": "stop",
+   "lat": 25.85388888888889,
+   "lng": -80.11972222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Canyon_Ranch_Miami_Beach"
+  },
+  {
+   "seq": 4,
+   "slug": "brownsville-station",
+   "name": "Brownsville station",
+   "kind": "stop",
+   "lat": 25.821944444444444,
+   "lng": -80.24055555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brownsville_station"
+  },
+  {
+   "seq": 5,
+   "slug": "burger-king",
+   "name": "Burger King",
+   "kind": "stop",
+   "lat": 25.782777777777778,
+   "lng": -80.28999999999999,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Burger_King"
+  },
+  {
+   "seq": 6,
+   "slug": "cobb-stadium",
+   "name": "Cobb Stadium",
+   "kind": "stop",
+   "lat": 25.71333333333333,
+   "lng": -80.28222222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cobb_Stadium"
+  },
+  {
+   "seq": 7,
+   "slug": "camp-biscayne",
+   "name": "Camp Biscayne",
+   "kind": "stop",
+   "lat": 25.7251,
+   "lng": -80.2411,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Camp_Biscayne"
+  },
+  {
+   "seq": 8,
+   "slug": "caballero-rivero-woodlawn-park-north-cemetery-and-mausoleum",
+   "name": "Caballero Rivero Woodlawn Park North Cemetery and Mausoleum",
+   "kind": "stop",
+   "lat": 25.764722222222222,
+   "lng": -80.24861111111112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Caballero_Rivero_Woodlawn_Park_North_Cemetery_and_Mausoleum"
+  },
+  {
+   "seq": 9,
+   "slug": "calle-ocho-festival",
+   "name": "Calle Ocho Festival",
+   "kind": "stop",
+   "lat": 25.7655,
+   "lng": -80.2266,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Calle_Ocho_Festival"
+  },
+  {
+   "seq": 10,
+   "slug": "1450-brickell",
+   "name": "1450 Brickell",
+   "kind": "stop",
+   "lat": 25.75914,
+   "lng": -80.19261,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1450_Brickell"
+  },
+  {
+   "seq": 11,
+   "slug": "brickell-bayview-center",
+   "name": "Brickell Bayview Center",
+   "kind": "stop",
+   "lat": 25.7657,
+   "lng": -80.1948,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Bayview_Center"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

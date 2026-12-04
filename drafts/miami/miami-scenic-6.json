@@ -1,0 +1,147 @@
+{
+ "id": "miami-scenic-6",
+ "station_id": "miami",
+ "title": "Miami: Scenic drive 6",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 150,
+ "config": {
+  "job_id": "miami-scenic-6",
+  "metro_id": "miami",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ten_Museum_Park",
+   "https://en.wikipedia.org/wiki/Bay_of_Pigs_Museum",
+   "https://en.wikipedia.org/wiki/Bay_Shore_Historic_District",
+   "https://en.wikipedia.org/wiki/Bayside_Marketplace",
+   "https://en.wikipedia.org/wiki/Biscayne_Beach",
+   "https://en.wikipedia.org/wiki/Biscayne_Point",
+   "https://en.wikipedia.org/wiki/Blue_and_Green_Diamond",
+   "https://en.wikipedia.org/wiki/Blue_on_the_Bay",
+   "https://en.wikipedia.org/wiki/Brickell_Avenue",
+   "https://en.wikipedia.org/wiki/Bridgeprep_Academy_of_Arts_and_Minds"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "bay-of-pigs-museum",
+   "name": "Bay of Pigs Museum",
+   "kind": "stop",
+   "lat": 25.764989,
+   "lng": -80.225059,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Museum"
+  },
+  {
+   "seq": 3,
+   "slug": "bridgeprep-academy-of-arts-and-minds",
+   "name": "Bridgeprep Academy of Arts and Minds",
+   "kind": "stop",
+   "lat": 25.7271,
+   "lng": -80.2445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bridgeprep_Academy_of_Arts_and_Minds"
+  },
+  {
+   "seq": 4,
+   "slug": "brickell-avenue",
+   "name": "Brickell Avenue",
+   "kind": "stop",
+   "lat": 25.766233,
+   "lng": -80.190711,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Avenue"
+  },
+  {
+   "seq": 5,
+   "slug": "bayside-marketplace",
+   "name": "Bayside Marketplace",
+   "kind": "stop",
+   "lat": 25.77831,
+   "lng": -80.186452,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bayside_Marketplace"
+  },
+  {
+   "seq": 6,
+   "slug": "blue-and-green-diamond",
+   "name": "Blue and Green Diamond",
+   "kind": "stop",
+   "lat": 25.822834,
+   "lng": -80.121411,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Blue_and_Green_Diamond"
+  },
+  {
+   "seq": 7,
+   "slug": "biscayne-point",
+   "name": "Biscayne Point",
+   "kind": "stop",
+   "lat": 25.865557,
+   "lng": -80.129213,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Biscayne_Point"
+  },
+  {
+   "seq": 8,
+   "slug": "bay-shore-historic-district",
+   "name": "Bay Shore Historic District",
+   "kind": "stop",
+   "lat": 25.828055555555554,
+   "lng": -80.18305555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bay_Shore_Historic_District"
+  },
+  {
+   "seq": 9,
+   "slug": "blue-on-the-bay",
+   "name": "Blue on the Bay",
+   "kind": "stop",
+   "lat": 25.811069,
+   "lng": -80.186572,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Blue_on_the_Bay"
+  },
+  {
+   "seq": 10,
+   "slug": "biscayne-beach",
+   "name": "Biscayne Beach",
+   "kind": "stop",
+   "lat": 25.8049,
+   "lng": -80.1855,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Biscayne_Beach"
+  },
+  {
+   "seq": 11,
+   "slug": "ten-museum-park",
+   "name": "Ten Museum Park",
+   "kind": "stop",
+   "lat": 25.7846,
+   "lng": -80.19,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ten_Museum_Park"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

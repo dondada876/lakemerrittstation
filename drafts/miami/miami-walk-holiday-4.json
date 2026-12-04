@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-holiday-4",
+ "station_id": "miami",
+ "title": "Miami: Holiday walk 4",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 101,
+ "config": {
+  "job_id": "miami-walk-holiday-4",
+  "metro_id": "miami",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vizcayne",
+   "https://en.wikipedia.org/wiki/Wilkie_D._Ferguson_Jr._station",
+   "https://en.wikipedia.org/wiki/1010_Brickell",
+   "https://en.wikipedia.org/wiki/1100_Millecento",
+   "https://en.wikipedia.org/wiki/50_Biscayne",
+   "https://en.wikipedia.org/wiki/Alfred_I._DuPont_Building",
+   "https://en.wikipedia.org/wiki/Bayfront_Park_station",
+   "https://en.wikipedia.org/wiki/Brickell_Bayview_Center"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "wilkie-d-ferguson-jr-station",
+   "name": "Wilkie D. Ferguson Jr. station",
+   "kind": "stop",
+   "lat": 25.77861111111111,
+   "lng": -80.19527777777778,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Wilkie_D._Ferguson_Jr._station"
+  },
+  {
+   "seq": 3,
+   "slug": "alfred-i-dupont-building",
+   "name": "Alfred I. DuPont Building",
+   "kind": "stop",
+   "lat": 25.7745,
+   "lng": -80.1906,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Alfred_I._DuPont_Building"
+  },
+  {
+   "seq": 4,
+   "slug": "vizcayne",
+   "name": "Vizcayne",
+   "kind": "stop",
+   "lat": 25.776733,
+   "lng": -80.188836,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Vizcayne"
+  },
+  {
+   "seq": 5,
+   "slug": "50-biscayne",
+   "name": "50 Biscayne",
+   "kind": "stop",
+   "lat": 25.774921,
+   "lng": -80.18804,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/50_Biscayne"
+  },
+  {
+   "seq": 6,
+   "slug": "bayfront-park-station",
+   "name": "Bayfront Park station",
+   "kind": "stop",
+   "lat": 25.773055555555555,
+   "lng": -80.18722222222223,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Bayfront_Park_station"
+  },
+  {
+   "seq": 7,
+   "slug": "1010-brickell",
+   "name": "1010 Brickell",
+   "kind": "stop",
+   "lat": 25.7641,
+   "lng": -80.1922,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/1010_Brickell"
+  },
+  {
+   "seq": 8,
+   "slug": "1100-millecento",
+   "name": "1100 Millecento",
+   "kind": "stop",
+   "lat": 25.763203,
+   "lng": -80.19343,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/1100_Millecento"
+  },
+  {
+   "seq": 9,
+   "slug": "brickell-bayview-center",
+   "name": "Brickell Bayview Center",
+   "kind": "stop",
+   "lat": 25.7657,
+   "lng": -80.1948,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Bayview_Center"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

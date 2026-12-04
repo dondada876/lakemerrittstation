@@ -1,0 +1,147 @@
+{
+ "id": "miami-holiday-2",
+ "station_id": "miami",
+ "title": "Miami: Holiday drive 2",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 138,
+ "config": {
+  "job_id": "miami-holiday-2",
+  "metro_id": "miami",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Historic_Overtown/Lyric_Theatre_station",
+   "https://en.wikipedia.org/wiki/Lincoln_Theatre_(Miami_Beach,_Florida)",
+   "https://en.wikipedia.org/wiki/Little_Havana",
+   "https://en.wikipedia.org/wiki/Miracle_Marketplace",
+   "https://en.wikipedia.org/wiki/New_Covenant_Presbyterian_Church_(Miami)",
+   "https://en.wikipedia.org/wiki/One_Bayfront_Plaza",
+   "https://en.wikipedia.org/wiki/Paramount_Bay_at_Edgewater_Square",
+   "https://en.wikipedia.org/wiki/Plaza_on_Brickell",
+   "https://en.wikipedia.org/wiki/Plymouth_Congregational_Church_(Miami)",
+   "https://en.wikipedia.org/wiki/St._John%27s_Baptist_Church_(Miami)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "historic-overtown-lyric-theatre-station",
+   "name": "Historic Overtown/Lyric Theatre station",
+   "kind": "stop",
+   "lat": 25.780833333333334,
+   "lng": -80.19611111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Historic_Overtown/Lyric_Theatre_station"
+  },
+  {
+   "seq": 3,
+   "slug": "st-john-s-baptist-church-miami",
+   "name": "St. John's Baptist Church",
+   "kind": "stop",
+   "lat": 25.787348,
+   "lng": -80.199993,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/St._John%27s_Baptist_Church_(Miami)"
+  },
+  {
+   "seq": 4,
+   "slug": "new-covenant-presbyterian-church-miami",
+   "name": "New Covenant Presbyterian Church",
+   "kind": "stop",
+   "lat": 25.8152,
+   "lng": -80.2159,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/New_Covenant_Presbyterian_Church_(Miami)"
+  },
+  {
+   "seq": 5,
+   "slug": "paramount-bay-at-edgewater-square",
+   "name": "Paramount Bay at Edgewater Square",
+   "kind": "stop",
+   "lat": 25.796729,
+   "lng": -80.187675,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Paramount_Bay_at_Edgewater_Square"
+  },
+  {
+   "seq": 6,
+   "slug": "lincoln-theatre-miami-beach-florida",
+   "name": "Lincoln Theatre",
+   "kind": "stop",
+   "lat": 25.7907777,
+   "lng": -80.133969,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lincoln_Theatre_(Miami_Beach,_Florida)"
+  },
+  {
+   "seq": 7,
+   "slug": "one-bayfront-plaza",
+   "name": "One Bayfront Plaza",
+   "kind": "stop",
+   "lat": 25.773537,
+   "lng": -80.187535,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/One_Bayfront_Plaza"
+  },
+  {
+   "seq": 8,
+   "slug": "plaza-on-brickell",
+   "name": "Plaza on Brickell",
+   "kind": "stop",
+   "lat": 25.764973,
+   "lng": -80.190529,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Plaza_on_Brickell"
+  },
+  {
+   "seq": 9,
+   "slug": "plymouth-congregational-church-miami",
+   "name": "Plymouth Congregational Church",
+   "kind": "stop",
+   "lat": 25.722380833333332,
+   "lng": -80.24795883333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Plymouth_Congregational_Church_(Miami)"
+  },
+  {
+   "seq": 10,
+   "slug": "miracle-marketplace",
+   "name": "Miracle Marketplace",
+   "kind": "stop",
+   "lat": 25.7504,
+   "lng": -80.2497,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miracle_Marketplace"
+  },
+  {
+   "seq": 11,
+   "slug": "little-havana",
+   "name": "Little Havana",
+   "kind": "stop",
+   "lat": 25.772577777777776,
+   "lng": -80.2145888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Little_Havana"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

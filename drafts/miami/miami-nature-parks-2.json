@@ -1,0 +1,147 @@
+{
+ "id": "miami-nature-parks-2",
+ "station_id": "miami",
+ "title": "Miami: Nature Parks drive 2",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 167,
+ "config": {
+  "job_id": "miami-nature-parks-2",
+  "metro_id": "miami",
+  "theme": "nature-parks",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Creek_South_Beach",
+   "https://en.wikipedia.org/wiki/Wagner_Creek_(Florida)",
+   "https://en.wikipedia.org/wiki/Alex_Rodriguez_Park_at_Mark_Light_Field",
+   "https://en.wikipedia.org/wiki/Alice_Wainwright_Park",
+   "https://en.wikipedia.org/wiki/Bayfront_Park",
+   "https://en.wikipedia.org/wiki/Bill_Baggs_Cape_Florida_State_Park",
+   "https://en.wikipedia.org/wiki/Caballero_Rivero_Woodlawn_Park_North_Cemetery_and_Mausoleum",
+   "https://en.wikipedia.org/wiki/Charlotte_Jane_Memorial_Park_Cemetery",
+   "https://en.wikipedia.org/wiki/Crandon_Park",
+   "https://en.wikipedia.org/wiki/Flamingo_Park_(Florida)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "bayfront-park",
+   "name": "Bayfront Park",
+   "kind": "stop",
+   "lat": 25.775,
+   "lng": -80.186,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bayfront_Park"
+  },
+  {
+   "seq": 3,
+   "slug": "flamingo-park-florida",
+   "name": "Flamingo Park",
+   "kind": "stop",
+   "lat": 25.784166666666668,
+   "lng": -80.1375,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Flamingo_Park_(Florida)"
+  },
+  {
+   "seq": 4,
+   "slug": "the-creek-south-beach",
+   "name": "The Creek South Beach",
+   "kind": "stop",
+   "lat": 25.77823,
+   "lng": -80.13214,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Creek_South_Beach"
+  },
+  {
+   "seq": 5,
+   "slug": "crandon-park",
+   "name": "Crandon Park",
+   "kind": "stop",
+   "lat": 25.710219444444444,
+   "lng": -80.15642222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Crandon_Park"
+  },
+  {
+   "seq": 6,
+   "slug": "bill-baggs-cape-florida-state-park",
+   "name": "Bill Baggs Cape Florida State Park",
+   "kind": "stop",
+   "lat": 25.673611,
+   "lng": -80.159444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bill_Baggs_Cape_Florida_State_Park"
+  },
+  {
+   "seq": 7,
+   "slug": "alex-rodriguez-park-at-mark-light-field",
+   "name": "Alex Rodriguez Park at Mark Light Field",
+   "kind": "stop",
+   "lat": 25.711666666666666,
+   "lng": -80.28222222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alex_Rodriguez_Park_at_Mark_Light_Field"
+  },
+  {
+   "seq": 8,
+   "slug": "charlotte-jane-memorial-park-cemetery",
+   "name": "Charlotte Jane Memorial Park Cemetery",
+   "kind": "stop",
+   "lat": 25.724999999999998,
+   "lng": -80.25277777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Charlotte_Jane_Memorial_Park_Cemetery"
+  },
+  {
+   "seq": 9,
+   "slug": "caballero-rivero-woodlawn-park-north-cemetery-and-mausoleum",
+   "name": "Caballero Rivero Woodlawn Park North Cemetery and Mausoleum",
+   "kind": "stop",
+   "lat": 25.764722222222222,
+   "lng": -80.24861111111112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Caballero_Rivero_Woodlawn_Park_North_Cemetery_and_Mausoleum"
+  },
+  {
+   "seq": 10,
+   "slug": "alice-wainwright-park",
+   "name": "Alice Wainwright Park",
+   "kind": "stop",
+   "lat": 25.749,
+   "lng": -80.205,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alice_Wainwright_Park"
+  },
+  {
+   "seq": 11,
+   "slug": "wagner-creek-florida",
+   "name": "Wagner Creek",
+   "kind": "stop",
+   "lat": 25.7788,
+   "lng": -80.2072,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Wagner_Creek_(Florida)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

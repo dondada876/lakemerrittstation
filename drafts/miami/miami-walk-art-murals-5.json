@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-art-murals-5",
+ "station_id": "miami",
+ "title": "Miami: Art Murals walk 5",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 107,
+ "config": {
+  "job_id": "miami-walk-art-murals-5",
+  "metro_id": "miami",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Epic_Residences_%26_Hotel",
+   "https://en.wikipedia.org/wiki/MiamiCentral",
+   "https://en.wikipedia.org/wiki/NAP_of_the_Americas",
+   "https://en.wikipedia.org/wiki/Old_United_States_Post_Office_and_Courthouse_(Miami,_Florida)",
+   "https://en.wikipedia.org/wiki/Olympia_Theater_(Miami)",
+   "https://en.wikipedia.org/wiki/One_Biscayne_Tower",
+   "https://en.wikipedia.org/wiki/One_Brickell_City_Centre",
+   "https://en.wikipedia.org/wiki/Panorama_Tower"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "one-brickell-city-centre",
+   "name": "One Brickell City Centre",
+   "kind": "stop",
+   "lat": 25.7667913,
+   "lng": -80.1911518,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/One_Brickell_City_Centre"
+  },
+  {
+   "seq": 3,
+   "slug": "panorama-tower",
+   "name": "Panorama Tower",
+   "kind": "stop",
+   "lat": 25.763062,
+   "lng": -80.19037,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Panorama_Tower"
+  },
+  {
+   "seq": 4,
+   "slug": "epic-residences-hotel",
+   "name": "Epic Residences & Hotel",
+   "kind": "stop",
+   "lat": 25.770504,
+   "lng": -80.189583,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Epic_Residences_%26_Hotel"
+  },
+  {
+   "seq": 5,
+   "slug": "one-biscayne-tower",
+   "name": "One Biscayne Tower",
+   "kind": "stop",
+   "lat": 25.773984,
+   "lng": -80.187989,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/One_Biscayne_Tower"
+  },
+  {
+   "seq": 6,
+   "slug": "olympia-theater-miami",
+   "name": "Olympia Theater",
+   "kind": "stop",
+   "lat": 25.7742,
+   "lng": -80.19051683333333,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Olympia_Theater_(Miami)"
+  },
+  {
+   "seq": 7,
+   "slug": "old-united-states-post-office-and-courthouse-miami-florida",
+   "name": "Old United States Post Office and Courthouse",
+   "kind": "stop",
+   "lat": 25.775384833333334,
+   "lng": -80.19217783333333,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Old_United_States_Post_Office_and_Courthouse_(Miami,_Florida)"
+  },
+  {
+   "seq": 8,
+   "slug": "nap-of-the-americas",
+   "name": "NAP of the Americas",
+   "kind": "stop",
+   "lat": 25.782397222222222,
+   "lng": -80.19311388888889,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/NAP_of_the_Americas"
+  },
+  {
+   "seq": 9,
+   "slug": "miamicentral",
+   "name": "MiamiCentral",
+   "kind": "stop",
+   "lat": 25.77753,
+   "lng": -80.19578,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/MiamiCentral"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

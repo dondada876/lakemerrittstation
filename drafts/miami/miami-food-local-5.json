@@ -1,0 +1,147 @@
+{
+ "id": "miami-food-local-5",
+ "station_id": "miami",
+ "title": "Miami: Food Local drive 5",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 163,
+ "config": {
+  "job_id": "miami-food-local-5",
+  "metro_id": "miami",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/1450_Brickell",
+   "https://en.wikipedia.org/wiki/Brickell_Avenue",
+   "https://en.wikipedia.org/wiki/Cadillac_Hotel_%26_Beach_Club",
+   "https://en.wikipedia.org/wiki/Hialeah_Park_Race_Track",
+   "https://en.wikipedia.org/wiki/L%27Atelier_de_Jo%C3%ABl_Robuchon_(Miami)",
+   "https://en.wikipedia.org/wiki/Lincoln_Road",
+   "https://en.wikipedia.org/wiki/Little_Haiti",
+   "https://en.wikipedia.org/wiki/Little_Havana",
+   "https://en.wikipedia.org/wiki/Midtown_Miami",
+   "https://en.wikipedia.org/wiki/Miracle_Mile_(Coral_Gables)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "lincoln-road",
+   "name": "Lincoln Road",
+   "kind": "stop",
+   "lat": 25.790555555555557,
+   "lng": -80.1363888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lincoln_Road"
+  },
+  {
+   "seq": 3,
+   "slug": "cadillac-hotel-beach-club",
+   "name": "Cadillac Hotel & Beach Club",
+   "kind": "stop",
+   "lat": 25.811944444444446,
+   "lng": -80.12305555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cadillac_Hotel_%26_Beach_Club"
+  },
+  {
+   "seq": 4,
+   "slug": "midtown-miami",
+   "name": "Midtown Miami",
+   "kind": "stop",
+   "lat": 25.807302777777778,
+   "lng": -80.19324444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Midtown_Miami"
+  },
+  {
+   "seq": 5,
+   "slug": "l-atelier-de-joel-robuchon-miami",
+   "name": "L'Atelier de Joël Robuchon",
+   "kind": "stop",
+   "lat": 25.814444444444444,
+   "lng": -80.19208333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/L%27Atelier_de_Jo%C3%ABl_Robuchon_(Miami)"
+  },
+  {
+   "seq": 6,
+   "slug": "little-haiti",
+   "name": "Little Haiti",
+   "kind": "stop",
+   "lat": 25.824385,
+   "lng": -80.190711,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Little_Haiti"
+  },
+  {
+   "seq": 7,
+   "slug": "hialeah-park-race-track",
+   "name": "Hialeah Park Race Track",
+   "kind": "stop",
+   "lat": 25.848055555555554,
+   "lng": -80.27833333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hialeah_Park_Race_Track"
+  },
+  {
+   "seq": 8,
+   "slug": "miracle-mile-coral-gables",
+   "name": "Miracle Mile",
+   "kind": "stop",
+   "lat": 25.749594,
+   "lng": -80.258625,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miracle_Mile_(Coral_Gables)"
+  },
+  {
+   "seq": 9,
+   "slug": "little-havana",
+   "name": "Little Havana",
+   "kind": "stop",
+   "lat": 25.772577777777776,
+   "lng": -80.2145888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Little_Havana"
+  },
+  {
+   "seq": 10,
+   "slug": "1450-brickell",
+   "name": "1450 Brickell",
+   "kind": "stop",
+   "lat": 25.75914,
+   "lng": -80.19261,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1450_Brickell"
+  },
+  {
+   "seq": 11,
+   "slug": "brickell-avenue",
+   "name": "Brickell Avenue",
+   "kind": "stop",
+   "lat": 25.766233,
+   "lng": -80.190711,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Avenue"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

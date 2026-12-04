@@ -56,6 +56,14 @@ node tools/to-sql.mjs --drafts=<id> > out.sql     # load into the database
   request). It needs `npm install` and Anthropic credentials (`ant auth login`, or `ANTHROPIC_API_KEY`). Without them it writes
   each tour's exact request to `drafts/<metro>/packets/` for another runner or the Batches API.
 - The model only uses facts in the sources it is given, and marks weak stops `keep: false` so they are dropped.
+- Curated collections (`catalog/collections/*.json`, built with `node engine/collection.mjs <file>`) make a tour from a
+  named list of landmarks instead of a theme: the Miami and LA open-world drives start at the airport and loop the real
+  places behind the open-world games.
+- Video clips (`node engine/clips.mjs --video=<id> --media=<file or URL>`): Deepgram transcribes the video, each
+  30-second chapter is matched to the tour stops it talks about, and `--apply` attaches the moments to the stops as
+  embedded clips (the platform's own player with start and end times, credited, never re-uploaded). Output goes to
+  `clips/<video>.json`, which also lists chapters for the website.
+- Live 360 cameras: `stations/lake-merritt.json` ranks 15 camera sites around the lake (own, partner and city).
 - Still to build: voice (ElevenLabs), a listen-back check (Deepgram transcribes the audio and it is compared with the script),
   and a human review pass before a tour is published.
 

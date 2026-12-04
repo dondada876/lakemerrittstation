@@ -1,0 +1,147 @@
+{
+ "id": "miami-history-7",
+ "station_id": "miami",
+ "title": "Miami: History drive 7",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 160,
+ "config": {
+  "job_id": "miami-history-7",
+  "metro_id": "miami",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greystone_Miami_Beach",
+   "https://en.wikipedia.org/wiki/Historic_Overtown/Lyric_Theatre_station",
+   "https://en.wikipedia.org/wiki/Museum_Park_station",
+   "https://en.wikipedia.org/wiki/Nixon%27s_Florida_White_House",
+   "https://en.wikipedia.org/wiki/North_Shore_Historic_District_(Miami_Beach,_Florida)",
+   "https://en.wikipedia.org/wiki/Ocean_Spray_Hotel",
+   "https://en.wikipedia.org/wiki/Petit_Douy",
+   "https://en.wikipedia.org/wiki/St._John%27s_Baptist_Church_(Miami)",
+   "https://en.wikipedia.org/wiki/Sunny%27s_Steakhouse",
+   "https://en.wikipedia.org/wiki/The_Temple_House"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "petit-douy",
+   "name": "Petit Douy",
+   "kind": "stop",
+   "lat": 25.758,
+   "lng": -80.1935,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Petit_Douy"
+  },
+  {
+   "seq": 3,
+   "slug": "nixon-s-florida-white-house",
+   "name": "Nixon's Florida White House",
+   "kind": "stop",
+   "lat": 25.6918,
+   "lng": -80.1742,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Nixon%27s_Florida_White_House"
+  },
+  {
+   "seq": 4,
+   "slug": "the-temple-house",
+   "name": "The Temple House",
+   "kind": "stop",
+   "lat": 25.78597,
+   "lng": -80.13492,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Temple_House"
+  },
+  {
+   "seq": 5,
+   "slug": "greystone-miami-beach",
+   "name": "Greystone Miami Beach",
+   "kind": "stop",
+   "lat": 25.79557,
+   "lng": -80.12947,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Greystone_Miami_Beach"
+  },
+  {
+   "seq": 6,
+   "slug": "ocean-spray-hotel",
+   "name": "Ocean Spray Hotel",
+   "kind": "stop",
+   "lat": 25.815002777777778,
+   "lng": -80.12009444444443,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ocean_Spray_Hotel"
+  },
+  {
+   "seq": 7,
+   "slug": "north-shore-historic-district-miami-beach-florida",
+   "name": "North Shore Historic District",
+   "kind": "stop",
+   "lat": 25.861111111111114,
+   "lng": -80.12472222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/North_Shore_Historic_District_(Miami_Beach,_Florida)"
+  },
+  {
+   "seq": 8,
+   "slug": "sunny-s-steakhouse",
+   "name": "Sunny's Steakhouse",
+   "kind": "stop",
+   "lat": 25.8429,
+   "lng": -80.197,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Sunny%27s_Steakhouse"
+  },
+  {
+   "seq": 9,
+   "slug": "st-john-s-baptist-church-miami",
+   "name": "St. John's Baptist Church",
+   "kind": "stop",
+   "lat": 25.787348,
+   "lng": -80.199993,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/St._John%27s_Baptist_Church_(Miami)"
+  },
+  {
+   "seq": 10,
+   "slug": "museum-park-station",
+   "name": "Museum Park station",
+   "kind": "stop",
+   "lat": 25.785833333333336,
+   "lng": -80.18777777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_Park_station"
+  },
+  {
+   "seq": 11,
+   "slug": "historic-overtown-lyric-theatre-station",
+   "name": "Historic Overtown/Lyric Theatre station",
+   "kind": "stop",
+   "lat": 25.780833333333334,
+   "lng": -80.19611111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Historic_Overtown/Lyric_Theatre_station"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "miami-history-13",
+ "station_id": "miami",
+ "title": "Miami: History drive 13",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 183,
+ "config": {
+  "job_id": "miami-history-13",
+  "metro_id": "miami",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marquis_Miami",
+   "https://en.wikipedia.org/wiki/Miami_Project_to_Cure_Paralysis",
+   "https://en.wikipedia.org/wiki/Miami_Women%27s_Club",
+   "https://en.wikipedia.org/wiki/Mount_Zion_Baptist_Church_(Miami)",
+   "https://en.wikipedia.org/wiki/Pinecrest_Gardens",
+   "https://en.wikipedia.org/wiki/Playoff_Bowl",
+   "https://en.wikipedia.org/wiki/Surfcomber_Hotel",
+   "https://en.wikipedia.org/wiki/The_Blackstone",
+   "https://en.wikipedia.org/wiki/Vagabond_Motel",
+   "https://en.wikipedia.org/wiki/Villa_Paula_(Miami)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "the-blackstone",
+   "name": "The Blackstone",
+   "kind": "stop",
+   "lat": 25.778496,
+   "lng": -80.133471,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Blackstone"
+  },
+  {
+   "seq": 3,
+   "slug": "surfcomber-hotel",
+   "name": "Surfcomber Hotel",
+   "kind": "stop",
+   "lat": 25.79277777777778,
+   "lng": -80.12944444444443,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Surfcomber_Hotel"
+  },
+  {
+   "seq": 4,
+   "slug": "vagabond-motel",
+   "name": "Vagabond Motel",
+   "kind": "stop",
+   "lat": 25.842777777777776,
+   "lng": -80.18388888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Vagabond_Motel"
+  },
+  {
+   "seq": 5,
+   "slug": "villa-paula-miami",
+   "name": "Villa Paula",
+   "kind": "stop",
+   "lat": 25.82904,
+   "lng": -80.19595000000001,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Villa_Paula_(Miami)"
+  },
+  {
+   "seq": 6,
+   "slug": "miami-women-s-club",
+   "name": "Miami Women's Club",
+   "kind": "stop",
+   "lat": 25.792177833333334,
+   "lng": -80.18600383333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Women%27s_Club"
+  },
+  {
+   "seq": 7,
+   "slug": "marquis-miami",
+   "name": "Marquis Miami",
+   "kind": "stop",
+   "lat": 25.785235,
+   "lng": -80.190062,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Marquis_Miami"
+  },
+  {
+   "seq": 8,
+   "slug": "mount-zion-baptist-church-miami",
+   "name": "Mount Zion Baptist Church",
+   "kind": "stop",
+   "lat": 25.782875999999998,
+   "lng": -80.19990583333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mount_Zion_Baptist_Church_(Miami)"
+  },
+  {
+   "seq": 9,
+   "slug": "miami-project-to-cure-paralysis",
+   "name": "Miami Project to Cure Paralysis",
+   "kind": "stop",
+   "lat": 25.78853888888889,
+   "lng": -80.21238055555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Project_to_Cure_Paralysis"
+  },
+  {
+   "seq": 10,
+   "slug": "playoff-bowl",
+   "name": "Playoff Bowl",
+   "kind": "stop",
+   "lat": 25.778,
+   "lng": -80.22,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Playoff_Bowl"
+  },
+  {
+   "seq": 11,
+   "slug": "pinecrest-gardens",
+   "name": "Pinecrest Gardens",
+   "kind": "stop",
+   "lat": 25.669444444444444,
+   "lng": -80.28583333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pinecrest_Gardens"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

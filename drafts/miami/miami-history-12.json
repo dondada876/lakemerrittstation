@@ -1,0 +1,147 @@
+{
+ "id": "miami-history-12",
+ "station_id": "miami",
+ "title": "Miami: History drive 12",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 117,
+ "config": {
+  "job_id": "miami-history-12",
+  "metro_id": "miami",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kentucky_Home",
+   "https://en.wikipedia.org/wiki/Lyric_Theater_(Miami)",
+   "https://en.wikipedia.org/wiki/Margaret_Pace_Park",
+   "https://en.wikipedia.org/wiki/Miami_Beach_Botanical_Garden",
+   "https://en.wikipedia.org/wiki/Miami_City_Hospital,_Building_No._1",
+   "https://en.wikipedia.org/wiki/Miami_Design_District",
+   "https://en.wikipedia.org/wiki/Miami_Seaquarium",
+   "https://en.wikipedia.org/wiki/Miami_Shipbuilding",
+   "https://en.wikipedia.org/wiki/Midtown_Miami",
+   "https://en.wikipedia.org/wiki/National_Hotel_(Miami_Beach,_Florida)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "miami-shipbuilding",
+   "name": "Miami Shipbuilding",
+   "kind": "stop",
+   "lat": 25.768056,
+   "lng": -80.197389,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Shipbuilding"
+  },
+  {
+   "seq": 3,
+   "slug": "miami-seaquarium",
+   "name": "Miami Seaquarium",
+   "kind": "stop",
+   "lat": 25.733,
+   "lng": -80.165525,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Seaquarium"
+  },
+  {
+   "seq": 4,
+   "slug": "national-hotel-miami-beach-florida",
+   "name": "National Hotel",
+   "kind": "stop",
+   "lat": 25.7919,
+   "lng": -80.1294,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/National_Hotel_(Miami_Beach,_Florida)"
+  },
+  {
+   "seq": 5,
+   "slug": "miami-beach-botanical-garden",
+   "name": "Miami Beach Botanical Garden",
+   "kind": "stop",
+   "lat": 25.795805555555557,
+   "lng": -80.13569444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Beach_Botanical_Garden"
+  },
+  {
+   "seq": 6,
+   "slug": "midtown-miami",
+   "name": "Midtown Miami",
+   "kind": "stop",
+   "lat": 25.807302777777778,
+   "lng": -80.19324444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Midtown_Miami"
+  },
+  {
+   "seq": 7,
+   "slug": "miami-design-district",
+   "name": "Miami Design District",
+   "kind": "stop",
+   "lat": 25.816666666666666,
+   "lng": -80.2,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Design_District"
+  },
+  {
+   "seq": 8,
+   "slug": "miami-city-hospital-building-no-1",
+   "name": "Miami City Hospital, Building No. 1",
+   "kind": "stop",
+   "lat": 25.79138888888889,
+   "lng": -80.2125,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_City_Hospital,_Building_No._1"
+  },
+  {
+   "seq": 9,
+   "slug": "margaret-pace-park",
+   "name": "Margaret Pace Park",
+   "kind": "stop",
+   "lat": 25.794,
+   "lng": -80.186,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Margaret_Pace_Park"
+  },
+  {
+   "seq": 10,
+   "slug": "kentucky-home",
+   "name": "Kentucky Home",
+   "kind": "stop",
+   "lat": 25.78611111111111,
+   "lng": -80.19194444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kentucky_Home"
+  },
+  {
+   "seq": 11,
+   "slug": "lyric-theater-miami",
+   "name": "Lyric Theater",
+   "kind": "stop",
+   "lat": 25.781888888888886,
+   "lng": -80.19800000000001,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lyric_Theater_(Miami)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

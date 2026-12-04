@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-art-murals-1",
+ "station_id": "miami",
+ "title": "Miami: Art Murals walk 1",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 120,
+ "config": {
+  "job_id": "miami-walk-art-murals-1",
+  "metro_id": "miami",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Museum_of_Miami",
+   "https://en.wikipedia.org/wiki/Museum_Park_(Miami)",
+   "https://en.wikipedia.org/wiki/One_Thousand_Museum",
+   "https://en.wikipedia.org/wiki/Aston_Martin_Residences",
+   "https://en.wikipedia.org/wiki/Miami_Fire-Rescue_Department",
+   "https://en.wikipedia.org/wiki/Miami-Dade_Fire_Rescue_Department",
+   "https://en.wikipedia.org/wiki/Freedom_Tower_(Miami)",
+   "https://en.wikipedia.org/wiki/100_Biscayne"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "museum-of-miami",
+   "name": "Museum of Miami",
+   "kind": "stop",
+   "lat": 25.7747,
+   "lng": -80.1963,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_of_Miami"
+  },
+  {
+   "seq": 3,
+   "slug": "miami-dade-fire-rescue-department",
+   "name": "Miami-Dade Fire Rescue Department",
+   "kind": "stop",
+   "lat": 25.766666666666666,
+   "lng": -80.2,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Miami-Dade_Fire_Rescue_Department"
+  },
+  {
+   "seq": 4,
+   "slug": "aston-martin-residences",
+   "name": "Aston Martin Residences",
+   "kind": "stop",
+   "lat": 25.77077,
+   "lng": -80.18785,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Aston_Martin_Residences"
+  },
+  {
+   "seq": 5,
+   "slug": "100-biscayne",
+   "name": "100 Biscayne",
+   "kind": "stop",
+   "lat": 25.775722,
+   "lng": -80.188174,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/100_Biscayne"
+  },
+  {
+   "seq": 6,
+   "slug": "museum-park-miami",
+   "name": "Museum Park",
+   "kind": "stop",
+   "lat": 25.784,
+   "lng": -80.187,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_Park_(Miami)"
+  },
+  {
+   "seq": 7,
+   "slug": "one-thousand-museum",
+   "name": "One Thousand Museum",
+   "kind": "stop",
+   "lat": 25.7841,
+   "lng": -80.19,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/One_Thousand_Museum"
+  },
+  {
+   "seq": 8,
+   "slug": "freedom-tower-miami",
+   "name": "Freedom Tower",
+   "kind": "stop",
+   "lat": 25.779999999999998,
+   "lng": -80.18972222222223,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Freedom_Tower_(Miami)"
+  },
+  {
+   "seq": 9,
+   "slug": "miami-fire-rescue-department",
+   "name": "Miami Fire-Rescue Department",
+   "kind": "stop",
+   "lat": 25.778730555555555,
+   "lng": -80.191275,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Fire-Rescue_Department"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

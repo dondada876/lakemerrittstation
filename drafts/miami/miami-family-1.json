@@ -1,0 +1,147 @@
+{
+ "id": "miami-family-1",
+ "station_id": "miami",
+ "title": "Miami: Family drive 1",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 153,
+ "config": {
+  "job_id": "miami-family-1",
+  "metro_id": "miami",
+  "theme": "family",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phillip_and_Patricia_Frost_Museum_of_Science",
+   "https://en.wikipedia.org/wiki/American_Museum_of_the_Cuban_Diaspora",
+   "https://en.wikipedia.org/wiki/Bass_Museum",
+   "https://en.wikipedia.org/wiki/Bay_of_Pigs_Museum",
+   "https://en.wikipedia.org/wiki/Haitian_Heritage_Museum",
+   "https://en.wikipedia.org/wiki/Miami_Seaquarium",
+   "https://en.wikipedia.org/wiki/Nicklaus_Children%27s_Hospital",
+   "https://en.wikipedia.org/wiki/Vizcaya_Museum_and_Gardens",
+   "https://en.wikipedia.org/wiki/World_Erotic_Art_Museum",
+   "https://en.wikipedia.org/wiki/MAST_Academy"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "phillip-and-patricia-frost-museum-of-science",
+   "name": "Phillip and Patricia Frost Museum of Science",
+   "kind": "stop",
+   "lat": 25.7853,
+   "lng": -80.1878,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Phillip_and_Patricia_Frost_Museum_of_Science"
+  },
+  {
+   "seq": 3,
+   "slug": "haitian-heritage-museum",
+   "name": "Haitian Heritage Museum",
+   "kind": "stop",
+   "lat": 25.814722222222223,
+   "lng": -80.19027777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Haitian_Heritage_Museum"
+  },
+  {
+   "seq": 4,
+   "slug": "bass-museum",
+   "name": "Bass Museum",
+   "kind": "stop",
+   "lat": 25.7973966,
+   "lng": -80.1299536,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bass_Museum"
+  },
+  {
+   "seq": 5,
+   "slug": "world-erotic-art-museum",
+   "name": "World Erotic Art Museum",
+   "kind": "stop",
+   "lat": 25.783295,
+   "lng": -80.132102,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/World_Erotic_Art_Museum"
+  },
+  {
+   "seq": 6,
+   "slug": "mast-academy",
+   "name": "MAST Academy",
+   "kind": "stop",
+   "lat": 25.7388889,
+   "lng": -80.1663889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/MAST_Academy"
+  },
+  {
+   "seq": 7,
+   "slug": "miami-seaquarium",
+   "name": "Miami Seaquarium",
+   "kind": "stop",
+   "lat": 25.733,
+   "lng": -80.165525,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Seaquarium"
+  },
+  {
+   "seq": 8,
+   "slug": "vizcaya-museum-and-gardens",
+   "name": "Vizcaya Museum and Gardens",
+   "kind": "stop",
+   "lat": 25.74361111111111,
+   "lng": -80.21027777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Vizcaya_Museum_and_Gardens"
+  },
+  {
+   "seq": 9,
+   "slug": "american-museum-of-the-cuban-diaspora",
+   "name": "American Museum of the Cuban Diaspora",
+   "kind": "stop",
+   "lat": 25.7508,
+   "lng": -80.2143,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/American_Museum_of_the_Cuban_Diaspora"
+  },
+  {
+   "seq": 10,
+   "slug": "nicklaus-children-s-hospital",
+   "name": "Nicklaus Children's Hospital",
+   "kind": "stop",
+   "lat": 25.741458333333334,
+   "lng": -80.29426666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Nicklaus_Children%27s_Hospital"
+  },
+  {
+   "seq": 11,
+   "slug": "bay-of-pigs-museum",
+   "name": "Bay of Pigs Museum",
+   "kind": "stop",
+   "lat": 25.764989,
+   "lng": -80.225059,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Museum"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "miami-history-2",
+ "station_id": "miami",
+ "title": "Miami: History drive 2",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 167,
+ "config": {
+  "job_id": "miami-history-2",
+  "metro_id": "miami",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arden_%22Doc%22_Thomas_House",
+   "https://en.wikipedia.org/wiki/First_Coconut_Grove_Schoolhouse",
+   "https://en.wikipedia.org/wiki/Hequembourg_House",
+   "https://en.wikipedia.org/wiki/J._W._Warner_House",
+   "https://en.wikipedia.org/wiki/Lua_Curtiss_House_I",
+   "https://en.wikipedia.org/wiki/Miami_City_Cemetery",
+   "https://en.wikipedia.org/wiki/Millard%E2%80%93McCarty_House",
+   "https://en.wikipedia.org/wiki/Penthouse_Court",
+   "https://en.wikipedia.org/wiki/Vizcaya_Museum_and_Gardens",
+   "https://en.wikipedia.org/wiki/Bakehouse_Art_Complex"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "penthouse-court",
+   "name": "Penthouse Court",
+   "kind": "stop",
+   "lat": 25.789838,
+   "lng": -80.134643,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Penthouse_Court"
+  },
+  {
+   "seq": 3,
+   "slug": "miami-city-cemetery",
+   "name": "Miami City Cemetery",
+   "kind": "stop",
+   "lat": 25.793333333333337,
+   "lng": -80.19250000000001,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_City_Cemetery"
+  },
+  {
+   "seq": 4,
+   "slug": "bakehouse-art-complex",
+   "name": "Bakehouse Art Complex",
+   "kind": "stop",
+   "lat": 25.807,
+   "lng": -80.205,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bakehouse_Art_Complex"
+  },
+  {
+   "seq": 5,
+   "slug": "lua-curtiss-house-i",
+   "name": "Lua Curtiss House I",
+   "kind": "stop",
+   "lat": 25.816944444444445,
+   "lng": -80.28805555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lua_Curtiss_House_I"
+  },
+  {
+   "seq": 6,
+   "slug": "millard-mccarty-house",
+   "name": "Millard–McCarty House",
+   "kind": "stop",
+   "lat": 25.817777777777778,
+   "lng": -80.29527777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Millard%E2%80%93McCarty_House"
+  },
+  {
+   "seq": 7,
+   "slug": "hequembourg-house",
+   "name": "Hequembourg House",
+   "kind": "stop",
+   "lat": 25.8125,
+   "lng": -80.2975,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hequembourg_House"
+  },
+  {
+   "seq": 8,
+   "slug": "arden-doc-thomas-house",
+   "name": "Arden \"Doc\" Thomas House",
+   "kind": "stop",
+   "lat": 25.703888888888887,
+   "lng": -80.28416666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Arden_%22Doc%22_Thomas_House"
+  },
+  {
+   "seq": 9,
+   "slug": "first-coconut-grove-schoolhouse",
+   "name": "First Coconut Grove Schoolhouse",
+   "kind": "stop",
+   "lat": 25.723515,
+   "lng": -80.247809,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/First_Coconut_Grove_Schoolhouse"
+  },
+  {
+   "seq": 10,
+   "slug": "vizcaya-museum-and-gardens",
+   "name": "Vizcaya Museum and Gardens",
+   "kind": "stop",
+   "lat": 25.74361111111111,
+   "lng": -80.21027777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Vizcaya_Museum_and_Gardens"
+  },
+  {
+   "seq": 11,
+   "slug": "j-w-warner-house",
+   "name": "J. W. Warner House",
+   "kind": "stop",
+   "lat": 25.772669999999998,
+   "lng": -80.20257983333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/J._W._Warner_House"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "miami-architecture-3",
+ "station_id": "miami",
+ "title": "Miami: Architecture drive 3",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 159,
+ "config": {
+  "job_id": "miami-architecture-3",
+  "metro_id": "miami",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Miami_Beach_Architectural_District",
+   "https://en.wikipedia.org/wiki/Axis_at_Brickell_Village",
+   "https://en.wikipedia.org/wiki/Empire_World_Towers",
+   "https://en.wikipedia.org/wiki/Miami_City_Hall",
+   "https://en.wikipedia.org/wiki/Portofino_Tower",
+   "https://en.wikipedia.org/wiki/Sears,_Roebuck_and_Company_Department_Store_(Miami,_Florida)",
+   "https://en.wikipedia.org/wiki/The_Grand_Doubletree",
+   "https://en.wikipedia.org/wiki/500_Brickell",
+   "https://en.wikipedia.org/wiki/Allapattah_station",
+   "https://en.wikipedia.org/wiki/Amertec_Building"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "500-brickell",
+   "name": "500 Brickell",
+   "kind": "stop",
+   "lat": 25.76845,
+   "lng": -80.19019,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/500_Brickell"
+  },
+  {
+   "seq": 3,
+   "slug": "axis-at-brickell-village",
+   "name": "Axis at Brickell Village",
+   "kind": "stop",
+   "lat": 25.763331,
+   "lng": -80.194258,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Axis_at_Brickell_Village"
+  },
+  {
+   "seq": 4,
+   "slug": "miami-city-hall",
+   "name": "Miami City Hall",
+   "kind": "stop",
+   "lat": 25.72773,
+   "lng": -80.2338,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_City_Hall"
+  },
+  {
+   "seq": 5,
+   "slug": "amertec-building",
+   "name": "Amertec Building",
+   "kind": "stop",
+   "lat": 25.8411,
+   "lng": -80.2847,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Amertec_Building"
+  },
+  {
+   "seq": 6,
+   "slug": "allapattah-station",
+   "name": "Allapattah station",
+   "kind": "stop",
+   "lat": 25.808611111111112,
+   "lng": -80.21555555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Allapattah_station"
+  },
+  {
+   "seq": 7,
+   "slug": "sears-roebuck-and-company-department-store-miami-florida",
+   "name": "Sears, Roebuck and Company Department Store",
+   "kind": "stop",
+   "lat": 25.787222222222223,
+   "lng": -80.19,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Sears,_Roebuck_and_Company_Department_Store_(Miami,_Florida)"
+  },
+  {
+   "seq": 8,
+   "slug": "the-grand-doubletree",
+   "name": "The Grand Doubletree",
+   "kind": "stop",
+   "lat": 25.791507,
+   "lng": -80.186232,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Grand_Doubletree"
+  },
+  {
+   "seq": 9,
+   "slug": "miami-beach-architectural-district",
+   "name": "Miami Beach Architectural District",
+   "kind": "stop",
+   "lat": 25.785833333333336,
+   "lng": -80.13416666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Beach_Architectural_District"
+  },
+  {
+   "seq": 10,
+   "slug": "portofino-tower",
+   "name": "Portofino Tower",
+   "kind": "stop",
+   "lat": 25.767664,
+   "lng": -80.135051,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Portofino_Tower"
+  },
+  {
+   "seq": 11,
+   "slug": "empire-world-towers",
+   "name": "Empire World Towers",
+   "kind": "stop",
+   "lat": 25.7775,
+   "lng": -80.1888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Empire_World_Towers"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

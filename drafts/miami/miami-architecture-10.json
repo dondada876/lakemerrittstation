@@ -1,0 +1,147 @@
+{
+ "id": "miami-architecture-10",
+ "station_id": "miami",
+ "title": "Miami: Architecture drive 10",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 119,
+ "config": {
+  "job_id": "miami-architecture-10",
+  "metro_id": "miami",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/One_Thousand_Museum",
+   "https://en.wikipedia.org/wiki/Tenth_Street_Promenade_station",
+   "https://en.wikipedia.org/wiki/Trinity_Episcopal_Cathedral_(Miami)",
+   "https://en.wikipedia.org/wiki/Vizcaya_station",
+   "https://en.wikipedia.org/wiki/Akoya_Condominium",
+   "https://en.wikipedia.org/wiki/Arts_%26_Entertainment_District",
+   "https://en.wikipedia.org/wiki/Aston_Martin_Residences",
+   "https://en.wikipedia.org/wiki/Atlantis_Condominium",
+   "https://en.wikipedia.org/wiki/Blue_and_Green_Diamond",
+   "https://en.wikipedia.org/wiki/Cadillac_Hotel_%26_Beach_Club"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "vizcaya-station",
+   "name": "Vizcaya station",
+   "kind": "stop",
+   "lat": 25.749722222222225,
+   "lng": -80.21166666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Vizcaya_station"
+  },
+  {
+   "seq": 3,
+   "slug": "atlantis-condominium",
+   "name": "Atlantis Condominium",
+   "kind": "stop",
+   "lat": 25.752971,
+   "lng": -80.198641,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Atlantis_Condominium"
+  },
+  {
+   "seq": 4,
+   "slug": "tenth-street-promenade-station",
+   "name": "Tenth Street Promenade station",
+   "kind": "stop",
+   "lat": 25.76388888888889,
+   "lng": -80.19250000000001,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Tenth_Street_Promenade_station"
+  },
+  {
+   "seq": 5,
+   "slug": "aston-martin-residences",
+   "name": "Aston Martin Residences",
+   "kind": "stop",
+   "lat": 25.77077,
+   "lng": -80.18785,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Aston_Martin_Residences"
+  },
+  {
+   "seq": 6,
+   "slug": "cadillac-hotel-beach-club",
+   "name": "Cadillac Hotel & Beach Club",
+   "kind": "stop",
+   "lat": 25.811944444444446,
+   "lng": -80.12305555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cadillac_Hotel_%26_Beach_Club"
+  },
+  {
+   "seq": 7,
+   "slug": "blue-and-green-diamond",
+   "name": "Blue and Green Diamond",
+   "kind": "stop",
+   "lat": 25.822834,
+   "lng": -80.121411,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Blue_and_Green_Diamond"
+  },
+  {
+   "seq": 8,
+   "slug": "akoya-condominium",
+   "name": "Akoya Condominium",
+   "kind": "stop",
+   "lat": 25.845826,
+   "lng": -80.119781,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Akoya_Condominium"
+  },
+  {
+   "seq": 9,
+   "slug": "arts-entertainment-district",
+   "name": "Arts & Entertainment District",
+   "kind": "stop",
+   "lat": 25.798964,
+   "lng": -80.189552,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Arts_%26_Entertainment_District"
+  },
+  {
+   "seq": 10,
+   "slug": "trinity-episcopal-cathedral-miami",
+   "name": "Trinity Episcopal Cathedral",
+   "kind": "stop",
+   "lat": 25.790000000000003,
+   "lng": -80.18666666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Trinity_Episcopal_Cathedral_(Miami)"
+  },
+  {
+   "seq": 11,
+   "slug": "one-thousand-museum",
+   "name": "One Thousand Museum",
+   "kind": "stop",
+   "lat": 25.7841,
+   "lng": -80.19,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/One_Thousand_Museum"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

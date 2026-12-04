@@ -1,0 +1,147 @@
+{
+ "id": "miami-scenic-7",
+ "station_id": "miami",
+ "title": "Miami: Scenic drive 7",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 184,
+ "config": {
+  "job_id": "miami-scenic-7",
+  "metro_id": "miami",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cadillac_Hotel_%26_Beach_Club",
+   "https://en.wikipedia.org/wiki/Canyon_Ranch_Miami_Beach",
+   "https://en.wikipedia.org/wiki/Cape_Florida_Light",
+   "https://en.wikipedia.org/wiki/Charlotte_Jane_Memorial_Park_Cemetery",
+   "https://en.wikipedia.org/wiki/China_Grill_Miami_Beach",
+   "https://en.wikipedia.org/wiki/Church_of_Our_Savior_(Boynton_Beach,_Florida)",
+   "https://en.wikipedia.org/wiki/Citigroup_Center_(Miami)",
+   "https://en.wikipedia.org/wiki/Clinton_Hotel_Miami_Beach",
+   "https://en.wikipedia.org/wiki/Coast_Guard_Air_Station_Dinner_Key",
+   "https://en.wikipedia.org/wiki/Collins_Avenue"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "citigroup-center-miami",
+   "name": "Citigroup Center",
+   "kind": "stop",
+   "lat": 25.77222,
+   "lng": -80.186748,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Citigroup_Center_(Miami)"
+  },
+  {
+   "seq": 3,
+   "slug": "collins-avenue",
+   "name": "Collins Avenue",
+   "kind": "stop",
+   "lat": 25.8622148,
+   "lng": -80.1210712,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Collins_Avenue"
+  },
+  {
+   "seq": 4,
+   "slug": "canyon-ranch-miami-beach",
+   "name": "Canyon Ranch Miami Beach",
+   "kind": "stop",
+   "lat": 25.85388888888889,
+   "lng": -80.11972222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Canyon_Ranch_Miami_Beach"
+  },
+  {
+   "seq": 5,
+   "slug": "clinton-hotel-miami-beach",
+   "name": "Clinton Hotel Miami Beach",
+   "kind": "stop",
+   "lat": 25.818056,
+   "lng": -80.122972,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Clinton_Hotel_Miami_Beach"
+  },
+  {
+   "seq": 6,
+   "slug": "cadillac-hotel-beach-club",
+   "name": "Cadillac Hotel & Beach Club",
+   "kind": "stop",
+   "lat": 25.811944444444446,
+   "lng": -80.12305555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cadillac_Hotel_%26_Beach_Club"
+  },
+  {
+   "seq": 7,
+   "slug": "china-grill-miami-beach",
+   "name": "China Grill Miami Beach",
+   "kind": "stop",
+   "lat": 25.773959444444444,
+   "lng": -80.13461694444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/China_Grill_Miami_Beach"
+  },
+  {
+   "seq": 8,
+   "slug": "cape-florida-light",
+   "name": "Cape Florida Light",
+   "kind": "stop",
+   "lat": 25.66658888888889,
+   "lng": -80.15596388888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cape_Florida_Light"
+  },
+  {
+   "seq": 9,
+   "slug": "charlotte-jane-memorial-park-cemetery",
+   "name": "Charlotte Jane Memorial Park Cemetery",
+   "kind": "stop",
+   "lat": 25.724999999999998,
+   "lng": -80.25277777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Charlotte_Jane_Memorial_Park_Cemetery"
+  },
+  {
+   "seq": 10,
+   "slug": "coast-guard-air-station-dinner-key",
+   "name": "Coast Guard Air Station Dinner Key",
+   "kind": "stop",
+   "lat": 25.73121944444444,
+   "lng": -80.23395277777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coast_Guard_Air_Station_Dinner_Key"
+  },
+  {
+   "seq": 11,
+   "slug": "church-of-our-savior-boynton-beach-florida",
+   "name": "Church of Our Savior",
+   "kind": "stop",
+   "lat": 25.75753,
+   "lng": -80.19286,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Church_of_Our_Savior_(Boynton_Beach,_Florida)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

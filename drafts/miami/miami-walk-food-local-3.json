@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-food-local-3",
+ "station_id": "miami",
+ "title": "Miami: Food Local walk 3",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 110,
+ "config": {
+  "job_id": "miami-walk-food-local-3",
+  "metro_id": "miami",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brickell_City_Centre_station",
+   "https://en.wikipedia.org/wiki/Icon_Brickell",
+   "https://en.wikipedia.org/wiki/Metropolitan_Miami_(development)",
+   "https://en.wikipedia.org/wiki/MiamiCentral",
+   "https://en.wikipedia.org/wiki/Museum_Tower_(Miami)",
+   "https://en.wikipedia.org/wiki/NAP_of_the_Americas",
+   "https://en.wikipedia.org/wiki/One_Downtown",
+   "https://en.wikipedia.org/wiki/Panorama_Tower"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "museum-tower-miami",
+   "name": "Museum Tower",
+   "kind": "stop",
+   "lat": 25.77362,
+   "lng": -80.19707,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_Tower_(Miami)"
+  },
+  {
+   "seq": 3,
+   "slug": "miamicentral",
+   "name": "MiamiCentral",
+   "kind": "stop",
+   "lat": 25.77753,
+   "lng": -80.19578,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/MiamiCentral"
+  },
+  {
+   "seq": 4,
+   "slug": "nap-of-the-americas",
+   "name": "NAP of the Americas",
+   "kind": "stop",
+   "lat": 25.782397222222222,
+   "lng": -80.19311388888889,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/NAP_of_the_Americas"
+  },
+  {
+   "seq": 5,
+   "slug": "one-downtown",
+   "name": "One Downtown",
+   "kind": "stop",
+   "lat": 25.773994,
+   "lng": -80.188769,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/One_Downtown"
+  },
+  {
+   "seq": 6,
+   "slug": "metropolitan-miami-development",
+   "name": "Metropolitan Miami",
+   "kind": "stop",
+   "lat": 25.771364,
+   "lng": -80.188608,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Metropolitan_Miami_(development)"
+  },
+  {
+   "seq": 7,
+   "slug": "icon-brickell",
+   "name": "Icon Brickell",
+   "kind": "stop",
+   "lat": 25.769395,
+   "lng": -80.189292,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Icon_Brickell"
+  },
+  {
+   "seq": 8,
+   "slug": "panorama-tower",
+   "name": "Panorama Tower",
+   "kind": "stop",
+   "lat": 25.763062,
+   "lng": -80.19037,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Panorama_Tower"
+  },
+  {
+   "seq": 9,
+   "slug": "brickell-city-centre-station",
+   "name": "Brickell City Centre station",
+   "kind": "stop",
+   "lat": 25.766666666666666,
+   "lng": -80.19194444444445,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_City_Centre_station"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "miami-architecture-4",
+ "station_id": "miami",
+ "title": "Miami: Architecture drive 4",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 128,
+ "config": {
+  "job_id": "miami-architecture-4",
+  "metro_id": "miami",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kaseya_Center",
+   "https://en.wikipedia.org/wiki/Penthouse_Court",
+   "https://en.wikipedia.org/wiki/Adrienne_Arsht_Center_for_the_Performing_Arts",
+   "https://en.wikipedia.org/wiki/Asia_(Miami)",
+   "https://en.wikipedia.org/wiki/Atlantic_Gas_Station",
+   "https://en.wikipedia.org/wiki/Avenue_on_Brickell",
+   "https://en.wikipedia.org/wiki/Aviation_Building",
+   "https://en.wikipedia.org/wiki/Boulevard_Theater_(Miami)",
+   "https://en.wikipedia.org/wiki/Brownsville_station",
+   "https://en.wikipedia.org/wiki/Casa_Faena"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "avenue-on-brickell",
+   "name": "Avenue on Brickell",
+   "kind": "stop",
+   "lat": 25.763055555555557,
+   "lng": -80.19194444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Avenue_on_Brickell"
+  },
+  {
+   "seq": 3,
+   "slug": "asia-miami",
+   "name": "Asia",
+   "kind": "stop",
+   "lat": 25.769349,
+   "lng": -80.185631,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Asia_(Miami)"
+  },
+  {
+   "seq": 4,
+   "slug": "penthouse-court",
+   "name": "Penthouse Court",
+   "kind": "stop",
+   "lat": 25.789838,
+   "lng": -80.134643,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Penthouse_Court"
+  },
+  {
+   "seq": 5,
+   "slug": "casa-faena",
+   "name": "Casa Faena",
+   "kind": "stop",
+   "lat": 25.809234,
+   "lng": -80.123862,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Casa_Faena"
+  },
+  {
+   "seq": 6,
+   "slug": "boulevard-theater-miami",
+   "name": "Boulevard Theater",
+   "kind": "stop",
+   "lat": 25.846944444444443,
+   "lng": -80.18494444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Boulevard_Theater_(Miami)"
+  },
+  {
+   "seq": 7,
+   "slug": "brownsville-station",
+   "name": "Brownsville station",
+   "kind": "stop",
+   "lat": 25.821944444444444,
+   "lng": -80.24055555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brownsville_station"
+  },
+  {
+   "seq": 8,
+   "slug": "aviation-building",
+   "name": "Aviation Building",
+   "kind": "stop",
+   "lat": 25.8063,
+   "lng": -80.2422,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Aviation_Building"
+  },
+  {
+   "seq": 9,
+   "slug": "atlantic-gas-station",
+   "name": "Atlantic Gas Station",
+   "kind": "stop",
+   "lat": 25.778390833333333,
+   "lng": -80.205966,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Atlantic_Gas_Station"
+  },
+  {
+   "seq": 10,
+   "slug": "adrienne-arsht-center-for-the-performing-arts",
+   "name": "Adrienne Arsht Center for the Performing Arts",
+   "kind": "stop",
+   "lat": 25.7876332,
+   "lng": -80.1920912,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Adrienne_Arsht_Center_for_the_Performing_Arts"
+  },
+  {
+   "seq": 11,
+   "slug": "kaseya-center",
+   "name": "Kaseya Center",
+   "kind": "stop",
+   "lat": 25.781388888888888,
+   "lng": -80.18805555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kaseya_Center"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

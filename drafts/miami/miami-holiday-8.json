@@ -1,0 +1,147 @@
+{
+ "id": "miami-holiday-8",
+ "station_id": "miami",
+ "title": "Miami: Holiday drive 8",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 145,
+ "config": {
+  "job_id": "miami-holiday-8",
+  "metro_id": "miami",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Minna_(sculpture)",
+   "https://en.wikipedia.org/wiki/NAP_of_the_Americas",
+   "https://en.wikipedia.org/wiki/USCGC_Lotus",
+   "https://en.wikipedia.org/wiki/Waldorf_Astoria_Miami",
+   "https://en.wikipedia.org/wiki/Wynwood",
+   "https://en.wikipedia.org/wiki/1010_Brickell",
+   "https://en.wikipedia.org/wiki/1800_Club",
+   "https://en.wikipedia.org/wiki/Allapattah_station",
+   "https://en.wikipedia.org/wiki/Atlantic_Gas_Station",
+   "https://en.wikipedia.org/wiki/Atlantis_Condominium"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "1010-brickell",
+   "name": "1010 Brickell",
+   "kind": "stop",
+   "lat": 25.7641,
+   "lng": -80.1922,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1010_Brickell"
+  },
+  {
+   "seq": 3,
+   "slug": "atlantis-condominium",
+   "name": "Atlantis Condominium",
+   "kind": "stop",
+   "lat": 25.752971,
+   "lng": -80.198641,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Atlantis_Condominium"
+  },
+  {
+   "seq": 4,
+   "slug": "atlantic-gas-station",
+   "name": "Atlantic Gas Station",
+   "kind": "stop",
+   "lat": 25.778390833333333,
+   "lng": -80.205966,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Atlantic_Gas_Station"
+  },
+  {
+   "seq": 5,
+   "slug": "allapattah-station",
+   "name": "Allapattah station",
+   "kind": "stop",
+   "lat": 25.808611111111112,
+   "lng": -80.21555555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Allapattah_station"
+  },
+  {
+   "seq": 6,
+   "slug": "wynwood",
+   "name": "Wynwood",
+   "kind": "stop",
+   "lat": 25.804,
+   "lng": -80.199,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Wynwood"
+  },
+  {
+   "seq": 7,
+   "slug": "1800-club",
+   "name": "1800 Club",
+   "kind": "stop",
+   "lat": 25.794144,
+   "lng": -80.186905,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1800_Club"
+  },
+  {
+   "seq": 8,
+   "slug": "uscgc-lotus",
+   "name": "USCGC Lotus",
+   "kind": "stop",
+   "lat": 25.8483,
+   "lng": -80.0775,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/USCGC_Lotus"
+  },
+  {
+   "seq": 9,
+   "slug": "minna-sculpture",
+   "name": "Minna",
+   "kind": "stop",
+   "lat": 25.7943,
+   "lng": -80.1353,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Minna_(sculpture)"
+  },
+  {
+   "seq": 10,
+   "slug": "nap-of-the-americas",
+   "name": "NAP of the Americas",
+   "kind": "stop",
+   "lat": 25.782397222222222,
+   "lng": -80.19311388888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/NAP_of_the_Americas"
+  },
+  {
+   "seq": 11,
+   "slug": "waldorf-astoria-miami",
+   "name": "Waldorf Astoria Miami",
+   "kind": "stop",
+   "lat": 25.7775,
+   "lng": -80.1888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Waldorf_Astoria_Miami"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

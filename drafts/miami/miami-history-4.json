@@ -1,0 +1,147 @@
+{
+ "id": "miami-history-4",
+ "station_id": "miami",
+ "title": "Miami: History drive 4",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 158,
+ "config": {
+  "job_id": "miami-history-4",
+  "metro_id": "miami",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charlotte_Jane_Memorial_Park_Cemetery",
+   "https://en.wikipedia.org/wiki/Lummus_Park_Historic_District",
+   "https://en.wikipedia.org/wiki/MacFarlane_Homestead_Historic_District",
+   "https://en.wikipedia.org/wiki/Miami_Biltmore_Hotel",
+   "https://en.wikipedia.org/wiki/Miami_Circle",
+   "https://en.wikipedia.org/wiki/Normandy_Isles_Historic_District",
+   "https://en.wikipedia.org/wiki/Trapp_Homestead",
+   "https://en.wikipedia.org/wiki/Umoja_Village",
+   "https://en.wikipedia.org/wiki/Adrienne_Arsht_Center_for_the_Performing_Arts",
+   "https://en.wikipedia.org/wiki/Bacardi_Buildings_(Miami)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "miami-circle",
+   "name": "Miami Circle",
+   "kind": "stop",
+   "lat": 25.769469833333332,
+   "lng": -80.188961,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Circle"
+  },
+  {
+   "seq": 3,
+   "slug": "trapp-homestead",
+   "name": "Trapp Homestead",
+   "kind": "stop",
+   "lat": 25.733896833333333,
+   "lng": -80.232847,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Trapp_Homestead"
+  },
+  {
+   "seq": 4,
+   "slug": "charlotte-jane-memorial-park-cemetery",
+   "name": "Charlotte Jane Memorial Park Cemetery",
+   "kind": "stop",
+   "lat": 25.724999999999998,
+   "lng": -80.25277777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Charlotte_Jane_Memorial_Park_Cemetery"
+  },
+  {
+   "seq": 5,
+   "slug": "macfarlane-homestead-historic-district",
+   "name": "MacFarlane Homestead Historic District",
+   "kind": "stop",
+   "lat": 25.727777777777778,
+   "lng": -80.25888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/MacFarlane_Homestead_Historic_District"
+  },
+  {
+   "seq": 6,
+   "slug": "miami-biltmore-hotel",
+   "name": "Miami Biltmore Hotel",
+   "kind": "stop",
+   "lat": 25.741111111111113,
+   "lng": -80.27916666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Biltmore_Hotel"
+  },
+  {
+   "seq": 7,
+   "slug": "umoja-village",
+   "name": "Umoja Village",
+   "kind": "stop",
+   "lat": 25.832,
+   "lng": -80.2246,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Umoja_Village"
+  },
+  {
+   "seq": 8,
+   "slug": "normandy-isles-historic-district",
+   "name": "Normandy Isles Historic District",
+   "kind": "stop",
+   "lat": 25.854555555555557,
+   "lng": -80.13102777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Normandy_Isles_Historic_District"
+  },
+  {
+   "seq": 9,
+   "slug": "bacardi-buildings-miami",
+   "name": "Bacardi Buildings",
+   "kind": "stop",
+   "lat": 25.797446,
+   "lng": -80.189375,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bacardi_Buildings_(Miami)"
+  },
+  {
+   "seq": 10,
+   "slug": "adrienne-arsht-center-for-the-performing-arts",
+   "name": "Adrienne Arsht Center for the Performing Arts",
+   "kind": "stop",
+   "lat": 25.7876332,
+   "lng": -80.1920912,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Adrienne_Arsht_Center_for_the_Performing_Arts"
+  },
+  {
+   "seq": 11,
+   "slug": "lummus-park-historic-district",
+   "name": "Lummus Park Historic District",
+   "kind": "stop",
+   "lat": 25.776944444444442,
+   "lng": -80.20138888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lummus_Park_Historic_District"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-food-local-6",
+ "station_id": "miami",
+ "title": "Miami: Food Local walk 6",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 118,
+ "config": {
+  "job_id": "miami-walk-food-local-6",
+  "metro_id": "miami",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brickell_Flatiron",
+   "https://en.wikipedia.org/wiki/Brickell_station",
+   "https://en.wikipedia.org/wiki/City_National_Bank_Building_(Miami,_Florida)",
+   "https://en.wikipedia.org/wiki/College_North_station",
+   "https://en.wikipedia.org/wiki/Courthouse_Center_(Miami)",
+   "https://en.wikipedia.org/wiki/D._A._Dorsey_House",
+   "https://en.wikipedia.org/wiki/David_W._Dyer_Federal_Building_and_United_States_Courthouse",
+   "https://en.wikipedia.org/wiki/Freedom_Tower_station"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "city-national-bank-building-miami-florida",
+   "name": "City National Bank Building",
+   "kind": "stop",
+   "lat": 25.773453999999997,
+   "lng": -80.191473,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/City_National_Bank_Building_(Miami,_Florida)"
+  },
+  {
+   "seq": 3,
+   "slug": "brickell-flatiron",
+   "name": "Brickell Flatiron",
+   "kind": "stop",
+   "lat": 25.763854,
+   "lng": -80.192961,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Flatiron"
+  },
+  {
+   "seq": 4,
+   "slug": "brickell-station",
+   "name": "Brickell station",
+   "kind": "stop",
+   "lat": 25.76361111111111,
+   "lng": -80.19527777777778,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_station"
+  },
+  {
+   "seq": 5,
+   "slug": "d-a-dorsey-house",
+   "name": "D. A. Dorsey House",
+   "kind": "stop",
+   "lat": 25.7825,
+   "lng": -80.19888888888889,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/D._A._Dorsey_House"
+  },
+  {
+   "seq": 6,
+   "slug": "freedom-tower-station",
+   "name": "Freedom Tower station",
+   "kind": "stop",
+   "lat": 25.780277777777776,
+   "lng": -80.19055555555556,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Freedom_Tower_station"
+  },
+  {
+   "seq": 7,
+   "slug": "college-north-station",
+   "name": "College North station",
+   "kind": "stop",
+   "lat": 25.778888888888886,
+   "lng": -80.19194444444445,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/College_North_station"
+  },
+  {
+   "seq": 8,
+   "slug": "david-w-dyer-federal-building-and-united-states-courthouse",
+   "name": "David W. Dyer Federal Building and United States Courthouse",
+   "kind": "stop",
+   "lat": 25.77722222222222,
+   "lng": -80.19277777777778,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/David_W._Dyer_Federal_Building_and_United_States_Courthouse"
+  },
+  {
+   "seq": 9,
+   "slug": "courthouse-center-miami",
+   "name": "Courthouse Center",
+   "kind": "stop",
+   "lat": 25.77583333333333,
+   "lng": -80.19472222222223,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Courthouse_Center_(Miami)"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

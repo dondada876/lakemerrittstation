@@ -1,0 +1,147 @@
+{
+ "id": "miami-food-local-7",
+ "station_id": "miami",
+ "title": "Miami: Food Local drive 7",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 130,
+ "config": {
+  "job_id": "miami-food-local-7",
+  "metro_id": "miami",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brickell_City_Centre",
+   "https://en.wikipedia.org/wiki/Echo_Brickell",
+   "https://en.wikipedia.org/wiki/University_of_Miami",
+   "https://en.wikipedia.org/wiki/Waldorf_Astoria_Miami",
+   "https://en.wikipedia.org/wiki/1800_Club",
+   "https://en.wikipedia.org/wiki/Alex_Rodriguez_Park_at_Mark_Light_Field",
+   "https://en.wikipedia.org/wiki/Alice_Wainwright_Park",
+   "https://en.wikipedia.org/wiki/Allapattah_station",
+   "https://en.wikipedia.org/wiki/Asia_(Miami)",
+   "https://en.wikipedia.org/wiki/Atlantic_Gas_Station"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "atlantic-gas-station",
+   "name": "Atlantic Gas Station",
+   "kind": "stop",
+   "lat": 25.778390833333333,
+   "lng": -80.205966,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Atlantic_Gas_Station"
+  },
+  {
+   "seq": 3,
+   "slug": "allapattah-station",
+   "name": "Allapattah station",
+   "kind": "stop",
+   "lat": 25.808611111111112,
+   "lng": -80.21555555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Allapattah_station"
+  },
+  {
+   "seq": 4,
+   "slug": "1800-club",
+   "name": "1800 Club",
+   "kind": "stop",
+   "lat": 25.794144,
+   "lng": -80.186905,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1800_Club"
+  },
+  {
+   "seq": 5,
+   "slug": "waldorf-astoria-miami",
+   "name": "Waldorf Astoria Miami",
+   "kind": "stop",
+   "lat": 25.7775,
+   "lng": -80.1888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Waldorf_Astoria_Miami"
+  },
+  {
+   "seq": 6,
+   "slug": "asia-miami",
+   "name": "Asia",
+   "kind": "stop",
+   "lat": 25.769349,
+   "lng": -80.185631,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Asia_(Miami)"
+  },
+  {
+   "seq": 7,
+   "slug": "brickell-city-centre",
+   "name": "Brickell City Centre",
+   "kind": "stop",
+   "lat": 25.767159,
+   "lng": -80.193087,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_City_Centre"
+  },
+  {
+   "seq": 8,
+   "slug": "echo-brickell",
+   "name": "Echo Brickell",
+   "kind": "stop",
+   "lat": 25.758194444444445,
+   "lng": -80.19236111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Echo_Brickell"
+  },
+  {
+   "seq": 9,
+   "slug": "alice-wainwright-park",
+   "name": "Alice Wainwright Park",
+   "kind": "stop",
+   "lat": 25.749,
+   "lng": -80.205,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alice_Wainwright_Park"
+  },
+  {
+   "seq": 10,
+   "slug": "alex-rodriguez-park-at-mark-light-field",
+   "name": "Alex Rodriguez Park at Mark Light Field",
+   "kind": "stop",
+   "lat": 25.711666666666666,
+   "lng": -80.28222222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alex_Rodriguez_Park_at_Mark_Light_Field"
+  },
+  {
+   "seq": 11,
+   "slug": "university-of-miami",
+   "name": "University of Miami",
+   "kind": "stop",
+   "lat": 25.7216,
+   "lng": -80.2793,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/University_of_Miami"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

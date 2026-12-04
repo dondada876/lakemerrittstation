@@ -1,0 +1,147 @@
+{
+ "id": "miami-family-4",
+ "station_id": "miami",
+ "title": "Miami: Family drive 4",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 198,
+ "config": {
+  "job_id": "miami-family-4",
+  "metro_id": "miami",
+  "theme": "family",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/One_Thousand_Museum",
+   "https://en.wikipedia.org/wiki/Miami_Conservatory",
+   "https://en.wikipedia.org/wiki/Miami_Design_District",
+   "https://en.wikipedia.org/wiki/Miami_Hoshuko",
+   "https://en.wikipedia.org/wiki/New_Covenant_Presbyterian_Church_(Miami)",
+   "https://en.wikipedia.org/wiki/North_Miami_Public_Library",
+   "https://en.wikipedia.org/wiki/The_Bond_on_Brickell",
+   "https://en.wikipedia.org/wiki/The_Latin_Recording_Academy",
+   "https://en.wikipedia.org/wiki/University_of_Miami",
+   "https://en.wikipedia.org/wiki/Vizcaya_station"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "one-thousand-museum",
+   "name": "One Thousand Museum",
+   "kind": "stop",
+   "lat": 25.7841,
+   "lng": -80.19,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/One_Thousand_Museum"
+  },
+  {
+   "seq": 3,
+   "slug": "new-covenant-presbyterian-church-miami",
+   "name": "New Covenant Presbyterian Church",
+   "kind": "stop",
+   "lat": 25.8152,
+   "lng": -80.2159,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/New_Covenant_Presbyterian_Church_(Miami)"
+  },
+  {
+   "seq": 4,
+   "slug": "miami-design-district",
+   "name": "Miami Design District",
+   "kind": "stop",
+   "lat": 25.816666666666666,
+   "lng": -80.2,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Design_District"
+  },
+  {
+   "seq": 5,
+   "slug": "north-miami-public-library",
+   "name": "North Miami Public Library",
+   "kind": "stop",
+   "lat": 25.897276,
+   "lng": -80.181838,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/North_Miami_Public_Library"
+  },
+  {
+   "seq": 6,
+   "slug": "the-latin-recording-academy",
+   "name": "The Latin Recording Academy",
+   "kind": "stop",
+   "lat": 25.807645,
+   "lng": -80.330269,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Latin_Recording_Academy"
+  },
+  {
+   "seq": 7,
+   "slug": "miami-hoshuko",
+   "name": "Miami Hoshuko",
+   "kind": "stop",
+   "lat": 25.755,
+   "lng": -80.3371,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Hoshuko"
+  },
+  {
+   "seq": 8,
+   "slug": "miami-conservatory",
+   "name": "Miami Conservatory",
+   "kind": "stop",
+   "lat": 25.7034,
+   "lng": -80.2878,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Conservatory"
+  },
+  {
+   "seq": 9,
+   "slug": "university-of-miami",
+   "name": "University of Miami",
+   "kind": "stop",
+   "lat": 25.7216,
+   "lng": -80.2793,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/University_of_Miami"
+  },
+  {
+   "seq": 10,
+   "slug": "vizcaya-station",
+   "name": "Vizcaya station",
+   "kind": "stop",
+   "lat": 25.749722222222225,
+   "lng": -80.21166666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Vizcaya_station"
+  },
+  {
+   "seq": 11,
+   "slug": "the-bond-on-brickell",
+   "name": "The Bond on Brickell",
+   "kind": "stop",
+   "lat": 25.7629,
+   "lng": -80.1923,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Bond_on_Brickell"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

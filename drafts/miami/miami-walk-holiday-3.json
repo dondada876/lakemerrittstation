@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-holiday-3",
+ "station_id": "miami",
+ "title": "Miami: Holiday walk 3",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 98,
+ "config": {
+  "job_id": "miami-walk-holiday-3",
+  "metro_id": "miami",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Central_Business_District_(Miami)",
+   "https://en.wikipedia.org/wiki/College_Bayside_station",
+   "https://en.wikipedia.org/wiki/Icon_Brickell",
+   "https://en.wikipedia.org/wiki/Kaseya_Center",
+   "https://en.wikipedia.org/wiki/Miami_Worldcenter_station",
+   "https://en.wikipedia.org/wiki/Museum_Tower_(Miami)",
+   "https://en.wikipedia.org/wiki/NAP_of_the_Americas",
+   "https://en.wikipedia.org/wiki/Southeast_Financial_Center"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "museum-tower-miami",
+   "name": "Museum Tower",
+   "kind": "stop",
+   "lat": 25.77362,
+   "lng": -80.19707,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_Tower_(Miami)"
+  },
+  {
+   "seq": 3,
+   "slug": "nap-of-the-americas",
+   "name": "NAP of the Americas",
+   "kind": "stop",
+   "lat": 25.782397222222222,
+   "lng": -80.19311388888889,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/NAP_of_the_Americas"
+  },
+  {
+   "seq": 4,
+   "slug": "miami-worldcenter-station",
+   "name": "Miami Worldcenter station",
+   "kind": "stop",
+   "lat": 25.78222222222222,
+   "lng": -80.19055555555556,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Worldcenter_station"
+  },
+  {
+   "seq": 5,
+   "slug": "kaseya-center",
+   "name": "Kaseya Center",
+   "kind": "stop",
+   "lat": 25.781388888888888,
+   "lng": -80.18805555555556,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Kaseya_Center"
+  },
+  {
+   "seq": 6,
+   "slug": "college-bayside-station",
+   "name": "College Bayside station",
+   "kind": "stop",
+   "lat": 25.7775,
+   "lng": -80.18972222222223,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/College_Bayside_station"
+  },
+  {
+   "seq": 7,
+   "slug": "southeast-financial-center",
+   "name": "Southeast Financial Center",
+   "kind": "stop",
+   "lat": 25.772255,
+   "lng": -80.187677,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Southeast_Financial_Center"
+  },
+  {
+   "seq": 8,
+   "slug": "icon-brickell",
+   "name": "Icon Brickell",
+   "kind": "stop",
+   "lat": 25.769395,
+   "lng": -80.189292,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Icon_Brickell"
+  },
+  {
+   "seq": 9,
+   "slug": "central-business-district-miami",
+   "name": "Central Business District",
+   "kind": "stop",
+   "lat": 25.775,
+   "lng": -80.191,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Central_Business_District_(Miami)"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

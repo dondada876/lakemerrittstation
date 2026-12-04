@@ -1,0 +1,147 @@
+{
+ "id": "miami-nature-parks-8",
+ "station_id": "miami",
+ "title": "Miami: Nature Parks drive 8",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 200,
+ "config": {
+  "job_id": "miami-nature-parks-8",
+  "metro_id": "miami",
+  "theme": "nature-parks",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011_Sony_Ericsson_Open",
+   "https://en.wikipedia.org/wiki/Adrienne_Arsht_Center_for_the_Performing_Arts",
+   "https://en.wikipedia.org/wiki/Brickell_Bayview_Center",
+   "https://en.wikipedia.org/wiki/Church_of_Our_Savior_(Boynton_Beach,_Florida)",
+   "https://en.wikipedia.org/wiki/Clune_Building",
+   "https://en.wikipedia.org/wiki/Coconut_Grove_Convention_Center",
+   "https://en.wikipedia.org/wiki/Collins_Waterfront_Architectural_District",
+   "https://en.wikipedia.org/wiki/Culmer_station",
+   "https://en.wikipedia.org/wiki/Dadeland_North_station",
+   "https://en.wikipedia.org/wiki/El_Jardin"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "brickell-bayview-center",
+   "name": "Brickell Bayview Center",
+   "kind": "stop",
+   "lat": 25.7657,
+   "lng": -80.1948,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Bayview_Center"
+  },
+  {
+   "seq": 3,
+   "slug": "church-of-our-savior-boynton-beach-florida",
+   "name": "Church of Our Savior",
+   "kind": "stop",
+   "lat": 25.75753,
+   "lng": -80.19286,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Church_of_Our_Savior_(Boynton_Beach,_Florida)"
+  },
+  {
+   "seq": 4,
+   "slug": "collins-waterfront-architectural-district",
+   "name": "Collins Waterfront Architectural District",
+   "kind": "stop",
+   "lat": 25.79527777777778,
+   "lng": -80.13138888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Collins_Waterfront_Architectural_District"
+  },
+  {
+   "seq": 5,
+   "slug": "2011-sony-ericsson-open",
+   "name": "2011 Sony Ericsson Open",
+   "kind": "stop",
+   "lat": 25.708055555555553,
+   "lng": -80.1588888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/2011_Sony_Ericsson_Open"
+  },
+  {
+   "seq": 6,
+   "slug": "coconut-grove-convention-center",
+   "name": "Coconut Grove Convention Center",
+   "kind": "stop",
+   "lat": 25.728391,
+   "lng": -80.236465,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coconut_Grove_Convention_Center"
+  },
+  {
+   "seq": 7,
+   "slug": "el-jardin",
+   "name": "El Jardin",
+   "kind": "stop",
+   "lat": 25.720035999999997,
+   "lng": -80.24696,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/El_Jardin"
+  },
+  {
+   "seq": 8,
+   "slug": "dadeland-north-station",
+   "name": "Dadeland North station",
+   "kind": "stop",
+   "lat": 25.691666666666666,
+   "lng": -80.30499999999999,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Dadeland_North_station"
+  },
+  {
+   "seq": 9,
+   "slug": "clune-building",
+   "name": "Clune Building",
+   "kind": "stop",
+   "lat": 25.82138888888889,
+   "lng": -80.28138888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Clune_Building"
+  },
+  {
+   "seq": 10,
+   "slug": "culmer-station",
+   "name": "Culmer station",
+   "kind": "stop",
+   "lat": 25.784444444444446,
+   "lng": -80.20777777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Culmer_station"
+  },
+  {
+   "seq": 11,
+   "slug": "adrienne-arsht-center-for-the-performing-arts",
+   "name": "Adrienne Arsht Center for the Performing Arts",
+   "kind": "stop",
+   "lat": 25.7876332,
+   "lng": -80.1920912,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Adrienne_Arsht_Center_for_the_Performing_Arts"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

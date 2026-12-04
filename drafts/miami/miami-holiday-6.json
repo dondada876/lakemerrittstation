@@ -1,0 +1,147 @@
+{
+ "id": "miami-holiday-6",
+ "station_id": "miami",
+ "title": "Miami: Holiday drive 6",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 161,
+ "config": {
+  "job_id": "miami-holiday-6",
+  "metro_id": "miami",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/1221_Brickell_Building",
+   "https://en.wikipedia.org/wiki/Coconut_Grove_Playhouse",
+   "https://en.wikipedia.org/wiki/Edison_Courts",
+   "https://en.wikipedia.org/wiki/Episcopal_Diocese_of_Southeast_Florida",
+   "https://en.wikipedia.org/wiki/Greystone_Miami_Beach",
+   "https://en.wikipedia.org/wiki/Hialeah_Park_Race_Track",
+   "https://en.wikipedia.org/wiki/Icon_Brickell",
+   "https://en.wikipedia.org/wiki/Kaseya_Center",
+   "https://en.wikipedia.org/wiki/Liberty_City_(Miami)",
+   "https://en.wikipedia.org/wiki/Little_Haiti"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "kaseya-center",
+   "name": "Kaseya Center",
+   "kind": "stop",
+   "lat": 25.781388888888888,
+   "lng": -80.18805555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kaseya_Center"
+  },
+  {
+   "seq": 3,
+   "slug": "episcopal-diocese-of-southeast-florida",
+   "name": "Episcopal Diocese of Southeast Florida",
+   "kind": "stop",
+   "lat": 25.789907,
+   "lng": -80.18648,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Episcopal_Diocese_of_Southeast_Florida"
+  },
+  {
+   "seq": 4,
+   "slug": "greystone-miami-beach",
+   "name": "Greystone Miami Beach",
+   "kind": "stop",
+   "lat": 25.79557,
+   "lng": -80.12947,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Greystone_Miami_Beach"
+  },
+  {
+   "seq": 5,
+   "slug": "little-haiti",
+   "name": "Little Haiti",
+   "kind": "stop",
+   "lat": 25.824385,
+   "lng": -80.190711,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Little_Haiti"
+  },
+  {
+   "seq": 6,
+   "slug": "edison-courts",
+   "name": "Edison Courts",
+   "kind": "stop",
+   "lat": 25.835278,
+   "lng": -80.202564,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Edison_Courts"
+  },
+  {
+   "seq": 7,
+   "slug": "liberty-city-miami",
+   "name": "Liberty City",
+   "kind": "stop",
+   "lat": 25.831801,
+   "lng": -80.224829,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Liberty_City_(Miami)"
+  },
+  {
+   "seq": 8,
+   "slug": "hialeah-park-race-track",
+   "name": "Hialeah Park Race Track",
+   "kind": "stop",
+   "lat": 25.848055555555554,
+   "lng": -80.27833333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hialeah_Park_Race_Track"
+  },
+  {
+   "seq": 9,
+   "slug": "coconut-grove-playhouse",
+   "name": "Coconut Grove Playhouse",
+   "kind": "stop",
+   "lat": 25.726,
+   "lng": -80.2449,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coconut_Grove_Playhouse"
+  },
+  {
+   "seq": 10,
+   "slug": "1221-brickell-building",
+   "name": "1221 Brickell Building",
+   "kind": "stop",
+   "lat": 25.7613,
+   "lng": -80.1913,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1221_Brickell_Building"
+  },
+  {
+   "seq": 11,
+   "slug": "icon-brickell",
+   "name": "Icon Brickell",
+   "kind": "stop",
+   "lat": 25.769395,
+   "lng": -80.189292,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Icon_Brickell"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

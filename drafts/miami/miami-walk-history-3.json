@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-history-3",
+ "station_id": "miami",
+ "title": "Miami: History walk 3",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 110,
+ "config": {
+  "job_id": "miami-walk-history-3",
+  "metro_id": "miami",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Courthouse_Center_(Miami)",
+   "https://en.wikipedia.org/wiki/Meyer%E2%80%93Kiser_Building",
+   "https://en.wikipedia.org/wiki/Greater_Bethel_AME_Church_(Miami)",
+   "https://en.wikipedia.org/wiki/Historic_Overtown/Lyric_Theatre_station",
+   "https://en.wikipedia.org/wiki/Museum_Park_(Miami)",
+   "https://en.wikipedia.org/wiki/One_Thousand_Museum",
+   "https://en.wikipedia.org/wiki/Brickell_Mausoleum",
+   "https://en.wikipedia.org/wiki/Epic_Residences_%26_Hotel"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "courthouse-center-miami",
+   "name": "Courthouse Center",
+   "kind": "stop",
+   "lat": 25.77583333333333,
+   "lng": -80.19472222222223,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Courthouse_Center_(Miami)"
+  },
+  {
+   "seq": 3,
+   "slug": "greater-bethel-ame-church-miami",
+   "name": "Greater Bethel AME Church",
+   "kind": "stop",
+   "lat": 25.781666666666666,
+   "lng": -80.19916666666667,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Greater_Bethel_AME_Church_(Miami)"
+  },
+  {
+   "seq": 4,
+   "slug": "historic-overtown-lyric-theatre-station",
+   "name": "Historic Overtown/Lyric Theatre station",
+   "kind": "stop",
+   "lat": 25.780833333333334,
+   "lng": -80.19611111111111,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Historic_Overtown/Lyric_Theatre_station"
+  },
+  {
+   "seq": 5,
+   "slug": "one-thousand-museum",
+   "name": "One Thousand Museum",
+   "kind": "stop",
+   "lat": 25.7841,
+   "lng": -80.19,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/One_Thousand_Museum"
+  },
+  {
+   "seq": 6,
+   "slug": "museum-park-miami",
+   "name": "Museum Park",
+   "kind": "stop",
+   "lat": 25.784,
+   "lng": -80.187,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_Park_(Miami)"
+  },
+  {
+   "seq": 7,
+   "slug": "meyer-kiser-building",
+   "name": "Meyer–Kiser Building",
+   "kind": "stop",
+   "lat": 25.775277777777777,
+   "lng": -80.19111111111111,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Meyer%E2%80%93Kiser_Building"
+  },
+  {
+   "seq": 8,
+   "slug": "epic-residences-hotel",
+   "name": "Epic Residences & Hotel",
+   "kind": "stop",
+   "lat": 25.770504,
+   "lng": -80.189583,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Epic_Residences_%26_Hotel"
+  },
+  {
+   "seq": 9,
+   "slug": "brickell-mausoleum",
+   "name": "Brickell Mausoleum",
+   "kind": "stop",
+   "lat": 25.768311999999998,
+   "lng": -80.189773,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Mausoleum"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

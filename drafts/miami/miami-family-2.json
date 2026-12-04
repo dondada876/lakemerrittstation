@@ -1,0 +1,147 @@
+{
+ "id": "miami-family-2",
+ "station_id": "miami",
+ "title": "Miami: Family drive 2",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 195,
+ "config": {
+  "job_id": "miami-family-2",
+  "metro_id": "miami",
+  "theme": "family",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Museum_Park_(Miami)",
+   "https://en.wikipedia.org/wiki/Para%C3%ADso_Bay",
+   "https://en.wikipedia.org/wiki/Virginia_Key",
+   "https://en.wikipedia.org/wiki/Adrienne_Arsht_Center_for_the_Performing_Arts",
+   "https://en.wikipedia.org/wiki/Alice_Wainwright_Park",
+   "https://en.wikipedia.org/wiki/Beth_Jacob_Social_Hall_and_Congregation",
+   "https://en.wikipedia.org/wiki/Bill_Baggs_Cape_Florida_State_Park",
+   "https://en.wikipedia.org/wiki/Clune_Building",
+   "https://en.wikipedia.org/wiki/Collins_Park,_Miami_Beach",
+   "https://en.wikipedia.org/wiki/Coral_Gables_Police_and_Fire_Station"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "museum-park-miami",
+   "name": "Museum Park",
+   "kind": "stop",
+   "lat": 25.784,
+   "lng": -80.187,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_Park_(Miami)"
+  },
+  {
+   "seq": 3,
+   "slug": "adrienne-arsht-center-for-the-performing-arts",
+   "name": "Adrienne Arsht Center for the Performing Arts",
+   "kind": "stop",
+   "lat": 25.7876332,
+   "lng": -80.1920912,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Adrienne_Arsht_Center_for_the_Performing_Arts"
+  },
+  {
+   "seq": 4,
+   "slug": "paraiso-bay",
+   "name": "Paraíso Bay",
+   "kind": "stop",
+   "lat": 25.8062,
+   "lng": -80.1862,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Para%C3%ADso_Bay"
+  },
+  {
+   "seq": 5,
+   "slug": "collins-park-miami-beach",
+   "name": "Collins Park, Miami Beach",
+   "kind": "stop",
+   "lat": 25.797,
+   "lng": -80.13,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Collins_Park,_Miami_Beach"
+  },
+  {
+   "seq": 6,
+   "slug": "beth-jacob-social-hall-and-congregation",
+   "name": "Beth Jacob Social Hall and Congregation",
+   "kind": "stop",
+   "lat": 25.772222222222222,
+   "lng": -80.13444444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Beth_Jacob_Social_Hall_and_Congregation"
+  },
+  {
+   "seq": 7,
+   "slug": "virginia-key",
+   "name": "Virginia Key",
+   "kind": "stop",
+   "lat": 25.73638888888889,
+   "lng": -80.15555555555557,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Virginia_Key"
+  },
+  {
+   "seq": 8,
+   "slug": "bill-baggs-cape-florida-state-park",
+   "name": "Bill Baggs Cape Florida State Park",
+   "kind": "stop",
+   "lat": 25.673611,
+   "lng": -80.159444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bill_Baggs_Cape_Florida_State_Park"
+  },
+  {
+   "seq": 9,
+   "slug": "coral-gables-police-and-fire-station",
+   "name": "Coral Gables Police and Fire Station",
+   "kind": "stop",
+   "lat": 25.750541666666667,
+   "lng": -80.2606,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coral_Gables_Police_and_Fire_Station"
+  },
+  {
+   "seq": 10,
+   "slug": "clune-building",
+   "name": "Clune Building",
+   "kind": "stop",
+   "lat": 25.82138888888889,
+   "lng": -80.28138888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Clune_Building"
+  },
+  {
+   "seq": 11,
+   "slug": "alice-wainwright-park",
+   "name": "Alice Wainwright Park",
+   "kind": "stop",
+   "lat": 25.749,
+   "lng": -80.205,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alice_Wainwright_Park"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

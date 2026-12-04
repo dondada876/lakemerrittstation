@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-food-local-1",
+ "station_id": "miami",
+ "title": "Miami: Food Local walk 1",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 118,
+ "config": {
+  "job_id": "miami-walk-food-local-1",
+  "metro_id": "miami",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Central_Business_District_(Miami)",
+   "https://en.wikipedia.org/wiki/Lummus_Park_Historic_District",
+   "https://en.wikipedia.org/wiki/Tenth_Street_Promenade_station",
+   "https://en.wikipedia.org/wiki/100_Biscayne",
+   "https://en.wikipedia.org/wiki/Bayside_Marketplace",
+   "https://en.wikipedia.org/wiki/Brickell_on_the_River",
+   "https://en.wikipedia.org/wiki/Brickell_World_Plaza",
+   "https://en.wikipedia.org/wiki/United_States_District_Court_for_the_Southern_District_of_Florida"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "lummus-park-historic-district",
+   "name": "Lummus Park Historic District",
+   "kind": "stop",
+   "lat": 25.776944444444442,
+   "lng": -80.20138888888889,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Lummus_Park_Historic_District"
+  },
+  {
+   "seq": 3,
+   "slug": "united-states-district-court-for-the-southern-district-of-fl",
+   "name": "United States District Court for the Southern District of Florida",
+   "kind": "stop",
+   "lat": 25.778,
+   "lng": -80.1943,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/United_States_District_Court_for_the_Southern_District_of_Florida"
+  },
+  {
+   "seq": 4,
+   "slug": "bayside-marketplace",
+   "name": "Bayside Marketplace",
+   "kind": "stop",
+   "lat": 25.77831,
+   "lng": -80.186452,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Bayside_Marketplace"
+  },
+  {
+   "seq": 5,
+   "slug": "100-biscayne",
+   "name": "100 Biscayne",
+   "kind": "stop",
+   "lat": 25.775722,
+   "lng": -80.188174,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/100_Biscayne"
+  },
+  {
+   "seq": 6,
+   "slug": "central-business-district-miami",
+   "name": "Central Business District",
+   "kind": "stop",
+   "lat": 25.775,
+   "lng": -80.191,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Central_Business_District_(Miami)"
+  },
+  {
+   "seq": 7,
+   "slug": "brickell-on-the-river",
+   "name": "Brickell on the River",
+   "kind": "stop",
+   "lat": 25.769429,
+   "lng": -80.191773,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_on_the_River"
+  },
+  {
+   "seq": 8,
+   "slug": "brickell-world-plaza",
+   "name": "Brickell World Plaza",
+   "kind": "stop",
+   "lat": 25.767619444444442,
+   "lng": -80.19058333333334,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_World_Plaza"
+  },
+  {
+   "seq": 9,
+   "slug": "tenth-street-promenade-station",
+   "name": "Tenth Street Promenade station",
+   "kind": "stop",
+   "lat": 25.76388888888889,
+   "lng": -80.19250000000001,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Tenth_Street_Promenade_station"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

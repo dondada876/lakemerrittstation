@@ -1,0 +1,147 @@
+{
+ "id": "miami-history-14",
+ "station_id": "miami",
+ "title": "Miami: History drive 14",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 171,
+ "config": {
+  "job_id": "miami-history-14",
+  "metro_id": "miami",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/S_%26_S_Sandwich_Shop",
+   "https://en.wikipedia.org/wiki/Woman%27s_Club_of_Coconut_Grove",
+   "https://en.wikipedia.org/wiki/Wynwood",
+   "https://en.wikipedia.org/wiki/1111_Lincoln_Road",
+   "https://en.wikipedia.org/wiki/500_Brickell",
+   "https://en.wikipedia.org/wiki/Akoya_Condominium",
+   "https://en.wikipedia.org/wiki/Barry_University",
+   "https://en.wikipedia.org/wiki/Bayshore_(Miami_Beach)",
+   "https://en.wikipedia.org/wiki/Bethany_Seventh-day_Adventist_Church",
+   "https://en.wikipedia.org/wiki/Biscayne_Beach"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "s-s-sandwich-shop",
+   "name": "S & S Sandwich Shop",
+   "kind": "stop",
+   "lat": 25.792954,
+   "lng": -80.19068083333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/S_%26_S_Sandwich_Shop"
+  },
+  {
+   "seq": 3,
+   "slug": "wynwood",
+   "name": "Wynwood",
+   "kind": "stop",
+   "lat": 25.804,
+   "lng": -80.199,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Wynwood"
+  },
+  {
+   "seq": 4,
+   "slug": "biscayne-beach",
+   "name": "Biscayne Beach",
+   "kind": "stop",
+   "lat": 25.8049,
+   "lng": -80.1855,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Biscayne_Beach"
+  },
+  {
+   "seq": 5,
+   "slug": "1111-lincoln-road",
+   "name": "1111 Lincoln Road",
+   "kind": "stop",
+   "lat": 25.791,
+   "lng": -80.141,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1111_Lincoln_Road"
+  },
+  {
+   "seq": 6,
+   "slug": "bayshore-miami-beach",
+   "name": "Bayshore",
+   "kind": "stop",
+   "lat": 25.807464,
+   "lng": -80.132217,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bayshore_(Miami_Beach)"
+  },
+  {
+   "seq": 7,
+   "slug": "akoya-condominium",
+   "name": "Akoya Condominium",
+   "kind": "stop",
+   "lat": 25.845826,
+   "lng": -80.119781,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Akoya_Condominium"
+  },
+  {
+   "seq": 8,
+   "slug": "barry-university",
+   "name": "Barry University",
+   "kind": "stop",
+   "lat": 25.878836111111113,
+   "lng": -80.19726944444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Barry_University"
+  },
+  {
+   "seq": 9,
+   "slug": "bethany-seventh-day-adventist-church",
+   "name": "Bethany Seventh-day Adventist Church",
+   "kind": "stop",
+   "lat": 25.82006,
+   "lng": -80.23901,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bethany_Seventh-day_Adventist_Church"
+  },
+  {
+   "seq": 10,
+   "slug": "woman-s-club-of-coconut-grove",
+   "name": "Woman's Club of Coconut Grove",
+   "kind": "stop",
+   "lat": 25.72694444444444,
+   "lng": -80.24,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Woman%27s_Club_of_Coconut_Grove"
+  },
+  {
+   "seq": 11,
+   "slug": "500-brickell",
+   "name": "500 Brickell",
+   "kind": "stop",
+   "lat": 25.76845,
+   "lng": -80.19019,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/500_Brickell"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

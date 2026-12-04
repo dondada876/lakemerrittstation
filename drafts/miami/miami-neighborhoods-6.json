@@ -1,0 +1,147 @@
+{
+ "id": "miami-neighborhoods-6",
+ "station_id": "miami",
+ "title": "Miami: Neighborhoods drive 6",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 170,
+ "config": {
+  "job_id": "miami-neighborhoods-6",
+  "metro_id": "miami",
+  "theme": "neighborhoods",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/1201_Brickell_Bay_Drive",
+   "https://en.wikipedia.org/wiki/Wynwood",
+   "https://en.wikipedia.org/wiki/1800_Club",
+   "https://en.wikipedia.org/wiki/500_Brickell",
+   "https://en.wikipedia.org/wiki/Ace_Theatre",
+   "https://en.wikipedia.org/wiki/Alice_Wainwright_Park",
+   "https://en.wikipedia.org/wiki/Allapattah",
+   "https://en.wikipedia.org/wiki/Allapattah_station",
+   "https://en.wikipedia.org/wiki/Allison_Island",
+   "https://en.wikipedia.org/wiki/Bal_Harbour_Shops"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "500-brickell",
+   "name": "500 Brickell",
+   "kind": "stop",
+   "lat": 25.76845,
+   "lng": -80.19019,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/500_Brickell"
+  },
+  {
+   "seq": 3,
+   "slug": "1201-brickell-bay-drive",
+   "name": "1201 Brickell Bay Drive",
+   "kind": "stop",
+   "lat": 25.7618,
+   "lng": -80.1918,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1201_Brickell_Bay_Drive"
+  },
+  {
+   "seq": 4,
+   "slug": "alice-wainwright-park",
+   "name": "Alice Wainwright Park",
+   "kind": "stop",
+   "lat": 25.749,
+   "lng": -80.205,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alice_Wainwright_Park"
+  },
+  {
+   "seq": 5,
+   "slug": "ace-theatre",
+   "name": "Ace Theatre",
+   "kind": "stop",
+   "lat": 25.7275,
+   "lng": -80.25222222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ace_Theatre"
+  },
+  {
+   "seq": 6,
+   "slug": "allapattah-station",
+   "name": "Allapattah station",
+   "kind": "stop",
+   "lat": 25.808611111111112,
+   "lng": -80.21555555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Allapattah_station"
+  },
+  {
+   "seq": 7,
+   "slug": "allapattah",
+   "name": "Allapattah",
+   "kind": "stop",
+   "lat": 25.815,
+   "lng": -80.224,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Allapattah"
+  },
+  {
+   "seq": 8,
+   "slug": "bal-harbour-shops",
+   "name": "Bal Harbour Shops",
+   "kind": "stop",
+   "lat": 25.88825,
+   "lng": -80.12519,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bal_Harbour_Shops"
+  },
+  {
+   "seq": 9,
+   "slug": "allison-island",
+   "name": "Allison Island",
+   "kind": "stop",
+   "lat": 25.845977,
+   "lng": -80.123806,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Allison_Island"
+  },
+  {
+   "seq": 10,
+   "slug": "wynwood",
+   "name": "Wynwood",
+   "kind": "stop",
+   "lat": 25.804,
+   "lng": -80.199,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Wynwood"
+  },
+  {
+   "seq": 11,
+   "slug": "1800-club",
+   "name": "1800 Club",
+   "kind": "stop",
+   "lat": 25.794144,
+   "lng": -80.186905,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1800_Club"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

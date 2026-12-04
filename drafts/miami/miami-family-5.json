@@ -1,0 +1,147 @@
+{
+ "id": "miami-family-5",
+ "station_id": "miami",
+ "title": "Miami: Family drive 5",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 127,
+ "config": {
+  "job_id": "miami-family-5",
+  "metro_id": "miami",
+  "theme": "family",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ten_Museum_Park",
+   "https://en.wikipedia.org/wiki/Wolfsonian%E2%80%93FIU",
+   "https://en.wikipedia.org/wiki/Wynwood_Art_District",
+   "https://en.wikipedia.org/wiki/Young_Women%27s_Preparatory_Academy",
+   "https://en.wikipedia.org/wiki/1010_Brickell",
+   "https://en.wikipedia.org/wiki/1111_Lincoln_Road",
+   "https://en.wikipedia.org/wiki/1800_Club",
+   "https://en.wikipedia.org/wiki/1973_Miami_Beach_firebombing",
+   "https://en.wikipedia.org/wiki/2009_Sony_Ericsson_Open",
+   "https://en.wikipedia.org/wiki/2013_World_Baseball_Classic_Pool_2"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "ten-museum-park",
+   "name": "Ten Museum Park",
+   "kind": "stop",
+   "lat": 25.7846,
+   "lng": -80.19,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ten_Museum_Park"
+  },
+  {
+   "seq": 3,
+   "slug": "wynwood-art-district",
+   "name": "Wynwood Art District",
+   "kind": "stop",
+   "lat": 25.800569444444445,
+   "lng": -80.19902222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Wynwood_Art_District"
+  },
+  {
+   "seq": 4,
+   "slug": "1800-club",
+   "name": "1800 Club",
+   "kind": "stop",
+   "lat": 25.794144,
+   "lng": -80.186905,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1800_Club"
+  },
+  {
+   "seq": 5,
+   "slug": "1111-lincoln-road",
+   "name": "1111 Lincoln Road",
+   "kind": "stop",
+   "lat": 25.791,
+   "lng": -80.141,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1111_Lincoln_Road"
+  },
+  {
+   "seq": 6,
+   "slug": "1973-miami-beach-firebombing",
+   "name": "1973 Miami Beach firebombing",
+   "kind": "stop",
+   "lat": 25.7952,
+   "lng": -80.1291,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1973_Miami_Beach_firebombing"
+  },
+  {
+   "seq": 7,
+   "slug": "wolfsonian-fiu",
+   "name": "Wolfsonian–FIU",
+   "kind": "stop",
+   "lat": 25.78084,
+   "lng": -80.13257,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Wolfsonian%E2%80%93FIU"
+  },
+  {
+   "seq": 8,
+   "slug": "2009-sony-ericsson-open",
+   "name": "2009 Sony Ericsson Open",
+   "kind": "stop",
+   "lat": 25.708055555555553,
+   "lng": -80.1588888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/2009_Sony_Ericsson_Open"
+  },
+  {
+   "seq": 9,
+   "slug": "1010-brickell",
+   "name": "1010 Brickell",
+   "kind": "stop",
+   "lat": 25.7641,
+   "lng": -80.1922,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1010_Brickell"
+  },
+  {
+   "seq": 10,
+   "slug": "young-women-s-preparatory-academy",
+   "name": "Young Women's Preparatory Academy",
+   "kind": "stop",
+   "lat": 25.7726,
+   "lng": -80.21384722222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Young_Women%27s_Preparatory_Academy"
+  },
+  {
+   "seq": 11,
+   "slug": "2013-world-baseball-classic-pool-2",
+   "name": "2013 World Baseball Classic Pool 2",
+   "kind": "stop",
+   "lat": 25.778,
+   "lng": -80.21977777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/2013_World_Baseball_Classic_Pool_2"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

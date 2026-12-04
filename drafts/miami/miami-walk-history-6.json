@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-history-6",
+ "station_id": "miami",
+ "title": "Miami: History walk 6",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 89,
+ "config": {
+  "job_id": "miami-walk-history-6",
+  "metro_id": "miami",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hahn_Building",
+   "https://en.wikipedia.org/wiki/Olympia_Theater_(Miami)",
+   "https://en.wikipedia.org/wiki/The_Congress_Building",
+   "https://en.wikipedia.org/wiki/50_Biscayne",
+   "https://en.wikipedia.org/wiki/Asia_(Miami)",
+   "https://en.wikipedia.org/wiki/Aston_Martin_Residences",
+   "https://en.wikipedia.org/wiki/Brickell_Bayview_Center",
+   "https://en.wikipedia.org/wiki/Brickell_Flatiron"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "hahn-building",
+   "name": "Hahn Building",
+   "kind": "stop",
+   "lat": 25.775946833333332,
+   "lng": -80.192036,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Hahn_Building"
+  },
+  {
+   "seq": 3,
+   "slug": "the-congress-building",
+   "name": "The Congress Building",
+   "kind": "stop",
+   "lat": 25.775579999999998,
+   "lng": -80.19022983333333,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/The_Congress_Building"
+  },
+  {
+   "seq": 4,
+   "slug": "olympia-theater-miami",
+   "name": "Olympia Theater",
+   "kind": "stop",
+   "lat": 25.7742,
+   "lng": -80.19051683333333,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Olympia_Theater_(Miami)"
+  },
+  {
+   "seq": 5,
+   "slug": "50-biscayne",
+   "name": "50 Biscayne",
+   "kind": "stop",
+   "lat": 25.774921,
+   "lng": -80.18804,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/50_Biscayne"
+  },
+  {
+   "seq": 6,
+   "slug": "aston-martin-residences",
+   "name": "Aston Martin Residences",
+   "kind": "stop",
+   "lat": 25.77077,
+   "lng": -80.18785,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Aston_Martin_Residences"
+  },
+  {
+   "seq": 7,
+   "slug": "asia-miami",
+   "name": "Asia",
+   "kind": "stop",
+   "lat": 25.769349,
+   "lng": -80.185631,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Asia_(Miami)"
+  },
+  {
+   "seq": 8,
+   "slug": "brickell-flatiron",
+   "name": "Brickell Flatiron",
+   "kind": "stop",
+   "lat": 25.763854,
+   "lng": -80.192961,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Flatiron"
+  },
+  {
+   "seq": 9,
+   "slug": "brickell-bayview-center",
+   "name": "Brickell Bayview Center",
+   "kind": "stop",
+   "lat": 25.7657,
+   "lng": -80.1948,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Bayview_Center"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

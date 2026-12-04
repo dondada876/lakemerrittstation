@@ -1,0 +1,147 @@
+{
+ "id": "miami-art-murals-3",
+ "station_id": "miami",
+ "title": "Miami: Art Murals drive 3",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 186,
+ "config": {
+  "job_id": "miami-art-murals-3",
+  "metro_id": "miami",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Markowicz_Fine_Art",
+   "https://en.wikipedia.org/wiki/One_Thousand_Museum",
+   "https://en.wikipedia.org/wiki/Miami_Beach_Police_Department",
+   "https://en.wikipedia.org/wiki/Miami_Design_District",
+   "https://en.wikipedia.org/wiki/Miami_International_University_of_Art_%26_Design",
+   "https://en.wikipedia.org/wiki/Miami-Dade_Fire_Rescue_Department",
+   "https://en.wikipedia.org/wiki/Millard%E2%80%93McCarty_House",
+   "https://en.wikipedia.org/wiki/Vizcaya_Museum_and_Gardens",
+   "https://en.wikipedia.org/wiki/Bill_Baggs_Cape_Florida_State_Park",
+   "https://en.wikipedia.org/wiki/Brickell_Avenue_Bridge"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "one-thousand-museum",
+   "name": "One Thousand Museum",
+   "kind": "stop",
+   "lat": 25.7841,
+   "lng": -80.19,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/One_Thousand_Museum"
+  },
+  {
+   "seq": 3,
+   "slug": "miami-international-university-of-art-design",
+   "name": "Miami International University of Art & Design",
+   "kind": "stop",
+   "lat": 25.789697222222223,
+   "lng": -80.18884444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_International_University_of_Art_%26_Design"
+  },
+  {
+   "seq": 4,
+   "slug": "markowicz-fine-art",
+   "name": "Markowicz Fine Art",
+   "kind": "stop",
+   "lat": 25.8132669,
+   "lng": -80.1952849,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Markowicz_Fine_Art"
+  },
+  {
+   "seq": 5,
+   "slug": "miami-design-district",
+   "name": "Miami Design District",
+   "kind": "stop",
+   "lat": 25.816666666666666,
+   "lng": -80.2,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Design_District"
+  },
+  {
+   "seq": 6,
+   "slug": "millard-mccarty-house",
+   "name": "Millard–McCarty House",
+   "kind": "stop",
+   "lat": 25.817777777777778,
+   "lng": -80.29527777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Millard%E2%80%93McCarty_House"
+  },
+  {
+   "seq": 7,
+   "slug": "vizcaya-museum-and-gardens",
+   "name": "Vizcaya Museum and Gardens",
+   "kind": "stop",
+   "lat": 25.74361111111111,
+   "lng": -80.21027777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Vizcaya_Museum_and_Gardens"
+  },
+  {
+   "seq": 8,
+   "slug": "bill-baggs-cape-florida-state-park",
+   "name": "Bill Baggs Cape Florida State Park",
+   "kind": "stop",
+   "lat": 25.673611,
+   "lng": -80.159444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bill_Baggs_Cape_Florida_State_Park"
+  },
+  {
+   "seq": 9,
+   "slug": "miami-beach-police-department",
+   "name": "Miami Beach Police Department",
+   "kind": "stop",
+   "lat": 25.782437,
+   "lng": -80.133229,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Beach_Police_Department"
+  },
+  {
+   "seq": 10,
+   "slug": "brickell-avenue-bridge",
+   "name": "Brickell Avenue Bridge",
+   "kind": "stop",
+   "lat": 25.769821,
+   "lng": -80.18727,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Avenue_Bridge"
+  },
+  {
+   "seq": 11,
+   "slug": "miami-dade-fire-rescue-department",
+   "name": "Miami-Dade Fire Rescue Department",
+   "kind": "stop",
+   "lat": 25.766666666666666,
+   "lng": -80.2,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami-Dade_Fire_Rescue_Department"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

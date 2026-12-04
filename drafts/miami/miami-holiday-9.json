@@ -1,0 +1,147 @@
+{
+ "id": "miami-holiday-9",
+ "station_id": "miami",
+ "title": "Miami: Holiday drive 9",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 174,
+ "config": {
+  "job_id": "miami-holiday-9",
+  "metro_id": "miami",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/1100_Millecento",
+   "https://en.wikipedia.org/wiki/Bal_Harbour_Shops",
+   "https://en.wikipedia.org/wiki/Bay_Shore_Historic_District",
+   "https://en.wikipedia.org/wiki/Bayfront_Park_station",
+   "https://en.wikipedia.org/wiki/Bayshore_(Miami_Beach)",
+   "https://en.wikipedia.org/wiki/Bill_Baggs_Cape_Florida_State_Park",
+   "https://en.wikipedia.org/wiki/Bird_Key_(Miami)",
+   "https://en.wikipedia.org/wiki/Biscayne_Beach",
+   "https://en.wikipedia.org/wiki/Biscayne_Point",
+   "https://en.wikipedia.org/wiki/Blue_on_the_Bay"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "1100-millecento",
+   "name": "1100 Millecento",
+   "kind": "stop",
+   "lat": 25.763203,
+   "lng": -80.19343,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1100_Millecento"
+  },
+  {
+   "seq": 3,
+   "slug": "bill-baggs-cape-florida-state-park",
+   "name": "Bill Baggs Cape Florida State Park",
+   "kind": "stop",
+   "lat": 25.673611,
+   "lng": -80.159444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bill_Baggs_Cape_Florida_State_Park"
+  },
+  {
+   "seq": 4,
+   "slug": "bayshore-miami-beach",
+   "name": "Bayshore",
+   "kind": "stop",
+   "lat": 25.807464,
+   "lng": -80.132217,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bayshore_(Miami_Beach)"
+  },
+  {
+   "seq": 5,
+   "slug": "biscayne-point",
+   "name": "Biscayne Point",
+   "kind": "stop",
+   "lat": 25.865557,
+   "lng": -80.129213,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Biscayne_Point"
+  },
+  {
+   "seq": 6,
+   "slug": "bal-harbour-shops",
+   "name": "Bal Harbour Shops",
+   "kind": "stop",
+   "lat": 25.88825,
+   "lng": -80.12519,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bal_Harbour_Shops"
+  },
+  {
+   "seq": 7,
+   "slug": "bird-key-miami",
+   "name": "Bird Key",
+   "kind": "stop",
+   "lat": 25.839180555555554,
+   "lng": -80.16833333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bird_Key_(Miami)"
+  },
+  {
+   "seq": 8,
+   "slug": "bay-shore-historic-district",
+   "name": "Bay Shore Historic District",
+   "kind": "stop",
+   "lat": 25.828055555555554,
+   "lng": -80.18305555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bay_Shore_Historic_District"
+  },
+  {
+   "seq": 9,
+   "slug": "blue-on-the-bay",
+   "name": "Blue on the Bay",
+   "kind": "stop",
+   "lat": 25.811069,
+   "lng": -80.186572,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Blue_on_the_Bay"
+  },
+  {
+   "seq": 10,
+   "slug": "biscayne-beach",
+   "name": "Biscayne Beach",
+   "kind": "stop",
+   "lat": 25.8049,
+   "lng": -80.1855,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Biscayne_Beach"
+  },
+  {
+   "seq": 11,
+   "slug": "bayfront-park-station",
+   "name": "Bayfront Park station",
+   "kind": "stop",
+   "lat": 25.773055555555555,
+   "lng": -80.18722222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bayfront_Park_station"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

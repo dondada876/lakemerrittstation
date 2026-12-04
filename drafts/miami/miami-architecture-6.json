@@ -1,0 +1,147 @@
+{
+ "id": "miami-architecture-6",
+ "station_id": "miami",
+ "title": "Miami: Architecture drive 6",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 202,
+ "config": {
+  "job_id": "miami-architecture-6",
+  "metro_id": "miami",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brickell_Heights",
+   "https://en.wikipedia.org/wiki/Brickell_House",
+   "https://en.wikipedia.org/wiki/Citigroup_Center_(Miami)",
+   "https://en.wikipedia.org/wiki/Dadeland_North_station",
+   "https://en.wikipedia.org/wiki/Earlington_Heights_station",
+   "https://en.wikipedia.org/wiki/Greystone_Miami_Beach",
+   "https://en.wikipedia.org/wiki/Halissee_Hall",
+   "https://en.wikipedia.org/wiki/Hialeah_Market_station",
+   "https://en.wikipedia.org/wiki/Hotel_Deauville_(Miami)",
+   "https://en.wikipedia.org/wiki/J_%26_S_Building"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "j-s-building",
+   "name": "J & S Building",
+   "kind": "stop",
+   "lat": 25.783093833333332,
+   "lng": -80.198256,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/J_%26_S_Building"
+  },
+  {
+   "seq": 3,
+   "slug": "halissee-hall",
+   "name": "Halissee Hall",
+   "kind": "stop",
+   "lat": 25.789085,
+   "lng": -80.21430483333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Halissee_Hall"
+  },
+  {
+   "seq": 4,
+   "slug": "earlington-heights-station",
+   "name": "Earlington Heights station",
+   "kind": "stop",
+   "lat": 25.8125,
+   "lng": -80.23,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Earlington_Heights_station"
+  },
+  {
+   "seq": 5,
+   "slug": "hialeah-market-station",
+   "name": "Hialeah Market station",
+   "kind": "stop",
+   "lat": 25.811666666666667,
+   "lng": -80.25888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hialeah_Market_station"
+  },
+  {
+   "seq": 6,
+   "slug": "dadeland-north-station",
+   "name": "Dadeland North station",
+   "kind": "stop",
+   "lat": 25.691666666666666,
+   "lng": -80.30499999999999,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Dadeland_North_station"
+  },
+  {
+   "seq": 7,
+   "slug": "brickell-house",
+   "name": "Brickell House",
+   "kind": "stop",
+   "lat": 25.76037235,
+   "lng": -80.190197235,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_House"
+  },
+  {
+   "seq": 8,
+   "slug": "brickell-heights",
+   "name": "Brickell Heights",
+   "kind": "stop",
+   "lat": 25.765857348584166,
+   "lng": -80.19407301482386,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Heights"
+  },
+  {
+   "seq": 9,
+   "slug": "citigroup-center-miami",
+   "name": "Citigroup Center",
+   "kind": "stop",
+   "lat": 25.77222,
+   "lng": -80.186748,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Citigroup_Center_(Miami)"
+  },
+  {
+   "seq": 10,
+   "slug": "greystone-miami-beach",
+   "name": "Greystone Miami Beach",
+   "kind": "stop",
+   "lat": 25.79557,
+   "lng": -80.12947,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Greystone_Miami_Beach"
+  },
+  {
+   "seq": 11,
+   "slug": "hotel-deauville-miami",
+   "name": "Hotel Deauville",
+   "kind": "stop",
+   "lat": 25.85069,
+   "lng": -80.12011,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hotel_Deauville_(Miami)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

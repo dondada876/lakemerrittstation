@@ -1,0 +1,147 @@
+{
+ "id": "miami-architecture-8",
+ "station_id": "miami",
+ "title": "Miami: Architecture drive 8",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 176,
+ "config": {
+  "job_id": "miami-architecture-8",
+  "metro_id": "miami",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fire_Station_No._4_(Miami,_Florida)",
+   "https://en.wikipedia.org/wiki/Melody_(building)",
+   "https://en.wikipedia.org/wiki/Miami_Worldcenter_station",
+   "https://en.wikipedia.org/wiki/Midtown_Miami_Residences",
+   "https://en.wikipedia.org/wiki/Murano_Grande_at_Portofino",
+   "https://en.wikipedia.org/wiki/National_Hotel_(Miami_Beach,_Florida)",
+   "https://en.wikipedia.org/wiki/Northside_station",
+   "https://en.wikipedia.org/wiki/Santa_Maria_(building)",
+   "https://en.wikipedia.org/wiki/South_Miami_station",
+   "https://en.wikipedia.org/wiki/The_Blackstone"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "miami-worldcenter-station",
+   "name": "Miami Worldcenter station",
+   "kind": "stop",
+   "lat": 25.78222222222222,
+   "lng": -80.19055555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Worldcenter_station"
+  },
+  {
+   "seq": 3,
+   "slug": "melody-building",
+   "name": "Melody",
+   "kind": "stop",
+   "lat": 25.78849,
+   "lng": -80.19007,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Melody_(building)"
+  },
+  {
+   "seq": 4,
+   "slug": "murano-grande-at-portofino",
+   "name": "Murano Grande at Portofino",
+   "kind": "stop",
+   "lat": 25.772843,
+   "lng": -80.140324,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Murano_Grande_at_Portofino"
+  },
+  {
+   "seq": 5,
+   "slug": "the-blackstone",
+   "name": "The Blackstone",
+   "kind": "stop",
+   "lat": 25.778496,
+   "lng": -80.133471,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Blackstone"
+  },
+  {
+   "seq": 6,
+   "slug": "national-hotel-miami-beach-florida",
+   "name": "National Hotel",
+   "kind": "stop",
+   "lat": 25.7919,
+   "lng": -80.1294,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/National_Hotel_(Miami_Beach,_Florida)"
+  },
+  {
+   "seq": 7,
+   "slug": "midtown-miami-residences",
+   "name": "Midtown Miami Residences",
+   "kind": "stop",
+   "lat": 25.808333333333334,
+   "lng": -80.19222222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Midtown_Miami_Residences"
+  },
+  {
+   "seq": 8,
+   "slug": "northside-station",
+   "name": "Northside station",
+   "kind": "stop",
+   "lat": 25.845555555555553,
+   "lng": -80.24861111111112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Northside_station"
+  },
+  {
+   "seq": 9,
+   "slug": "south-miami-station",
+   "name": "South Miami station",
+   "kind": "stop",
+   "lat": 25.705,
+   "lng": -80.28888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/South_Miami_station"
+  },
+  {
+   "seq": 10,
+   "slug": "santa-maria-building",
+   "name": "Santa Maria",
+   "kind": "stop",
+   "lat": 25.755405,
+   "lng": -80.194839,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Santa_Maria_(building)"
+  },
+  {
+   "seq": 11,
+   "slug": "fire-station-no-4-miami-florida",
+   "name": "Fire Station No. 4",
+   "kind": "stop",
+   "lat": 25.764166666666668,
+   "lng": -80.19333333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fire_Station_No._4_(Miami,_Florida)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

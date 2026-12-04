@@ -1,0 +1,147 @@
+{
+ "id": "miami-food-local-9",
+ "station_id": "miami",
+ "title": "Miami: Food Local drive 9",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 154,
+ "config": {
+  "job_id": "miami-food-local-9",
+  "metro_id": "miami",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Panorama_Tower",
+   "https://en.wikipedia.org/wiki/Petit_Douy",
+   "https://en.wikipedia.org/wiki/Aria_on_the_Bay",
+   "https://en.wikipedia.org/wiki/Bayfront_Park_station",
+   "https://en.wikipedia.org/wiki/Blue_on_the_Bay",
+   "https://en.wikipedia.org/wiki/Boia_De",
+   "https://en.wikipedia.org/wiki/Brownsville_station",
+   "https://en.wikipedia.org/wiki/Calle_Ocho_Festival",
+   "https://en.wikipedia.org/wiki/Canyon_Ranch_Miami_Beach",
+   "https://en.wikipedia.org/wiki/Casa_Casuarina"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "bayfront-park-station",
+   "name": "Bayfront Park station",
+   "kind": "stop",
+   "lat": 25.773055555555555,
+   "lng": -80.18722222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bayfront_Park_station"
+  },
+  {
+   "seq": 3,
+   "slug": "casa-casuarina",
+   "name": "Casa Casuarina",
+   "kind": "stop",
+   "lat": 25.782,
+   "lng": -80.13061111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Casa_Casuarina"
+  },
+  {
+   "seq": 4,
+   "slug": "canyon-ranch-miami-beach",
+   "name": "Canyon Ranch Miami Beach",
+   "kind": "stop",
+   "lat": 25.85388888888889,
+   "lng": -80.11972222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Canyon_Ranch_Miami_Beach"
+  },
+  {
+   "seq": 5,
+   "slug": "boia-de",
+   "name": "Boia De",
+   "kind": "stop",
+   "lat": 25.824305555555554,
+   "lng": -80.1913888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Boia_De"
+  },
+  {
+   "seq": 6,
+   "slug": "blue-on-the-bay",
+   "name": "Blue on the Bay",
+   "kind": "stop",
+   "lat": 25.811069,
+   "lng": -80.186572,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Blue_on_the_Bay"
+  },
+  {
+   "seq": 7,
+   "slug": "aria-on-the-bay",
+   "name": "Aria on the Bay",
+   "kind": "stop",
+   "lat": 25.793336,
+   "lng": -80.18693,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Aria_on_the_Bay"
+  },
+  {
+   "seq": 8,
+   "slug": "brownsville-station",
+   "name": "Brownsville station",
+   "kind": "stop",
+   "lat": 25.821944444444444,
+   "lng": -80.24055555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brownsville_station"
+  },
+  {
+   "seq": 9,
+   "slug": "calle-ocho-festival",
+   "name": "Calle Ocho Festival",
+   "kind": "stop",
+   "lat": 25.7655,
+   "lng": -80.2266,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Calle_Ocho_Festival"
+  },
+  {
+   "seq": 10,
+   "slug": "petit-douy",
+   "name": "Petit Douy",
+   "kind": "stop",
+   "lat": 25.758,
+   "lng": -80.1935,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Petit_Douy"
+  },
+  {
+   "seq": 11,
+   "slug": "panorama-tower",
+   "name": "Panorama Tower",
+   "kind": "stop",
+   "lat": 25.763062,
+   "lng": -80.19037,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Panorama_Tower"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

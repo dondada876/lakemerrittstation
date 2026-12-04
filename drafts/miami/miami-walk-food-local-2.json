@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-food-local-2",
+ "station_id": "miami",
+ "title": "Miami: Food Local walk 2",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 84,
+ "config": {
+  "job_id": "miami-walk-food-local-2",
+  "metro_id": "miami",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Downtown_Miami_Historic_District",
+   "https://en.wikipedia.org/wiki/50_Biscayne",
+   "https://en.wikipedia.org/wiki/Brickell_Avenue",
+   "https://en.wikipedia.org/wiki/Brickell_Bayview_Center",
+   "https://en.wikipedia.org/wiki/Brickell_City_Centre",
+   "https://en.wikipedia.org/wiki/Citigroup_Center_(Miami)",
+   "https://en.wikipedia.org/wiki/College_Bayside_station",
+   "https://en.wikipedia.org/wiki/Epic_Residences_%26_Hotel"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "downtown-miami-historic-district",
+   "name": "Downtown Miami Historic District",
+   "kind": "stop",
+   "lat": 25.774681833333332,
+   "lng": -80.191907,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Downtown_Miami_Historic_District"
+  },
+  {
+   "seq": 3,
+   "slug": "college-bayside-station",
+   "name": "College Bayside station",
+   "kind": "stop",
+   "lat": 25.7775,
+   "lng": -80.18972222222223,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/College_Bayside_station"
+  },
+  {
+   "seq": 4,
+   "slug": "50-biscayne",
+   "name": "50 Biscayne",
+   "kind": "stop",
+   "lat": 25.774921,
+   "lng": -80.18804,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/50_Biscayne"
+  },
+  {
+   "seq": 5,
+   "slug": "citigroup-center-miami",
+   "name": "Citigroup Center",
+   "kind": "stop",
+   "lat": 25.77222,
+   "lng": -80.186748,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Citigroup_Center_(Miami)"
+  },
+  {
+   "seq": 6,
+   "slug": "epic-residences-hotel",
+   "name": "Epic Residences & Hotel",
+   "kind": "stop",
+   "lat": 25.770504,
+   "lng": -80.189583,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Epic_Residences_%26_Hotel"
+  },
+  {
+   "seq": 7,
+   "slug": "brickell-avenue",
+   "name": "Brickell Avenue",
+   "kind": "stop",
+   "lat": 25.766233,
+   "lng": -80.190711,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Avenue"
+  },
+  {
+   "seq": 8,
+   "slug": "brickell-bayview-center",
+   "name": "Brickell Bayview Center",
+   "kind": "stop",
+   "lat": 25.7657,
+   "lng": -80.1948,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Bayview_Center"
+  },
+  {
+   "seq": 9,
+   "slug": "brickell-city-centre",
+   "name": "Brickell City Centre",
+   "kind": "stop",
+   "lat": 25.767159,
+   "lng": -80.193087,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_City_Centre"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

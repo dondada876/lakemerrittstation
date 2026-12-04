@@ -1,0 +1,147 @@
+{
+ "id": "miami-scenic-17",
+ "station_id": "miami",
+ "title": "Miami: Scenic drive 17",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 161,
+ "config": {
+  "job_id": "miami-scenic-17",
+  "metro_id": "miami",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/One_Thousand_Museum",
+   "https://en.wikipedia.org/wiki/Penthouse_Court",
+   "https://en.wikipedia.org/wiki/Southeast_Financial_Center",
+   "https://en.wikipedia.org/wiki/The_Miami_Line",
+   "https://en.wikipedia.org/wiki/USCGC_Lotus",
+   "https://en.wikipedia.org/wiki/Watson_Island",
+   "https://en.wikipedia.org/wiki/William_Wagner_House",
+   "https://en.wikipedia.org/wiki/1010_Brickell",
+   "https://en.wikipedia.org/wiki/2009_Sony_Ericsson_Open",
+   "https://en.wikipedia.org/wiki/2013_World_Baseball_Classic_Pool_2"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "william-wagner-house",
+   "name": "William Wagner House",
+   "kind": "stop",
+   "lat": 25.776544,
+   "lng": -80.202264,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/William_Wagner_House"
+  },
+  {
+   "seq": 3,
+   "slug": "2013-world-baseball-classic-pool-2",
+   "name": "2013 World Baseball Classic Pool 2",
+   "kind": "stop",
+   "lat": 25.778,
+   "lng": -80.21977777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/2013_World_Baseball_Classic_Pool_2"
+  },
+  {
+   "seq": 4,
+   "slug": "one-thousand-museum",
+   "name": "One Thousand Museum",
+   "kind": "stop",
+   "lat": 25.7841,
+   "lng": -80.19,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/One_Thousand_Museum"
+  },
+  {
+   "seq": 5,
+   "slug": "watson-island",
+   "name": "Watson Island",
+   "kind": "stop",
+   "lat": 25.784722222222225,
+   "lng": -80.17583333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Watson_Island"
+  },
+  {
+   "seq": 6,
+   "slug": "uscgc-lotus",
+   "name": "USCGC Lotus",
+   "kind": "stop",
+   "lat": 25.8483,
+   "lng": -80.0775,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/USCGC_Lotus"
+  },
+  {
+   "seq": 7,
+   "slug": "penthouse-court",
+   "name": "Penthouse Court",
+   "kind": "stop",
+   "lat": 25.789838,
+   "lng": -80.134643,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Penthouse_Court"
+  },
+  {
+   "seq": 8,
+   "slug": "2009-sony-ericsson-open",
+   "name": "2009 Sony Ericsson Open",
+   "kind": "stop",
+   "lat": 25.708055555555553,
+   "lng": -80.1588888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/2009_Sony_Ericsson_Open"
+  },
+  {
+   "seq": 9,
+   "slug": "1010-brickell",
+   "name": "1010 Brickell",
+   "kind": "stop",
+   "lat": 25.7641,
+   "lng": -80.1922,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1010_Brickell"
+  },
+  {
+   "seq": 10,
+   "slug": "the-miami-line",
+   "name": "The Miami Line",
+   "kind": "stop",
+   "lat": 25.76873,
+   "lng": -80.19565,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Miami_Line"
+  },
+  {
+   "seq": 11,
+   "slug": "southeast-financial-center",
+   "name": "Southeast Financial Center",
+   "kind": "stop",
+   "lat": 25.772255,
+   "lng": -80.187677,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Southeast_Financial_Center"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

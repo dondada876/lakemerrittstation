@@ -1,0 +1,147 @@
+{
+ "id": "miami-history-10",
+ "station_id": "miami",
+ "title": "Miami: History drive 10",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 181,
+ "config": {
+  "job_id": "miami-history-10",
+  "metro_id": "miami",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sears,_Roebuck_and_Company_Department_Store_(Miami,_Florida)",
+   "https://en.wikipedia.org/wiki/Coral_Gables_Preparatory_Academy",
+   "https://en.wikipedia.org/wiki/Country_Club_Estates_TR",
+   "https://en.wikipedia.org/wiki/De_la_Cruz_Collection",
+   "https://en.wikipedia.org/wiki/Douglas_Entrance",
+   "https://en.wikipedia.org/wiki/Dr._James_M._Jackson_Office",
+   "https://en.wikipedia.org/wiki/Entrance_to_Central_Miami",
+   "https://en.wikipedia.org/wiki/Flamingo_Park_(Florida)",
+   "https://en.wikipedia.org/wiki/Halissee_Hall",
+   "https://en.wikipedia.org/wiki/Hervey_Allen_Study"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "sears-roebuck-and-company-department-store-miami-florida",
+   "name": "Sears, Roebuck and Company Department Store",
+   "kind": "stop",
+   "lat": 25.787222222222223,
+   "lng": -80.19,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Sears,_Roebuck_and_Company_Department_Store_(Miami,_Florida)"
+  },
+  {
+   "seq": 3,
+   "slug": "halissee-hall",
+   "name": "Halissee Hall",
+   "kind": "stop",
+   "lat": 25.789085,
+   "lng": -80.21430483333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Halissee_Hall"
+  },
+  {
+   "seq": 4,
+   "slug": "douglas-entrance",
+   "name": "Douglas Entrance",
+   "kind": "stop",
+   "lat": 25.76361111111111,
+   "lng": -80.25583333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Douglas_Entrance"
+  },
+  {
+   "seq": 5,
+   "slug": "coral-gables-preparatory-academy",
+   "name": "Coral Gables Preparatory Academy",
+   "kind": "stop",
+   "lat": 25.7541,
+   "lng": -80.258,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coral_Gables_Preparatory_Academy"
+  },
+  {
+   "seq": 6,
+   "slug": "hervey-allen-study",
+   "name": "Hervey Allen Study",
+   "kind": "stop",
+   "lat": 25.695288,
+   "lng": -80.27650083333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hervey_Allen_Study"
+  },
+  {
+   "seq": 7,
+   "slug": "entrance-to-central-miami",
+   "name": "Entrance to Central Miami",
+   "kind": "stop",
+   "lat": 25.738589833333336,
+   "lng": -80.28727283333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Entrance_to_Central_Miami"
+  },
+  {
+   "seq": 8,
+   "slug": "country-club-estates-tr",
+   "name": "Country Club Estates TR",
+   "kind": "stop",
+   "lat": 25.81972222222222,
+   "lng": -80.2911111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Country_Club_Estates_TR"
+  },
+  {
+   "seq": 9,
+   "slug": "de-la-cruz-collection",
+   "name": "De la Cruz Collection",
+   "kind": "stop",
+   "lat": 25.8143,
+   "lng": -80.19501,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/De_la_Cruz_Collection"
+  },
+  {
+   "seq": 10,
+   "slug": "flamingo-park-florida",
+   "name": "Flamingo Park",
+   "kind": "stop",
+   "lat": 25.784166666666668,
+   "lng": -80.1375,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Flamingo_Park_(Florida)"
+  },
+  {
+   "seq": 11,
+   "slug": "dr-james-m-jackson-office",
+   "name": "Dr. James M. Jackson Office",
+   "kind": "stop",
+   "lat": 25.761364,
+   "lng": -80.18987183333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Dr._James_M._Jackson_Office"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

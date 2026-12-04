@@ -1,0 +1,147 @@
+{
+ "id": "miami-nature-parks-10",
+ "station_id": "miami",
+ "title": "Miami: Nature Parks drive 10",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 190,
+ "config": {
+  "job_id": "miami-nature-parks-10",
+  "metro_id": "miami",
+  "theme": "nature-parks",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flamingo/Lummus",
+   "https://en.wikipedia.org/wiki/Icon_Bay",
+   "https://en.wikipedia.org/wiki/InterContinental_Miami",
+   "https://en.wikipedia.org/wiki/Jackson_Memorial_Hospital",
+   "https://en.wikipedia.org/wiki/John_C._Gifford_Arboretum",
+   "https://en.wikipedia.org/wiki/Julia_Tuttle_Causeway_sex_offender_colony",
+   "https://en.wikipedia.org/wiki/Kaseya_Center",
+   "https://en.wikipedia.org/wiki/Key_Biscayne",
+   "https://en.wikipedia.org/wiki/Little_Havana",
+   "https://en.wikipedia.org/wiki/Miami_Hoshuko"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "little-havana",
+   "name": "Little Havana",
+   "kind": "stop",
+   "lat": 25.772577777777776,
+   "lng": -80.2145888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Little_Havana"
+  },
+  {
+   "seq": 3,
+   "slug": "miami-hoshuko",
+   "name": "Miami Hoshuko",
+   "kind": "stop",
+   "lat": 25.755,
+   "lng": -80.3371,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Hoshuko"
+  },
+  {
+   "seq": 4,
+   "slug": "john-c-gifford-arboretum",
+   "name": "John C. Gifford Arboretum",
+   "kind": "stop",
+   "lat": 25.72376111111111,
+   "lng": -80.28035,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/John_C._Gifford_Arboretum"
+  },
+  {
+   "seq": 5,
+   "slug": "key-biscayne",
+   "name": "Key Biscayne",
+   "kind": "stop",
+   "lat": 25.690329,
+   "lng": -80.165118,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Key_Biscayne"
+  },
+  {
+   "seq": 6,
+   "slug": "flamingo-lummus",
+   "name": "Flamingo/Lummus",
+   "kind": "stop",
+   "lat": 25.782851,
+   "lng": -80.136423,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Flamingo/Lummus"
+  },
+  {
+   "seq": 7,
+   "slug": "julia-tuttle-causeway-sex-offender-colony",
+   "name": "Julia Tuttle Causeway sex offender colony",
+   "kind": "stop",
+   "lat": 25.8105,
+   "lng": -80.1735,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Julia_Tuttle_Causeway_sex_offender_colony"
+  },
+  {
+   "seq": 8,
+   "slug": "icon-bay",
+   "name": "Icon Bay",
+   "kind": "stop",
+   "lat": 25.8035984,
+   "lng": -80.1871881,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Icon_Bay"
+  },
+  {
+   "seq": 9,
+   "slug": "jackson-memorial-hospital",
+   "name": "Jackson Memorial Hospital",
+   "kind": "stop",
+   "lat": 25.791525,
+   "lng": -80.212575,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Jackson_Memorial_Hospital"
+  },
+  {
+   "seq": 10,
+   "slug": "kaseya-center",
+   "name": "Kaseya Center",
+   "kind": "stop",
+   "lat": 25.781388888888888,
+   "lng": -80.18805555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kaseya_Center"
+  },
+  {
+   "seq": 11,
+   "slug": "intercontinental-miami",
+   "name": "InterContinental Miami",
+   "kind": "stop",
+   "lat": 25.772419,
+   "lng": -80.185373,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/InterContinental_Miami"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

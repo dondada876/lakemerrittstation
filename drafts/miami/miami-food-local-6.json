@@ -1,0 +1,147 @@
+{
+ "id": "miami-food-local-6",
+ "station_id": "miami",
+ "title": "Miami: Food Local drive 6",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 195,
+ "config": {
+  "job_id": "miami-food-local-6",
+  "metro_id": "miami",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brickell_Bayview_Center",
+   "https://en.wikipedia.org/wiki/Brickell_House",
+   "https://en.wikipedia.org/wiki/Icon_Brickell",
+   "https://en.wikipedia.org/wiki/Midtown_Miami_Residences",
+   "https://en.wikipedia.org/wiki/NAP_of_the_Americas",
+   "https://en.wikipedia.org/wiki/National_Hotel_(Miami_Beach,_Florida)",
+   "https://en.wikipedia.org/wiki/North_Beach_(Miami_Beach)",
+   "https://en.wikipedia.org/wiki/Pinecrest_Gardens",
+   "https://en.wikipedia.org/wiki/The_Creek_South_Beach",
+   "https://en.wikipedia.org/wiki/UHealth%E2%80%93Jackson_station"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "brickell-bayview-center",
+   "name": "Brickell Bayview Center",
+   "kind": "stop",
+   "lat": 25.7657,
+   "lng": -80.1948,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Bayview_Center"
+  },
+  {
+   "seq": 3,
+   "slug": "brickell-house",
+   "name": "Brickell House",
+   "kind": "stop",
+   "lat": 25.76037235,
+   "lng": -80.190197235,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_House"
+  },
+  {
+   "seq": 4,
+   "slug": "pinecrest-gardens",
+   "name": "Pinecrest Gardens",
+   "kind": "stop",
+   "lat": 25.669444444444444,
+   "lng": -80.28583333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pinecrest_Gardens"
+  },
+  {
+   "seq": 5,
+   "slug": "uhealth-jackson-station",
+   "name": "UHealth–Jackson station",
+   "kind": "stop",
+   "lat": 25.789722222222224,
+   "lng": -80.215,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/UHealth%E2%80%93Jackson_station"
+  },
+  {
+   "seq": 6,
+   "slug": "midtown-miami-residences",
+   "name": "Midtown Miami Residences",
+   "kind": "stop",
+   "lat": 25.808333333333334,
+   "lng": -80.19222222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Midtown_Miami_Residences"
+  },
+  {
+   "seq": 7,
+   "slug": "north-beach-miami-beach",
+   "name": "North Beach",
+   "kind": "stop",
+   "lat": 25.8594,
+   "lng": -80.1281,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/North_Beach_(Miami_Beach)"
+  },
+  {
+   "seq": 8,
+   "slug": "national-hotel-miami-beach-florida",
+   "name": "National Hotel",
+   "kind": "stop",
+   "lat": 25.7919,
+   "lng": -80.1294,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/National_Hotel_(Miami_Beach,_Florida)"
+  },
+  {
+   "seq": 9,
+   "slug": "the-creek-south-beach",
+   "name": "The Creek South Beach",
+   "kind": "stop",
+   "lat": 25.77823,
+   "lng": -80.13214,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Creek_South_Beach"
+  },
+  {
+   "seq": 10,
+   "slug": "icon-brickell",
+   "name": "Icon Brickell",
+   "kind": "stop",
+   "lat": 25.769395,
+   "lng": -80.189292,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Icon_Brickell"
+  },
+  {
+   "seq": 11,
+   "slug": "nap-of-the-americas",
+   "name": "NAP of the Americas",
+   "kind": "stop",
+   "lat": 25.782397222222222,
+   "lng": -80.19311388888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/NAP_of_the_Americas"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

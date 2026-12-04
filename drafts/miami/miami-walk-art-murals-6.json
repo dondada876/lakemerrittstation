@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-art-murals-6",
+ "station_id": "miami",
+ "title": "Miami: Art Murals walk 6",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 84,
+ "config": {
+  "job_id": "miami-walk-art-murals-6",
+  "metro_id": "miami",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/JW_Marriott_Marquis_Miami",
+   "https://en.wikipedia.org/wiki/Miami_Circle",
+   "https://en.wikipedia.org/wiki/One_Downtown",
+   "https://en.wikipedia.org/wiki/Ralston_Building",
+   "https://en.wikipedia.org/wiki/SLS_Lux",
+   "https://en.wikipedia.org/wiki/Solitair_Brickell",
+   "https://en.wikipedia.org/wiki/Stephen_P._Clark_Government_Center",
+   "https://en.wikipedia.org/wiki/Switchboard_of_Miami"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "ralston-building",
+   "name": "Ralston Building",
+   "kind": "stop",
+   "lat": 25.774986833333333,
+   "lng": -80.192081,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Ralston_Building"
+  },
+  {
+   "seq": 3,
+   "slug": "switchboard-of-miami",
+   "name": "Switchboard of Miami",
+   "kind": "stop",
+   "lat": 25.7769,
+   "lng": -80.1906,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Switchboard_of_Miami"
+  },
+  {
+   "seq": 4,
+   "slug": "one-downtown",
+   "name": "One Downtown",
+   "kind": "stop",
+   "lat": 25.773994,
+   "lng": -80.188769,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/One_Downtown"
+  },
+  {
+   "seq": 5,
+   "slug": "jw-marriott-marquis-miami",
+   "name": "JW Marriott Marquis Miami",
+   "kind": "stop",
+   "lat": 25.771364,
+   "lng": -80.188608,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/JW_Marriott_Marquis_Miami"
+  },
+  {
+   "seq": 6,
+   "slug": "miami-circle",
+   "name": "Miami Circle",
+   "kind": "stop",
+   "lat": 25.769469833333332,
+   "lng": -80.188961,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Circle"
+  },
+  {
+   "seq": 7,
+   "slug": "sls-lux",
+   "name": "SLS Lux",
+   "kind": "stop",
+   "lat": 25.766111111111112,
+   "lng": -80.19305555555556,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/SLS_Lux"
+  },
+  {
+   "seq": 8,
+   "slug": "solitair-brickell",
+   "name": "Solitair Brickell",
+   "kind": "stop",
+   "lat": 25.76618,
+   "lng": -80.19462,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Solitair_Brickell"
+  },
+  {
+   "seq": 9,
+   "slug": "stephen-p-clark-government-center",
+   "name": "Stephen P. Clark Government Center",
+   "kind": "stop",
+   "lat": 25.775558,
+   "lng": -80.196712,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Stephen_P._Clark_Government_Center"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

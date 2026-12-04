@@ -1,0 +1,147 @@
+{
+ "id": "miami-architecture-9",
+ "station_id": "miami",
+ "title": "Miami: Architecture drive 9",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 178,
+ "config": {
+  "job_id": "miami-architecture-9",
+  "metro_id": "miami",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Miami_Shipbuilding",
+   "https://en.wikipedia.org/wiki/Museum_Park_station",
+   "https://en.wikipedia.org/wiki/Plaza_on_Brickell",
+   "https://en.wikipedia.org/wiki/Roxy_Theater_(Miami_Beach)",
+   "https://en.wikipedia.org/wiki/The_Creek_South_Beach",
+   "https://en.wikipedia.org/wiki/The_Palace_(Miami)",
+   "https://en.wikipedia.org/wiki/The_Shops_at_Sunset_Place",
+   "https://en.wikipedia.org/wiki/Tri-Rail_and_Metrorail_Transfer_station",
+   "https://en.wikipedia.org/wiki/UHealth%E2%80%93Jackson_station",
+   "https://en.wikipedia.org/wiki/Vizcaya_Museum_and_Gardens"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "miami-shipbuilding",
+   "name": "Miami Shipbuilding",
+   "kind": "stop",
+   "lat": 25.768056,
+   "lng": -80.197389,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Shipbuilding"
+  },
+  {
+   "seq": 3,
+   "slug": "the-palace-miami",
+   "name": "The Palace",
+   "kind": "stop",
+   "lat": 25.75638888888889,
+   "lng": -80.19250000000001,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Palace_(Miami)"
+  },
+  {
+   "seq": 4,
+   "slug": "vizcaya-museum-and-gardens",
+   "name": "Vizcaya Museum and Gardens",
+   "kind": "stop",
+   "lat": 25.74361111111111,
+   "lng": -80.21027777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Vizcaya_Museum_and_Gardens"
+  },
+  {
+   "seq": 5,
+   "slug": "the-shops-at-sunset-place",
+   "name": "The Shops at Sunset Place",
+   "kind": "stop",
+   "lat": 25.7049,
+   "lng": -80.2862,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Shops_at_Sunset_Place"
+  },
+  {
+   "seq": 6,
+   "slug": "tri-rail-and-metrorail-transfer-station",
+   "name": "Tri-Rail and Metrorail Transfer station",
+   "kind": "stop",
+   "lat": 25.845277777777778,
+   "lng": -80.25944444444444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Tri-Rail_and_Metrorail_Transfer_station"
+  },
+  {
+   "seq": 7,
+   "slug": "uhealth-jackson-station",
+   "name": "UHealth–Jackson station",
+   "kind": "stop",
+   "lat": 25.789722222222224,
+   "lng": -80.215,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/UHealth%E2%80%93Jackson_station"
+  },
+  {
+   "seq": 8,
+   "slug": "museum-park-station",
+   "name": "Museum Park station",
+   "kind": "stop",
+   "lat": 25.785833333333336,
+   "lng": -80.18777777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_Park_station"
+  },
+  {
+   "seq": 9,
+   "slug": "roxy-theater-miami-beach",
+   "name": "Roxy Theater",
+   "kind": "stop",
+   "lat": 25.78816666666667,
+   "lng": -80.13166666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Roxy_Theater_(Miami_Beach)"
+  },
+  {
+   "seq": 10,
+   "slug": "the-creek-south-beach",
+   "name": "The Creek South Beach",
+   "kind": "stop",
+   "lat": 25.77823,
+   "lng": -80.13214,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Creek_South_Beach"
+  },
+  {
+   "seq": 11,
+   "slug": "plaza-on-brickell",
+   "name": "Plaza on Brickell",
+   "kind": "stop",
+   "lat": 25.764973,
+   "lng": -80.190529,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Plaza_on_Brickell"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

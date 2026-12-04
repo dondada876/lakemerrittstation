@@ -1,0 +1,147 @@
+{
+ "id": "miami-holiday-5",
+ "station_id": "miami",
+ "title": "Miami: Holiday drive 5",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 174,
+ "config": {
+  "job_id": "miami-holiday-5",
+  "metro_id": "miami",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coral_Gables_Congregational_Church",
+   "https://en.wikipedia.org/wiki/First_Presbyterian_Church_(Miami,_Florida)",
+   "https://en.wikipedia.org/wiki/St._Dominic_Catholic_Church_(Miami)",
+   "https://en.wikipedia.org/wiki/St._Jude_Melkite_Catholic_Church",
+   "https://en.wikipedia.org/wiki/St._Patrick_Catholic_Church_(Miami_Beach)",
+   "https://en.wikipedia.org/wiki/Sts._Peter_%26_Paul_Catholic_Church_(Miami)",
+   "https://en.wikipedia.org/wiki/The_Shops_at_Sunset_Place",
+   "https://en.wikipedia.org/wiki/Alice_Wainwright_Park",
+   "https://en.wikipedia.org/wiki/Archdiocese_of_Miami",
+   "https://en.wikipedia.org/wiki/Arts_%26_Entertainment_District"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "arts-entertainment-district",
+   "name": "Arts & Entertainment District",
+   "kind": "stop",
+   "lat": 25.798964,
+   "lng": -80.189552,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Arts_%26_Entertainment_District"
+  },
+  {
+   "seq": 3,
+   "slug": "st-patrick-catholic-church-miami-beach",
+   "name": "St. Patrick Catholic Church",
+   "kind": "stop",
+   "lat": 25.811483,
+   "lng": -80.13508,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/St._Patrick_Catholic_Church_(Miami_Beach)"
+  },
+  {
+   "seq": 4,
+   "slug": "archdiocese-of-miami",
+   "name": "Archdiocese of Miami",
+   "kind": "stop",
+   "lat": 25.851731,
+   "lng": -80.200796,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Archdiocese_of_Miami"
+  },
+  {
+   "seq": 5,
+   "slug": "st-dominic-catholic-church-miami",
+   "name": "St. Dominic Catholic Church",
+   "kind": "stop",
+   "lat": 25.778333333333332,
+   "lng": -80.29138888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/St._Dominic_Catholic_Church_(Miami)"
+  },
+  {
+   "seq": 6,
+   "slug": "coral-gables-congregational-church",
+   "name": "Coral Gables Congregational Church",
+   "kind": "stop",
+   "lat": 25.7425,
+   "lng": -80.27888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coral_Gables_Congregational_Church"
+  },
+  {
+   "seq": 7,
+   "slug": "the-shops-at-sunset-place",
+   "name": "The Shops at Sunset Place",
+   "kind": "stop",
+   "lat": 25.7049,
+   "lng": -80.2862,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Shops_at_Sunset_Place"
+  },
+  {
+   "seq": 8,
+   "slug": "sts-peter-paul-catholic-church-miami",
+   "name": "Sts. Peter & Paul Catholic Church",
+   "kind": "stop",
+   "lat": 25.760277777777777,
+   "lng": -80.21222222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Sts._Peter_%26_Paul_Catholic_Church_(Miami)"
+  },
+  {
+   "seq": 9,
+   "slug": "alice-wainwright-park",
+   "name": "Alice Wainwright Park",
+   "kind": "stop",
+   "lat": 25.749,
+   "lng": -80.205,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alice_Wainwright_Park"
+  },
+  {
+   "seq": 10,
+   "slug": "st-jude-melkite-catholic-church",
+   "name": "St. Jude Melkite Catholic Church",
+   "kind": "stop",
+   "lat": 25.75753,
+   "lng": -80.19286,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/St._Jude_Melkite_Catholic_Church"
+  },
+  {
+   "seq": 11,
+   "slug": "first-presbyterian-church-miami-florida",
+   "name": "First Presbyterian Church",
+   "kind": "stop",
+   "lat": 25.767676,
+   "lng": -80.189577,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/First_Presbyterian_Church_(Miami,_Florida)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-holiday-2",
+ "station_id": "miami",
+ "title": "Miami: Holiday walk 2",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 118,
+ "config": {
+  "job_id": "miami-walk-holiday-2",
+  "metro_id": "miami",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gesu_Church_(Miami)",
+   "https://en.wikipedia.org/wiki/Tenth_Street_Promenade_station",
+   "https://en.wikipedia.org/wiki/Bayside_Marketplace",
+   "https://en.wikipedia.org/wiki/Brickell_on_the_River",
+   "https://en.wikipedia.org/wiki/Dupont_Plaza_Hotel_(Miami)",
+   "https://en.wikipedia.org/wiki/First_Presbyterian_Church_(Miami,_Florida)",
+   "https://en.wikipedia.org/wiki/Lyric_Theater_(Miami)",
+   "https://en.wikipedia.org/wiki/MiamiCentral"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "gesu-church-miami",
+   "name": "Gesu Church",
+   "kind": "stop",
+   "lat": 25.77583333333333,
+   "lng": -80.19166666666668,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Gesu_Church_(Miami)"
+  },
+  {
+   "seq": 3,
+   "slug": "miamicentral",
+   "name": "MiamiCentral",
+   "kind": "stop",
+   "lat": 25.77753,
+   "lng": -80.19578,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/MiamiCentral"
+  },
+  {
+   "seq": 4,
+   "slug": "lyric-theater-miami",
+   "name": "Lyric Theater",
+   "kind": "stop",
+   "lat": 25.781888888888886,
+   "lng": -80.19800000000001,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Lyric_Theater_(Miami)"
+  },
+  {
+   "seq": 5,
+   "slug": "bayside-marketplace",
+   "name": "Bayside Marketplace",
+   "kind": "stop",
+   "lat": 25.77831,
+   "lng": -80.186452,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Bayside_Marketplace"
+  },
+  {
+   "seq": 6,
+   "slug": "dupont-plaza-hotel-miami",
+   "name": "Dupont Plaza Hotel",
+   "kind": "stop",
+   "lat": 25.77057222222222,
+   "lng": -80.18913611111111,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Dupont_Plaza_Hotel_(Miami)"
+  },
+  {
+   "seq": 7,
+   "slug": "first-presbyterian-church-miami-florida",
+   "name": "First Presbyterian Church",
+   "kind": "stop",
+   "lat": 25.767676,
+   "lng": -80.189577,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/First_Presbyterian_Church_(Miami,_Florida)"
+  },
+  {
+   "seq": 8,
+   "slug": "tenth-street-promenade-station",
+   "name": "Tenth Street Promenade station",
+   "kind": "stop",
+   "lat": 25.76388888888889,
+   "lng": -80.19250000000001,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Tenth_Street_Promenade_station"
+  },
+  {
+   "seq": 9,
+   "slug": "brickell-on-the-river",
+   "name": "Brickell on the River",
+   "kind": "stop",
+   "lat": 25.769429,
+   "lng": -80.191773,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_on_the_River"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

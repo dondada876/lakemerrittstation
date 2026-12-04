@@ -1,0 +1,147 @@
+{
+ "id": "miami-scenic-12",
+ "station_id": "miami",
+ "title": "Miami: Scenic drive 12",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 180,
+ "config": {
+  "job_id": "miami-scenic-12",
+  "metro_id": "miami",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_Hotel_(Miami_Beach,_Florida)",
+   "https://en.wikipedia.org/wiki/Temple_Beth_Sholom_(Miami_Beach,_Florida)",
+   "https://en.wikipedia.org/wiki/The_Tides_(Miami_Beach)",
+   "https://en.wikipedia.org/wiki/Tropical_Park_Race_Track",
+   "https://en.wikipedia.org/wiki/Ultra_Music_Festival",
+   "https://en.wikipedia.org/wiki/1800_Club",
+   "https://en.wikipedia.org/wiki/500_Brickell",
+   "https://en.wikipedia.org/wiki/Akoya_Condominium",
+   "https://en.wikipedia.org/wiki/Brickell",
+   "https://en.wikipedia.org/wiki/Coconut_Grove_Playhouse"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "the-tides-miami-beach",
+   "name": "The Tides",
+   "kind": "stop",
+   "lat": 25.783121,
+   "lng": -80.130351,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Tides_(Miami_Beach)"
+  },
+  {
+   "seq": 3,
+   "slug": "national-hotel-miami-beach-florida",
+   "name": "National Hotel",
+   "kind": "stop",
+   "lat": 25.7919,
+   "lng": -80.1294,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/National_Hotel_(Miami_Beach,_Florida)"
+  },
+  {
+   "seq": 4,
+   "slug": "temple-beth-sholom-miami-beach-florida",
+   "name": "Temple Beth Sholom",
+   "kind": "stop",
+   "lat": 25.814833,
+   "lng": -80.131949,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Temple_Beth_Sholom_(Miami_Beach,_Florida)"
+  },
+  {
+   "seq": 5,
+   "slug": "akoya-condominium",
+   "name": "Akoya Condominium",
+   "kind": "stop",
+   "lat": 25.845826,
+   "lng": -80.119781,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Akoya_Condominium"
+  },
+  {
+   "seq": 6,
+   "slug": "1800-club",
+   "name": "1800 Club",
+   "kind": "stop",
+   "lat": 25.794144,
+   "lng": -80.186905,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1800_Club"
+  },
+  {
+   "seq": 7,
+   "slug": "ultra-music-festival",
+   "name": "Ultra Music Festival",
+   "kind": "stop",
+   "lat": 25.784773,
+   "lng": -80.186934,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ultra_Music_Festival"
+  },
+  {
+   "seq": 8,
+   "slug": "tropical-park-race-track",
+   "name": "Tropical Park Race Track",
+   "kind": "stop",
+   "lat": 25.729453,
+   "lng": -80.320208,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Tropical_Park_Race_Track"
+  },
+  {
+   "seq": 9,
+   "slug": "coconut-grove-playhouse",
+   "name": "Coconut Grove Playhouse",
+   "kind": "stop",
+   "lat": 25.726,
+   "lng": -80.2449,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coconut_Grove_Playhouse"
+  },
+  {
+   "seq": 10,
+   "slug": "brickell",
+   "name": "Brickell",
+   "kind": "stop",
+   "lat": 25.758,
+   "lng": -80.193,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell"
+  },
+  {
+   "seq": 11,
+   "slug": "500-brickell",
+   "name": "500 Brickell",
+   "kind": "stop",
+   "lat": 25.76845,
+   "lng": -80.19019,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/500_Brickell"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

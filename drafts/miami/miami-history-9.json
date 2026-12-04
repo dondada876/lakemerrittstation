@@ -1,0 +1,147 @@
+{
+ "id": "miami-history-9",
+ "station_id": "miami",
+ "title": "Miami: History drive 9",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 164,
+ "config": {
+  "job_id": "miami-history-9",
+  "metro_id": "miami",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phillip_and_Patricia_Frost_Museum_of_Science",
+   "https://en.wikipedia.org/wiki/Alice_Wainwright_Park",
+   "https://en.wikipedia.org/wiki/Brickell_Mausoleum",
+   "https://en.wikipedia.org/wiki/Cameo_Theater",
+   "https://en.wikipedia.org/wiki/Cape_Florida_Light",
+   "https://en.wikipedia.org/wiki/Colony_Theatre",
+   "https://en.wikipedia.org/wiki/CONCACAF",
+   "https://en.wikipedia.org/wiki/Coral_Gables_Congregational_Church",
+   "https://en.wikipedia.org/wiki/Coral_Gables_Police_and_Fire_Station",
+   "https://en.wikipedia.org/wiki/Coral_Gables_Woman%27s_Club"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "brickell-mausoleum",
+   "name": "Brickell Mausoleum",
+   "kind": "stop",
+   "lat": 25.768311999999998,
+   "lng": -80.189773,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Mausoleum"
+  },
+  {
+   "seq": 3,
+   "slug": "alice-wainwright-park",
+   "name": "Alice Wainwright Park",
+   "kind": "stop",
+   "lat": 25.749,
+   "lng": -80.205,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alice_Wainwright_Park"
+  },
+  {
+   "seq": 4,
+   "slug": "coral-gables-woman-s-club",
+   "name": "Coral Gables Woman's Club",
+   "kind": "stop",
+   "lat": 25.761111111111113,
+   "lng": -80.25777777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coral_Gables_Woman%27s_Club"
+  },
+  {
+   "seq": 5,
+   "slug": "coral-gables-police-and-fire-station",
+   "name": "Coral Gables Police and Fire Station",
+   "kind": "stop",
+   "lat": 25.750541666666667,
+   "lng": -80.2606,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coral_Gables_Police_and_Fire_Station"
+  },
+  {
+   "seq": 6,
+   "slug": "coral-gables-congregational-church",
+   "name": "Coral Gables Congregational Church",
+   "kind": "stop",
+   "lat": 25.7425,
+   "lng": -80.27888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coral_Gables_Congregational_Church"
+  },
+  {
+   "seq": 7,
+   "slug": "cape-florida-light",
+   "name": "Cape Florida Light",
+   "kind": "stop",
+   "lat": 25.66658888888889,
+   "lng": -80.15596388888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cape_Florida_Light"
+  },
+  {
+   "seq": 8,
+   "slug": "concacaf",
+   "name": "CONCACAF",
+   "kind": "stop",
+   "lat": 25.773,
+   "lng": -80.138,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/CONCACAF"
+  },
+  {
+   "seq": 9,
+   "slug": "cameo-theater",
+   "name": "Cameo Theater",
+   "kind": "stop",
+   "lat": 25.7871,
+   "lng": -80.13144,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cameo_Theater"
+  },
+  {
+   "seq": 10,
+   "slug": "colony-theatre",
+   "name": "Colony Theatre",
+   "kind": "stop",
+   "lat": 25.79029,
+   "lng": -80.13979,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Colony_Theatre"
+  },
+  {
+   "seq": 11,
+   "slug": "phillip-and-patricia-frost-museum-of-science",
+   "name": "Phillip and Patricia Frost Museum of Science",
+   "kind": "stop",
+   "lat": 25.7853,
+   "lng": -80.1878,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Phillip_and_Patricia_Frost_Museum_of_Science"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

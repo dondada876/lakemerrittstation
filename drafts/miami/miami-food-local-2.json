@@ -1,0 +1,147 @@
+{
+ "id": "miami-food-local-2",
+ "station_id": "miami",
+ "title": "Miami: Food Local drive 2",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 178,
+ "config": {
+  "job_id": "miami-food-local-2",
+  "metro_id": "miami",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arts_%26_Entertainment_District",
+   "https://en.wikipedia.org/wiki/Normandy_Isles_Historic_District",
+   "https://en.wikipedia.org/wiki/North_Shore_Historic_District_(Miami_Beach,_Florida)",
+   "https://en.wikipedia.org/wiki/Tenth_Street_Promenade_station",
+   "https://en.wikipedia.org/wiki/The_Grand_Doubletree",
+   "https://en.wikipedia.org/wiki/The_Shops_at_Sunset_Place",
+   "https://en.wikipedia.org/wiki/Versailles_(restaurant)",
+   "https://en.wikipedia.org/wiki/Wynwood",
+   "https://en.wikipedia.org/wiki/5th_Street_Gym",
+   "https://en.wikipedia.org/wiki/Ariete_(restaurant)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "tenth-street-promenade-station",
+   "name": "Tenth Street Promenade station",
+   "kind": "stop",
+   "lat": 25.76388888888889,
+   "lng": -80.19250000000001,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Tenth_Street_Promenade_station"
+  },
+  {
+   "seq": 3,
+   "slug": "ariete-restaurant",
+   "name": "Ariete",
+   "kind": "stop",
+   "lat": 25.725277777777777,
+   "lng": -80.245,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ariete_(restaurant)"
+  },
+  {
+   "seq": 4,
+   "slug": "the-shops-at-sunset-place",
+   "name": "The Shops at Sunset Place",
+   "kind": "stop",
+   "lat": 25.7049,
+   "lng": -80.2862,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Shops_at_Sunset_Place"
+  },
+  {
+   "seq": 5,
+   "slug": "versailles-restaurant",
+   "name": "Versailles",
+   "kind": "stop",
+   "lat": 25.765066,
+   "lng": -80.252608,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Versailles_(restaurant)"
+  },
+  {
+   "seq": 6,
+   "slug": "wynwood",
+   "name": "Wynwood",
+   "kind": "stop",
+   "lat": 25.804,
+   "lng": -80.199,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Wynwood"
+  },
+  {
+   "seq": 7,
+   "slug": "normandy-isles-historic-district",
+   "name": "Normandy Isles Historic District",
+   "kind": "stop",
+   "lat": 25.854555555555557,
+   "lng": -80.13102777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Normandy_Isles_Historic_District"
+  },
+  {
+   "seq": 8,
+   "slug": "north-shore-historic-district-miami-beach-florida",
+   "name": "North Shore Historic District",
+   "kind": "stop",
+   "lat": 25.861111111111114,
+   "lng": -80.12472222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/North_Shore_Historic_District_(Miami_Beach,_Florida)"
+  },
+  {
+   "seq": 9,
+   "slug": "5th-street-gym",
+   "name": "5th Street Gym",
+   "kind": "stop",
+   "lat": 25.786527777777778,
+   "lng": -80.1413888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/5th_Street_Gym"
+  },
+  {
+   "seq": 10,
+   "slug": "arts-entertainment-district",
+   "name": "Arts & Entertainment District",
+   "kind": "stop",
+   "lat": 25.798964,
+   "lng": -80.189552,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Arts_%26_Entertainment_District"
+  },
+  {
+   "seq": 11,
+   "slug": "the-grand-doubletree",
+   "name": "The Grand Doubletree",
+   "kind": "stop",
+   "lat": 25.791507,
+   "lng": -80.186232,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Grand_Doubletree"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

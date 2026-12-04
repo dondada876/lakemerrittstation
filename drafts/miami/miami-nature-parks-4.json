@@ -1,0 +1,147 @@
+{
+ "id": "miami-nature-parks-4",
+ "station_id": "miami",
+ "title": "Miami: Nature Parks drive 4",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 168,
+ "config": {
+  "job_id": "miami-nature-parks-4",
+  "metro_id": "miami",
+  "theme": "nature-parks",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lummus_Park,_Miami",
+   "https://en.wikipedia.org/wiki/Museum_Park_station",
+   "https://en.wikipedia.org/wiki/Peacock_Park",
+   "https://en.wikipedia.org/wiki/Pride_Park_(Miami_Beach)",
+   "https://en.wikipedia.org/wiki/Shops_at_Merrick_Park",
+   "https://en.wikipedia.org/wiki/South_Pointe_Park",
+   "https://en.wikipedia.org/wiki/Tropical_Park",
+   "https://en.wikipedia.org/wiki/Vizcaya_Museum_and_Gardens",
+   "https://en.wikipedia.org/wiki/Jungle_Island",
+   "https://en.wikipedia.org/wiki/Miami_Open_(tennis)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "lummus-park-miami",
+   "name": "Lummus Park, Miami",
+   "kind": "stop",
+   "lat": 25.776944,
+   "lng": -80.201389,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lummus_Park,_Miami"
+  },
+  {
+   "seq": 3,
+   "slug": "tropical-park",
+   "name": "Tropical Park",
+   "kind": "stop",
+   "lat": 25.732,
+   "lng": -80.323,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Tropical_Park"
+  },
+  {
+   "seq": 4,
+   "slug": "shops-at-merrick-park",
+   "name": "Shops at Merrick Park",
+   "kind": "stop",
+   "lat": 25.731167,
+   "lng": -80.259662,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Shops_at_Merrick_Park"
+  },
+  {
+   "seq": 5,
+   "slug": "peacock-park",
+   "name": "Peacock Park",
+   "kind": "stop",
+   "lat": 25.725,
+   "lng": -80.24,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Peacock_Park"
+  },
+  {
+   "seq": 6,
+   "slug": "vizcaya-museum-and-gardens",
+   "name": "Vizcaya Museum and Gardens",
+   "kind": "stop",
+   "lat": 25.74361111111111,
+   "lng": -80.21027777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Vizcaya_Museum_and_Gardens"
+  },
+  {
+   "seq": 7,
+   "slug": "miami-open-tennis",
+   "name": "Miami Open",
+   "kind": "stop",
+   "lat": 25.708055555555553,
+   "lng": -80.1588888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Open_(tennis)"
+  },
+  {
+   "seq": 8,
+   "slug": "south-pointe-park",
+   "name": "South Pointe Park",
+   "kind": "stop",
+   "lat": 25.766156,
+   "lng": -80.132926,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/South_Pointe_Park"
+  },
+  {
+   "seq": 9,
+   "slug": "pride-park-miami-beach",
+   "name": "Pride Park",
+   "kind": "stop",
+   "lat": 25.79416666666667,
+   "lng": -80.13583333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pride_Park_(Miami_Beach)"
+  },
+  {
+   "seq": 10,
+   "slug": "jungle-island",
+   "name": "Jungle Island",
+   "kind": "stop",
+   "lat": 25.7861,
+   "lng": -80.1742,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Jungle_Island"
+  },
+  {
+   "seq": 11,
+   "slug": "museum-park-station",
+   "name": "Museum Park station",
+   "kind": "stop",
+   "lat": 25.785833333333336,
+   "lng": -80.18777777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_Park_station"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

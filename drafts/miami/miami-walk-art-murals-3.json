@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-art-murals-3",
+ "station_id": "miami",
+ "title": "Miami: Art Murals walk 3",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 118,
+ "config": {
+  "job_id": "miami-walk-art-murals-3",
+  "metro_id": "miami",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brickell_City_Centre",
+   "https://en.wikipedia.org/wiki/Central_Business_District_(Miami)",
+   "https://en.wikipedia.org/wiki/College_Bayside_station",
+   "https://en.wikipedia.org/wiki/Dupont_Plaza_Hotel_(Miami)",
+   "https://en.wikipedia.org/wiki/E11even",
+   "https://en.wikipedia.org/wiki/Federal_Detention_Center,_Miami",
+   "https://en.wikipedia.org/wiki/Greater_Bethel_AME_Church_(Miami)",
+   "https://en.wikipedia.org/wiki/InterContinental_Miami"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "greater-bethel-ame-church-miami",
+   "name": "Greater Bethel AME Church",
+   "kind": "stop",
+   "lat": 25.781666666666666,
+   "lng": -80.19916666666667,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Greater_Bethel_AME_Church_(Miami)"
+  },
+  {
+   "seq": 3,
+   "slug": "e11even",
+   "name": "E11even",
+   "kind": "stop",
+   "lat": 25.7847,
+   "lng": -80.1935,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/E11even"
+  },
+  {
+   "seq": 4,
+   "slug": "federal-detention-center-miami",
+   "name": "Federal Detention Center, Miami",
+   "kind": "stop",
+   "lat": 25.77851,
+   "lng": -80.19322,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Federal_Detention_Center,_Miami"
+  },
+  {
+   "seq": 5,
+   "slug": "college-bayside-station",
+   "name": "College Bayside station",
+   "kind": "stop",
+   "lat": 25.7775,
+   "lng": -80.18972222222223,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/College_Bayside_station"
+  },
+  {
+   "seq": 6,
+   "slug": "central-business-district-miami",
+   "name": "Central Business District",
+   "kind": "stop",
+   "lat": 25.775,
+   "lng": -80.191,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Central_Business_District_(Miami)"
+  },
+  {
+   "seq": 7,
+   "slug": "intercontinental-miami",
+   "name": "InterContinental Miami",
+   "kind": "stop",
+   "lat": 25.772419,
+   "lng": -80.185373,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/InterContinental_Miami"
+  },
+  {
+   "seq": 8,
+   "slug": "dupont-plaza-hotel-miami",
+   "name": "Dupont Plaza Hotel",
+   "kind": "stop",
+   "lat": 25.77057222222222,
+   "lng": -80.18913611111111,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Dupont_Plaza_Hotel_(Miami)"
+  },
+  {
+   "seq": 9,
+   "slug": "brickell-city-centre",
+   "name": "Brickell City Centre",
+   "kind": "stop",
+   "lat": 25.767159,
+   "lng": -80.193087,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_City_Centre"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

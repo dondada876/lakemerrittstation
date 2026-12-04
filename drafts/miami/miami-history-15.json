@@ -1,0 +1,147 @@
+{
+ "id": "miami-history-15",
+ "station_id": "miami",
+ "title": "Miami: History drive 15",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 173,
+ "config": {
+  "job_id": "miami-history-15",
+  "metro_id": "miami",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trinity_Episcopal_Cathedral_(Miami)",
+   "https://en.wikipedia.org/wiki/701_Brickell_Avenue",
+   "https://en.wikipedia.org/wiki/Buena_Vista_(Miami)",
+   "https://en.wikipedia.org/wiki/Canyon_Ranch_Miami_Beach",
+   "https://en.wikipedia.org/wiki/Casa_Casuarina",
+   "https://en.wikipedia.org/wiki/Chalk%27s_Ocean_Airways_Flight_101",
+   "https://en.wikipedia.org/wiki/Church_of_the_Little_Flower_(Coral_Gables,_Florida)",
+   "https://en.wikipedia.org/wiki/Citigroup_Center_(Miami)",
+   "https://en.wikipedia.org/wiki/Coast_Guard_Air_Station_Dinner_Key",
+   "https://en.wikipedia.org/wiki/Continuum_on_South_Beach"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "trinity-episcopal-cathedral-miami",
+   "name": "Trinity Episcopal Cathedral",
+   "kind": "stop",
+   "lat": 25.790000000000003,
+   "lng": -80.18666666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Trinity_Episcopal_Cathedral_(Miami)"
+  },
+  {
+   "seq": 3,
+   "slug": "buena-vista-miami",
+   "name": "Buena Vista",
+   "kind": "stop",
+   "lat": 25.813,
+   "lng": -80.192,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Buena_Vista_(Miami)"
+  },
+  {
+   "seq": 4,
+   "slug": "canyon-ranch-miami-beach",
+   "name": "Canyon Ranch Miami Beach",
+   "kind": "stop",
+   "lat": 25.85388888888889,
+   "lng": -80.11972222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Canyon_Ranch_Miami_Beach"
+  },
+  {
+   "seq": 5,
+   "slug": "casa-casuarina",
+   "name": "Casa Casuarina",
+   "kind": "stop",
+   "lat": 25.782,
+   "lng": -80.13061111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Casa_Casuarina"
+  },
+  {
+   "seq": 6,
+   "slug": "chalk-s-ocean-airways-flight-101",
+   "name": "Chalk's Ocean Airways Flight 101",
+   "kind": "stop",
+   "lat": 25.760555555555555,
+   "lng": -80.12388888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chalk%27s_Ocean_Airways_Flight_101"
+  },
+  {
+   "seq": 7,
+   "slug": "continuum-on-south-beach",
+   "name": "Continuum on South Beach",
+   "kind": "stop",
+   "lat": 25.766876,
+   "lng": -80.132861,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Continuum_on_South_Beach"
+  },
+  {
+   "seq": 8,
+   "slug": "citigroup-center-miami",
+   "name": "Citigroup Center",
+   "kind": "stop",
+   "lat": 25.77222,
+   "lng": -80.186748,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Citigroup_Center_(Miami)"
+  },
+  {
+   "seq": 9,
+   "slug": "701-brickell-avenue",
+   "name": "701 Brickell Avenue",
+   "kind": "stop",
+   "lat": 25.76682,
+   "lng": -80.19062,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/701_Brickell_Avenue"
+  },
+  {
+   "seq": 10,
+   "slug": "coast-guard-air-station-dinner-key",
+   "name": "Coast Guard Air Station Dinner Key",
+   "kind": "stop",
+   "lat": 25.73121944444444,
+   "lng": -80.23395277777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coast_Guard_Air_Station_Dinner_Key"
+  },
+  {
+   "seq": 11,
+   "slug": "church-of-the-little-flower-coral-gables-florida",
+   "name": "Church of the Little Flower",
+   "kind": "stop",
+   "lat": 25.744169,
+   "lng": -80.281827,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Church_of_the_Little_Flower_(Coral_Gables,_Florida)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

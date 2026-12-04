@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-food-local-4",
+ "station_id": "miami",
+ "title": "Miami: Food Local walk 4",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 96,
+ "config": {
+  "job_id": "miami-walk-food-local-4",
+  "metro_id": "miami",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Plaza_on_Brickell",
+   "https://en.wikipedia.org/wiki/SLS_Lux",
+   "https://en.wikipedia.org/wiki/Stephen_P._Clark_Government_Center",
+   "https://en.wikipedia.org/wiki/The_Loft_2",
+   "https://en.wikipedia.org/wiki/Waldorf_Astoria_Miami",
+   "https://en.wikipedia.org/wiki/Walgreen_Drug_Store_(Miami,_Florida)",
+   "https://en.wikipedia.org/wiki/1010_Brickell",
+   "https://en.wikipedia.org/wiki/1100_Millecento"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "stephen-p-clark-government-center",
+   "name": "Stephen P. Clark Government Center",
+   "kind": "stop",
+   "lat": 25.775558,
+   "lng": -80.196712,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Stephen_P._Clark_Government_Center"
+  },
+  {
+   "seq": 3,
+   "slug": "waldorf-astoria-miami",
+   "name": "Waldorf Astoria Miami",
+   "kind": "stop",
+   "lat": 25.7775,
+   "lng": -80.1888888888889,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Waldorf_Astoria_Miami"
+  },
+  {
+   "seq": 4,
+   "slug": "the-loft-2",
+   "name": "The Loft 2",
+   "kind": "stop",
+   "lat": 25.775876,
+   "lng": -80.189888,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/The_Loft_2"
+  },
+  {
+   "seq": 5,
+   "slug": "walgreen-drug-store-miami-florida",
+   "name": "Walgreen Drug Store",
+   "kind": "stop",
+   "lat": 25.774145833333332,
+   "lng": -80.19027777777778,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Walgreen_Drug_Store_(Miami,_Florida)"
+  },
+  {
+   "seq": 6,
+   "slug": "plaza-on-brickell",
+   "name": "Plaza on Brickell",
+   "kind": "stop",
+   "lat": 25.764973,
+   "lng": -80.190529,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Plaza_on_Brickell"
+  },
+  {
+   "seq": 7,
+   "slug": "1010-brickell",
+   "name": "1010 Brickell",
+   "kind": "stop",
+   "lat": 25.7641,
+   "lng": -80.1922,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/1010_Brickell"
+  },
+  {
+   "seq": 8,
+   "slug": "1100-millecento",
+   "name": "1100 Millecento",
+   "kind": "stop",
+   "lat": 25.763203,
+   "lng": -80.19343,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/1100_Millecento"
+  },
+  {
+   "seq": 9,
+   "slug": "sls-lux",
+   "name": "SLS Lux",
+   "kind": "stop",
+   "lat": 25.766111111111112,
+   "lng": -80.19305555555556,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/SLS_Lux"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

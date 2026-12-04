@@ -1,0 +1,147 @@
+{
+ "id": "miami-history-3",
+ "station_id": "miami",
+ "title": "Miami: History drive 3",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 167,
+ "config": {
+  "job_id": "miami-history-3",
+  "metro_id": "miami",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lua_Curtiss_House_II",
+   "https://en.wikipedia.org/wiki/Plymouth_Congregational_Church_(Miami)",
+   "https://en.wikipedia.org/wiki/The_Barnacle_Historic_State_Park",
+   "https://en.wikipedia.org/wiki/William_Wagner_House",
+   "https://en.wikipedia.org/wiki/Bass_Museum",
+   "https://en.wikipedia.org/wiki/Brickell_House",
+   "https://en.wikipedia.org/wiki/Caballero_Rivero_Woodlawn_Park_North_Cemetery_and_Mausoleum",
+   "https://en.wikipedia.org/wiki/Coral_Gables_House",
+   "https://en.wikipedia.org/wiki/Evergreen_Memorial_Cemetery_(Miami,_Florida)",
+   "https://en.wikipedia.org/wiki/Freedom_Tower_(Miami)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "freedom-tower-miami",
+   "name": "Freedom Tower",
+   "kind": "stop",
+   "lat": 25.779999999999998,
+   "lng": -80.18972222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Freedom_Tower_(Miami)"
+  },
+  {
+   "seq": 3,
+   "slug": "bass-museum",
+   "name": "Bass Museum",
+   "kind": "stop",
+   "lat": 25.7973966,
+   "lng": -80.1299536,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bass_Museum"
+  },
+  {
+   "seq": 4,
+   "slug": "evergreen-memorial-cemetery-miami-florida",
+   "name": "Evergreen Memorial Cemetery",
+   "kind": "stop",
+   "lat": 25.81388888888889,
+   "lng": -80.24555555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Evergreen_Memorial_Cemetery_(Miami,_Florida)"
+  },
+  {
+   "seq": 5,
+   "slug": "lua-curtiss-house-ii",
+   "name": "Lua Curtiss House II",
+   "kind": "stop",
+   "lat": 25.818055555555556,
+   "lng": -80.29166666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lua_Curtiss_House_II"
+  },
+  {
+   "seq": 6,
+   "slug": "coral-gables-house",
+   "name": "Coral Gables House",
+   "kind": "stop",
+   "lat": 25.74888888888889,
+   "lng": -80.27388888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coral_Gables_House"
+  },
+  {
+   "seq": 7,
+   "slug": "plymouth-congregational-church-miami",
+   "name": "Plymouth Congregational Church",
+   "kind": "stop",
+   "lat": 25.722380833333332,
+   "lng": -80.24795883333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Plymouth_Congregational_Church_(Miami)"
+  },
+  {
+   "seq": 8,
+   "slug": "the-barnacle-historic-state-park",
+   "name": "The Barnacle Historic State Park",
+   "kind": "stop",
+   "lat": 25.72487,
+   "lng": -80.24213,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Barnacle_Historic_State_Park"
+  },
+  {
+   "seq": 9,
+   "slug": "caballero-rivero-woodlawn-park-north-cemetery-and-mausoleum",
+   "name": "Caballero Rivero Woodlawn Park North Cemetery and Mausoleum",
+   "kind": "stop",
+   "lat": 25.764722222222222,
+   "lng": -80.24861111111112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Caballero_Rivero_Woodlawn_Park_North_Cemetery_and_Mausoleum"
+  },
+  {
+   "seq": 10,
+   "slug": "william-wagner-house",
+   "name": "William Wagner House",
+   "kind": "stop",
+   "lat": 25.776544,
+   "lng": -80.202264,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/William_Wagner_House"
+  },
+  {
+   "seq": 11,
+   "slug": "brickell-house",
+   "name": "Brickell House",
+   "kind": "stop",
+   "lat": 25.76037235,
+   "lng": -80.190197235,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_House"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

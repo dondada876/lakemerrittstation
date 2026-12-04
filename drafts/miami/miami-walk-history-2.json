@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-history-2",
+ "station_id": "miami",
+ "title": "Miami: History walk 2",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 105,
+ "config": {
+  "job_id": "miami-walk-history-2",
+  "metro_id": "miami",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Miami-Dade_County_Courthouse",
+   "https://en.wikipedia.org/wiki/Downtown_Miami_Historic_District",
+   "https://en.wikipedia.org/wiki/Freedom_Tower_(Miami)",
+   "https://en.wikipedia.org/wiki/Lummus_Park_Historic_District",
+   "https://en.wikipedia.org/wiki/Miami_Circle",
+   "https://en.wikipedia.org/wiki/Museum_Tower_(Miami)",
+   "https://en.wikipedia.org/wiki/Brickell_Avenue_Bridge",
+   "https://en.wikipedia.org/wiki/First_Presbyterian_Church_(Miami,_Florida)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "miami-dade-county-courthouse",
+   "name": "Miami-Dade County Courthouse",
+   "kind": "stop",
+   "lat": 25.77461111111111,
+   "lng": -80.19513888888889,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Miami-Dade_County_Courthouse"
+  },
+  {
+   "seq": 3,
+   "slug": "museum-tower-miami",
+   "name": "Museum Tower",
+   "kind": "stop",
+   "lat": 25.77362,
+   "lng": -80.19707,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_Tower_(Miami)"
+  },
+  {
+   "seq": 4,
+   "slug": "lummus-park-historic-district",
+   "name": "Lummus Park Historic District",
+   "kind": "stop",
+   "lat": 25.776944444444442,
+   "lng": -80.20138888888889,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Lummus_Park_Historic_District"
+  },
+  {
+   "seq": 5,
+   "slug": "freedom-tower-miami",
+   "name": "Freedom Tower",
+   "kind": "stop",
+   "lat": 25.779999999999998,
+   "lng": -80.18972222222223,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Freedom_Tower_(Miami)"
+  },
+  {
+   "seq": 6,
+   "slug": "brickell-avenue-bridge",
+   "name": "Brickell Avenue Bridge",
+   "kind": "stop",
+   "lat": 25.769821,
+   "lng": -80.18727,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Avenue_Bridge"
+  },
+  {
+   "seq": 7,
+   "slug": "first-presbyterian-church-miami-florida",
+   "name": "First Presbyterian Church",
+   "kind": "stop",
+   "lat": 25.767676,
+   "lng": -80.189577,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/First_Presbyterian_Church_(Miami,_Florida)"
+  },
+  {
+   "seq": 8,
+   "slug": "miami-circle",
+   "name": "Miami Circle",
+   "kind": "stop",
+   "lat": 25.769469833333332,
+   "lng": -80.188961,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Circle"
+  },
+  {
+   "seq": 9,
+   "slug": "downtown-miami-historic-district",
+   "name": "Downtown Miami Historic District",
+   "kind": "stop",
+   "lat": 25.774681833333332,
+   "lng": -80.191907,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Downtown_Miami_Historic_District"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

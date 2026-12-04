@@ -1,0 +1,147 @@
+{
+ "id": "miami-art-murals-8",
+ "station_id": "miami",
+ "title": "Miami: Art Murals drive 8",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 187,
+ "config": {
+  "job_id": "miami-art-murals-8",
+  "metro_id": "miami",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brickell_City_Centre_station",
+   "https://en.wikipedia.org/wiki/Casa_Faena",
+   "https://en.wikipedia.org/wiki/Church_of_Our_Savior_(Boynton_Beach,_Florida)",
+   "https://en.wikipedia.org/wiki/Clinton_Hotel_Miami_Beach",
+   "https://en.wikipedia.org/wiki/Clune_Building",
+   "https://en.wikipedia.org/wiki/Coco_Plum_Woman%27s_Club",
+   "https://en.wikipedia.org/wiki/Coconut_Grove",
+   "https://en.wikipedia.org/wiki/Coconut_Grove_Playhouse",
+   "https://en.wikipedia.org/wiki/Collins_Avenue",
+   "https://en.wikipedia.org/wiki/Collins_Bridge"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "collins-bridge",
+   "name": "Collins Bridge",
+   "kind": "stop",
+   "lat": 25.78921666666667,
+   "lng": -80.18910277777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Collins_Bridge"
+  },
+  {
+   "seq": 3,
+   "slug": "casa-faena",
+   "name": "Casa Faena",
+   "kind": "stop",
+   "lat": 25.809234,
+   "lng": -80.123862,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Casa_Faena"
+  },
+  {
+   "seq": 4,
+   "slug": "clinton-hotel-miami-beach",
+   "name": "Clinton Hotel Miami Beach",
+   "kind": "stop",
+   "lat": 25.818056,
+   "lng": -80.122972,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Clinton_Hotel_Miami_Beach"
+  },
+  {
+   "seq": 5,
+   "slug": "collins-avenue",
+   "name": "Collins Avenue",
+   "kind": "stop",
+   "lat": 25.8622148,
+   "lng": -80.1210712,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Collins_Avenue"
+  },
+  {
+   "seq": 6,
+   "slug": "clune-building",
+   "name": "Clune Building",
+   "kind": "stop",
+   "lat": 25.82138888888889,
+   "lng": -80.28138888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Clune_Building"
+  },
+  {
+   "seq": 7,
+   "slug": "coco-plum-woman-s-club",
+   "name": "Coco Plum Woman's Club",
+   "kind": "stop",
+   "lat": 25.706666666666667,
+   "lng": -80.28027777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coco_Plum_Woman%27s_Club"
+  },
+  {
+   "seq": 8,
+   "slug": "coconut-grove",
+   "name": "Coconut Grove",
+   "kind": "stop",
+   "lat": 25.716666666666665,
+   "lng": -80.25,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coconut_Grove"
+  },
+  {
+   "seq": 9,
+   "slug": "coconut-grove-playhouse",
+   "name": "Coconut Grove Playhouse",
+   "kind": "stop",
+   "lat": 25.726,
+   "lng": -80.2449,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coconut_Grove_Playhouse"
+  },
+  {
+   "seq": 10,
+   "slug": "church-of-our-savior-boynton-beach-florida",
+   "name": "Church of Our Savior",
+   "kind": "stop",
+   "lat": 25.75753,
+   "lng": -80.19286,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Church_of_Our_Savior_(Boynton_Beach,_Florida)"
+  },
+  {
+   "seq": 11,
+   "slug": "brickell-city-centre-station",
+   "name": "Brickell City Centre station",
+   "kind": "stop",
+   "lat": 25.766666666666666,
+   "lng": -80.19194444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_City_Centre_station"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "miami-scenic-5",
+ "station_id": "miami",
+ "title": "Miami: Scenic drive 5",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 154,
+ "config": {
+  "job_id": "miami-scenic-5",
+  "metro_id": "miami",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Miami_River_(Florida)",
+   "https://en.wikipedia.org/wiki/Phillip_and_Patricia_Frost_Museum_of_Science",
+   "https://en.wikipedia.org/wiki/South_Pointe_Park",
+   "https://en.wikipedia.org/wiki/Star_Island_(Miami_Beach)",
+   "https://en.wikipedia.org/wiki/Tennis_Center_at_Crandon_Park",
+   "https://en.wikipedia.org/wiki/The_Barnacle_Historic_State_Park",
+   "https://en.wikipedia.org/wiki/The_Creek_South_Beach",
+   "https://en.wikipedia.org/wiki/1973_Miami_Beach_firebombing",
+   "https://en.wikipedia.org/wiki/Alex_Rodriguez_Park_at_Mark_Light_Field",
+   "https://en.wikipedia.org/wiki/Bay_of_Pigs_Monument"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "bay-of-pigs-monument",
+   "name": "Bay of Pigs Monument",
+   "kind": "stop",
+   "lat": 25.76563888888889,
+   "lng": -80.21647222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Monument"
+  },
+  {
+   "seq": 3,
+   "slug": "alex-rodriguez-park-at-mark-light-field",
+   "name": "Alex Rodriguez Park at Mark Light Field",
+   "kind": "stop",
+   "lat": 25.711666666666666,
+   "lng": -80.28222222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alex_Rodriguez_Park_at_Mark_Light_Field"
+  },
+  {
+   "seq": 4,
+   "slug": "the-barnacle-historic-state-park",
+   "name": "The Barnacle Historic State Park",
+   "kind": "stop",
+   "lat": 25.72487,
+   "lng": -80.24213,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Barnacle_Historic_State_Park"
+  },
+  {
+   "seq": 5,
+   "slug": "tennis-center-at-crandon-park",
+   "name": "Tennis Center at Crandon Park",
+   "kind": "stop",
+   "lat": 25.708055555555553,
+   "lng": -80.1588888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Tennis_Center_at_Crandon_Park"
+  },
+  {
+   "seq": 6,
+   "slug": "south-pointe-park",
+   "name": "South Pointe Park",
+   "kind": "stop",
+   "lat": 25.766156,
+   "lng": -80.132926,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/South_Pointe_Park"
+  },
+  {
+   "seq": 7,
+   "slug": "the-creek-south-beach",
+   "name": "The Creek South Beach",
+   "kind": "stop",
+   "lat": 25.77823,
+   "lng": -80.13214,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Creek_South_Beach"
+  },
+  {
+   "seq": 8,
+   "slug": "1973-miami-beach-firebombing",
+   "name": "1973 Miami Beach firebombing",
+   "kind": "stop",
+   "lat": 25.7952,
+   "lng": -80.1291,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1973_Miami_Beach_firebombing"
+  },
+  {
+   "seq": 9,
+   "slug": "star-island-miami-beach",
+   "name": "Star Island",
+   "kind": "stop",
+   "lat": 25.7773,
+   "lng": -80.1502,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Star_Island_(Miami_Beach)"
+  },
+  {
+   "seq": 10,
+   "slug": "phillip-and-patricia-frost-museum-of-science",
+   "name": "Phillip and Patricia Frost Museum of Science",
+   "kind": "stop",
+   "lat": 25.7853,
+   "lng": -80.1878,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Phillip_and_Patricia_Frost_Museum_of_Science"
+  },
+  {
+   "seq": 11,
+   "slug": "miami-river-florida",
+   "name": "Miami River",
+   "kind": "stop",
+   "lat": 25.7705,
+   "lng": -80.1851,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_River_(Florida)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

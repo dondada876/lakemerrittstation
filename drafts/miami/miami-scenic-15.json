@@ -1,0 +1,147 @@
+{
+ "id": "miami-scenic-15",
+ "station_id": "miami",
+ "title": "Miami: Scenic drive 15",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 197,
+ "config": {
+  "job_id": "miami-scenic-15",
+  "metro_id": "miami",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/InterContinental_Miami",
+   "https://en.wikipedia.org/wiki/Lincoln_Road",
+   "https://en.wikipedia.org/wiki/Mandarin_Oriental,_Miami",
+   "https://en.wikipedia.org/wiki/Marinablue",
+   "https://en.wikipedia.org/wiki/Miami_Stadium",
+   "https://en.wikipedia.org/wiki/Murano_at_Portofino",
+   "https://en.wikipedia.org/wiki/Normandy_Isles_Historic_District",
+   "https://en.wikipedia.org/wiki/Normandy_Shores",
+   "https://en.wikipedia.org/wiki/Overtown_(Miami)",
+   "https://en.wikipedia.org/wiki/Snapper_Creek"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "intercontinental-miami",
+   "name": "InterContinental Miami",
+   "kind": "stop",
+   "lat": 25.772419,
+   "lng": -80.185373,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/InterContinental_Miami"
+  },
+  {
+   "seq": 3,
+   "slug": "mandarin-oriental-miami",
+   "name": "Mandarin Oriental, Miami",
+   "kind": "stop",
+   "lat": 25.765,
+   "lng": -80.18536,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mandarin_Oriental,_Miami"
+  },
+  {
+   "seq": 4,
+   "slug": "murano-at-portofino",
+   "name": "Murano at Portofino",
+   "kind": "stop",
+   "lat": 25.768533,
+   "lng": -80.137759,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Murano_at_Portofino"
+  },
+  {
+   "seq": 5,
+   "slug": "lincoln-road",
+   "name": "Lincoln Road",
+   "kind": "stop",
+   "lat": 25.790555555555557,
+   "lng": -80.1363888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lincoln_Road"
+  },
+  {
+   "seq": 6,
+   "slug": "normandy-isles-historic-district",
+   "name": "Normandy Isles Historic District",
+   "kind": "stop",
+   "lat": 25.854555555555557,
+   "lng": -80.13102777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Normandy_Isles_Historic_District"
+  },
+  {
+   "seq": 7,
+   "slug": "normandy-shores",
+   "name": "Normandy Shores",
+   "kind": "stop",
+   "lat": 25.86,
+   "lng": -80.139,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Normandy_Shores"
+  },
+  {
+   "seq": 8,
+   "slug": "marinablue",
+   "name": "Marinablue",
+   "kind": "stop",
+   "lat": 25.78222222222222,
+   "lng": -80.18972222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Marinablue"
+  },
+  {
+   "seq": 9,
+   "slug": "overtown-miami",
+   "name": "Overtown",
+   "kind": "stop",
+   "lat": 25.78747777777778,
+   "lng": -80.20064444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Overtown_(Miami)"
+  },
+  {
+   "seq": 10,
+   "slug": "miami-stadium",
+   "name": "Miami Stadium",
+   "kind": "stop",
+   "lat": 25.79907,
+   "lng": -80.210978,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Stadium"
+  },
+  {
+   "seq": 11,
+   "slug": "snapper-creek",
+   "name": "Snapper Creek",
+   "kind": "stop",
+   "lat": 25.691944444444445,
+   "lng": -80.31166666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Snapper_Creek"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

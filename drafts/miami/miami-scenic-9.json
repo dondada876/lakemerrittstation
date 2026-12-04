@@ -1,0 +1,147 @@
+{
+ "id": "miami-scenic-9",
+ "station_id": "miami",
+ "title": "Miami: Scenic drive 9",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 159,
+ "config": {
+  "job_id": "miami-scenic-9",
+  "metro_id": "miami",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Delano_Miami_Beach_Hotel",
+   "https://en.wikipedia.org/wiki/Fontainebleau_Miami_Beach",
+   "https://en.wikipedia.org/wiki/Lummus_Park,_Miami",
+   "https://en.wikipedia.org/wiki/MacArthur_Causeway",
+   "https://en.wikipedia.org/wiki/Matheson_Hammock_Park",
+   "https://en.wikipedia.org/wiki/Miami_Beach_Architectural_District",
+   "https://en.wikipedia.org/wiki/Miami_Beach_Botanical_Garden",
+   "https://en.wikipedia.org/wiki/Miami_Beach_Resort_and_Spa",
+   "https://en.wikipedia.org/wiki/Miami_International_Boat_Show",
+   "https://en.wikipedia.org/wiki/Miami_Rock_Ridge"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "macarthur-causeway",
+   "name": "MacArthur Causeway",
+   "kind": "stop",
+   "lat": 25.77777777777778,
+   "lng": -80.16444444444446,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/MacArthur_Causeway"
+  },
+  {
+   "seq": 3,
+   "slug": "miami-beach-architectural-district",
+   "name": "Miami Beach Architectural District",
+   "kind": "stop",
+   "lat": 25.785833333333336,
+   "lng": -80.13416666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Beach_Architectural_District"
+  },
+  {
+   "seq": 4,
+   "slug": "delano-miami-beach-hotel",
+   "name": "Delano Miami Beach Hotel",
+   "kind": "stop",
+   "lat": 25.7921,
+   "lng": -80.1294,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Delano_Miami_Beach_Hotel"
+  },
+  {
+   "seq": 5,
+   "slug": "miami-beach-botanical-garden",
+   "name": "Miami Beach Botanical Garden",
+   "kind": "stop",
+   "lat": 25.795805555555557,
+   "lng": -80.13569444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Beach_Botanical_Garden"
+  },
+  {
+   "seq": 6,
+   "slug": "fontainebleau-miami-beach",
+   "name": "Fontainebleau Miami Beach",
+   "kind": "stop",
+   "lat": 25.818055555555556,
+   "lng": -80.12222222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fontainebleau_Miami_Beach"
+  },
+  {
+   "seq": 7,
+   "slug": "miami-beach-resort-and-spa",
+   "name": "Miami Beach Resort and Spa",
+   "kind": "stop",
+   "lat": 25.823888888888888,
+   "lng": -80.12166666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Beach_Resort_and_Spa"
+  },
+  {
+   "seq": 8,
+   "slug": "miami-international-boat-show",
+   "name": "Miami International Boat Show",
+   "kind": "stop",
+   "lat": 25.790882,
+   "lng": -80.184779,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_International_Boat_Show"
+  },
+  {
+   "seq": 9,
+   "slug": "lummus-park-miami",
+   "name": "Lummus Park, Miami",
+   "kind": "stop",
+   "lat": 25.776944,
+   "lng": -80.201389,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lummus_Park,_Miami"
+  },
+  {
+   "seq": 10,
+   "slug": "matheson-hammock-park",
+   "name": "Matheson Hammock Park",
+   "kind": "stop",
+   "lat": 25.676961111111112,
+   "lng": -80.25821666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Matheson_Hammock_Park"
+  },
+  {
+   "seq": 11,
+   "slug": "miami-rock-ridge",
+   "name": "Miami Rock Ridge",
+   "kind": "stop",
+   "lat": 25.748045,
+   "lng": -80.205703,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Rock_Ridge"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

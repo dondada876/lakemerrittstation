@@ -1,0 +1,147 @@
+{
+ "id": "miami-music-culture-1",
+ "station_id": "miami",
+ "title": "Miami: Music Culture drive 1",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 174,
+ "config": {
+  "job_id": "miami-music-culture-1",
+  "metro_id": "miami",
+  "theme": "music-culture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thee_Image_Club",
+   "https://en.wikipedia.org/wiki/Colony_Theatre",
+   "https://en.wikipedia.org/wiki/Kaseya_Center",
+   "https://en.wikipedia.org/wiki/Miami_Nice_Jazz_Festival",
+   "https://en.wikipedia.org/wiki/Ace_Theatre",
+   "https://en.wikipedia.org/wiki/Boulevard_Theater_(Miami)",
+   "https://en.wikipedia.org/wiki/Cameo_Theater",
+   "https://en.wikipedia.org/wiki/1800_Club",
+   "https://en.wikipedia.org/wiki/Cadillac_Hotel_%26_Beach_Club",
+   "https://en.wikipedia.org/wiki/Coco_Plum_Woman%27s_Club"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "ace-theatre",
+   "name": "Ace Theatre",
+   "kind": "stop",
+   "lat": 25.7275,
+   "lng": -80.25222222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ace_Theatre"
+  },
+  {
+   "seq": 3,
+   "slug": "coco-plum-woman-s-club",
+   "name": "Coco Plum Woman's Club",
+   "kind": "stop",
+   "lat": 25.706666666666667,
+   "lng": -80.28027777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coco_Plum_Woman%27s_Club"
+  },
+  {
+   "seq": 4,
+   "slug": "miami-nice-jazz-festival",
+   "name": "Miami Nice Jazz Festival",
+   "kind": "stop",
+   "lat": 25.775277777777777,
+   "lng": -80.2088888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Nice_Jazz_Festival"
+  },
+  {
+   "seq": 5,
+   "slug": "1800-club",
+   "name": "1800 Club",
+   "kind": "stop",
+   "lat": 25.794144,
+   "lng": -80.186905,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1800_Club"
+  },
+  {
+   "seq": 6,
+   "slug": "boulevard-theater-miami",
+   "name": "Boulevard Theater",
+   "kind": "stop",
+   "lat": 25.846944444444443,
+   "lng": -80.18494444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Boulevard_Theater_(Miami)"
+  },
+  {
+   "seq": 7,
+   "slug": "thee-image-club",
+   "name": "Thee Image Club",
+   "kind": "stop",
+   "lat": 25.8532,
+   "lng": -80.1206,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Thee_Image_Club"
+  },
+  {
+   "seq": 8,
+   "slug": "cadillac-hotel-beach-club",
+   "name": "Cadillac Hotel & Beach Club",
+   "kind": "stop",
+   "lat": 25.811944444444446,
+   "lng": -80.12305555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cadillac_Hotel_%26_Beach_Club"
+  },
+  {
+   "seq": 9,
+   "slug": "cameo-theater",
+   "name": "Cameo Theater",
+   "kind": "stop",
+   "lat": 25.7871,
+   "lng": -80.13144,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cameo_Theater"
+  },
+  {
+   "seq": 10,
+   "slug": "colony-theatre",
+   "name": "Colony Theatre",
+   "kind": "stop",
+   "lat": 25.79029,
+   "lng": -80.13979,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Colony_Theatre"
+  },
+  {
+   "seq": 11,
+   "slug": "kaseya-center",
+   "name": "Kaseya Center",
+   "kind": "stop",
+   "lat": 25.781388888888888,
+   "lng": -80.18805555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Kaseya_Center"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

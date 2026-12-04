@@ -1,0 +1,147 @@
+{
+ "id": "miami-art-murals-7",
+ "station_id": "miami",
+ "title": "Miami: Art Murals drive 7",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 218,
+ "config": {
+  "job_id": "miami-art-murals-7",
+  "metro_id": "miami",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012_Sony_Ericsson_Open",
+   "https://en.wikipedia.org/wiki/Adrienne_Arsht_Center_station",
+   "https://en.wikipedia.org/wiki/Brickell_City_Centre",
+   "https://en.wikipedia.org/wiki/Brownsville_(Miami)",
+   "https://en.wikipedia.org/wiki/Burger_King",
+   "https://en.wikipedia.org/wiki/Cadillac_Hotel_%26_Beach_Club",
+   "https://en.wikipedia.org/wiki/Calle_Ocho_Festival",
+   "https://en.wikipedia.org/wiki/Cameo_Theater",
+   "https://en.wikipedia.org/wiki/Canyon_Ranch_Miami_Beach",
+   "https://en.wikipedia.org/wiki/Cape_Florida_Light"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "adrienne-arsht-center-station",
+   "name": "Adrienne Arsht Center station",
+   "kind": "stop",
+   "lat": 25.789166666666667,
+   "lng": -80.18805555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Adrienne_Arsht_Center_station"
+  },
+  {
+   "seq": 3,
+   "slug": "canyon-ranch-miami-beach",
+   "name": "Canyon Ranch Miami Beach",
+   "kind": "stop",
+   "lat": 25.85388888888889,
+   "lng": -80.11972222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Canyon_Ranch_Miami_Beach"
+  },
+  {
+   "seq": 4,
+   "slug": "cadillac-hotel-beach-club",
+   "name": "Cadillac Hotel & Beach Club",
+   "kind": "stop",
+   "lat": 25.811944444444446,
+   "lng": -80.12305555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cadillac_Hotel_%26_Beach_Club"
+  },
+  {
+   "seq": 5,
+   "slug": "cameo-theater",
+   "name": "Cameo Theater",
+   "kind": "stop",
+   "lat": 25.7871,
+   "lng": -80.13144,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cameo_Theater"
+  },
+  {
+   "seq": 6,
+   "slug": "2012-sony-ericsson-open",
+   "name": "2012 Sony Ericsson Open",
+   "kind": "stop",
+   "lat": 25.708055555555553,
+   "lng": -80.1588888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/2012_Sony_Ericsson_Open"
+  },
+  {
+   "seq": 7,
+   "slug": "cape-florida-light",
+   "name": "Cape Florida Light",
+   "kind": "stop",
+   "lat": 25.66658888888889,
+   "lng": -80.15596388888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cape_Florida_Light"
+  },
+  {
+   "seq": 8,
+   "slug": "burger-king",
+   "name": "Burger King",
+   "kind": "stop",
+   "lat": 25.782777777777778,
+   "lng": -80.28999999999999,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Burger_King"
+  },
+  {
+   "seq": 9,
+   "slug": "brownsville-miami",
+   "name": "Brownsville",
+   "kind": "stop",
+   "lat": 25.82111111111111,
+   "lng": -80.24722222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brownsville_(Miami)"
+  },
+  {
+   "seq": 10,
+   "slug": "calle-ocho-festival",
+   "name": "Calle Ocho Festival",
+   "kind": "stop",
+   "lat": 25.7655,
+   "lng": -80.2266,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Calle_Ocho_Festival"
+  },
+  {
+   "seq": 11,
+   "slug": "brickell-city-centre",
+   "name": "Brickell City Centre",
+   "kind": "stop",
+   "lat": 25.767159,
+   "lng": -80.193087,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_City_Centre"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

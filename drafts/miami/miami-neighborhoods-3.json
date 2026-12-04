@@ -1,0 +1,147 @@
+{
+ "id": "miami-neighborhoods-3",
+ "station_id": "miami",
+ "title": "Miami: Neighborhoods drive 3",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 188,
+ "config": {
+  "job_id": "miami-neighborhoods-3",
+  "metro_id": "miami",
+  "theme": "neighborhoods",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brickell_Bayview_Center",
+   "https://en.wikipedia.org/wiki/1221_Brickell_Building",
+   "https://en.wikipedia.org/wiki/Aria_on_the_Bay",
+   "https://en.wikipedia.org/wiki/Buena_Vista_(Miami)",
+   "https://en.wikipedia.org/wiki/Casa_Casuarina",
+   "https://en.wikipedia.org/wiki/Collins_Park,_Miami_Beach",
+   "https://en.wikipedia.org/wiki/Dadeland_North_station",
+   "https://en.wikipedia.org/wiki/Edgewater_(Miami)",
+   "https://en.wikipedia.org/wiki/Edison_Courts",
+   "https://en.wikipedia.org/wiki/La_Gorce_Island"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "aria-on-the-bay",
+   "name": "Aria on the Bay",
+   "kind": "stop",
+   "lat": 25.793336,
+   "lng": -80.18693,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Aria_on_the_Bay"
+  },
+  {
+   "seq": 3,
+   "slug": "edgewater-miami",
+   "name": "Edgewater",
+   "kind": "stop",
+   "lat": 25.802222222222223,
+   "lng": -80.19,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Edgewater_(Miami)"
+  },
+  {
+   "seq": 4,
+   "slug": "buena-vista-miami",
+   "name": "Buena Vista",
+   "kind": "stop",
+   "lat": 25.813,
+   "lng": -80.192,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Buena_Vista_(Miami)"
+  },
+  {
+   "seq": 5,
+   "slug": "edison-courts",
+   "name": "Edison Courts",
+   "kind": "stop",
+   "lat": 25.835278,
+   "lng": -80.202564,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Edison_Courts"
+  },
+  {
+   "seq": 6,
+   "slug": "la-gorce-island",
+   "name": "La Gorce Island",
+   "kind": "stop",
+   "lat": 25.84812,
+   "lng": -80.129106,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/La_Gorce_Island"
+  },
+  {
+   "seq": 7,
+   "slug": "collins-park-miami-beach",
+   "name": "Collins Park, Miami Beach",
+   "kind": "stop",
+   "lat": 25.797,
+   "lng": -80.13,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Collins_Park,_Miami_Beach"
+  },
+  {
+   "seq": 8,
+   "slug": "casa-casuarina",
+   "name": "Casa Casuarina",
+   "kind": "stop",
+   "lat": 25.782,
+   "lng": -80.13061111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Casa_Casuarina"
+  },
+  {
+   "seq": 9,
+   "slug": "1221-brickell-building",
+   "name": "1221 Brickell Building",
+   "kind": "stop",
+   "lat": 25.7613,
+   "lng": -80.1913,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1221_Brickell_Building"
+  },
+  {
+   "seq": 10,
+   "slug": "dadeland-north-station",
+   "name": "Dadeland North station",
+   "kind": "stop",
+   "lat": 25.691666666666666,
+   "lng": -80.30499999999999,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Dadeland_North_station"
+  },
+  {
+   "seq": 11,
+   "slug": "brickell-bayview-center",
+   "name": "Brickell Bayview Center",
+   "kind": "stop",
+   "lat": 25.7657,
+   "lng": -80.1948,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Bayview_Center"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

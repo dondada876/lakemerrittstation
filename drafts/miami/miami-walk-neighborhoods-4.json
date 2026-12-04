@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-neighborhoods-4",
+ "station_id": "miami",
+ "title": "Miami: Neighborhoods walk 4",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 93,
+ "config": {
+  "job_id": "miami-walk-neighborhoods-4",
+  "metro_id": "miami",
+  "theme": "neighborhoods",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brickell_Avenue",
+   "https://en.wikipedia.org/wiki/Brickell_Flatiron",
+   "https://en.wikipedia.org/wiki/Brickell_on_the_River",
+   "https://en.wikipedia.org/wiki/Brickell_station",
+   "https://en.wikipedia.org/wiki/Carbonell_Condominium",
+   "https://en.wikipedia.org/wiki/Citigroup_Center_(Miami)",
+   "https://en.wikipedia.org/wiki/Courthouse_Center_(Miami)",
+   "https://en.wikipedia.org/wiki/David_W._Dyer_Federal_Building_and_United_States_Courthouse"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "courthouse-center-miami",
+   "name": "Courthouse Center",
+   "kind": "stop",
+   "lat": 25.77583333333333,
+   "lng": -80.19472222222223,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Courthouse_Center_(Miami)"
+  },
+  {
+   "seq": 3,
+   "slug": "david-w-dyer-federal-building-and-united-states-courthouse",
+   "name": "David W. Dyer Federal Building and United States Courthouse",
+   "kind": "stop",
+   "lat": 25.77722222222222,
+   "lng": -80.19277777777778,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/David_W._Dyer_Federal_Building_and_United_States_Courthouse"
+  },
+  {
+   "seq": 4,
+   "slug": "citigroup-center-miami",
+   "name": "Citigroup Center",
+   "kind": "stop",
+   "lat": 25.77222,
+   "lng": -80.186748,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Citigroup_Center_(Miami)"
+  },
+  {
+   "seq": 5,
+   "slug": "carbonell-condominium",
+   "name": "Carbonell Condominium",
+   "kind": "stop",
+   "lat": 25.76925,
+   "lng": -80.18695,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Carbonell_Condominium"
+  },
+  {
+   "seq": 6,
+   "slug": "brickell-avenue",
+   "name": "Brickell Avenue",
+   "kind": "stop",
+   "lat": 25.766233,
+   "lng": -80.190711,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Avenue"
+  },
+  {
+   "seq": 7,
+   "slug": "brickell-flatiron",
+   "name": "Brickell Flatiron",
+   "kind": "stop",
+   "lat": 25.763854,
+   "lng": -80.192961,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Flatiron"
+  },
+  {
+   "seq": 8,
+   "slug": "brickell-station",
+   "name": "Brickell station",
+   "kind": "stop",
+   "lat": 25.76361111111111,
+   "lng": -80.19527777777778,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_station"
+  },
+  {
+   "seq": 9,
+   "slug": "brickell-on-the-river",
+   "name": "Brickell on the River",
+   "kind": "stop",
+   "lat": 25.769429,
+   "lng": -80.191773,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_on_the_River"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-holiday-1",
+ "station_id": "miami",
+ "title": "Miami: Holiday walk 1",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 109,
+ "config": {
+  "job_id": "miami-walk-holiday-1",
+  "metro_id": "miami",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brickell_World_Plaza",
+   "https://en.wikipedia.org/wiki/Central_Baptist_Church_(Miami)",
+   "https://en.wikipedia.org/wiki/Greater_Bethel_AME_Church_(Miami)",
+   "https://en.wikipedia.org/wiki/Historic_Overtown/Lyric_Theatre_station",
+   "https://en.wikipedia.org/wiki/Mount_Zion_Baptist_Church_(Miami)",
+   "https://en.wikipedia.org/wiki/Olympia_Theater_(Miami)",
+   "https://en.wikipedia.org/wiki/One_Bayfront_Plaza",
+   "https://en.wikipedia.org/wiki/Plaza_on_Brickell"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "brickell-world-plaza",
+   "name": "Brickell World Plaza",
+   "kind": "stop",
+   "lat": 25.767619444444442,
+   "lng": -80.19058333333334,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_World_Plaza"
+  },
+  {
+   "seq": 3,
+   "slug": "plaza-on-brickell",
+   "name": "Plaza on Brickell",
+   "kind": "stop",
+   "lat": 25.764973,
+   "lng": -80.190529,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Plaza_on_Brickell"
+  },
+  {
+   "seq": 4,
+   "slug": "one-bayfront-plaza",
+   "name": "One Bayfront Plaza",
+   "kind": "stop",
+   "lat": 25.773537,
+   "lng": -80.187535,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/One_Bayfront_Plaza"
+  },
+  {
+   "seq": 5,
+   "slug": "olympia-theater-miami",
+   "name": "Olympia Theater",
+   "kind": "stop",
+   "lat": 25.7742,
+   "lng": -80.19051683333333,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Olympia_Theater_(Miami)"
+  },
+  {
+   "seq": 6,
+   "slug": "central-baptist-church-miami",
+   "name": "Central Baptist Church",
+   "kind": "stop",
+   "lat": 25.775277777777777,
+   "lng": -80.19194444444445,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Central_Baptist_Church_(Miami)"
+  },
+  {
+   "seq": 7,
+   "slug": "historic-overtown-lyric-theatre-station",
+   "name": "Historic Overtown/Lyric Theatre station",
+   "kind": "stop",
+   "lat": 25.780833333333334,
+   "lng": -80.19611111111111,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Historic_Overtown/Lyric_Theatre_station"
+  },
+  {
+   "seq": 8,
+   "slug": "mount-zion-baptist-church-miami",
+   "name": "Mount Zion Baptist Church",
+   "kind": "stop",
+   "lat": 25.782875999999998,
+   "lng": -80.19990583333333,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Mount_Zion_Baptist_Church_(Miami)"
+  },
+  {
+   "seq": 9,
+   "slug": "greater-bethel-ame-church-miami",
+   "name": "Greater Bethel AME Church",
+   "kind": "stop",
+   "lat": 25.781666666666666,
+   "lng": -80.19916666666667,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Greater_Bethel_AME_Church_(Miami)"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

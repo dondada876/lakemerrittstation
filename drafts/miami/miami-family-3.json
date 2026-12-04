@@ -1,0 +1,147 @@
+{
+ "id": "miami-family-3",
+ "station_id": "miami",
+ "title": "Miami: Family drive 3",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 184,
+ "config": {
+  "job_id": "miami-family-3",
+  "metro_id": "miami",
+  "theme": "family",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Museum_Park_station",
+   "https://en.wikipedia.org/wiki/De_la_Cruz_Collection",
+   "https://en.wikipedia.org/wiki/Fairchild_Tropical_Botanic_Garden",
+   "https://en.wikipedia.org/wiki/First_Church_of_Christ,_Scientist_(Miami)",
+   "https://en.wikipedia.org/wiki/First_Coconut_Grove_Schoolhouse",
+   "https://en.wikipedia.org/wiki/Flamingo_Park_(Florida)",
+   "https://en.wikipedia.org/wiki/Freedom_Tower_(Miami)",
+   "https://en.wikipedia.org/wiki/Hampton_House_Motel",
+   "https://en.wikipedia.org/wiki/Hialeah_Hospital",
+   "https://en.wikipedia.org/wiki/Julia_Tuttle_Causeway_sex_offender_colony"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "freedom-tower-miami",
+   "name": "Freedom Tower",
+   "kind": "stop",
+   "lat": 25.779999999999998,
+   "lng": -80.18972222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Freedom_Tower_(Miami)"
+  },
+  {
+   "seq": 3,
+   "slug": "museum-park-station",
+   "name": "Museum Park station",
+   "kind": "stop",
+   "lat": 25.785833333333336,
+   "lng": -80.18777777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_Park_station"
+  },
+  {
+   "seq": 4,
+   "slug": "first-church-of-christ-scientist-miami",
+   "name": "First Church of Christ, Scientist",
+   "kind": "stop",
+   "lat": 25.791944444444447,
+   "lng": -80.1888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/First_Church_of_Christ,_Scientist_(Miami)"
+  },
+  {
+   "seq": 5,
+   "slug": "flamingo-park-florida",
+   "name": "Flamingo Park",
+   "kind": "stop",
+   "lat": 25.784166666666668,
+   "lng": -80.1375,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Flamingo_Park_(Florida)"
+  },
+  {
+   "seq": 6,
+   "slug": "julia-tuttle-causeway-sex-offender-colony",
+   "name": "Julia Tuttle Causeway sex offender colony",
+   "kind": "stop",
+   "lat": 25.8105,
+   "lng": -80.1735,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Julia_Tuttle_Causeway_sex_offender_colony"
+  },
+  {
+   "seq": 7,
+   "slug": "de-la-cruz-collection",
+   "name": "De la Cruz Collection",
+   "kind": "stop",
+   "lat": 25.8143,
+   "lng": -80.19501,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/De_la_Cruz_Collection"
+  },
+  {
+   "seq": 8,
+   "slug": "hampton-house-motel",
+   "name": "Hampton House Motel",
+   "kind": "stop",
+   "lat": 25.81416666666667,
+   "lng": -80.24083333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hampton_House_Motel"
+  },
+  {
+   "seq": 9,
+   "slug": "hialeah-hospital",
+   "name": "Hialeah Hospital",
+   "kind": "stop",
+   "lat": 25.845821,
+   "lng": -80.268793,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hialeah_Hospital"
+  },
+  {
+   "seq": 10,
+   "slug": "fairchild-tropical-botanic-garden",
+   "name": "Fairchild Tropical Botanic Garden",
+   "kind": "stop",
+   "lat": 25.678662,
+   "lng": -80.273742,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fairchild_Tropical_Botanic_Garden"
+  },
+  {
+   "seq": 11,
+   "slug": "first-coconut-grove-schoolhouse",
+   "name": "First Coconut Grove Schoolhouse",
+   "kind": "stop",
+   "lat": 25.723515,
+   "lng": -80.247809,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/First_Coconut_Grove_Schoolhouse"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

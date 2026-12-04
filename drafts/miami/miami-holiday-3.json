@@ -1,0 +1,147 @@
+{
+ "id": "miami-holiday-3",
+ "station_id": "miami",
+ "title": "Miami: Holiday drive 3",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 157,
+ "config": {
+  "job_id": "miami-holiday-3",
+  "metro_id": "miami",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Miami_Beach_Botanical_Garden",
+   "https://en.wikipedia.org/wiki/Mount_Zion_Baptist_Church_(Miami)",
+   "https://en.wikipedia.org/wiki/Tenth_Street_Promenade_station",
+   "https://en.wikipedia.org/wiki/The_Grand_Doubletree",
+   "https://en.wikipedia.org/wiki/Tower_Theater_(Miami,_Florida)",
+   "https://en.wikipedia.org/wiki/21_Air_Flight_7598",
+   "https://en.wikipedia.org/wiki/5th_Street_Gym",
+   "https://en.wikipedia.org/wiki/Bayside_Marketplace",
+   "https://en.wikipedia.org/wiki/Boulevard_Theater_(Miami)",
+   "https://en.wikipedia.org/wiki/Cameo_Theater"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "bayside-marketplace",
+   "name": "Bayside Marketplace",
+   "kind": "stop",
+   "lat": 25.77831,
+   "lng": -80.186452,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bayside_Marketplace"
+  },
+  {
+   "seq": 3,
+   "slug": "mount-zion-baptist-church-miami",
+   "name": "Mount Zion Baptist Church",
+   "kind": "stop",
+   "lat": 25.782875999999998,
+   "lng": -80.19990583333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mount_Zion_Baptist_Church_(Miami)"
+  },
+  {
+   "seq": 4,
+   "slug": "the-grand-doubletree",
+   "name": "The Grand Doubletree",
+   "kind": "stop",
+   "lat": 25.791507,
+   "lng": -80.186232,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Grand_Doubletree"
+  },
+  {
+   "seq": 5,
+   "slug": "5th-street-gym",
+   "name": "5th Street Gym",
+   "kind": "stop",
+   "lat": 25.786527777777778,
+   "lng": -80.1413888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/5th_Street_Gym"
+  },
+  {
+   "seq": 6,
+   "slug": "cameo-theater",
+   "name": "Cameo Theater",
+   "kind": "stop",
+   "lat": 25.7871,
+   "lng": -80.13144,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cameo_Theater"
+  },
+  {
+   "seq": 7,
+   "slug": "miami-beach-botanical-garden",
+   "name": "Miami Beach Botanical Garden",
+   "kind": "stop",
+   "lat": 25.795805555555557,
+   "lng": -80.13569444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Beach_Botanical_Garden"
+  },
+  {
+   "seq": 8,
+   "slug": "boulevard-theater-miami",
+   "name": "Boulevard Theater",
+   "kind": "stop",
+   "lat": 25.846944444444443,
+   "lng": -80.18494444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Boulevard_Theater_(Miami)"
+  },
+  {
+   "seq": 9,
+   "slug": "21-air-flight-7598",
+   "name": "21 Air Flight 7598",
+   "kind": "stop",
+   "lat": 25.80197,
+   "lng": -80.307255,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/21_Air_Flight_7598"
+  },
+  {
+   "seq": 10,
+   "slug": "tower-theater-miami-florida",
+   "name": "Tower Theater",
+   "kind": "stop",
+   "lat": 25.76567222222222,
+   "lng": -80.2194638888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Tower_Theater_(Miami,_Florida)"
+  },
+  {
+   "seq": 11,
+   "slug": "tenth-street-promenade-station",
+   "name": "Tenth Street Promenade station",
+   "kind": "stop",
+   "lat": 25.76388888888889,
+   "lng": -80.19250000000001,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Tenth_Street_Promenade_station"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

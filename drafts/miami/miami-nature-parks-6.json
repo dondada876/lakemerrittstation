@@ -1,0 +1,147 @@
+{
+ "id": "miami-nature-parks-6",
+ "station_id": "miami",
+ "title": "Miami: Nature Parks drive 6",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 196,
+ "config": {
+  "job_id": "miami-nature-parks-6",
+  "metro_id": "miami",
+  "theme": "nature-parks",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tropical_Park_Stadium",
+   "https://en.wikipedia.org/wiki/Camp_Biscayne",
+   "https://en.wikipedia.org/wiki/Phillip_and_Patricia_Frost_Museum_of_Science",
+   "https://en.wikipedia.org/wiki/1201_Brickell_Bay_Drive",
+   "https://en.wikipedia.org/wiki/2009_Sony_Ericsson_Open",
+   "https://en.wikipedia.org/wiki/2013_World_Baseball_Classic_Pool_2",
+   "https://en.wikipedia.org/wiki/500_Brickell",
+   "https://en.wikipedia.org/wiki/Akoya_Condominium",
+   "https://en.wikipedia.org/wiki/Aria_on_the_Bay",
+   "https://en.wikipedia.org/wiki/Bayshore_(Miami_Beach)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "500-brickell",
+   "name": "500 Brickell",
+   "kind": "stop",
+   "lat": 25.76845,
+   "lng": -80.19019,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/500_Brickell"
+  },
+  {
+   "seq": 3,
+   "slug": "1201-brickell-bay-drive",
+   "name": "1201 Brickell Bay Drive",
+   "kind": "stop",
+   "lat": 25.7618,
+   "lng": -80.1918,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1201_Brickell_Bay_Drive"
+  },
+  {
+   "seq": 4,
+   "slug": "2013-world-baseball-classic-pool-2",
+   "name": "2013 World Baseball Classic Pool 2",
+   "kind": "stop",
+   "lat": 25.778,
+   "lng": -80.21977777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/2013_World_Baseball_Classic_Pool_2"
+  },
+  {
+   "seq": 5,
+   "slug": "tropical-park-stadium",
+   "name": "Tropical Park Stadium",
+   "kind": "stop",
+   "lat": 25.729999999999997,
+   "lng": -80.32277777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Tropical_Park_Stadium"
+  },
+  {
+   "seq": 6,
+   "slug": "camp-biscayne",
+   "name": "Camp Biscayne",
+   "kind": "stop",
+   "lat": 25.7251,
+   "lng": -80.2411,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Camp_Biscayne"
+  },
+  {
+   "seq": 7,
+   "slug": "2009-sony-ericsson-open",
+   "name": "2009 Sony Ericsson Open",
+   "kind": "stop",
+   "lat": 25.708055555555553,
+   "lng": -80.1588888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/2009_Sony_Ericsson_Open"
+  },
+  {
+   "seq": 8,
+   "slug": "bayshore-miami-beach",
+   "name": "Bayshore",
+   "kind": "stop",
+   "lat": 25.807464,
+   "lng": -80.132217,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bayshore_(Miami_Beach)"
+  },
+  {
+   "seq": 9,
+   "slug": "akoya-condominium",
+   "name": "Akoya Condominium",
+   "kind": "stop",
+   "lat": 25.845826,
+   "lng": -80.119781,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Akoya_Condominium"
+  },
+  {
+   "seq": 10,
+   "slug": "aria-on-the-bay",
+   "name": "Aria on the Bay",
+   "kind": "stop",
+   "lat": 25.793336,
+   "lng": -80.18693,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Aria_on_the_Bay"
+  },
+  {
+   "seq": 11,
+   "slug": "phillip-and-patricia-frost-museum-of-science",
+   "name": "Phillip and Patricia Frost Museum of Science",
+   "kind": "stop",
+   "lat": 25.7853,
+   "lng": -80.1878,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Phillip_and_Patricia_Frost_Museum_of_Science"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

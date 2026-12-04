@@ -1,0 +1,147 @@
+{
+ "id": "miami-music-culture-4",
+ "station_id": "miami",
+ "title": "Miami: Music Culture drive 4",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 152,
+ "config": {
+  "job_id": "miami-music-culture-4",
+  "metro_id": "miami",
+  "theme": "music-culture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coconut_Grove_Playhouse",
+   "https://en.wikipedia.org/wiki/Calle_Ocho_Festival",
+   "https://en.wikipedia.org/wiki/Casino_Miami",
+   "https://en.wikipedia.org/wiki/Coconut_Grove_Convention_Center",
+   "https://en.wikipedia.org/wiki/Collins_Park,_Miami_Beach",
+   "https://en.wikipedia.org/wiki/CONCACAF",
+   "https://en.wikipedia.org/wiki/Continuum_on_South_Beach",
+   "https://en.wikipedia.org/wiki/Coral_Gables_Branch_Library",
+   "https://en.wikipedia.org/wiki/Coral_Gables_Congregational_Church",
+   "https://en.wikipedia.org/wiki/E11even"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "calle-ocho-festival",
+   "name": "Calle Ocho Festival",
+   "kind": "stop",
+   "lat": 25.7655,
+   "lng": -80.2266,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Calle_Ocho_Festival"
+  },
+  {
+   "seq": 3,
+   "slug": "coconut-grove-convention-center",
+   "name": "Coconut Grove Convention Center",
+   "kind": "stop",
+   "lat": 25.728391,
+   "lng": -80.236465,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coconut_Grove_Convention_Center"
+  },
+  {
+   "seq": 4,
+   "slug": "coconut-grove-playhouse",
+   "name": "Coconut Grove Playhouse",
+   "kind": "stop",
+   "lat": 25.726,
+   "lng": -80.2449,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coconut_Grove_Playhouse"
+  },
+  {
+   "seq": 5,
+   "slug": "coral-gables-branch-library",
+   "name": "Coral Gables Branch Library",
+   "kind": "stop",
+   "lat": 25.7397,
+   "lng": -80.2658,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coral_Gables_Branch_Library"
+  },
+  {
+   "seq": 6,
+   "slug": "coral-gables-congregational-church",
+   "name": "Coral Gables Congregational Church",
+   "kind": "stop",
+   "lat": 25.7425,
+   "lng": -80.27888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coral_Gables_Congregational_Church"
+  },
+  {
+   "seq": 7,
+   "slug": "casino-miami",
+   "name": "Casino Miami",
+   "kind": "stop",
+   "lat": 25.8073,
+   "lng": -80.2568,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Casino_Miami"
+  },
+  {
+   "seq": 8,
+   "slug": "e11even",
+   "name": "E11even",
+   "kind": "stop",
+   "lat": 25.7847,
+   "lng": -80.1935,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/E11even"
+  },
+  {
+   "seq": 9,
+   "slug": "collins-park-miami-beach",
+   "name": "Collins Park, Miami Beach",
+   "kind": "stop",
+   "lat": 25.797,
+   "lng": -80.13,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Collins_Park,_Miami_Beach"
+  },
+  {
+   "seq": 10,
+   "slug": "concacaf",
+   "name": "CONCACAF",
+   "kind": "stop",
+   "lat": 25.773,
+   "lng": -80.138,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/CONCACAF"
+  },
+  {
+   "seq": 11,
+   "slug": "continuum-on-south-beach",
+   "name": "Continuum on South Beach",
+   "kind": "stop",
+   "lat": 25.766876,
+   "lng": -80.132861,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Continuum_on_South_Beach"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

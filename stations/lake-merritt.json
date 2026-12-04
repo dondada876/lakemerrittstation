@@ -1,18 +1,185 @@
 {
-  "id": "lake-merritt",
-  "name": "Lake Merritt Station",
-  "kind": "station",
-  "status": "live",
-  "center": { "lat": 37.808744, "lng": -122.251542, "address": "500 Grand Ave, Oakland, CA" },
-  "radius_m": 8047,
-  "walk_zone_m": 3219,
-  "airports": ["OAK"],
-  "core": true,
-  "business_source": "public.lms_places (the station map: every place within 5 miles)",
-  "planned_tours": [
-    { "id": "lake-merritt-light-show", "title": "Light Show nights", "mode": "drive", "tier": "free", "schedule": "Tuesdays and Thursdays" },
-    { "id": "lake-merritt-murals", "title": "Oakland mural walk", "mode": "walk", "tier": "audio" },
-    { "id": "lake-merritt-picnic", "title": "Lakeside picnic tour", "mode": "walk", "tier": "audio" },
-    { "id": "lake-merritt-local", "title": "Local business crawl", "mode": "walk", "tier": "audio" }
+ "id": "lake-merritt",
+ "name": "Lake Merritt Station",
+ "kind": "station",
+ "status": "live",
+ "center": {
+  "lat": 37.808744,
+  "lng": -122.251542,
+  "address": "500 Grand Ave, Oakland, CA"
+ },
+ "radius_m": 8047,
+ "walk_zone_m": 3219,
+ "airports": [
+  "OAK"
+ ],
+ "core": true,
+ "business_source": "public.lms_places (the station map: every place within 5 miles)",
+ "planned_tours": [
+  {
+   "id": "lake-merritt-light-show",
+   "title": "Light Show nights",
+   "mode": "drive",
+   "tier": "free",
+   "schedule": "Tuesdays and Thursdays"
+  },
+  {
+   "id": "lake-merritt-murals",
+   "title": "Oakland mural walk",
+   "mode": "walk",
+   "tier": "audio"
+  },
+  {
+   "id": "lake-merritt-picnic",
+   "title": "Lakeside picnic tour",
+   "mode": "walk",
+   "tier": "audio"
+  },
+  {
+   "id": "lake-merritt-local",
+   "title": "Local business crawl",
+   "mode": "walk",
+   "tier": "audio"
+  }
+ ],
+ "camera_sites": {
+  "note": "360 live-camera sites, ranked. Start with own and partner rooftops; city park sites need the city's sign-off.",
+  "sites": [
+   {
+    "rank": 1,
+    "id": "station-500-grand",
+    "name": "Lake Merritt Station, 500 Grand Ave",
+    "lat": 37.808744,
+    "lng": -122.251542,
+    "host": "own",
+    "why": "Home base: Light Show nights, tour starts, the live feed's anchor"
+   },
+   {
+    "rank": 2,
+    "id": "pergola-el-embarcadero",
+    "name": "Pergola at El Embarcadero",
+    "lat": 37.809213,
+    "lng": -122.249553,
+    "host": "city",
+    "why": "Necklace of Lights, north end of the lake"
+   },
+   {
+    "rank": 3,
+    "id": "cleveland-cascade",
+    "name": "Cleveland Cascade",
+    "lat": 37.806169,
+    "lng": -122.249421,
+    "host": "city",
+    "why": "Stairway and the east shore"
+   },
+   {
+    "rank": 4,
+    "id": "lakeshore-grand-lake",
+    "name": "Grand Lake / Lakeshore Ave storefronts",
+    "lat": 37.810302,
+    "lng": -122.244564,
+    "host": "partner",
+    "why": "Street life, Saturday market crowd"
+   },
+   {
+    "rank": 5,
+    "id": "grand-lake-theatre",
+    "name": "Grand Lake Theatre corner",
+    "lat": 37.811567,
+    "lng": -122.247341,
+    "host": "partner",
+    "why": "Marquee and Grand Ave at night"
+   },
+   {
+    "rank": 6,
+    "id": "bird-islands",
+    "name": "Rotary Nature Center / Bird Islands",
+    "lat": 37.807147,
+    "lng": -122.255965,
+    "host": "city",
+    "why": "Wildlife: pelicans, herons, geese"
+   },
+   {
+    "rank": 7,
+    "id": "boating-center",
+    "name": "Lake Merritt Boating Center",
+    "lat": 37.805018,
+    "lng": -122.257743,
+    "host": "city",
+    "why": "Boats on the water, sunsets west"
+   },
+   {
+    "rank": 8,
+    "id": "fairyland-grand",
+    "name": "Children's Fairyland at Grand Ave",
+    "lat": 37.808759,
+    "lng": -122.260255,
+    "host": "partner",
+    "why": "Family traffic, holiday events"
+   },
+   {
+    "rank": 9,
+    "id": "lake-chalet",
+    "name": "Lake Chalet (1909 boathouse)",
+    "lat": 37.802235,
+    "lng": -122.26156,
+    "host": "partner",
+    "why": "Dining deck view across the whole lake"
+   },
+   {
+    "rank": 10,
+    "id": "amphitheater",
+    "name": "Lake Merritt Amphitheater",
+    "lat": 37.799045,
+    "lng": -122.26068,
+    "host": "city",
+    "why": "Events and gatherings"
+   },
+   {
+    "rank": 11,
+    "id": "kaiser-arts",
+    "name": "Kaiser Center for the Arts plaza",
+    "lat": 37.797578,
+    "lng": -122.26157,
+    "host": "city",
+    "why": "South shore and channel"
+   },
+   {
+    "rank": 12,
+    "id": "channel-park",
+    "name": "Lake Merritt Channel",
+    "lat": 37.792969,
+    "lng": -122.261785,
+    "host": "city",
+    "why": "Where the lake meets the estuary"
+   },
+   {
+    "rank": 13,
+    "id": "bellevue-staten",
+    "name": "Bellevue-Staten rooftop",
+    "lat": 37.80793,
+    "lng": -122.2538,
+    "host": "partner",
+    "why": "High view over the whole lake"
+   },
+   {
+    "rank": 14,
+    "id": "cathedral-grand",
+    "name": "Grand Ave & Harrison (Cathedral)",
+    "lat": 37.810163,
+    "lng": -122.263199,
+    "host": "partner",
+    "why": "Downtown skyline edge"
+   },
+   {
+    "rank": 15,
+    "id": "kaiser-center-roof",
+    "name": "Kaiser Center roof garden, 300 Lakeside",
+    "lat": 37.8088,
+    "lng": -122.2644,
+    "host": "partner",
+    "why": "Highest public-facing view of the lake"
+   }
   ]
+ }
 }

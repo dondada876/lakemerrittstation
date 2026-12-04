@@ -1,0 +1,147 @@
+{
+ "id": "miami-food-local-10",
+ "station_id": "miami",
+ "title": "Miami: Food Local drive 10",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 146,
+ "config": {
+  "job_id": "miami-food-local-10",
+  "metro_id": "miami",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Plaza_on_Brickell",
+   "https://en.wikipedia.org/wiki/Brickell",
+   "https://en.wikipedia.org/wiki/Buena_Vista_(Miami)",
+   "https://en.wikipedia.org/wiki/Casa_Faena",
+   "https://en.wikipedia.org/wiki/CocoWalk",
+   "https://en.wikipedia.org/wiki/Continuum_on_South_Beach",
+   "https://en.wikipedia.org/wiki/Coral_Gables_Branch_Library",
+   "https://en.wikipedia.org/wiki/Coral_Way_Bilingual_K%E2%80%938_Center",
+   "https://en.wikipedia.org/wiki/Culmer_station",
+   "https://en.wikipedia.org/wiki/D._A._Dorsey_House"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "coral-gables-branch-library",
+   "name": "Coral Gables Branch Library",
+   "kind": "stop",
+   "lat": 25.7397,
+   "lng": -80.2658,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coral_Gables_Branch_Library"
+  },
+  {
+   "seq": 3,
+   "slug": "cocowalk",
+   "name": "CocoWalk",
+   "kind": "stop",
+   "lat": 25.72874,
+   "lng": -80.24209,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/CocoWalk"
+  },
+  {
+   "seq": 4,
+   "slug": "coral-way-bilingual-k-8-center",
+   "name": "Coral Way Bilingual K–8 Center",
+   "kind": "stop",
+   "lat": 25.75396111111111,
+   "lng": -80.21665277777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coral_Way_Bilingual_K%E2%80%938_Center"
+  },
+  {
+   "seq": 5,
+   "slug": "brickell",
+   "name": "Brickell",
+   "kind": "stop",
+   "lat": 25.758,
+   "lng": -80.193,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell"
+  },
+  {
+   "seq": 6,
+   "slug": "plaza-on-brickell",
+   "name": "Plaza on Brickell",
+   "kind": "stop",
+   "lat": 25.764973,
+   "lng": -80.190529,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Plaza_on_Brickell"
+  },
+  {
+   "seq": 7,
+   "slug": "continuum-on-south-beach",
+   "name": "Continuum on South Beach",
+   "kind": "stop",
+   "lat": 25.766876,
+   "lng": -80.132861,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Continuum_on_South_Beach"
+  },
+  {
+   "seq": 8,
+   "slug": "casa-faena",
+   "name": "Casa Faena",
+   "kind": "stop",
+   "lat": 25.809234,
+   "lng": -80.123862,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Casa_Faena"
+  },
+  {
+   "seq": 9,
+   "slug": "buena-vista-miami",
+   "name": "Buena Vista",
+   "kind": "stop",
+   "lat": 25.813,
+   "lng": -80.192,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Buena_Vista_(Miami)"
+  },
+  {
+   "seq": 10,
+   "slug": "culmer-station",
+   "name": "Culmer station",
+   "kind": "stop",
+   "lat": 25.784444444444446,
+   "lng": -80.20777777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Culmer_station"
+  },
+  {
+   "seq": 11,
+   "slug": "d-a-dorsey-house",
+   "name": "D. A. Dorsey House",
+   "kind": "stop",
+   "lat": 25.7825,
+   "lng": -80.19888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/D._A._Dorsey_House"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

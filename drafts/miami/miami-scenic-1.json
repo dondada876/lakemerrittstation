@@ -1,0 +1,147 @@
+{
+ "id": "miami-scenic-1",
+ "station_id": "miami",
+ "title": "Miami: Scenic drive 1",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 181,
+ "config": {
+  "job_id": "miami-scenic-1",
+  "metro_id": "miami",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bayfront_Park",
+   "https://en.wikipedia.org/wiki/Bayshore_(Miami_Beach)",
+   "https://en.wikipedia.org/wiki/Bill_Baggs_Cape_Florida_State_Park",
+   "https://en.wikipedia.org/wiki/Caballero_Rivero_Woodlawn_Park_North_Cemetery_and_Mausoleum",
+   "https://en.wikipedia.org/wiki/Collins_Park,_Miami_Beach",
+   "https://en.wikipedia.org/wiki/Little_River_(Biscayne_Bay)",
+   "https://en.wikipedia.org/wiki/Lummus_Park,_Miami_Beach",
+   "https://en.wikipedia.org/wiki/Paramount_Bay_at_Edgewater_Square",
+   "https://en.wikipedia.org/wiki/Pride_Park_(Miami_Beach)",
+   "https://en.wikipedia.org/wiki/Belle_Isle_(Miami_Beach)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "bayfront-park",
+   "name": "Bayfront Park",
+   "kind": "stop",
+   "lat": 25.775,
+   "lng": -80.186,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bayfront_Park"
+  },
+  {
+   "seq": 3,
+   "slug": "paramount-bay-at-edgewater-square",
+   "name": "Paramount Bay at Edgewater Square",
+   "kind": "stop",
+   "lat": 25.796729,
+   "lng": -80.187675,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Paramount_Bay_at_Edgewater_Square"
+  },
+  {
+   "seq": 4,
+   "slug": "little-river-biscayne-bay",
+   "name": "Little River",
+   "kind": "stop",
+   "lat": 25.85096,
+   "lng": -80.19071,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Little_River_(Biscayne_Bay)"
+  },
+  {
+   "seq": 5,
+   "slug": "belle-isle-miami-beach",
+   "name": "Belle Isle",
+   "kind": "stop",
+   "lat": 25.791193,
+   "lng": -80.148112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Belle_Isle_(Miami_Beach)"
+  },
+  {
+   "seq": 6,
+   "slug": "pride-park-miami-beach",
+   "name": "Pride Park",
+   "kind": "stop",
+   "lat": 25.79416666666667,
+   "lng": -80.13583333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pride_Park_(Miami_Beach)"
+  },
+  {
+   "seq": 7,
+   "slug": "bayshore-miami-beach",
+   "name": "Bayshore",
+   "kind": "stop",
+   "lat": 25.807464,
+   "lng": -80.132217,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bayshore_(Miami_Beach)"
+  },
+  {
+   "seq": 8,
+   "slug": "collins-park-miami-beach",
+   "name": "Collins Park, Miami Beach",
+   "kind": "stop",
+   "lat": 25.797,
+   "lng": -80.13,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Collins_Park,_Miami_Beach"
+  },
+  {
+   "seq": 9,
+   "slug": "lummus-park-miami-beach",
+   "name": "Lummus Park, Miami Beach",
+   "kind": "stop",
+   "lat": 25.78042,
+   "lng": -80.1299,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lummus_Park,_Miami_Beach"
+  },
+  {
+   "seq": 10,
+   "slug": "bill-baggs-cape-florida-state-park",
+   "name": "Bill Baggs Cape Florida State Park",
+   "kind": "stop",
+   "lat": 25.673611,
+   "lng": -80.159444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bill_Baggs_Cape_Florida_State_Park"
+  },
+  {
+   "seq": 11,
+   "slug": "caballero-rivero-woodlawn-park-north-cemetery-and-mausoleum",
+   "name": "Caballero Rivero Woodlawn Park North Cemetery and Mausoleum",
+   "kind": "stop",
+   "lat": 25.764722222222222,
+   "lng": -80.24861111111112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Caballero_Rivero_Woodlawn_Park_North_Cemetery_and_Mausoleum"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

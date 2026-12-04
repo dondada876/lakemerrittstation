@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-neighborhoods-1",
+ "station_id": "miami",
+ "title": "Miami: Neighborhoods walk 1",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 113,
+ "config": {
+  "job_id": "miami-walk-neighborhoods-1",
+  "metro_id": "miami",
+  "theme": "neighborhoods",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Axis_at_Brickell_Village",
+   "https://en.wikipedia.org/wiki/Brickell_Heights",
+   "https://en.wikipedia.org/wiki/Central_Business_District_(Miami)",
+   "https://en.wikipedia.org/wiki/Brickell_World_Plaza",
+   "https://en.wikipedia.org/wiki/Lummus_Park_Historic_District",
+   "https://en.wikipedia.org/wiki/United_States_District_Court_for_the_Southern_District_of_Florida",
+   "https://en.wikipedia.org/wiki/1010_Brickell",
+   "https://en.wikipedia.org/wiki/Lyric_Theater_(Miami)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "central-business-district-miami",
+   "name": "Central Business District",
+   "kind": "stop",
+   "lat": 25.775,
+   "lng": -80.191,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Central_Business_District_(Miami)"
+  },
+  {
+   "seq": 3,
+   "slug": "brickell-world-plaza",
+   "name": "Brickell World Plaza",
+   "kind": "stop",
+   "lat": 25.767619444444442,
+   "lng": -80.19058333333334,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_World_Plaza"
+  },
+  {
+   "seq": 4,
+   "slug": "1010-brickell",
+   "name": "1010 Brickell",
+   "kind": "stop",
+   "lat": 25.7641,
+   "lng": -80.1922,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/1010_Brickell"
+  },
+  {
+   "seq": 5,
+   "slug": "axis-at-brickell-village",
+   "name": "Axis at Brickell Village",
+   "kind": "stop",
+   "lat": 25.763331,
+   "lng": -80.194258,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Axis_at_Brickell_Village"
+  },
+  {
+   "seq": 6,
+   "slug": "brickell-heights",
+   "name": "Brickell Heights",
+   "kind": "stop",
+   "lat": 25.765857348584166,
+   "lng": -80.19407301482386,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Heights"
+  },
+  {
+   "seq": 7,
+   "slug": "lummus-park-historic-district",
+   "name": "Lummus Park Historic District",
+   "kind": "stop",
+   "lat": 25.776944444444442,
+   "lng": -80.20138888888889,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Lummus_Park_Historic_District"
+  },
+  {
+   "seq": 8,
+   "slug": "lyric-theater-miami",
+   "name": "Lyric Theater",
+   "kind": "stop",
+   "lat": 25.781888888888886,
+   "lng": -80.19800000000001,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Lyric_Theater_(Miami)"
+  },
+  {
+   "seq": 9,
+   "slug": "united-states-district-court-for-the-southern-district-of-fl",
+   "name": "United States District Court for the Southern District of Florida",
+   "kind": "stop",
+   "lat": 25.778,
+   "lng": -80.1943,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/United_States_District_Court_for_the_Southern_District_of_Florida"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

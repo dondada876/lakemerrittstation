@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-art-murals-2",
+ "station_id": "miami",
+ "title": "Miami: Art Murals walk 2",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 116,
+ "config": {
+  "job_id": "miami-walk-art-murals-2",
+  "metro_id": "miami",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Museum_Tower_(Miami)",
+   "https://en.wikipedia.org/wiki/Ten_Museum_Park",
+   "https://en.wikipedia.org/wiki/Brickell_Avenue_Bridge",
+   "https://en.wikipedia.org/wiki/50_Biscayne",
+   "https://en.wikipedia.org/wiki/500_Brickell",
+   "https://en.wikipedia.org/wiki/Alfred_I._DuPont_Building",
+   "https://en.wikipedia.org/wiki/Asia_(Miami)",
+   "https://en.wikipedia.org/wiki/Brickell_Avenue"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "museum-tower-miami",
+   "name": "Museum Tower",
+   "kind": "stop",
+   "lat": 25.77362,
+   "lng": -80.19707,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_Tower_(Miami)"
+  },
+  {
+   "seq": 3,
+   "slug": "brickell-avenue",
+   "name": "Brickell Avenue",
+   "kind": "stop",
+   "lat": 25.766233,
+   "lng": -80.190711,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Avenue"
+  },
+  {
+   "seq": 4,
+   "slug": "500-brickell",
+   "name": "500 Brickell",
+   "kind": "stop",
+   "lat": 25.76845,
+   "lng": -80.19019,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/500_Brickell"
+  },
+  {
+   "seq": 5,
+   "slug": "brickell-avenue-bridge",
+   "name": "Brickell Avenue Bridge",
+   "kind": "stop",
+   "lat": 25.769821,
+   "lng": -80.18727,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Avenue_Bridge"
+  },
+  {
+   "seq": 6,
+   "slug": "asia-miami",
+   "name": "Asia",
+   "kind": "stop",
+   "lat": 25.769349,
+   "lng": -80.185631,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Asia_(Miami)"
+  },
+  {
+   "seq": 7,
+   "slug": "50-biscayne",
+   "name": "50 Biscayne",
+   "kind": "stop",
+   "lat": 25.774921,
+   "lng": -80.18804,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/50_Biscayne"
+  },
+  {
+   "seq": 8,
+   "slug": "ten-museum-park",
+   "name": "Ten Museum Park",
+   "kind": "stop",
+   "lat": 25.7846,
+   "lng": -80.19,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Ten_Museum_Park"
+  },
+  {
+   "seq": 9,
+   "slug": "alfred-i-dupont-building",
+   "name": "Alfred I. DuPont Building",
+   "kind": "stop",
+   "lat": 25.7745,
+   "lng": -80.1906,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Alfred_I._DuPont_Building"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "miami-holiday-4",
+ "station_id": "miami",
+ "title": "Miami: Holiday drive 4",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 198,
+ "config": {
+  "job_id": "miami-holiday-4",
+  "metro_id": "miami",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cape_Florida_Light",
+   "https://en.wikipedia.org/wiki/Chalk%27s_Ocean_Airways_Flight_101",
+   "https://en.wikipedia.org/wiki/Church_of_Our_Savior_(Boynton_Beach,_Florida)",
+   "https://en.wikipedia.org/wiki/Church_of_the_Little_Flower_(Coral_Gables,_Florida)",
+   "https://en.wikipedia.org/wiki/Dupont_Plaza_Hotel_(Miami)",
+   "https://en.wikipedia.org/wiki/Fine_Air_Flight_101",
+   "https://en.wikipedia.org/wiki/First_Church_of_Christ,_Scientist_(Miami)",
+   "https://en.wikipedia.org/wiki/Jerry_Herman_Ring_Theatre",
+   "https://en.wikipedia.org/wiki/Lyric_Theater_(Miami)",
+   "https://en.wikipedia.org/wiki/Roxy_Theater_(Miami_Beach)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "dupont-plaza-hotel-miami",
+   "name": "Dupont Plaza Hotel",
+   "kind": "stop",
+   "lat": 25.77057222222222,
+   "lng": -80.18913611111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Dupont_Plaza_Hotel_(Miami)"
+  },
+  {
+   "seq": 3,
+   "slug": "church-of-our-savior-boynton-beach-florida",
+   "name": "Church of Our Savior",
+   "kind": "stop",
+   "lat": 25.75753,
+   "lng": -80.19286,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Church_of_Our_Savior_(Boynton_Beach,_Florida)"
+  },
+  {
+   "seq": 4,
+   "slug": "fine-air-flight-101",
+   "name": "Fine Air Flight 101",
+   "kind": "stop",
+   "lat": 25.80027777777778,
+   "lng": -80.31305555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fine_Air_Flight_101"
+  },
+  {
+   "seq": 5,
+   "slug": "church-of-the-little-flower-coral-gables-florida",
+   "name": "Church of the Little Flower",
+   "kind": "stop",
+   "lat": 25.744169,
+   "lng": -80.281827,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Church_of_the_Little_Flower_(Coral_Gables,_Florida)"
+  },
+  {
+   "seq": 6,
+   "slug": "jerry-herman-ring-theatre",
+   "name": "Jerry Herman Ring Theatre",
+   "kind": "stop",
+   "lat": 25.71963333333333,
+   "lng": -80.28010555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Jerry_Herman_Ring_Theatre"
+  },
+  {
+   "seq": 7,
+   "slug": "cape-florida-light",
+   "name": "Cape Florida Light",
+   "kind": "stop",
+   "lat": 25.66658888888889,
+   "lng": -80.15596388888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cape_Florida_Light"
+  },
+  {
+   "seq": 8,
+   "slug": "chalk-s-ocean-airways-flight-101",
+   "name": "Chalk's Ocean Airways Flight 101",
+   "kind": "stop",
+   "lat": 25.760555555555555,
+   "lng": -80.12388888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Chalk%27s_Ocean_Airways_Flight_101"
+  },
+  {
+   "seq": 9,
+   "slug": "roxy-theater-miami-beach",
+   "name": "Roxy Theater",
+   "kind": "stop",
+   "lat": 25.78816666666667,
+   "lng": -80.13166666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Roxy_Theater_(Miami_Beach)"
+  },
+  {
+   "seq": 10,
+   "slug": "first-church-of-christ-scientist-miami",
+   "name": "First Church of Christ, Scientist",
+   "kind": "stop",
+   "lat": 25.791944444444447,
+   "lng": -80.1888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/First_Church_of_Christ,_Scientist_(Miami)"
+  },
+  {
+   "seq": 11,
+   "slug": "lyric-theater-miami",
+   "name": "Lyric Theater",
+   "kind": "stop",
+   "lat": 25.781888888888886,
+   "lng": -80.19800000000001,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lyric_Theater_(Miami)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

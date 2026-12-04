@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-neighborhoods-2",
+ "station_id": "miami",
+ "title": "Miami: Neighborhoods walk 2",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 105,
+ "config": {
+  "job_id": "miami-walk-neighborhoods-2",
+  "metro_id": "miami",
+  "theme": "neighborhoods",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brickell_Bayview_Center",
+   "https://en.wikipedia.org/wiki/Downtown_Miami_Historic_District",
+   "https://en.wikipedia.org/wiki/1100_Millecento",
+   "https://en.wikipedia.org/wiki/Metropolitan_Miami_(development)",
+   "https://en.wikipedia.org/wiki/Miami_Worldcenter",
+   "https://en.wikipedia.org/wiki/Plaza_on_Brickell",
+   "https://en.wikipedia.org/wiki/SLS_Lux",
+   "https://en.wikipedia.org/wiki/100_Biscayne"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "sls-lux",
+   "name": "SLS Lux",
+   "kind": "stop",
+   "lat": 25.766111111111112,
+   "lng": -80.19305555555556,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/SLS_Lux"
+  },
+  {
+   "seq": 3,
+   "slug": "brickell-bayview-center",
+   "name": "Brickell Bayview Center",
+   "kind": "stop",
+   "lat": 25.7657,
+   "lng": -80.1948,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Bayview_Center"
+  },
+  {
+   "seq": 4,
+   "slug": "1100-millecento",
+   "name": "1100 Millecento",
+   "kind": "stop",
+   "lat": 25.763203,
+   "lng": -80.19343,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/1100_Millecento"
+  },
+  {
+   "seq": 5,
+   "slug": "plaza-on-brickell",
+   "name": "Plaza on Brickell",
+   "kind": "stop",
+   "lat": 25.764973,
+   "lng": -80.190529,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Plaza_on_Brickell"
+  },
+  {
+   "seq": 6,
+   "slug": "metropolitan-miami-development",
+   "name": "Metropolitan Miami",
+   "kind": "stop",
+   "lat": 25.771364,
+   "lng": -80.188608,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Metropolitan_Miami_(development)"
+  },
+  {
+   "seq": 7,
+   "slug": "100-biscayne",
+   "name": "100 Biscayne",
+   "kind": "stop",
+   "lat": 25.775722,
+   "lng": -80.188174,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/100_Biscayne"
+  },
+  {
+   "seq": 8,
+   "slug": "miami-worldcenter",
+   "name": "Miami Worldcenter",
+   "kind": "stop",
+   "lat": 25.7819,
+   "lng": -80.1906,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Worldcenter"
+  },
+  {
+   "seq": 9,
+   "slug": "downtown-miami-historic-district",
+   "name": "Downtown Miami Historic District",
+   "kind": "stop",
+   "lat": 25.774681833333332,
+   "lng": -80.191907,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Downtown_Miami_Historic_District"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

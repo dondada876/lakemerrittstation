@@ -1,0 +1,147 @@
+{
+ "id": "miami-neighborhoods-2",
+ "station_id": "miami",
+ "title": "Miami: Neighborhoods drive 2",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 171,
+ "config": {
+  "job_id": "miami-neighborhoods-2",
+  "metro_id": "miami",
+  "theme": "neighborhoods",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arts_%26_Entertainment_District",
+   "https://en.wikipedia.org/wiki/Brickell_Heights",
+   "https://en.wikipedia.org/wiki/Collins_Waterfront_Architectural_District",
+   "https://en.wikipedia.org/wiki/Lummus_Park_Historic_District",
+   "https://en.wikipedia.org/wiki/MacFarlane_Homestead_Historic_District",
+   "https://en.wikipedia.org/wiki/North_Shore_Historic_District_(Miami_Beach,_Florida)",
+   "https://en.wikipedia.org/wiki/Umoja_Village",
+   "https://en.wikipedia.org/wiki/1450_Brickell",
+   "https://en.wikipedia.org/wiki/Adrienne_Arsht_Center_station",
+   "https://en.wikipedia.org/wiki/Biscayne_Beach"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "collins-waterfront-architectural-district",
+   "name": "Collins Waterfront Architectural District",
+   "kind": "stop",
+   "lat": 25.79527777777778,
+   "lng": -80.13138888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Collins_Waterfront_Architectural_District"
+  },
+  {
+   "seq": 3,
+   "slug": "north-shore-historic-district-miami-beach-florida",
+   "name": "North Shore Historic District",
+   "kind": "stop",
+   "lat": 25.861111111111114,
+   "lng": -80.12472222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/North_Shore_Historic_District_(Miami_Beach,_Florida)"
+  },
+  {
+   "seq": 4,
+   "slug": "umoja-village",
+   "name": "Umoja Village",
+   "kind": "stop",
+   "lat": 25.832,
+   "lng": -80.2246,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Umoja_Village"
+  },
+  {
+   "seq": 5,
+   "slug": "biscayne-beach",
+   "name": "Biscayne Beach",
+   "kind": "stop",
+   "lat": 25.8049,
+   "lng": -80.1855,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Biscayne_Beach"
+  },
+  {
+   "seq": 6,
+   "slug": "arts-entertainment-district",
+   "name": "Arts & Entertainment District",
+   "kind": "stop",
+   "lat": 25.798964,
+   "lng": -80.189552,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Arts_%26_Entertainment_District"
+  },
+  {
+   "seq": 7,
+   "slug": "adrienne-arsht-center-station",
+   "name": "Adrienne Arsht Center station",
+   "kind": "stop",
+   "lat": 25.789166666666667,
+   "lng": -80.18805555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Adrienne_Arsht_Center_station"
+  },
+  {
+   "seq": 8,
+   "slug": "lummus-park-historic-district",
+   "name": "Lummus Park Historic District",
+   "kind": "stop",
+   "lat": 25.776944444444442,
+   "lng": -80.20138888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lummus_Park_Historic_District"
+  },
+  {
+   "seq": 9,
+   "slug": "macfarlane-homestead-historic-district",
+   "name": "MacFarlane Homestead Historic District",
+   "kind": "stop",
+   "lat": 25.727777777777778,
+   "lng": -80.25888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/MacFarlane_Homestead_Historic_District"
+  },
+  {
+   "seq": 10,
+   "slug": "1450-brickell",
+   "name": "1450 Brickell",
+   "kind": "stop",
+   "lat": 25.75914,
+   "lng": -80.19261,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1450_Brickell"
+  },
+  {
+   "seq": 11,
+   "slug": "brickell-heights",
+   "name": "Brickell Heights",
+   "kind": "stop",
+   "lat": 25.765857348584166,
+   "lng": -80.19407301482386,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Heights"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

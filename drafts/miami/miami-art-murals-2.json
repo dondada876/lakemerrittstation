@@ -1,0 +1,147 @@
+{
+ "id": "miami-art-murals-2",
+ "station_id": "miami",
+ "title": "Miami: Art Murals drive 2",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 129,
+ "config": {
+  "job_id": "miami-art-murals-2",
+  "metro_id": "miami",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emerson_Dorsch_Gallery",
+   "https://en.wikipedia.org/wiki/Haitian_Heritage_Museum",
+   "https://en.wikipedia.org/wiki/Museum_Park_station",
+   "https://en.wikipedia.org/wiki/Aston_Martin_Residences",
+   "https://en.wikipedia.org/wiki/Bakehouse_Art_Complex",
+   "https://en.wikipedia.org/wiki/Bay_of_Pigs_Museum",
+   "https://en.wikipedia.org/wiki/Bridgeprep_Academy_of_Arts_and_Minds",
+   "https://en.wikipedia.org/wiki/Lincoln-Marti_Schools",
+   "https://en.wikipedia.org/wiki/MacArthur_Causeway",
+   "https://en.wikipedia.org/wiki/Mermaid_(Lichtenstein)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "aston-martin-residences",
+   "name": "Aston Martin Residences",
+   "kind": "stop",
+   "lat": 25.77077,
+   "lng": -80.18785,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Aston_Martin_Residences"
+  },
+  {
+   "seq": 3,
+   "slug": "emerson-dorsch-gallery",
+   "name": "Emerson Dorsch Gallery",
+   "kind": "stop",
+   "lat": 25.7513,
+   "lng": -80.216,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Emerson_Dorsch_Gallery"
+  },
+  {
+   "seq": 4,
+   "slug": "bridgeprep-academy-of-arts-and-minds",
+   "name": "Bridgeprep Academy of Arts and Minds",
+   "kind": "stop",
+   "lat": 25.7271,
+   "lng": -80.2445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bridgeprep_Academy_of_Arts_and_Minds"
+  },
+  {
+   "seq": 5,
+   "slug": "lincoln-marti-schools",
+   "name": "Lincoln-Marti Schools",
+   "kind": "stop",
+   "lat": 25.7641,
+   "lng": -80.2388,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lincoln-Marti_Schools"
+  },
+  {
+   "seq": 6,
+   "slug": "bay-of-pigs-museum",
+   "name": "Bay of Pigs Museum",
+   "kind": "stop",
+   "lat": 25.764989,
+   "lng": -80.225059,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Museum"
+  },
+  {
+   "seq": 7,
+   "slug": "bakehouse-art-complex",
+   "name": "Bakehouse Art Complex",
+   "kind": "stop",
+   "lat": 25.807,
+   "lng": -80.205,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bakehouse_Art_Complex"
+  },
+  {
+   "seq": 8,
+   "slug": "haitian-heritage-museum",
+   "name": "Haitian Heritage Museum",
+   "kind": "stop",
+   "lat": 25.814722222222223,
+   "lng": -80.19027777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Haitian_Heritage_Museum"
+  },
+  {
+   "seq": 9,
+   "slug": "mermaid-lichtenstein",
+   "name": "Mermaid",
+   "kind": "stop",
+   "lat": 25.792524,
+   "lng": -80.132736,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Mermaid_(Lichtenstein)"
+  },
+  {
+   "seq": 10,
+   "slug": "macarthur-causeway",
+   "name": "MacArthur Causeway",
+   "kind": "stop",
+   "lat": 25.77777777777778,
+   "lng": -80.16444444444446,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/MacArthur_Causeway"
+  },
+  {
+   "seq": 11,
+   "slug": "museum-park-station",
+   "name": "Museum Park station",
+   "kind": "stop",
+   "lat": 25.785833333333336,
+   "lng": -80.18777777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_Park_station"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

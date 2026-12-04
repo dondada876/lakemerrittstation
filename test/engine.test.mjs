@@ -103,3 +103,47 @@ test('SQL carries narration and station-map links', () => {
   assert.match(sql, /'osm:node:9958226497'/);
   assert.match(sql, /Necklace of Lights/);
 });
+
+test('clips: a transcript is cut into chapters and matched to the right tour stops', async () => {
+  const { windows, matchStops, chapters, termsFor } = await import('../engine/clips.mjs');
+  const u = (start, end, transcript) => ({ start, end, transcript });
+  const dg = { results: { utterances: [
+    u(0, 12, 'Welcome. This film is about stewardship of the lake.'),
+    u(12, 31, 'Volunteers pull trash from the water every week.'),
+    u(31, 50, 'Out on the bird islands, pelicans and herons nest in the wildlife refuge.'),
+    u(50, 64, 'The refuge was the first of its kind.'),
+    u(64, 80, 'At night the necklace of lights circles the shore and the lamp posts glow.'),
+    u(80, 96, 'Back in 1941 the lights went dark.'),
+  ] } };
+  const wins = windows(dg, 30);
+  assert.equal(wins.length, 3);
+  assert.equal(wins[0].start, 0);
+  assert.equal(wins[1].end, 64);
+  assert.ok(termsFor({ slug: 'cleveland-cascade', name: 'Cleveland Cascade' }).includes('cascade'));
+  const clips = matchStops('VID', wins, tours);
+  const bird = clips.find((c) => c.tour_id === 'lake-merritt-around-the-lake' && c.slug === 'rotary-nature-center');
+  assert.ok(bird, 'the bird islands moment is attached to the nature center stop');
+  assert.equal(bird.start, 31);
+  assert.match(bird.embed_url, /embed\/VID\?start=31&end=64/);
+  const necklace = clips.find((c) => c.tour_id === 'lake-merritt-holiday-lights' && c.slug === 'necklace-of-lights');
+  assert.equal(necklace.start, 64);
+  const ch = chapters('VID', wins, tours);
+  assert.equal(ch.length, 3);
+  assert.equal(ch[0].label, null, 'a window about nothing specific gets no label');
+});
+
+test('collections: a named landmark list becomes a looped tour from the airport', async () => {
+  const { buildCollection } = await import('../engine/collection.mjs');
+  const research = { places: [
+    { pageid: 1, title: 'Pier', lat: 34.0, lng: -118.49, extract: 'A pier.', url: 'https://x/Pier' },
+    { pageid: 2, title: 'Observatory', lat: 34.118, lng: -118.3, extract: 'An observatory.', url: 'https://x/Obs' },
+    { pageid: 3, title: 'Tower', lat: 34.051, lng: -118.254, extract: 'A tower.', url: 'https://x/Tower' },
+  ] };
+  const spec = { id: 'la-test', metro_id: 'los-angeles', title: 'T', mode: 'drive', tier: 'fsd',
+    start: { name: 'Airport', lat: 33.9416, lng: -118.4085 }, seeds: ['Pier', 'Observatory', 'Tower'], config: {} };
+  const { tour, notFound } = await buildCollection(spec, research);
+  assert.deepEqual(notFound, []);
+  assert.equal(tour.stops.length, 5);
+  assert.deepEqual(checkTour(tour, [{ id: 'los-angeles' }]), []);
+  assert.equal(tour.config.sources.length, 3);
+});

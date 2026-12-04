@@ -1,0 +1,147 @@
+{
+ "id": "miami-nature-parks-1",
+ "station_id": "miami",
+ "title": "Miami: Nature Parks drive 1",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 183,
+ "config": {
+  "job_id": "miami-nature-parks-1",
+  "metro_id": "miami",
+  "theme": "nature-parks",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Simpson_Park_Hammock",
+   "https://en.wikipedia.org/wiki/Collins_Park,_Miami_Beach",
+   "https://en.wikipedia.org/wiki/E._G._Sewell_Park",
+   "https://en.wikipedia.org/wiki/Fairchild_Tropical_Botanic_Garden",
+   "https://en.wikipedia.org/wiki/Margaret_Pace_Park",
+   "https://en.wikipedia.org/wiki/Matheson_Hammock_Park",
+   "https://en.wikipedia.org/wiki/Pinecrest_Gardens",
+   "https://en.wikipedia.org/wiki/Snapper_Creek",
+   "https://en.wikipedia.org/wiki/Spring_Garden_(Miami)",
+   "https://en.wikipedia.org/wiki/Tennis_Center_at_Crandon_Park"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "simpson-park-hammock",
+   "name": "Simpson Park Hammock",
+   "kind": "stop",
+   "lat": 25.759,
+   "lng": -80.196,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Simpson_Park_Hammock"
+  },
+  {
+   "seq": 3,
+   "slug": "spring-garden-miami",
+   "name": "Spring Garden",
+   "kind": "stop",
+   "lat": 25.78222222222222,
+   "lng": -80.21055555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Spring_Garden_(Miami)"
+  },
+  {
+   "seq": 4,
+   "slug": "e-g-sewell-park",
+   "name": "E. G. Sewell Park",
+   "kind": "stop",
+   "lat": 25.785,
+   "lng": -80.22416666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/E._G._Sewell_Park"
+  },
+  {
+   "seq": 5,
+   "slug": "snapper-creek",
+   "name": "Snapper Creek",
+   "kind": "stop",
+   "lat": 25.691944444444445,
+   "lng": -80.31166666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Snapper_Creek"
+  },
+  {
+   "seq": 6,
+   "slug": "pinecrest-gardens",
+   "name": "Pinecrest Gardens",
+   "kind": "stop",
+   "lat": 25.669444444444444,
+   "lng": -80.28583333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pinecrest_Gardens"
+  },
+  {
+   "seq": 7,
+   "slug": "fairchild-tropical-botanic-garden",
+   "name": "Fairchild Tropical Botanic Garden",
+   "kind": "stop",
+   "lat": 25.678662,
+   "lng": -80.273742,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fairchild_Tropical_Botanic_Garden"
+  },
+  {
+   "seq": 8,
+   "slug": "matheson-hammock-park",
+   "name": "Matheson Hammock Park",
+   "kind": "stop",
+   "lat": 25.676961111111112,
+   "lng": -80.25821666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Matheson_Hammock_Park"
+  },
+  {
+   "seq": 9,
+   "slug": "tennis-center-at-crandon-park",
+   "name": "Tennis Center at Crandon Park",
+   "kind": "stop",
+   "lat": 25.708055555555553,
+   "lng": -80.1588888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Tennis_Center_at_Crandon_Park"
+  },
+  {
+   "seq": 10,
+   "slug": "collins-park-miami-beach",
+   "name": "Collins Park, Miami Beach",
+   "kind": "stop",
+   "lat": 25.797,
+   "lng": -80.13,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Collins_Park,_Miami_Beach"
+  },
+  {
+   "seq": 11,
+   "slug": "margaret-pace-park",
+   "name": "Margaret Pace Park",
+   "kind": "stop",
+   "lat": 25.794,
+   "lng": -80.186,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Margaret_Pace_Park"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

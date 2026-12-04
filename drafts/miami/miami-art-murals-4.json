@@ -1,0 +1,147 @@
+{
+ "id": "miami-art-murals-4",
+ "station_id": "miami",
+ "title": "Miami: Art Murals drive 4",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 124,
+ "config": {
+  "job_id": "miami-art-murals-4",
+  "metro_id": "miami",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phillip_and_Patricia_Frost_Museum_of_Science",
+   "https://en.wikipedia.org/wiki/Collins_Park,_Miami_Beach",
+   "https://en.wikipedia.org/wiki/De_la_Cruz_Collection",
+   "https://en.wikipedia.org/wiki/Flagler_Monument_Island",
+   "https://en.wikipedia.org/wiki/Freedom_Tower_(Miami)",
+   "https://en.wikipedia.org/wiki/Miami_Beach_Post_Office",
+   "https://en.wikipedia.org/wiki/Wynwood",
+   "https://en.wikipedia.org/wiki/1201_Brickell_Bay_Drive",
+   "https://en.wikipedia.org/wiki/1800_Club",
+   "https://en.wikipedia.org/wiki/2009_Sony_Ericsson_Open"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "freedom-tower-miami",
+   "name": "Freedom Tower",
+   "kind": "stop",
+   "lat": 25.779999999999998,
+   "lng": -80.18972222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Freedom_Tower_(Miami)"
+  },
+  {
+   "seq": 3,
+   "slug": "phillip-and-patricia-frost-museum-of-science",
+   "name": "Phillip and Patricia Frost Museum of Science",
+   "kind": "stop",
+   "lat": 25.7853,
+   "lng": -80.1878,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Phillip_and_Patricia_Frost_Museum_of_Science"
+  },
+  {
+   "seq": 4,
+   "slug": "1800-club",
+   "name": "1800 Club",
+   "kind": "stop",
+   "lat": 25.794144,
+   "lng": -80.186905,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1800_Club"
+  },
+  {
+   "seq": 5,
+   "slug": "wynwood",
+   "name": "Wynwood",
+   "kind": "stop",
+   "lat": 25.804,
+   "lng": -80.199,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Wynwood"
+  },
+  {
+   "seq": 6,
+   "slug": "de-la-cruz-collection",
+   "name": "De la Cruz Collection",
+   "kind": "stop",
+   "lat": 25.8143,
+   "lng": -80.19501,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/De_la_Cruz_Collection"
+  },
+  {
+   "seq": 7,
+   "slug": "collins-park-miami-beach",
+   "name": "Collins Park, Miami Beach",
+   "kind": "stop",
+   "lat": 25.797,
+   "lng": -80.13,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Collins_Park,_Miami_Beach"
+  },
+  {
+   "seq": 8,
+   "slug": "miami-beach-post-office",
+   "name": "Miami Beach Post Office",
+   "kind": "stop",
+   "lat": 25.784444444444446,
+   "lng": -80.1325,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Beach_Post_Office"
+  },
+  {
+   "seq": 9,
+   "slug": "flagler-monument-island",
+   "name": "Flagler Monument Island",
+   "kind": "stop",
+   "lat": 25.7853,
+   "lng": -80.1526,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Flagler_Monument_Island"
+  },
+  {
+   "seq": 10,
+   "slug": "2009-sony-ericsson-open",
+   "name": "2009 Sony Ericsson Open",
+   "kind": "stop",
+   "lat": 25.708055555555553,
+   "lng": -80.1588888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/2009_Sony_Ericsson_Open"
+  },
+  {
+   "seq": 11,
+   "slug": "1201-brickell-bay-drive",
+   "name": "1201 Brickell Bay Drive",
+   "kind": "stop",
+   "lat": 25.7618,
+   "lng": -80.1918,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1201_Brickell_Bay_Drive"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-history-5",
+ "station_id": "miami",
+ "title": "Miami: History walk 5",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 115,
+ "config": {
+  "job_id": "miami-walk-history-5",
+  "metro_id": "miami",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gesu_Church_(Miami)",
+   "https://en.wikipedia.org/wiki/Ingraham_Building",
+   "https://en.wikipedia.org/wiki/Lyric_Theater_(Miami)",
+   "https://en.wikipedia.org/wiki/Marquis_Miami",
+   "https://en.wikipedia.org/wiki/One_Biscayne_Tower",
+   "https://en.wikipedia.org/wiki/100_Biscayne",
+   "https://en.wikipedia.org/wiki/500_Brickell",
+   "https://en.wikipedia.org/wiki/701_Brickell_Avenue"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "gesu-church-miami",
+   "name": "Gesu Church",
+   "kind": "stop",
+   "lat": 25.77583333333333,
+   "lng": -80.19166666666668,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Gesu_Church_(Miami)"
+  },
+  {
+   "seq": 3,
+   "slug": "ingraham-building",
+   "name": "Ingraham Building",
+   "kind": "stop",
+   "lat": 25.773747,
+   "lng": -80.190154,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Ingraham_Building"
+  },
+  {
+   "seq": 4,
+   "slug": "701-brickell-avenue",
+   "name": "701 Brickell Avenue",
+   "kind": "stop",
+   "lat": 25.76682,
+   "lng": -80.19062,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/701_Brickell_Avenue"
+  },
+  {
+   "seq": 5,
+   "slug": "500-brickell",
+   "name": "500 Brickell",
+   "kind": "stop",
+   "lat": 25.76845,
+   "lng": -80.19019,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/500_Brickell"
+  },
+  {
+   "seq": 6,
+   "slug": "one-biscayne-tower",
+   "name": "One Biscayne Tower",
+   "kind": "stop",
+   "lat": 25.773984,
+   "lng": -80.187989,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/One_Biscayne_Tower"
+  },
+  {
+   "seq": 7,
+   "slug": "100-biscayne",
+   "name": "100 Biscayne",
+   "kind": "stop",
+   "lat": 25.775722,
+   "lng": -80.188174,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/100_Biscayne"
+  },
+  {
+   "seq": 8,
+   "slug": "marquis-miami",
+   "name": "Marquis Miami",
+   "kind": "stop",
+   "lat": 25.785235,
+   "lng": -80.190062,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Marquis_Miami"
+  },
+  {
+   "seq": 9,
+   "slug": "lyric-theater-miami",
+   "name": "Lyric Theater",
+   "kind": "stop",
+   "lat": 25.781888888888886,
+   "lng": -80.19800000000001,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Lyric_Theater_(Miami)"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

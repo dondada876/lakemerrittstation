@@ -1,0 +1,147 @@
+{
+ "id": "miami-food-local-3",
+ "station_id": "miami",
+ "title": "Miami: Food Local drive 3",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 121,
+ "config": {
+  "job_id": "miami-food-local-3",
+  "metro_id": "miami",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wynwood_Art_District",
+   "https://en.wikipedia.org/wiki/1221_Brickell_Building",
+   "https://en.wikipedia.org/wiki/Bayside_Marketplace",
+   "https://en.wikipedia.org/wiki/Brickell_World_Plaza",
+   "https://en.wikipedia.org/wiki/Caracas_Bakery",
+   "https://en.wikipedia.org/wiki/Entrenos_(restaurant)",
+   "https://en.wikipedia.org/wiki/Greystone_Miami_Beach",
+   "https://en.wikipedia.org/wiki/Off_Site_(restaurant)",
+   "https://en.wikipedia.org/wiki/Ogawa_(restaurant)",
+   "https://en.wikipedia.org/wiki/Para%C3%ADso_Bay"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "brickell-world-plaza",
+   "name": "Brickell World Plaza",
+   "kind": "stop",
+   "lat": 25.767619444444442,
+   "lng": -80.19058333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_World_Plaza"
+  },
+  {
+   "seq": 3,
+   "slug": "1221-brickell-building",
+   "name": "1221 Brickell Building",
+   "kind": "stop",
+   "lat": 25.7613,
+   "lng": -80.1913,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1221_Brickell_Building"
+  },
+  {
+   "seq": 4,
+   "slug": "greystone-miami-beach",
+   "name": "Greystone Miami Beach",
+   "kind": "stop",
+   "lat": 25.79557,
+   "lng": -80.12947,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Greystone_Miami_Beach"
+  },
+  {
+   "seq": 5,
+   "slug": "caracas-bakery",
+   "name": "Caracas Bakery",
+   "kind": "stop",
+   "lat": 25.8421,
+   "lng": -80.1843,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Caracas_Bakery"
+  },
+  {
+   "seq": 6,
+   "slug": "entrenos-restaurant",
+   "name": "Entrenos",
+   "kind": "stop",
+   "lat": 25.8659,
+   "lng": -80.1935,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Entrenos_(restaurant)"
+  },
+  {
+   "seq": 7,
+   "slug": "off-site-restaurant",
+   "name": "Off Site",
+   "kind": "stop",
+   "lat": 25.8507,
+   "lng": -80.1931,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Off_Site_(restaurant)"
+  },
+  {
+   "seq": 8,
+   "slug": "ogawa-restaurant",
+   "name": "Ogawa",
+   "kind": "stop",
+   "lat": 25.8415,
+   "lng": -80.2006,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ogawa_(restaurant)"
+  },
+  {
+   "seq": 9,
+   "slug": "paraiso-bay",
+   "name": "Paraíso Bay",
+   "kind": "stop",
+   "lat": 25.8062,
+   "lng": -80.1862,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Para%C3%ADso_Bay"
+  },
+  {
+   "seq": 10,
+   "slug": "wynwood-art-district",
+   "name": "Wynwood Art District",
+   "kind": "stop",
+   "lat": 25.800569444444445,
+   "lng": -80.19902222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Wynwood_Art_District"
+  },
+  {
+   "seq": 11,
+   "slug": "bayside-marketplace",
+   "name": "Bayside Marketplace",
+   "kind": "stop",
+   "lat": 25.77831,
+   "lng": -80.186452,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bayside_Marketplace"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

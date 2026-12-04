@@ -1,0 +1,147 @@
+{
+ "id": "miami-food-local-1",
+ "station_id": "miami",
+ "title": "Miami: Food Local drive 1",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 155,
+ "config": {
+  "job_id": "miami-food-local-1",
+  "metro_id": "miami",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Miami_Design_District",
+   "https://en.wikipedia.org/wiki/Paramount_Bay_at_Edgewater_Square",
+   "https://en.wikipedia.org/wiki/Bay_Shore_Historic_District",
+   "https://en.wikipedia.org/wiki/Collins_Waterfront_Architectural_District",
+   "https://en.wikipedia.org/wiki/Hialeah_Market_station",
+   "https://en.wikipedia.org/wiki/Liberty_Square_(Miami)",
+   "https://en.wikipedia.org/wiki/Lummus_Park_Historic_District",
+   "https://en.wikipedia.org/wiki/MacFarlane_Homestead_Historic_District",
+   "https://en.wikipedia.org/wiki/Miami_Beach_Architectural_District",
+   "https://en.wikipedia.org/wiki/Miracle_Marketplace"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "lummus-park-historic-district",
+   "name": "Lummus Park Historic District",
+   "kind": "stop",
+   "lat": 25.776944444444442,
+   "lng": -80.20138888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lummus_Park_Historic_District"
+  },
+  {
+   "seq": 3,
+   "slug": "macfarlane-homestead-historic-district",
+   "name": "MacFarlane Homestead Historic District",
+   "kind": "stop",
+   "lat": 25.727777777777778,
+   "lng": -80.25888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/MacFarlane_Homestead_Historic_District"
+  },
+  {
+   "seq": 4,
+   "slug": "miracle-marketplace",
+   "name": "Miracle Marketplace",
+   "kind": "stop",
+   "lat": 25.7504,
+   "lng": -80.2497,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miracle_Marketplace"
+  },
+  {
+   "seq": 5,
+   "slug": "hialeah-market-station",
+   "name": "Hialeah Market station",
+   "kind": "stop",
+   "lat": 25.811666666666667,
+   "lng": -80.25888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hialeah_Market_station"
+  },
+  {
+   "seq": 6,
+   "slug": "liberty-square-miami",
+   "name": "Liberty Square",
+   "kind": "stop",
+   "lat": 25.83611111111111,
+   "lng": -80.22,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Liberty_Square_(Miami)"
+  },
+  {
+   "seq": 7,
+   "slug": "bay-shore-historic-district",
+   "name": "Bay Shore Historic District",
+   "kind": "stop",
+   "lat": 25.828055555555554,
+   "lng": -80.18305555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bay_Shore_Historic_District"
+  },
+  {
+   "seq": 8,
+   "slug": "miami-design-district",
+   "name": "Miami Design District",
+   "kind": "stop",
+   "lat": 25.816666666666666,
+   "lng": -80.2,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Design_District"
+  },
+  {
+   "seq": 9,
+   "slug": "paramount-bay-at-edgewater-square",
+   "name": "Paramount Bay at Edgewater Square",
+   "kind": "stop",
+   "lat": 25.796729,
+   "lng": -80.187675,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Paramount_Bay_at_Edgewater_Square"
+  },
+  {
+   "seq": 10,
+   "slug": "collins-waterfront-architectural-district",
+   "name": "Collins Waterfront Architectural District",
+   "kind": "stop",
+   "lat": 25.79527777777778,
+   "lng": -80.13138888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Collins_Waterfront_Architectural_District"
+  },
+  {
+   "seq": 11,
+   "slug": "miami-beach-architectural-district",
+   "name": "Miami Beach Architectural District",
+   "kind": "stop",
+   "lat": 25.785833333333336,
+   "lng": -80.13416666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Beach_Architectural_District"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "miami-holiday-1",
+ "station_id": "miami",
+ "title": "Miami: Holiday drive 1",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 160,
+ "config": {
+  "job_id": "miami-holiday-1",
+  "metro_id": "miami",
+  "theme": "holiday",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brickell_World_Plaza",
+   "https://en.wikipedia.org/wiki/Trinity_Episcopal_Cathedral_(Miami)",
+   "https://en.wikipedia.org/wiki/Ace_Theatre",
+   "https://en.wikipedia.org/wiki/Alex_Rodriguez_Park_at_Mark_Light_Field",
+   "https://en.wikipedia.org/wiki/Bethany_Seventh-day_Adventist_Church",
+   "https://en.wikipedia.org/wiki/Cathedral_of_Saint_Mary_(Miami)",
+   "https://en.wikipedia.org/wiki/Colony_Theatre",
+   "https://en.wikipedia.org/wiki/Greater_Bethel_AME_Church_(Miami)",
+   "https://en.wikipedia.org/wiki/Hialeah_Market_station",
+   "https://en.wikipedia.org/wiki/Liberty_Square_(Miami)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "brickell-world-plaza",
+   "name": "Brickell World Plaza",
+   "kind": "stop",
+   "lat": 25.767619444444442,
+   "lng": -80.19058333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_World_Plaza"
+  },
+  {
+   "seq": 3,
+   "slug": "ace-theatre",
+   "name": "Ace Theatre",
+   "kind": "stop",
+   "lat": 25.7275,
+   "lng": -80.25222222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ace_Theatre"
+  },
+  {
+   "seq": 4,
+   "slug": "alex-rodriguez-park-at-mark-light-field",
+   "name": "Alex Rodriguez Park at Mark Light Field",
+   "kind": "stop",
+   "lat": 25.711666666666666,
+   "lng": -80.28222222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alex_Rodriguez_Park_at_Mark_Light_Field"
+  },
+  {
+   "seq": 5,
+   "slug": "hialeah-market-station",
+   "name": "Hialeah Market station",
+   "kind": "stop",
+   "lat": 25.811666666666667,
+   "lng": -80.25888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hialeah_Market_station"
+  },
+  {
+   "seq": 6,
+   "slug": "bethany-seventh-day-adventist-church",
+   "name": "Bethany Seventh-day Adventist Church",
+   "kind": "stop",
+   "lat": 25.82006,
+   "lng": -80.23901,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bethany_Seventh-day_Adventist_Church"
+  },
+  {
+   "seq": 7,
+   "slug": "liberty-square-miami",
+   "name": "Liberty Square",
+   "kind": "stop",
+   "lat": 25.83611111111111,
+   "lng": -80.22,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Liberty_Square_(Miami)"
+  },
+  {
+   "seq": 8,
+   "slug": "cathedral-of-saint-mary-miami",
+   "name": "Cathedral of Saint Mary",
+   "kind": "stop",
+   "lat": 25.843963,
+   "lng": -80.200219,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cathedral_of_Saint_Mary_(Miami)"
+  },
+  {
+   "seq": 9,
+   "slug": "colony-theatre",
+   "name": "Colony Theatre",
+   "kind": "stop",
+   "lat": 25.79029,
+   "lng": -80.13979,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Colony_Theatre"
+  },
+  {
+   "seq": 10,
+   "slug": "trinity-episcopal-cathedral-miami",
+   "name": "Trinity Episcopal Cathedral",
+   "kind": "stop",
+   "lat": 25.790000000000003,
+   "lng": -80.18666666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Trinity_Episcopal_Cathedral_(Miami)"
+  },
+  {
+   "seq": 11,
+   "slug": "greater-bethel-ame-church-miami",
+   "name": "Greater Bethel AME Church",
+   "kind": "stop",
+   "lat": 25.781666666666666,
+   "lng": -80.19916666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Greater_Bethel_AME_Church_(Miami)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-architecture-4",
+ "station_id": "miami",
+ "title": "Miami: Architecture walk 4",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 100,
+ "config": {
+  "job_id": "miami-walk-architecture-4",
+  "metro_id": "miami",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brickell_station",
+   "https://en.wikipedia.org/wiki/Citigroup_Center_(Miami)",
+   "https://en.wikipedia.org/wiki/City_National_Bank_Building_(Miami,_Florida)",
+   "https://en.wikipedia.org/wiki/College_Bayside_station",
+   "https://en.wikipedia.org/wiki/College_North_station",
+   "https://en.wikipedia.org/wiki/Courthouse_Center_(Miami)",
+   "https://en.wikipedia.org/wiki/David_W._Dyer_Federal_Building_and_United_States_Courthouse",
+   "https://en.wikipedia.org/wiki/Epic_Residences_%26_Hotel"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "courthouse-center-miami",
+   "name": "Courthouse Center",
+   "kind": "stop",
+   "lat": 25.77583333333333,
+   "lng": -80.19472222222223,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Courthouse_Center_(Miami)"
+  },
+  {
+   "seq": 3,
+   "slug": "david-w-dyer-federal-building-and-united-states-courthouse",
+   "name": "David W. Dyer Federal Building and United States Courthouse",
+   "kind": "stop",
+   "lat": 25.77722222222222,
+   "lng": -80.19277777777778,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/David_W._Dyer_Federal_Building_and_United_States_Courthouse"
+  },
+  {
+   "seq": 4,
+   "slug": "college-north-station",
+   "name": "College North station",
+   "kind": "stop",
+   "lat": 25.778888888888886,
+   "lng": -80.19194444444445,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/College_North_station"
+  },
+  {
+   "seq": 5,
+   "slug": "college-bayside-station",
+   "name": "College Bayside station",
+   "kind": "stop",
+   "lat": 25.7775,
+   "lng": -80.18972222222223,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/College_Bayside_station"
+  },
+  {
+   "seq": 6,
+   "slug": "city-national-bank-building-miami-florida",
+   "name": "City National Bank Building",
+   "kind": "stop",
+   "lat": 25.773453999999997,
+   "lng": -80.191473,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/City_National_Bank_Building_(Miami,_Florida)"
+  },
+  {
+   "seq": 7,
+   "slug": "citigroup-center-miami",
+   "name": "Citigroup Center",
+   "kind": "stop",
+   "lat": 25.77222,
+   "lng": -80.186748,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Citigroup_Center_(Miami)"
+  },
+  {
+   "seq": 8,
+   "slug": "epic-residences-hotel",
+   "name": "Epic Residences & Hotel",
+   "kind": "stop",
+   "lat": 25.770504,
+   "lng": -80.189583,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Epic_Residences_%26_Hotel"
+  },
+  {
+   "seq": 9,
+   "slug": "brickell-station",
+   "name": "Brickell station",
+   "kind": "stop",
+   "lat": 25.76361111111111,
+   "lng": -80.19527777777778,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_station"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "miami-history-6",
+ "station_id": "miami",
+ "title": "Miami: History drive 6",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 118,
+ "config": {
+  "job_id": "miami-history-6",
+  "metro_id": "miami",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Casa_Faena",
+   "https://en.wikipedia.org/wiki/Collins_Waterfront_Architectural_District",
+   "https://en.wikipedia.org/wiki/Fire_Station_No._2_(Miami,_Florida)",
+   "https://en.wikipedia.org/wiki/First_Presbyterian_Church_(Miami,_Florida)",
+   "https://en.wikipedia.org/wiki/Greater_Bethel_AME_Church_(Miami)",
+   "https://en.wikipedia.org/wiki/Haitian_Heritage_Museum",
+   "https://en.wikipedia.org/wiki/Half_Moon_(shipwreck)",
+   "https://en.wikipedia.org/wiki/Miami_Beach_Post_Office",
+   "https://en.wikipedia.org/wiki/Miami_Marine_Stadium",
+   "https://en.wikipedia.org/wiki/Museum_Park_(Miami)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "first-presbyterian-church-miami-florida",
+   "name": "First Presbyterian Church",
+   "kind": "stop",
+   "lat": 25.767676,
+   "lng": -80.189577,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/First_Presbyterian_Church_(Miami,_Florida)"
+  },
+  {
+   "seq": 3,
+   "slug": "miami-marine-stadium",
+   "name": "Miami Marine Stadium",
+   "kind": "stop",
+   "lat": 25.743055555555557,
+   "lng": -80.16972222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Marine_Stadium"
+  },
+  {
+   "seq": 4,
+   "slug": "half-moon-shipwreck",
+   "name": "Half Moon",
+   "kind": "stop",
+   "lat": 25.7275,
+   "lng": -80.13444444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Half_Moon_(shipwreck)"
+  },
+  {
+   "seq": 5,
+   "slug": "miami-beach-post-office",
+   "name": "Miami Beach Post Office",
+   "kind": "stop",
+   "lat": 25.784444444444446,
+   "lng": -80.1325,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Beach_Post_Office"
+  },
+  {
+   "seq": 6,
+   "slug": "collins-waterfront-architectural-district",
+   "name": "Collins Waterfront Architectural District",
+   "kind": "stop",
+   "lat": 25.79527777777778,
+   "lng": -80.13138888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Collins_Waterfront_Architectural_District"
+  },
+  {
+   "seq": 7,
+   "slug": "casa-faena",
+   "name": "Casa Faena",
+   "kind": "stop",
+   "lat": 25.809234,
+   "lng": -80.123862,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Casa_Faena"
+  },
+  {
+   "seq": 8,
+   "slug": "haitian-heritage-museum",
+   "name": "Haitian Heritage Museum",
+   "kind": "stop",
+   "lat": 25.814722222222223,
+   "lng": -80.19027777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Haitian_Heritage_Museum"
+  },
+  {
+   "seq": 9,
+   "slug": "fire-station-no-2-miami-florida",
+   "name": "Fire Station No. 2",
+   "kind": "stop",
+   "lat": 25.78853,
+   "lng": -80.19436,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Fire_Station_No._2_(Miami,_Florida)"
+  },
+  {
+   "seq": 10,
+   "slug": "museum-park-miami",
+   "name": "Museum Park",
+   "kind": "stop",
+   "lat": 25.784,
+   "lng": -80.187,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_Park_(Miami)"
+  },
+  {
+   "seq": 11,
+   "slug": "greater-bethel-ame-church-miami",
+   "name": "Greater Bethel AME Church",
+   "kind": "stop",
+   "lat": 25.781666666666666,
+   "lng": -80.19916666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Greater_Bethel_AME_Church_(Miami)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

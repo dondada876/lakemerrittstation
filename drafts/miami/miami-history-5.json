@@ -1,0 +1,147 @@
+{
+ "id": "miami-history-5",
+ "station_id": "miami",
+ "title": "Miami: History drive 5",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 160,
+ "config": {
+  "job_id": "miami-history-5",
+  "metro_id": "miami",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ace_Theatre",
+   "https://en.wikipedia.org/wiki/Bay_of_Pigs_Museum",
+   "https://en.wikipedia.org/wiki/Bay_Shore_Historic_District",
+   "https://en.wikipedia.org/wiki/Brickell_Avenue_Bridge",
+   "https://en.wikipedia.org/wiki/Burger_King",
+   "https://en.wikipedia.org/wiki/Cadillac_Hotel_%26_Beach_Club",
+   "https://en.wikipedia.org/wiki/Camp_Biscayne",
+   "https://en.wikipedia.org/wiki/Clune_Building",
+   "https://en.wikipedia.org/wiki/Collins_Park,_Miami_Beach",
+   "https://en.wikipedia.org/wiki/Coral_Gables_City_Hall"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "brickell-avenue-bridge",
+   "name": "Brickell Avenue Bridge",
+   "kind": "stop",
+   "lat": 25.769821,
+   "lng": -80.18727,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Avenue_Bridge"
+  },
+  {
+   "seq": 3,
+   "slug": "collins-park-miami-beach",
+   "name": "Collins Park, Miami Beach",
+   "kind": "stop",
+   "lat": 25.797,
+   "lng": -80.13,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Collins_Park,_Miami_Beach"
+  },
+  {
+   "seq": 4,
+   "slug": "cadillac-hotel-beach-club",
+   "name": "Cadillac Hotel & Beach Club",
+   "kind": "stop",
+   "lat": 25.811944444444446,
+   "lng": -80.12305555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Cadillac_Hotel_%26_Beach_Club"
+  },
+  {
+   "seq": 5,
+   "slug": "bay-shore-historic-district",
+   "name": "Bay Shore Historic District",
+   "kind": "stop",
+   "lat": 25.828055555555554,
+   "lng": -80.18305555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bay_Shore_Historic_District"
+  },
+  {
+   "seq": 6,
+   "slug": "clune-building",
+   "name": "Clune Building",
+   "kind": "stop",
+   "lat": 25.82138888888889,
+   "lng": -80.28138888888888,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Clune_Building"
+  },
+  {
+   "seq": 7,
+   "slug": "burger-king",
+   "name": "Burger King",
+   "kind": "stop",
+   "lat": 25.782777777777778,
+   "lng": -80.28999999999999,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Burger_King"
+  },
+  {
+   "seq": 8,
+   "slug": "coral-gables-city-hall",
+   "name": "Coral Gables City Hall",
+   "kind": "stop",
+   "lat": 25.748611111111114,
+   "lng": -80.26361111111112,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coral_Gables_City_Hall"
+  },
+  {
+   "seq": 9,
+   "slug": "ace-theatre",
+   "name": "Ace Theatre",
+   "kind": "stop",
+   "lat": 25.7275,
+   "lng": -80.25222222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ace_Theatre"
+  },
+  {
+   "seq": 10,
+   "slug": "camp-biscayne",
+   "name": "Camp Biscayne",
+   "kind": "stop",
+   "lat": 25.7251,
+   "lng": -80.2411,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Camp_Biscayne"
+  },
+  {
+   "seq": 11,
+   "slug": "bay-of-pigs-museum",
+   "name": "Bay of Pigs Museum",
+   "kind": "stop",
+   "lat": 25.764989,
+   "lng": -80.225059,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Museum"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

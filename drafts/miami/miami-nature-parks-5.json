@@ -1,0 +1,147 @@
+{
+ "id": "miami-nature-parks-5",
+ "station_id": "miami",
+ "title": "Miami: Nature Parks drive 5",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 185,
+ "config": {
+  "job_id": "miami-nature-parks-5",
+  "metro_id": "miami",
+  "theme": "nature-parks",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ten_Museum_Park",
+   "https://en.wikipedia.org/wiki/The_Barnacle_Historic_State_Park",
+   "https://en.wikipedia.org/wiki/Tropical_Park_Race_Track",
+   "https://en.wikipedia.org/wiki/Miami_Orange_Bowl",
+   "https://en.wikipedia.org/wiki/No_Name_Harbor_(Key_Biscayne)",
+   "https://en.wikipedia.org/wiki/Penthouse_Court",
+   "https://en.wikipedia.org/wiki/William_Wagner_House",
+   "https://en.wikipedia.org/wiki/1010_Brickell",
+   "https://en.wikipedia.org/wiki/1111_Lincoln_Road",
+   "https://en.wikipedia.org/wiki/1800_Club"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "1010-brickell",
+   "name": "1010 Brickell",
+   "kind": "stop",
+   "lat": 25.7641,
+   "lng": -80.1922,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1010_Brickell"
+  },
+  {
+   "seq": 3,
+   "slug": "no-name-harbor-key-biscayne",
+   "name": "No Name Harbor",
+   "kind": "stop",
+   "lat": 25.6767692,
+   "lng": -80.1628249,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/No_Name_Harbor_(Key_Biscayne)"
+  },
+  {
+   "seq": 4,
+   "slug": "the-barnacle-historic-state-park",
+   "name": "The Barnacle Historic State Park",
+   "kind": "stop",
+   "lat": 25.72487,
+   "lng": -80.24213,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Barnacle_Historic_State_Park"
+  },
+  {
+   "seq": 5,
+   "slug": "tropical-park-race-track",
+   "name": "Tropical Park Race Track",
+   "kind": "stop",
+   "lat": 25.729453,
+   "lng": -80.320208,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Tropical_Park_Race_Track"
+  },
+  {
+   "seq": 6,
+   "slug": "miami-orange-bowl",
+   "name": "Miami Orange Bowl",
+   "kind": "stop",
+   "lat": 25.778,
+   "lng": -80.22,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Orange_Bowl"
+  },
+  {
+   "seq": 7,
+   "slug": "william-wagner-house",
+   "name": "William Wagner House",
+   "kind": "stop",
+   "lat": 25.776544,
+   "lng": -80.202264,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/William_Wagner_House"
+  },
+  {
+   "seq": 8,
+   "slug": "ten-museum-park",
+   "name": "Ten Museum Park",
+   "kind": "stop",
+   "lat": 25.7846,
+   "lng": -80.19,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ten_Museum_Park"
+  },
+  {
+   "seq": 9,
+   "slug": "1800-club",
+   "name": "1800 Club",
+   "kind": "stop",
+   "lat": 25.794144,
+   "lng": -80.186905,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1800_Club"
+  },
+  {
+   "seq": 10,
+   "slug": "1111-lincoln-road",
+   "name": "1111 Lincoln Road",
+   "kind": "stop",
+   "lat": 25.791,
+   "lng": -80.141,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1111_Lincoln_Road"
+  },
+  {
+   "seq": 11,
+   "slug": "penthouse-court",
+   "name": "Penthouse Court",
+   "kind": "stop",
+   "lat": 25.789838,
+   "lng": -80.134643,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Penthouse_Court"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

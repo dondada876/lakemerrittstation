@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-food-local-5",
+ "station_id": "miami",
+ "title": "Miami: Food Local walk 5",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 96,
+ "config": {
+  "job_id": "miami-walk-food-local-5",
+  "metro_id": "miami",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/701_Brickell_Avenue",
+   "https://en.wikipedia.org/wiki/Alfred_I._DuPont_Building",
+   "https://en.wikipedia.org/wiki/Asia_(Miami)",
+   "https://en.wikipedia.org/wiki/Avenue_on_Brickell",
+   "https://en.wikipedia.org/wiki/Axis_at_Brickell_Village",
+   "https://en.wikipedia.org/wiki/Bayfront_Park",
+   "https://en.wikipedia.org/wiki/Bayfront_Park_station",
+   "https://en.wikipedia.org/wiki/Brickell_Heights"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "alfred-i-dupont-building",
+   "name": "Alfred I. DuPont Building",
+   "kind": "stop",
+   "lat": 25.7745,
+   "lng": -80.1906,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Alfred_I._DuPont_Building"
+  },
+  {
+   "seq": 3,
+   "slug": "bayfront-park",
+   "name": "Bayfront Park",
+   "kind": "stop",
+   "lat": 25.775,
+   "lng": -80.186,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Bayfront_Park"
+  },
+  {
+   "seq": 4,
+   "slug": "bayfront-park-station",
+   "name": "Bayfront Park station",
+   "kind": "stop",
+   "lat": 25.773055555555555,
+   "lng": -80.18722222222223,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Bayfront_Park_station"
+  },
+  {
+   "seq": 5,
+   "slug": "asia-miami",
+   "name": "Asia",
+   "kind": "stop",
+   "lat": 25.769349,
+   "lng": -80.185631,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Asia_(Miami)"
+  },
+  {
+   "seq": 6,
+   "slug": "avenue-on-brickell",
+   "name": "Avenue on Brickell",
+   "kind": "stop",
+   "lat": 25.763055555555557,
+   "lng": -80.19194444444445,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Avenue_on_Brickell"
+  },
+  {
+   "seq": 7,
+   "slug": "axis-at-brickell-village",
+   "name": "Axis at Brickell Village",
+   "kind": "stop",
+   "lat": 25.763331,
+   "lng": -80.194258,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Axis_at_Brickell_Village"
+  },
+  {
+   "seq": 8,
+   "slug": "brickell-heights",
+   "name": "Brickell Heights",
+   "kind": "stop",
+   "lat": 25.765857348584166,
+   "lng": -80.19407301482386,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Heights"
+  },
+  {
+   "seq": 9,
+   "slug": "701-brickell-avenue",
+   "name": "701 Brickell Avenue",
+   "kind": "stop",
+   "lat": 25.76682,
+   "lng": -80.19062,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/701_Brickell_Avenue"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

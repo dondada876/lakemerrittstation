@@ -1,0 +1,147 @@
+{
+ "id": "miami-scenic-16",
+ "station_id": "miami",
+ "title": "Miami: Scenic drive 16",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 157,
+ "config": {
+  "job_id": "miami-scenic-16",
+  "metro_id": "miami",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marquis_Miami",
+   "https://en.wikipedia.org/wiki/Miami_Circle",
+   "https://en.wikipedia.org/wiki/Minna_(sculpture)",
+   "https://en.wikipedia.org/wiki/Murano_Grande_at_Portofino",
+   "https://en.wikipedia.org/wiki/Portofino_Tower",
+   "https://en.wikipedia.org/wiki/Solitair_Brickell",
+   "https://en.wikipedia.org/wiki/Statue_of_Christopher_Columbus_(Miami)",
+   "https://en.wikipedia.org/wiki/Surfside_condominium_collapse",
+   "https://en.wikipedia.org/wiki/The_Grand_Doubletree",
+   "https://en.wikipedia.org/wiki/The_Mutiny_Hotel"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "marquis-miami",
+   "name": "Marquis Miami",
+   "kind": "stop",
+   "lat": 25.785235,
+   "lng": -80.190062,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Marquis_Miami"
+  },
+  {
+   "seq": 3,
+   "slug": "the-grand-doubletree",
+   "name": "The Grand Doubletree",
+   "kind": "stop",
+   "lat": 25.791507,
+   "lng": -80.186232,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Grand_Doubletree"
+  },
+  {
+   "seq": 4,
+   "slug": "surfside-condominium-collapse",
+   "name": "Surfside condominium collapse",
+   "kind": "stop",
+   "lat": 25.873055555555556,
+   "lng": -80.12083333333332,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Surfside_condominium_collapse"
+  },
+  {
+   "seq": 5,
+   "slug": "minna-sculpture",
+   "name": "Minna",
+   "kind": "stop",
+   "lat": 25.7943,
+   "lng": -80.1353,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Minna_(sculpture)"
+  },
+  {
+   "seq": 6,
+   "slug": "portofino-tower",
+   "name": "Portofino Tower",
+   "kind": "stop",
+   "lat": 25.767664,
+   "lng": -80.135051,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Portofino_Tower"
+  },
+  {
+   "seq": 7,
+   "slug": "murano-grande-at-portofino",
+   "name": "Murano Grande at Portofino",
+   "kind": "stop",
+   "lat": 25.772843,
+   "lng": -80.140324,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Murano_Grande_at_Portofino"
+  },
+  {
+   "seq": 8,
+   "slug": "statue-of-christopher-columbus-miami",
+   "name": "Statue of Christopher Columbus",
+   "kind": "stop",
+   "lat": 25.77632857,
+   "lng": -80.18489089,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Statue_of_Christopher_Columbus_(Miami)"
+  },
+  {
+   "seq": 9,
+   "slug": "miami-circle",
+   "name": "Miami Circle",
+   "kind": "stop",
+   "lat": 25.769469833333332,
+   "lng": -80.188961,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Circle"
+  },
+  {
+   "seq": 10,
+   "slug": "solitair-brickell",
+   "name": "Solitair Brickell",
+   "kind": "stop",
+   "lat": 25.76618,
+   "lng": -80.19462,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Solitair_Brickell"
+  },
+  {
+   "seq": 11,
+   "slug": "the-mutiny-hotel",
+   "name": "The Mutiny Hotel",
+   "kind": "stop",
+   "lat": 25.7273,
+   "lng": -80.24,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Mutiny_Hotel"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

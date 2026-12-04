@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-history-1",
+ "station_id": "miami",
+ "title": "Miami: History walk 1",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 98,
+ "config": {
+  "job_id": "miami-walk-history-1",
+  "metro_id": "miami",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Museum_of_Miami",
+   "https://en.wikipedia.org/wiki/David_W._Dyer_Federal_Building_and_United_States_Courthouse",
+   "https://en.wikipedia.org/wiki/Old_United_States_Post_Office_and_Courthouse_(Miami,_Florida)",
+   "https://en.wikipedia.org/wiki/D._A._Dorsey_House",
+   "https://en.wikipedia.org/wiki/J._W._Warner_House",
+   "https://en.wikipedia.org/wiki/Palm_Cottage_(Miami,_Florida)",
+   "https://en.wikipedia.org/wiki/William_Wagner_House",
+   "https://en.wikipedia.org/wiki/Alfred_I._DuPont_Building"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "palm-cottage-miami-florida",
+   "name": "Palm Cottage",
+   "kind": "stop",
+   "lat": 25.770555555555553,
+   "lng": -80.19250000000001,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Palm_Cottage_(Miami,_Florida)"
+  },
+  {
+   "seq": 3,
+   "slug": "alfred-i-dupont-building",
+   "name": "Alfred I. DuPont Building",
+   "kind": "stop",
+   "lat": 25.7745,
+   "lng": -80.1906,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Alfred_I._DuPont_Building"
+  },
+  {
+   "seq": 4,
+   "slug": "old-united-states-post-office-and-courthouse-miami-florida",
+   "name": "Old United States Post Office and Courthouse",
+   "kind": "stop",
+   "lat": 25.775384833333334,
+   "lng": -80.19217783333333,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Old_United_States_Post_Office_and_Courthouse_(Miami,_Florida)"
+  },
+  {
+   "seq": 5,
+   "slug": "david-w-dyer-federal-building-and-united-states-courthouse",
+   "name": "David W. Dyer Federal Building and United States Courthouse",
+   "kind": "stop",
+   "lat": 25.77722222222222,
+   "lng": -80.19277777777778,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/David_W._Dyer_Federal_Building_and_United_States_Courthouse"
+  },
+  {
+   "seq": 6,
+   "slug": "d-a-dorsey-house",
+   "name": "D. A. Dorsey House",
+   "kind": "stop",
+   "lat": 25.7825,
+   "lng": -80.19888888888889,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/D._A._Dorsey_House"
+  },
+  {
+   "seq": 7,
+   "slug": "william-wagner-house",
+   "name": "William Wagner House",
+   "kind": "stop",
+   "lat": 25.776544,
+   "lng": -80.202264,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/William_Wagner_House"
+  },
+  {
+   "seq": 8,
+   "slug": "j-w-warner-house",
+   "name": "J. W. Warner House",
+   "kind": "stop",
+   "lat": 25.772669999999998,
+   "lng": -80.20257983333333,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/J._W._Warner_House"
+  },
+  {
+   "seq": 9,
+   "slug": "museum-of-miami",
+   "name": "Museum of Miami",
+   "kind": "stop",
+   "lat": 25.7747,
+   "lng": -80.1963,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Museum_of_Miami"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

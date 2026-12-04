@@ -1,0 +1,147 @@
+{
+ "id": "miami-neighborhoods-5",
+ "station_id": "miami",
+ "title": "Miami: Neighborhoods drive 5",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 166,
+ "config": {
+  "job_id": "miami-neighborhoods-5",
+  "metro_id": "miami",
+  "theme": "neighborhoods",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/1100_Millecento",
+   "https://en.wikipedia.org/wiki/Midtown_Miami_Residences",
+   "https://en.wikipedia.org/wiki/Para%C3%ADso_Bay",
+   "https://en.wikipedia.org/wiki/Pinecrest_Gardens",
+   "https://en.wikipedia.org/wiki/Santa_Maria_(building)",
+   "https://en.wikipedia.org/wiki/The_Creek_South_Beach",
+   "https://en.wikipedia.org/wiki/The_Grand_Doubletree",
+   "https://en.wikipedia.org/wiki/University_of_Miami",
+   "https://en.wikipedia.org/wiki/Vizcaya_Museum_and_Gardens",
+   "https://en.wikipedia.org/wiki/Watson_Island"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "the-grand-doubletree",
+   "name": "The Grand Doubletree",
+   "kind": "stop",
+   "lat": 25.791507,
+   "lng": -80.186232,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Grand_Doubletree"
+  },
+  {
+   "seq": 3,
+   "slug": "midtown-miami-residences",
+   "name": "Midtown Miami Residences",
+   "kind": "stop",
+   "lat": 25.808333333333334,
+   "lng": -80.19222222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Midtown_Miami_Residences"
+  },
+  {
+   "seq": 4,
+   "slug": "paraiso-bay",
+   "name": "Paraíso Bay",
+   "kind": "stop",
+   "lat": 25.8062,
+   "lng": -80.1862,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Para%C3%ADso_Bay"
+  },
+  {
+   "seq": 5,
+   "slug": "watson-island",
+   "name": "Watson Island",
+   "kind": "stop",
+   "lat": 25.784722222222225,
+   "lng": -80.17583333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Watson_Island"
+  },
+  {
+   "seq": 6,
+   "slug": "the-creek-south-beach",
+   "name": "The Creek South Beach",
+   "kind": "stop",
+   "lat": 25.77823,
+   "lng": -80.13214,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Creek_South_Beach"
+  },
+  {
+   "seq": 7,
+   "slug": "1100-millecento",
+   "name": "1100 Millecento",
+   "kind": "stop",
+   "lat": 25.763203,
+   "lng": -80.19343,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1100_Millecento"
+  },
+  {
+   "seq": 8,
+   "slug": "santa-maria-building",
+   "name": "Santa Maria",
+   "kind": "stop",
+   "lat": 25.755405,
+   "lng": -80.194839,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Santa_Maria_(building)"
+  },
+  {
+   "seq": 9,
+   "slug": "vizcaya-museum-and-gardens",
+   "name": "Vizcaya Museum and Gardens",
+   "kind": "stop",
+   "lat": 25.74361111111111,
+   "lng": -80.21027777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Vizcaya_Museum_and_Gardens"
+  },
+  {
+   "seq": 10,
+   "slug": "pinecrest-gardens",
+   "name": "Pinecrest Gardens",
+   "kind": "stop",
+   "lat": 25.669444444444444,
+   "lng": -80.28583333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Pinecrest_Gardens"
+  },
+  {
+   "seq": 11,
+   "slug": "university-of-miami",
+   "name": "University of Miami",
+   "kind": "stop",
+   "lat": 25.7216,
+   "lng": -80.2793,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/University_of_Miami"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

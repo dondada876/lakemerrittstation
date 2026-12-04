@@ -1,0 +1,147 @@
+{
+ "id": "miami-scenic-2",
+ "station_id": "miami",
+ "title": "Miami: Scenic drive 2",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 108,
+ "config": {
+  "job_id": "miami-scenic-2",
+  "metro_id": "miami",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bayfront_Park_station",
+   "https://en.wikipedia.org/wiki/Aria_on_the_Bay",
+   "https://en.wikipedia.org/wiki/E._G._Sewell_Park",
+   "https://en.wikipedia.org/wiki/Flamingo_Field",
+   "https://en.wikipedia.org/wiki/Flamingo_Hotel,_Miami_Beach",
+   "https://en.wikipedia.org/wiki/1201_Brickell_Bay_Drive",
+   "https://en.wikipedia.org/wiki/Alice_Wainwright_Park",
+   "https://en.wikipedia.org/wiki/Continuum_on_South_Beach",
+   "https://en.wikipedia.org/wiki/I-395_Signature_Bridge",
+   "https://en.wikipedia.org/wiki/Icon_at_South_Beach"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "e-g-sewell-park",
+   "name": "E. G. Sewell Park",
+   "kind": "stop",
+   "lat": 25.785,
+   "lng": -80.22416666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/E._G._Sewell_Park"
+  },
+  {
+   "seq": 3,
+   "slug": "alice-wainwright-park",
+   "name": "Alice Wainwright Park",
+   "kind": "stop",
+   "lat": 25.749,
+   "lng": -80.205,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alice_Wainwright_Park"
+  },
+  {
+   "seq": 4,
+   "slug": "1201-brickell-bay-drive",
+   "name": "1201 Brickell Bay Drive",
+   "kind": "stop",
+   "lat": 25.7618,
+   "lng": -80.1918,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1201_Brickell_Bay_Drive"
+  },
+  {
+   "seq": 5,
+   "slug": "continuum-on-south-beach",
+   "name": "Continuum on South Beach",
+   "kind": "stop",
+   "lat": 25.766876,
+   "lng": -80.132861,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Continuum_on_South_Beach"
+  },
+  {
+   "seq": 6,
+   "slug": "icon-at-south-beach",
+   "name": "Icon at South Beach",
+   "kind": "stop",
+   "lat": 25.773944,
+   "lng": -80.141074,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Icon_at_South_Beach"
+  },
+  {
+   "seq": 7,
+   "slug": "flamingo-field",
+   "name": "Flamingo Field",
+   "kind": "stop",
+   "lat": 25.785833333333336,
+   "lng": -80.13777777777779,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Flamingo_Field"
+  },
+  {
+   "seq": 8,
+   "slug": "flamingo-hotel-miami-beach",
+   "name": "Flamingo Hotel, Miami Beach",
+   "kind": "stop",
+   "lat": 25.787,
+   "lng": -80.1447,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Flamingo_Hotel,_Miami_Beach"
+  },
+  {
+   "seq": 9,
+   "slug": "aria-on-the-bay",
+   "name": "Aria on the Bay",
+   "kind": "stop",
+   "lat": 25.793336,
+   "lng": -80.18693,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Aria_on_the_Bay"
+  },
+  {
+   "seq": 10,
+   "slug": "i-395-signature-bridge",
+   "name": "I-395 Signature Bridge",
+   "kind": "stop",
+   "lat": 25.78593,
+   "lng": -80.18909,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/I-395_Signature_Bridge"
+  },
+  {
+   "seq": 11,
+   "slug": "bayfront-park-station",
+   "name": "Bayfront Park station",
+   "kind": "stop",
+   "lat": 25.773055555555555,
+   "lng": -80.18722222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bayfront_Park_station"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "miami-art-murals-5",
+ "station_id": "miami",
+ "title": "Miami: Art Murals drive 5",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 161,
+ "config": {
+  "job_id": "miami-art-murals-5",
+  "metro_id": "miami",
+  "theme": "art-murals",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sears,_Roebuck_and_Company_Department_Store_(Miami,_Florida)",
+   "https://en.wikipedia.org/wiki/Locust_Projects",
+   "https://en.wikipedia.org/wiki/National_Hotel_(Miami_Beach,_Florida)",
+   "https://en.wikipedia.org/wiki/Wolfsonian%E2%80%93FIU",
+   "https://en.wikipedia.org/wiki/2010_Sony_Ericsson_Open",
+   "https://en.wikipedia.org/wiki/500_Brickell",
+   "https://en.wikipedia.org/wiki/Ace_Theatre",
+   "https://en.wikipedia.org/wiki/Alice_Wainwright_Park",
+   "https://en.wikipedia.org/wiki/Arden_%22Doc%22_Thomas_House",
+   "https://en.wikipedia.org/wiki/Aria_on_the_Bay"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "500-brickell",
+   "name": "500 Brickell",
+   "kind": "stop",
+   "lat": 25.76845,
+   "lng": -80.19019,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/500_Brickell"
+  },
+  {
+   "seq": 3,
+   "slug": "alice-wainwright-park",
+   "name": "Alice Wainwright Park",
+   "kind": "stop",
+   "lat": 25.749,
+   "lng": -80.205,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Alice_Wainwright_Park"
+  },
+  {
+   "seq": 4,
+   "slug": "ace-theatre",
+   "name": "Ace Theatre",
+   "kind": "stop",
+   "lat": 25.7275,
+   "lng": -80.25222222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ace_Theatre"
+  },
+  {
+   "seq": 5,
+   "slug": "arden-doc-thomas-house",
+   "name": "Arden \"Doc\" Thomas House",
+   "kind": "stop",
+   "lat": 25.703888888888887,
+   "lng": -80.28416666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Arden_%22Doc%22_Thomas_House"
+  },
+  {
+   "seq": 6,
+   "slug": "2010-sony-ericsson-open",
+   "name": "2010 Sony Ericsson Open",
+   "kind": "stop",
+   "lat": 25.708055555555553,
+   "lng": -80.1588888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/2010_Sony_Ericsson_Open"
+  },
+  {
+   "seq": 7,
+   "slug": "wolfsonian-fiu",
+   "name": "Wolfsonian–FIU",
+   "kind": "stop",
+   "lat": 25.78084,
+   "lng": -80.13257,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Wolfsonian%E2%80%93FIU"
+  },
+  {
+   "seq": 8,
+   "slug": "national-hotel-miami-beach-florida",
+   "name": "National Hotel",
+   "kind": "stop",
+   "lat": 25.7919,
+   "lng": -80.1294,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/National_Hotel_(Miami_Beach,_Florida)"
+  },
+  {
+   "seq": 9,
+   "slug": "locust-projects",
+   "name": "Locust Projects",
+   "kind": "stop",
+   "lat": 25.81238888888889,
+   "lng": -80.19558333333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Locust_Projects"
+  },
+  {
+   "seq": 10,
+   "slug": "aria-on-the-bay",
+   "name": "Aria on the Bay",
+   "kind": "stop",
+   "lat": 25.793336,
+   "lng": -80.18693,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Aria_on_the_Bay"
+  },
+  {
+   "seq": 11,
+   "slug": "sears-roebuck-and-company-department-store-miami-florida",
+   "name": "Sears, Roebuck and Company Department Store",
+   "kind": "stop",
+   "lat": 25.787222222222223,
+   "lng": -80.19,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Sears,_Roebuck_and_Company_Department_Store_(Miami,_Florida)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

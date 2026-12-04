@@ -1,0 +1,147 @@
+{
+ "id": "miami-scenic-11",
+ "station_id": "miami",
+ "title": "Miami: Scenic drive 11",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 191,
+ "config": {
+  "job_id": "miami-scenic-11",
+  "metro_id": "miami",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Miami_Beach_Convention_Center",
+   "https://en.wikipedia.org/wiki/Miami_Beach_Post_Office",
+   "https://en.wikipedia.org/wiki/North_Shore_Historic_District_(Miami_Beach,_Florida)",
+   "https://en.wikipedia.org/wiki/Paramount_Miami_Worldcenter",
+   "https://en.wikipedia.org/wiki/Riverside_(Miami)",
+   "https://en.wikipedia.org/wiki/Shops_at_Merrick_Park",
+   "https://en.wikipedia.org/wiki/St._Patrick_Catholic_Church_(Miami_Beach)",
+   "https://en.wikipedia.org/wiki/Tropical_Park",
+   "https://en.wikipedia.org/wiki/Virginia_Key",
+   "https://en.wikipedia.org/wiki/1111_Lincoln_Road"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "paramount-miami-worldcenter",
+   "name": "Paramount Miami Worldcenter",
+   "kind": "stop",
+   "lat": 25.7825,
+   "lng": -80.19194444444445,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Paramount_Miami_Worldcenter"
+  },
+  {
+   "seq": 3,
+   "slug": "north-shore-historic-district-miami-beach-florida",
+   "name": "North Shore Historic District",
+   "kind": "stop",
+   "lat": 25.861111111111114,
+   "lng": -80.12472222222222,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/North_Shore_Historic_District_(Miami_Beach,_Florida)"
+  },
+  {
+   "seq": 4,
+   "slug": "st-patrick-catholic-church-miami-beach",
+   "name": "St. Patrick Catholic Church",
+   "kind": "stop",
+   "lat": 25.811483,
+   "lng": -80.13508,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/St._Patrick_Catholic_Church_(Miami_Beach)"
+  },
+  {
+   "seq": 5,
+   "slug": "miami-beach-convention-center",
+   "name": "Miami Beach Convention Center",
+   "kind": "stop",
+   "lat": 25.7948,
+   "lng": -80.1332,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Beach_Convention_Center"
+  },
+  {
+   "seq": 6,
+   "slug": "1111-lincoln-road",
+   "name": "1111 Lincoln Road",
+   "kind": "stop",
+   "lat": 25.791,
+   "lng": -80.141,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1111_Lincoln_Road"
+  },
+  {
+   "seq": 7,
+   "slug": "miami-beach-post-office",
+   "name": "Miami Beach Post Office",
+   "kind": "stop",
+   "lat": 25.784444444444446,
+   "lng": -80.1325,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Beach_Post_Office"
+  },
+  {
+   "seq": 8,
+   "slug": "virginia-key",
+   "name": "Virginia Key",
+   "kind": "stop",
+   "lat": 25.73638888888889,
+   "lng": -80.15555555555557,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Virginia_Key"
+  },
+  {
+   "seq": 9,
+   "slug": "shops-at-merrick-park",
+   "name": "Shops at Merrick Park",
+   "kind": "stop",
+   "lat": 25.731167,
+   "lng": -80.259662,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Shops_at_Merrick_Park"
+  },
+  {
+   "seq": 10,
+   "slug": "tropical-park",
+   "name": "Tropical Park",
+   "kind": "stop",
+   "lat": 25.732,
+   "lng": -80.323,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Tropical_Park"
+  },
+  {
+   "seq": 11,
+   "slug": "riverside-miami",
+   "name": "Riverside",
+   "kind": "stop",
+   "lat": 25.77361111111111,
+   "lng": -80.20833333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Riverside_(Miami)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

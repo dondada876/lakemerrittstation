@@ -1,0 +1,147 @@
+{
+ "id": "miami-food-local-4",
+ "station_id": "miami",
+ "title": "Miami: Food Local drive 4",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 189,
+ "config": {
+  "job_id": "miami-food-local-4",
+  "metro_id": "miami",
+  "theme": "food-local",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hiden_(restaurant)",
+   "https://en.wikipedia.org/wiki/Shingo_(restaurant)",
+   "https://en.wikipedia.org/wiki/The_Forge_(restaurant)",
+   "https://en.wikipedia.org/wiki/Vue_at_Brickell",
+   "https://en.wikipedia.org/wiki/Burger_King",
+   "https://en.wikipedia.org/wiki/Citigroup_Center_(Miami)",
+   "https://en.wikipedia.org/wiki/Collins_Park,_Miami_Beach",
+   "https://en.wikipedia.org/wiki/Dadeland_North_station",
+   "https://en.wikipedia.org/wiki/Edgewater_(Miami)",
+   "https://en.wikipedia.org/wiki/Edison_Courts"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "vue-at-brickell",
+   "name": "Vue at Brickell",
+   "kind": "stop",
+   "lat": 25.76188,
+   "lng": -80.1936,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Vue_at_Brickell"
+  },
+  {
+   "seq": 3,
+   "slug": "shingo-restaurant",
+   "name": "Shingo",
+   "kind": "stop",
+   "lat": 25.7531,
+   "lng": -80.2567,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Shingo_(restaurant)"
+  },
+  {
+   "seq": 4,
+   "slug": "dadeland-north-station",
+   "name": "Dadeland North station",
+   "kind": "stop",
+   "lat": 25.691666666666666,
+   "lng": -80.30499999999999,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Dadeland_North_station"
+  },
+  {
+   "seq": 5,
+   "slug": "burger-king",
+   "name": "Burger King",
+   "kind": "stop",
+   "lat": 25.782777777777778,
+   "lng": -80.28999999999999,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Burger_King"
+  },
+  {
+   "seq": 6,
+   "slug": "hiden-restaurant",
+   "name": "Hiden",
+   "kind": "stop",
+   "lat": 25.800833333333333,
+   "lng": -80.20138888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hiden_(restaurant)"
+  },
+  {
+   "seq": 7,
+   "slug": "edgewater-miami",
+   "name": "Edgewater",
+   "kind": "stop",
+   "lat": 25.802222222222223,
+   "lng": -80.19,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Edgewater_(Miami)"
+  },
+  {
+   "seq": 8,
+   "slug": "edison-courts",
+   "name": "Edison Courts",
+   "kind": "stop",
+   "lat": 25.835278,
+   "lng": -80.202564,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Edison_Courts"
+  },
+  {
+   "seq": 9,
+   "slug": "the-forge-restaurant",
+   "name": "The Forge",
+   "kind": "stop",
+   "lat": 25.813684,
+   "lng": -80.128469,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Forge_(restaurant)"
+  },
+  {
+   "seq": 10,
+   "slug": "collins-park-miami-beach",
+   "name": "Collins Park, Miami Beach",
+   "kind": "stop",
+   "lat": 25.797,
+   "lng": -80.13,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Collins_Park,_Miami_Beach"
+  },
+  {
+   "seq": 11,
+   "slug": "citigroup-center-miami",
+   "name": "Citigroup Center",
+   "kind": "stop",
+   "lat": 25.77222,
+   "lng": -80.186748,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Citigroup_Center_(Miami)"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

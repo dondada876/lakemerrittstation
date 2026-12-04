@@ -1,0 +1,147 @@
+{
+ "id": "miami-history-8",
+ "station_id": "miami",
+ "title": "Miami: History drive 8",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 193,
+ "config": {
+  "job_id": "miami-history-8",
+  "metro_id": "miami",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/One_Thousand_Museum",
+   "https://en.wikipedia.org/wiki/USCGC_Lotus",
+   "https://en.wikipedia.org/wiki/Villa_Serena",
+   "https://en.wikipedia.org/wiki/World_Erotic_Art_Museum",
+   "https://en.wikipedia.org/wiki/Allapattah",
+   "https://en.wikipedia.org/wiki/Arts_%26_Entertainment_District",
+   "https://en.wikipedia.org/wiki/Atlantic_Gas_Station",
+   "https://en.wikipedia.org/wiki/Atlantis_Condominium",
+   "https://en.wikipedia.org/wiki/Bill_Baggs_Cape_Florida_State_Park",
+   "https://en.wikipedia.org/wiki/Blue_and_Green_Diamond"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "atlantic-gas-station",
+   "name": "Atlantic Gas Station",
+   "kind": "stop",
+   "lat": 25.778390833333333,
+   "lng": -80.205966,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Atlantic_Gas_Station"
+  },
+  {
+   "seq": 3,
+   "slug": "atlantis-condominium",
+   "name": "Atlantis Condominium",
+   "kind": "stop",
+   "lat": 25.752971,
+   "lng": -80.198641,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Atlantis_Condominium"
+  },
+  {
+   "seq": 4,
+   "slug": "villa-serena",
+   "name": "Villa Serena",
+   "kind": "stop",
+   "lat": 25.747194444444446,
+   "lng": -80.20830555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Villa_Serena"
+  },
+  {
+   "seq": 5,
+   "slug": "bill-baggs-cape-florida-state-park",
+   "name": "Bill Baggs Cape Florida State Park",
+   "kind": "stop",
+   "lat": 25.673611,
+   "lng": -80.159444,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bill_Baggs_Cape_Florida_State_Park"
+  },
+  {
+   "seq": 6,
+   "slug": "world-erotic-art-museum",
+   "name": "World Erotic Art Museum",
+   "kind": "stop",
+   "lat": 25.783295,
+   "lng": -80.132102,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/World_Erotic_Art_Museum"
+  },
+  {
+   "seq": 7,
+   "slug": "uscgc-lotus",
+   "name": "USCGC Lotus",
+   "kind": "stop",
+   "lat": 25.8483,
+   "lng": -80.0775,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/USCGC_Lotus"
+  },
+  {
+   "seq": 8,
+   "slug": "blue-and-green-diamond",
+   "name": "Blue and Green Diamond",
+   "kind": "stop",
+   "lat": 25.822834,
+   "lng": -80.121411,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Blue_and_Green_Diamond"
+  },
+  {
+   "seq": 9,
+   "slug": "allapattah",
+   "name": "Allapattah",
+   "kind": "stop",
+   "lat": 25.815,
+   "lng": -80.224,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Allapattah"
+  },
+  {
+   "seq": 10,
+   "slug": "arts-entertainment-district",
+   "name": "Arts & Entertainment District",
+   "kind": "stop",
+   "lat": 25.798964,
+   "lng": -80.189552,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Arts_%26_Entertainment_District"
+  },
+  {
+   "seq": 11,
+   "slug": "one-thousand-museum",
+   "name": "One Thousand Museum",
+   "kind": "stop",
+   "lat": 25.7841,
+   "lng": -80.19,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/One_Thousand_Museum"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

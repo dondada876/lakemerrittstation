@@ -1,0 +1,147 @@
+{
+ "id": "miami-scenic-18",
+ "station_id": "miami",
+ "title": "Miami: Scenic drive 18",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 157,
+ "config": {
+  "job_id": "miami-scenic-18",
+  "metro_id": "miami",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tequesta_Point",
+   "https://en.wikipedia.org/wiki/Torch_of_Friendship",
+   "https://en.wikipedia.org/wiki/1221_Brickell_Building",
+   "https://en.wikipedia.org/wiki/1974_Miami_DEA_building_collapse",
+   "https://en.wikipedia.org/wiki/2010_Sony_Ericsson_Open",
+   "https://en.wikipedia.org/wiki/5th_Street_Gym",
+   "https://en.wikipedia.org/wiki/701_Brickell_Avenue",
+   "https://en.wikipedia.org/wiki/Allison_Island",
+   "https://en.wikipedia.org/wiki/Bal_Harbour_Shops",
+   "https://en.wikipedia.org/wiki/Bass_Museum"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "tequesta-point",
+   "name": "Tequesta Point",
+   "kind": "stop",
+   "lat": 25.7694,
+   "lng": -80.1833,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Tequesta_Point"
+  },
+  {
+   "seq": 3,
+   "slug": "701-brickell-avenue",
+   "name": "701 Brickell Avenue",
+   "kind": "stop",
+   "lat": 25.76682,
+   "lng": -80.19062,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/701_Brickell_Avenue"
+  },
+  {
+   "seq": 4,
+   "slug": "1221-brickell-building",
+   "name": "1221 Brickell Building",
+   "kind": "stop",
+   "lat": 25.7613,
+   "lng": -80.1913,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1221_Brickell_Building"
+  },
+  {
+   "seq": 5,
+   "slug": "2010-sony-ericsson-open",
+   "name": "2010 Sony Ericsson Open",
+   "kind": "stop",
+   "lat": 25.708055555555553,
+   "lng": -80.1588888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/2010_Sony_Ericsson_Open"
+  },
+  {
+   "seq": 6,
+   "slug": "5th-street-gym",
+   "name": "5th Street Gym",
+   "kind": "stop",
+   "lat": 25.786527777777778,
+   "lng": -80.1413888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/5th_Street_Gym"
+  },
+  {
+   "seq": 7,
+   "slug": "bass-museum",
+   "name": "Bass Museum",
+   "kind": "stop",
+   "lat": 25.7973966,
+   "lng": -80.1299536,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bass_Museum"
+  },
+  {
+   "seq": 8,
+   "slug": "allison-island",
+   "name": "Allison Island",
+   "kind": "stop",
+   "lat": 25.845977,
+   "lng": -80.123806,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Allison_Island"
+  },
+  {
+   "seq": 9,
+   "slug": "bal-harbour-shops",
+   "name": "Bal Harbour Shops",
+   "kind": "stop",
+   "lat": 25.88825,
+   "lng": -80.12519,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bal_Harbour_Shops"
+  },
+  {
+   "seq": 10,
+   "slug": "1974-miami-dea-building-collapse",
+   "name": "1974 Miami DEA building collapse",
+   "kind": "stop",
+   "lat": 25.786,
+   "lng": -80.191,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/1974_Miami_DEA_building_collapse"
+  },
+  {
+   "seq": 11,
+   "slug": "torch-of-friendship",
+   "name": "Torch of Friendship",
+   "kind": "stop",
+   "lat": 25.777642,
+   "lng": -80.18764,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Torch_of_Friendship"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

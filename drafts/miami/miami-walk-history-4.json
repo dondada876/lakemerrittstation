@@ -1,0 +1,125 @@
+{
+ "id": "miami-walk-history-4",
+ "station_id": "miami",
+ "title": "Miami: History walk 4",
+ "mode": "walk",
+ "tier": "audio",
+ "status": "draft",
+ "est_minutes": 127,
+ "config": {
+  "job_id": "miami-walk-history-4",
+  "metro_id": "miami",
+  "theme": "history",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Central_Baptist_Church_(Miami)",
+   "https://en.wikipedia.org/wiki/Ten_Museum_Park",
+   "https://en.wikipedia.org/wiki/Fire_Station_No._4_(Miami,_Florida)",
+   "https://en.wikipedia.org/wiki/Huntington_Building",
+   "https://en.wikipedia.org/wiki/J_%26_S_Building",
+   "https://en.wikipedia.org/wiki/Miami_Shipbuilding",
+   "https://en.wikipedia.org/wiki/MiamiCentral",
+   "https://en.wikipedia.org/wiki/Mount_Zion_Baptist_Church_(Miami)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  },
+  {
+   "seq": 2,
+   "slug": "miamicentral",
+   "name": "MiamiCentral",
+   "kind": "stop",
+   "lat": 25.77753,
+   "lng": -80.19578,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/MiamiCentral"
+  },
+  {
+   "seq": 3,
+   "slug": "mount-zion-baptist-church-miami",
+   "name": "Mount Zion Baptist Church",
+   "kind": "stop",
+   "lat": 25.782875999999998,
+   "lng": -80.19990583333333,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Mount_Zion_Baptist_Church_(Miami)"
+  },
+  {
+   "seq": 4,
+   "slug": "j-s-building",
+   "name": "J & S Building",
+   "kind": "stop",
+   "lat": 25.783093833333332,
+   "lng": -80.198256,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/J_%26_S_Building"
+  },
+  {
+   "seq": 5,
+   "slug": "ten-museum-park",
+   "name": "Ten Museum Park",
+   "kind": "stop",
+   "lat": 25.7846,
+   "lng": -80.19,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Ten_Museum_Park"
+  },
+  {
+   "seq": 6,
+   "slug": "central-baptist-church-miami",
+   "name": "Central Baptist Church",
+   "kind": "stop",
+   "lat": 25.775277777777777,
+   "lng": -80.19194444444445,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Central_Baptist_Church_(Miami)"
+  },
+  {
+   "seq": 7,
+   "slug": "huntington-building",
+   "name": "Huntington Building",
+   "kind": "stop",
+   "lat": 25.773333333333333,
+   "lng": -80.190443,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Huntington_Building"
+  },
+  {
+   "seq": 8,
+   "slug": "fire-station-no-4-miami-florida",
+   "name": "Fire Station No. 4",
+   "kind": "stop",
+   "lat": 25.764166666666668,
+   "lng": -80.19333333333334,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Fire_Station_No._4_(Miami,_Florida)"
+  },
+  {
+   "seq": 9,
+   "slug": "miami-shipbuilding",
+   "name": "Miami Shipbuilding",
+   "kind": "stop",
+   "lat": 25.768056,
+   "lng": -80.197389,
+   "trigger_radius_m": 50,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Shipbuilding"
+  },
+  {
+   "seq": 10,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 50
+  }
+ ]
+}

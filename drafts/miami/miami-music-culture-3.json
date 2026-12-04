@@ -1,0 +1,147 @@
+{
+ "id": "miami-music-culture-3",
+ "station_id": "miami",
+ "title": "Miami: Music Culture drive 3",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 159,
+ "config": {
+  "job_id": "miami-music-culture-3",
+  "metro_id": "miami",
+  "theme": "music-culture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roxy_Theater_(Miami_Beach)",
+   "https://en.wikipedia.org/wiki/Lyric_Theater_(Miami)",
+   "https://en.wikipedia.org/wiki/Woman%27s_Club_of_Coconut_Grove",
+   "https://en.wikipedia.org/wiki/Bayside_Marketplace",
+   "https://en.wikipedia.org/wiki/Factory_Town",
+   "https://en.wikipedia.org/wiki/Little_Haiti",
+   "https://en.wikipedia.org/wiki/Little_Havana",
+   "https://en.wikipedia.org/wiki/Arts_%26_Entertainment_District",
+   "https://en.wikipedia.org/wiki/Bayshore_(Miami_Beach)",
+   "https://en.wikipedia.org/wiki/Blue_and_Green_Diamond"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "lyric-theater-miami",
+   "name": "Lyric Theater",
+   "kind": "stop",
+   "lat": 25.781888888888886,
+   "lng": -80.19800000000001,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lyric_Theater_(Miami)"
+  },
+  {
+   "seq": 3,
+   "slug": "little-havana",
+   "name": "Little Havana",
+   "kind": "stop",
+   "lat": 25.772577777777776,
+   "lng": -80.2145888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Little_Havana"
+  },
+  {
+   "seq": 4,
+   "slug": "woman-s-club-of-coconut-grove",
+   "name": "Woman's Club of Coconut Grove",
+   "kind": "stop",
+   "lat": 25.72694444444444,
+   "lng": -80.24,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Woman%27s_Club_of_Coconut_Grove"
+  },
+  {
+   "seq": 5,
+   "slug": "factory-town",
+   "name": "Factory Town",
+   "kind": "stop",
+   "lat": 25.817,
+   "lng": -80.258,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Factory_Town"
+  },
+  {
+   "seq": 6,
+   "slug": "little-haiti",
+   "name": "Little Haiti",
+   "kind": "stop",
+   "lat": 25.824385,
+   "lng": -80.190711,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Little_Haiti"
+  },
+  {
+   "seq": 7,
+   "slug": "blue-and-green-diamond",
+   "name": "Blue and Green Diamond",
+   "kind": "stop",
+   "lat": 25.822834,
+   "lng": -80.121411,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Blue_and_Green_Diamond"
+  },
+  {
+   "seq": 8,
+   "slug": "bayshore-miami-beach",
+   "name": "Bayshore",
+   "kind": "stop",
+   "lat": 25.807464,
+   "lng": -80.132217,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bayshore_(Miami_Beach)"
+  },
+  {
+   "seq": 9,
+   "slug": "roxy-theater-miami-beach",
+   "name": "Roxy Theater",
+   "kind": "stop",
+   "lat": 25.78816666666667,
+   "lng": -80.13166666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Roxy_Theater_(Miami_Beach)"
+  },
+  {
+   "seq": 10,
+   "slug": "arts-entertainment-district",
+   "name": "Arts & Entertainment District",
+   "kind": "stop",
+   "lat": 25.798964,
+   "lng": -80.189552,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Arts_%26_Entertainment_District"
+  },
+  {
+   "seq": 11,
+   "slug": "bayside-marketplace",
+   "name": "Bayside Marketplace",
+   "kind": "stop",
+   "lat": 25.77831,
+   "lng": -80.186452,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Bayside_Marketplace"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "miami-nature-parks-9",
+ "station_id": "miami",
+ "title": "Miami: Nature Parks drive 9",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 203,
+ "config": {
+  "job_id": "miami-nature-parks-9",
+  "metro_id": "miami",
+  "theme": "nature-parks",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012_Sony_Ericsson_Open",
+   "https://en.wikipedia.org/wiki/Brickell_World_Plaza",
+   "https://en.wikipedia.org/wiki/Dadeland_Station",
+   "https://en.wikipedia.org/wiki/Emerson_Dorsch_Gallery",
+   "https://en.wikipedia.org/wiki/Entrance_to_Central_Miami",
+   "https://en.wikipedia.org/wiki/Flamingo_Field",
+   "https://en.wikipedia.org/wiki/G._Carl_Adams_House",
+   "https://en.wikipedia.org/wiki/Glenn_Curtiss_Mansion",
+   "https://en.wikipedia.org/wiki/Hialeah_Market_station",
+   "https://en.wikipedia.org/wiki/Holocaust_Memorial_of_the_Greater_Miami_Jewish_Federation"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "brickell-world-plaza",
+   "name": "Brickell World Plaza",
+   "kind": "stop",
+   "lat": 25.767619444444442,
+   "lng": -80.19058333333334,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_World_Plaza"
+  },
+  {
+   "seq": 3,
+   "slug": "2012-sony-ericsson-open",
+   "name": "2012 Sony Ericsson Open",
+   "kind": "stop",
+   "lat": 25.708055555555553,
+   "lng": -80.1588888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/2012_Sony_Ericsson_Open"
+  },
+  {
+   "seq": 4,
+   "slug": "flamingo-field",
+   "name": "Flamingo Field",
+   "kind": "stop",
+   "lat": 25.785833333333336,
+   "lng": -80.13777777777779,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Flamingo_Field"
+  },
+  {
+   "seq": 5,
+   "slug": "holocaust-memorial-of-the-greater-miami-jewish-federation",
+   "name": "Holocaust Memorial of the Greater Miami Jewish Federation",
+   "kind": "stop",
+   "lat": 25.795506,
+   "lng": -80.136219,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Holocaust_Memorial_of_the_Greater_Miami_Jewish_Federation"
+  },
+  {
+   "seq": 6,
+   "slug": "hialeah-market-station",
+   "name": "Hialeah Market station",
+   "kind": "stop",
+   "lat": 25.811666666666667,
+   "lng": -80.25888888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hialeah_Market_station"
+  },
+  {
+   "seq": 7,
+   "slug": "glenn-curtiss-mansion",
+   "name": "Glenn Curtiss Mansion",
+   "kind": "stop",
+   "lat": 25.809722222222224,
+   "lng": -80.28361111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Glenn_Curtiss_Mansion"
+  },
+  {
+   "seq": 8,
+   "slug": "g-carl-adams-house",
+   "name": "G. Carl Adams House",
+   "kind": "stop",
+   "lat": 25.815,
+   "lng": -80.29666666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/G._Carl_Adams_House"
+  },
+  {
+   "seq": 9,
+   "slug": "entrance-to-central-miami",
+   "name": "Entrance to Central Miami",
+   "kind": "stop",
+   "lat": 25.738589833333336,
+   "lng": -80.28727283333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Entrance_to_Central_Miami"
+  },
+  {
+   "seq": 10,
+   "slug": "dadeland-station",
+   "name": "Dadeland Station",
+   "kind": "stop",
+   "lat": 25.693474,
+   "lng": -80.306419,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Dadeland_Station"
+  },
+  {
+   "seq": 11,
+   "slug": "emerson-dorsch-gallery",
+   "name": "Emerson Dorsch Gallery",
+   "kind": "stop",
+   "lat": 25.7513,
+   "lng": -80.216,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Emerson_Dorsch_Gallery"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

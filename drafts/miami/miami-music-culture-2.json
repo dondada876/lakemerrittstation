@@ -1,0 +1,147 @@
+{
+ "id": "miami-music-culture-2",
+ "station_id": "miami",
+ "title": "Miami: Music Culture drive 2",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 174,
+ "config": {
+  "job_id": "miami-music-culture-2",
+  "metro_id": "miami",
+  "theme": "music-culture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lincoln_Theatre_(Miami_Beach,_Florida)",
+   "https://en.wikipedia.org/wiki/Ultra_Music_Festival",
+   "https://en.wikipedia.org/wiki/Coconut_Grove_Sailing_Club",
+   "https://en.wikipedia.org/wiki/Coral_Gables_Woman%27s_Club",
+   "https://en.wikipedia.org/wiki/Country_Club_Estates_TR",
+   "https://en.wikipedia.org/wiki/Historic_Overtown/Lyric_Theatre_station",
+   "https://en.wikipedia.org/wiki/Jerry_Herman_Ring_Theatre",
+   "https://en.wikipedia.org/wiki/Ku_Klux_Klan_raid_of_La_Paloma_nightclub",
+   "https://en.wikipedia.org/wiki/Miami_Women%27s_Club",
+   "https://en.wikipedia.org/wiki/Tower_Theater_(Miami,_Florida)"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "tower-theater-miami-florida",
+   "name": "Tower Theater",
+   "kind": "stop",
+   "lat": 25.76567222222222,
+   "lng": -80.2194638888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Tower_Theater_(Miami,_Florida)"
+  },
+  {
+   "seq": 3,
+   "slug": "coral-gables-woman-s-club",
+   "name": "Coral Gables Woman's Club",
+   "kind": "stop",
+   "lat": 25.761111111111113,
+   "lng": -80.25777777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coral_Gables_Woman%27s_Club"
+  },
+  {
+   "seq": 4,
+   "slug": "coconut-grove-sailing-club",
+   "name": "Coconut Grove Sailing Club",
+   "kind": "stop",
+   "lat": 25.72597222222222,
+   "lng": -80.23930555555556,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Coconut_Grove_Sailing_Club"
+  },
+  {
+   "seq": 5,
+   "slug": "jerry-herman-ring-theatre",
+   "name": "Jerry Herman Ring Theatre",
+   "kind": "stop",
+   "lat": 25.71963333333333,
+   "lng": -80.28010555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Jerry_Herman_Ring_Theatre"
+  },
+  {
+   "seq": 6,
+   "slug": "country-club-estates-tr",
+   "name": "Country Club Estates TR",
+   "kind": "stop",
+   "lat": 25.81972222222222,
+   "lng": -80.2911111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Country_Club_Estates_TR"
+  },
+  {
+   "seq": 7,
+   "slug": "ku-klux-klan-raid-of-la-paloma-nightclub",
+   "name": "Ku Klux Klan raid of La Paloma nightclub",
+   "kind": "stop",
+   "lat": 25.8397,
+   "lng": -80.2417,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ku_Klux_Klan_raid_of_La_Paloma_nightclub"
+  },
+  {
+   "seq": 8,
+   "slug": "lincoln-theatre-miami-beach-florida",
+   "name": "Lincoln Theatre",
+   "kind": "stop",
+   "lat": 25.7907777,
+   "lng": -80.133969,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lincoln_Theatre_(Miami_Beach,_Florida)"
+  },
+  {
+   "seq": 9,
+   "slug": "miami-women-s-club",
+   "name": "Miami Women's Club",
+   "kind": "stop",
+   "lat": 25.792177833333334,
+   "lng": -80.18600383333333,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Women%27s_Club"
+  },
+  {
+   "seq": 10,
+   "slug": "ultra-music-festival",
+   "name": "Ultra Music Festival",
+   "kind": "stop",
+   "lat": 25.784773,
+   "lng": -80.186934,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Ultra_Music_Festival"
+  },
+  {
+   "seq": 11,
+   "slug": "historic-overtown-lyric-theatre-station",
+   "name": "Historic Overtown/Lyric Theatre station",
+   "kind": "stop",
+   "lat": 25.780833333333334,
+   "lng": -80.19611111111111,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Historic_Overtown/Lyric_Theatre_station"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

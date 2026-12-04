@@ -1,0 +1,147 @@
+{
+ "id": "miami-scenic-13",
+ "station_id": "miami",
+ "title": "Miami: Scenic drive 13",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 157,
+ "config": {
+  "job_id": "miami-scenic-13",
+  "metro_id": "miami",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roxy_Theater_(Miami_Beach)",
+   "https://en.wikipedia.org/wiki/The_Setai_Miami_Beach",
+   "https://en.wikipedia.org/wiki/Tropical_Park_Stadium",
+   "https://en.wikipedia.org/wiki/Aston_Martin_Residences",
+   "https://en.wikipedia.org/wiki/Brickell_House",
+   "https://en.wikipedia.org/wiki/Edgewater_(Miami)",
+   "https://en.wikipedia.org/wiki/Emerson_Dorsch_Gallery",
+   "https://en.wikipedia.org/wiki/Flagler_Monument_Island",
+   "https://en.wikipedia.org/wiki/Flamingo/Lummus",
+   "https://en.wikipedia.org/wiki/Hibiscus_Island"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "brickell-house",
+   "name": "Brickell House",
+   "kind": "stop",
+   "lat": 25.76037235,
+   "lng": -80.190197235,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_House"
+  },
+  {
+   "seq": 3,
+   "slug": "emerson-dorsch-gallery",
+   "name": "Emerson Dorsch Gallery",
+   "kind": "stop",
+   "lat": 25.7513,
+   "lng": -80.216,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Emerson_Dorsch_Gallery"
+  },
+  {
+   "seq": 4,
+   "slug": "tropical-park-stadium",
+   "name": "Tropical Park Stadium",
+   "kind": "stop",
+   "lat": 25.729999999999997,
+   "lng": -80.32277777777777,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Tropical_Park_Stadium"
+  },
+  {
+   "seq": 5,
+   "slug": "edgewater-miami",
+   "name": "Edgewater",
+   "kind": "stop",
+   "lat": 25.802222222222223,
+   "lng": -80.19,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Edgewater_(Miami)"
+  },
+  {
+   "seq": 6,
+   "slug": "the-setai-miami-beach",
+   "name": "The Setai Miami Beach",
+   "kind": "stop",
+   "lat": 25.795988,
+   "lng": -80.128782,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/The_Setai_Miami_Beach"
+  },
+  {
+   "seq": 7,
+   "slug": "roxy-theater-miami-beach",
+   "name": "Roxy Theater",
+   "kind": "stop",
+   "lat": 25.78816666666667,
+   "lng": -80.13166666666666,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Roxy_Theater_(Miami_Beach)"
+  },
+  {
+   "seq": 8,
+   "slug": "flamingo-lummus",
+   "name": "Flamingo/Lummus",
+   "kind": "stop",
+   "lat": 25.782851,
+   "lng": -80.136423,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Flamingo/Lummus"
+  },
+  {
+   "seq": 9,
+   "slug": "flagler-monument-island",
+   "name": "Flagler Monument Island",
+   "kind": "stop",
+   "lat": 25.7853,
+   "lng": -80.1526,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Flagler_Monument_Island"
+  },
+  {
+   "seq": 10,
+   "slug": "hibiscus-island",
+   "name": "Hibiscus Island",
+   "kind": "stop",
+   "lat": 25.783216,
+   "lng": -80.16052,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Hibiscus_Island"
+  },
+  {
+   "seq": 11,
+   "slug": "aston-martin-residences",
+   "name": "Aston Martin Residences",
+   "kind": "stop",
+   "lat": 25.77077,
+   "lng": -80.18785,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Aston_Martin_Residences"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

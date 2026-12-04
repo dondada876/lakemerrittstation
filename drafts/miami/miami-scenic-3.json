@@ -1,0 +1,147 @@
+{
+ "id": "miami-scenic-3",
+ "station_id": "miami",
+ "title": "Miami: Scenic drive 3",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 144,
+ "config": {
+  "job_id": "miami-scenic-3",
+  "metro_id": "miami",
+  "theme": "scenic",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Collins_Bridge",
+   "https://en.wikipedia.org/wiki/Flamingo_Park_(Florida)",
+   "https://en.wikipedia.org/wiki/Margaret_Pace_Park",
+   "https://en.wikipedia.org/wiki/One_Bayfront_Plaza",
+   "https://en.wikipedia.org/wiki/Brickell_Bayview_Center",
+   "https://en.wikipedia.org/wiki/Icon_Bay",
+   "https://en.wikipedia.org/wiki/Indian_Creek_(Miami_Beach)",
+   "https://en.wikipedia.org/wiki/Key_Biscayne",
+   "https://en.wikipedia.org/wiki/LoanDepot_Park",
+   "https://en.wikipedia.org/wiki/Lummus_Park_Historic_District"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "one-bayfront-plaza",
+   "name": "One Bayfront Plaza",
+   "kind": "stop",
+   "lat": 25.773537,
+   "lng": -80.187535,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/One_Bayfront_Plaza"
+  },
+  {
+   "seq": 3,
+   "slug": "brickell-bayview-center",
+   "name": "Brickell Bayview Center",
+   "kind": "stop",
+   "lat": 25.7657,
+   "lng": -80.1948,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_Bayview_Center"
+  },
+  {
+   "seq": 4,
+   "slug": "key-biscayne",
+   "name": "Key Biscayne",
+   "kind": "stop",
+   "lat": 25.690329,
+   "lng": -80.165118,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Key_Biscayne"
+  },
+  {
+   "seq": 5,
+   "slug": "flamingo-park-florida",
+   "name": "Flamingo Park",
+   "kind": "stop",
+   "lat": 25.784166666666668,
+   "lng": -80.1375,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Flamingo_Park_(Florida)"
+  },
+  {
+   "seq": 6,
+   "slug": "indian-creek-miami-beach",
+   "name": "Indian Creek",
+   "kind": "stop",
+   "lat": 25.820136,
+   "lng": -80.123506,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Indian_Creek_(Miami_Beach)"
+  },
+  {
+   "seq": 7,
+   "slug": "icon-bay",
+   "name": "Icon Bay",
+   "kind": "stop",
+   "lat": 25.8035984,
+   "lng": -80.1871881,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Icon_Bay"
+  },
+  {
+   "seq": 8,
+   "slug": "margaret-pace-park",
+   "name": "Margaret Pace Park",
+   "kind": "stop",
+   "lat": 25.794,
+   "lng": -80.186,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Margaret_Pace_Park"
+  },
+  {
+   "seq": 9,
+   "slug": "collins-bridge",
+   "name": "Collins Bridge",
+   "kind": "stop",
+   "lat": 25.78921666666667,
+   "lng": -80.18910277777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Collins_Bridge"
+  },
+  {
+   "seq": 10,
+   "slug": "loandepot-park",
+   "name": "LoanDepot Park",
+   "kind": "stop",
+   "lat": 25.778055555555554,
+   "lng": -80.21972222222223,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/LoanDepot_Park"
+  },
+  {
+   "seq": 11,
+   "slug": "lummus-park-historic-district",
+   "name": "Lummus Park Historic District",
+   "kind": "stop",
+   "lat": 25.776944444444442,
+   "lng": -80.20138888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lummus_Park_Historic_District"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "miami-architecture-7",
+ "station_id": "miami",
+ "title": "Miami: Architecture drive 7",
+ "mode": "drive",
+ "tier": "fsd",
+ "status": "draft",
+ "est_minutes": 156,
+ "config": {
+  "job_id": "miami-architecture-7",
+  "metro_id": "miami",
+  "theme": "architecture",
+  "generated": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brickell_station",
+   "https://en.wikipedia.org/wiki/Dadeland_Station",
+   "https://en.wikipedia.org/wiki/Icon_Brickell",
+   "https://en.wikipedia.org/wiki/Jerry_Herman_Ring_Theatre",
+   "https://en.wikipedia.org/wiki/Latin_Songwriters_Hall_of_Fame",
+   "https://en.wikipedia.org/wiki/Little_Havana",
+   "https://en.wikipedia.org/wiki/Lyric_Theater_(Miami)",
+   "https://en.wikipedia.org/wiki/Marquis_Miami",
+   "https://en.wikipedia.org/wiki/Miami_Biltmore_Hotel",
+   "https://en.wikipedia.org/wiki/Miami_City_Hospital,_Building_No._1"
+  ]
+ },
+ "stops": [
+  {
+   "seq": 1,
+   "slug": "start",
+   "name": "Miami",
+   "kind": "start",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  },
+  {
+   "seq": 2,
+   "slug": "icon-brickell",
+   "name": "Icon Brickell",
+   "kind": "stop",
+   "lat": 25.769395,
+   "lng": -80.189292,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Icon_Brickell"
+  },
+  {
+   "seq": 3,
+   "slug": "brickell-station",
+   "name": "Brickell station",
+   "kind": "stop",
+   "lat": 25.76361111111111,
+   "lng": -80.19527777777778,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Brickell_station"
+  },
+  {
+   "seq": 4,
+   "slug": "jerry-herman-ring-theatre",
+   "name": "Jerry Herman Ring Theatre",
+   "kind": "stop",
+   "lat": 25.71963333333333,
+   "lng": -80.28010555555555,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Jerry_Herman_Ring_Theatre"
+  },
+  {
+   "seq": 5,
+   "slug": "dadeland-station",
+   "name": "Dadeland Station",
+   "kind": "stop",
+   "lat": 25.693474,
+   "lng": -80.306419,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Dadeland_Station"
+  },
+  {
+   "seq": 6,
+   "slug": "miami-biltmore-hotel",
+   "name": "Miami Biltmore Hotel",
+   "kind": "stop",
+   "lat": 25.741111111111113,
+   "lng": -80.27916666666667,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_Biltmore_Hotel"
+  },
+  {
+   "seq": 7,
+   "slug": "little-havana",
+   "name": "Little Havana",
+   "kind": "stop",
+   "lat": 25.772577777777776,
+   "lng": -80.2145888888889,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Little_Havana"
+  },
+  {
+   "seq": 8,
+   "slug": "miami-city-hospital-building-no-1",
+   "name": "Miami City Hospital, Building No. 1",
+   "kind": "stop",
+   "lat": 25.79138888888889,
+   "lng": -80.2125,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Miami_City_Hospital,_Building_No._1"
+  },
+  {
+   "seq": 9,
+   "slug": "lyric-theater-miami",
+   "name": "Lyric Theater",
+   "kind": "stop",
+   "lat": 25.781888888888886,
+   "lng": -80.19800000000001,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Lyric_Theater_(Miami)"
+  },
+  {
+   "seq": 10,
+   "slug": "marquis-miami",
+   "name": "Marquis Miami",
+   "kind": "stop",
+   "lat": 25.785235,
+   "lng": -80.190062,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Marquis_Miami"
+  },
+  {
+   "seq": 11,
+   "slug": "latin-songwriters-hall-of-fame",
+   "name": "Latin Songwriters Hall of Fame",
+   "kind": "stop",
+   "lat": 25.792,
+   "lng": -80.13681,
+   "trigger_radius_m": 150,
+   "source_url": "https://en.wikipedia.org/wiki/Latin_Songwriters_Hall_of_Fame"
+  },
+  {
+   "seq": 12,
+   "slug": "end",
+   "name": "Miami",
+   "kind": "end",
+   "lat": 25.77416667,
+   "lng": -80.19361111,
+   "trigger_radius_m": 150
+  }
+ ]
+}
